@@ -142,6 +142,9 @@
     },
     "fully-funded-masters-switzerland": {
       "route": "eth-zurich-excellence-scholarship"
+    },
+    "scholarships-human-resource-management": {
+      "route": "eric-bleumink-fellowship-groningen"
     }
   },
   "countries": {
