@@ -3,17 +3,17 @@
   "flag": "🇨🇦",
   "title": "Canada: the full scholarships worth applying for, and the new rules",
   "meta_title": "Canada: full scholarships for international students",
-  "lede": "Canadian universities charge international students substantial fees, and the government now caps study permits and requires more proof of funds. The routes that pay are a few prestigious entrance awards, the Mastercard Foundation programme at McGill and federal doctoral scholarships.",
-  "description": "Full scholarships in Canada: Pearson at U of T, UBC International Scholars, McGill's Mastercard Foundation programme, application fees and study-permit rules.",
-  "card": "Nomination-based entrance awards at U of T and UBC, Mastercard at McGill, and federal PhD awards.",
+  "lede": "Canadian universities charge international students substantial fees, and the government now caps study permits and requires more proof of funds. The routes that pay are a few prestigious entrance awards, master's awards such as Vector's C$21,000 AI scholarship and Laval's Citizens of the World, and federal doctoral scholarships.",
+  "description": "Scholarships in Canada for international students: Pearson, UBC, Vector's AI award, Laval, uOttawa and Manitoba, application fees and study-permit rules.",
+  "card": "Entrance awards at U of T and UBC, master's awards at Vector, Laval, uOttawa and Manitoba, and federal PhD awards.",
   "sections": [
     {
       "h": "Undergraduate: apply early, with your school's help",
-      "html": "<p>Canada's biggest undergraduate awards need your secondary school's involvement and deadlines far earlier than normal admissions. The <a href=\"{{root}}routes/university-of-toronto-pearson-scholarship/\">Lester B. Pearson Scholarship</a> at the University of Toronto requires a school nomination; nominations for 2027 entry closed on <strong>9 October 2026</strong>. UBC's <a href=\"{{root}}routes/ubc-international-scholars/\">International Scholars Program</a> needs a nominator and an application by <strong>15 November 2026</strong>.</p>"
+      "html": "<p>Canada's biggest undergraduate awards need your secondary school's involvement and deadlines far earlier than normal admissions. The <a href=\"{{root}}routes/university-of-toronto-pearson-scholarship/\">Lester B. Pearson Scholarship</a> at the University of Toronto requires a school nomination; nominations for 2027 entry closed on <strong>9 October 2026</strong>. UBC's <a href=\"{{root}}routes/ubc-international-scholars/\">International Scholars Program</a> needed a nominator and an application by <strong>15 November 2026</strong>.</p>"
     },
     {
-      "h": "Master's: Mastercard Foundation at McGill",
-      "html": "<p>The <a href=\"{{root}}routes/mastercard-foundation-scholars-mcgill/\">Mastercard Foundation Scholars Program at McGill</a> funds master's degrees for citizens living in African countries who have not yet started a master's. The autumn 2027 cohort has closed; the next cycle is expected to be announced in spring 2027.</p>"
+      "h": "Master's: Vector, Laval, uOttawa and Manitoba",
+      "html": "<p>These master's awards are open to international students for 2027.</p><ul><li>The <a href=\"{{root}}routes/vector-scholarship-in-ai/\">Vector Scholarship in Artificial Intelligence</a> pays <strong>C$21,000</strong> to a new AI master's student at an Ontario university. Your programme nominates you between <strong>4 January and 17 March 2027</strong>.</li><li>Université Laval's <a href=\"{{root}}routes/laval-citizens-of-the-world-scholarships/\">Citizens of the World scholarships</a> give international students <strong>C$20,000</strong> for a research master's with thesis; the Commitment component's form is due on <strong>15 January 2027</strong>.</li><li>The University of Ottawa's <a href=\"{{root}}routes/uottawa-differential-tuition-fee-exemption/\">Differential Tuition Fee Exemption Scholarship</a> takes <strong>C$5,500 to C$11,000</strong> a term off international fees for master's students who study in French.</li><li>The <a href=\"{{root}}routes/university-of-manitoba-graduate-fellowship/\">University of Manitoba Graduate Fellowship</a> pays <strong>C$20,000 a year</strong> for up to two years, to any citizenship, on your department's recommendation.</li><li>Toronto's materials science department puts international students forward for the <a href=\"{{root}}routes/toronto-mse-ontario-graduate-scholarship/\">Ontario Graduate Scholarship</a>, with a department deadline of <strong>1 March 2027</strong>.</li></ul><p>The <a href=\"{{root}}routes/mastercard-foundation-scholars-mcgill/\">Mastercard Foundation Scholars Program at McGill</a> funds master's degrees for citizens living in African countries who have not yet started a master's. The autumn 2027 cohort has closed; the next cycle is expected to be announced in spring 2027.</p><p>Canadian citizens and permanent residents have two more: the federal <a href=\"{{root}}routes/canada-graduate-research-scholarships-masters/\">Canada Graduate Research Scholarship for master's</a>, <strong>C$27,000</strong> for a research master's (protected persons can apply too), due on <strong>1 December 2026</strong>, and Laval's <a href=\"{{root}}routes/laval-leadership-and-commitment-scholarships/\">Leadership and Commitment Scholarships</a>, <strong>C$10,000</strong> for a research master's, due on <strong>15 March 2027</strong>.</p>"
     },
     {
       "h": "Doctoral: the end of Vanier",
@@ -80,9 +80,33 @@
     {
       "title": "University of Alberta: International tuition and fees",
       "url": "https://www.ualberta.ca/en/admissions/tuition-and-scholarships/international-tuition-and-fees.html"
+    },
+    {
+      "title": "Vector Institute: Information for prospective students",
+      "url": "https://vectorinstitute.ai/research-talent/students/scholarships/information-for-prospective-students/"
+    },
+    {
+      "title": "Université Laval: Citizens of the World scholarships",
+      "url": "https://www.ulaval.ca/en/student-zone/student-awards-and-financial-aid/scholarships/citizens-of-the-world-scholarships-excellence-and-commitment-components"
+    },
+    {
+      "title": "University of Ottawa: Differential Tuition Fee Exemption Scholarship",
+      "url": "https://www.uottawa.ca/study/fees-financial-support/differential-tuition-fee-exemption-scholarship"
+    },
+    {
+      "title": "University of Manitoba: Graduate Fellowship (UMGF)",
+      "url": "https://www.umanitoba.ca/graduate-studies/funding-awards/university-manitoba-graduate-fellowship-umgf"
+    },
+    {
+      "title": "NSERC: Canada Graduate Research Scholarship, Master's program",
+      "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-masters-program"
+    },
+    {
+      "title": "Université Laval: Leadership and commitment scholarships",
+      "url": "https://www.ulaval.ca/en/student-zone/student-awards-and-financial-aid/scholarships/leadership-and-commitment-scholarships"
     }
   ],
-  "reviewed": "2026-10-09",
+  "reviewed": "2026-11-30",
   "glance": [
     [
       "Tuition",

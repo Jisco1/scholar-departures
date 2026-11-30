@@ -1629,6 +1629,24 @@
         "Uganda",
         "Zambia"
       ]
+    },
+    "cgrs_masters": {
+      "name": "CGRS M: Canadian citizens, permanent residents and protected persons (2027-28)",
+      "source": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-masters-program",
+      "as_of": "2026-11-30",
+      "note": "NSERC: applicants must be a Canadian citizen, a permanent resident of Canada or a protected person as of the deadline.",
+      "countries": [
+        "Canada"
+      ]
+    },
+    "laval_ble": {
+      "name": "Laval Leadership and Commitment: Canadian citizens and permanent residents (2027)",
+      "source": "https://www.ulaval.ca/en/student-zone/student-awards-and-financial-aid/scholarships/leadership-and-commitment-scholarships",
+      "as_of": "2026-11-30",
+      "note": "Université Laval: eligible applicants are Canadian citizens and permanent residents.",
+      "countries": [
+        "Canada"
+      ]
     }
   },
   "routes": {
@@ -2232,6 +2250,30 @@
     },
     "warwick-chancellors-phd-scholarships": {
       "all": true
+    },
+    "vector-scholarship-in-ai": {
+      "all": true
+    },
+    "laval-citizens-of-the-world-scholarships": {
+      "all": true,
+      "except": [
+        "Canada"
+      ]
+    },
+    "uottawa-differential-tuition-fee-exemption": {
+      "all": true,
+      "except": [
+        "Canada"
+      ]
+    },
+    "university-of-manitoba-graduate-fellowship": {
+      "all": true
+    },
+    "canada-graduate-research-scholarships-masters": {
+      "list": "cgrs_masters"
+    },
+    "laval-leadership-and-commitment-scholarships": {
+      "list": "laval_ble"
     }
   }
 }

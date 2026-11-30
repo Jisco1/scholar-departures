@@ -1,5 +1,35 @@
 [
   {
+    "id": "vector-scholarship-ai-2027-28-nominations",
+    "date": "2026-11-30",
+    "category": "Funding",
+    "art": "scholarship",
+    "title": "Vector's C$21,000 AI master's scholarship takes nominations from 4 January, and international students can be put forward",
+    "summary": "The Vector Institute has set its 2027-28 dates. Ontario master's programmes can nominate new AI students for the C$21,000 Vector Scholarship in Artificial Intelligence from 4 January to 17 March 2027, and international applicants are eligible.",
+    "meta_title": "Vector AI Scholarship 2027-28: C$21,000, nominations 4 Jan to 17 Mar",
+    "meta_description": "Vector's C$21,000 award for a new AI master's student in Ontario: programmes nominate 4 Jan to 17 Mar 2027, and international applicants can be nominated.",
+    "why": "It is one of the larger Canadian master's awards an international student can win, but only your programme can nominate you, so the student who asks first and has the papers ready gets the chance.",
+    "source_title": "Vector Institute: Information for prospective students",
+    "source_url": "https://vectorinstitute.ai/research-talent/students/scholarships/information-for-prospective-students/",
+    "images": [
+      {
+        "file": "news-mars-discovery-district-toronto.jpg",
+        "kind": "wide",
+        "name": "The MaRS Discovery District in Toronto, home of the Vector Institute",
+        "credit": "Jim.henderson",
+        "license": "CC BY 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:MaRS_Toronto_2023_jeh.jpg",
+        "license_url": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "body": [
+      "The Vector Institute says nominations for the 2027-28 Vector Scholarship in Artificial Intelligence will open on 4 January 2027 and close on 17 March 2027 at 4 PM Eastern Time. Each scholarship is worth C$21,000 for one year of a full-time master's in an AI-related field at an Ontario university.",
+      "Students cannot apply directly. Master's programmes nominate their top incoming students, and Vector says international applicants to an Ontario university can be nominated if they meet every requirement. Programmes may set internal deadlines earlier than 17 March, so Vector advises prospective students to tell their programme early that they want to be nominated.",
+      "Nominees need first-class standing, A- or better, over their last two years of study, although a B+ with relevant work experience can be considered with a written rationale. The package includes transcripts, a CV, a 500-word statement and two referee forms, which referees send straight to the programme.",
+      "Our [Vector Scholarship page]({{root}}routes/vector-scholarship-in-ai/) sets out the steps, and our [Canada page]({{root}}countries/canada/) lists the other master's awards open to international students for 2027."
+    ]
+  },
+  {
     "id": "cas-anso-scholarship-2027-call-open",
     "date": "2026-11-26",
     "category": "Funding",

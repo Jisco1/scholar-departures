@@ -5509,5 +5509,247 @@
     "approx": false,
     "opens": null,
     "varies": null
+  },
+  {
+    "last_verified": "2026-11-30",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇨🇦",
+    "country": "Canada",
+    "region": "Canada",
+    "approx": false,
+    "slug": "vector-scholarship-in-ai",
+    "name": "Vector Scholarship in Artificial Intelligence (Ontario)",
+    "kind": "program",
+    "scope": "limited",
+    "fields": [
+      "Computer Science",
+      "Engineering & Tech",
+      "Business & Economics",
+      "Medicine & Health"
+    ],
+    "types": [
+      "Merit"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "C$21,000 for the first year of a full-time AI master's at an Ontario university, for students their programme nominates; international applicants can be nominated.",
+    "deadline": "Programmes nominate from Jan 4 to Mar 17, 2027, 4 PM ET; ask your programme early, as its internal deadline may come sooner",
+    "link": "https://vectorinstitute.ai/research-talent/students/scholarships/information-for-prospective-students/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 3,
+        "d": 17,
+        "for": "Programme nominations close, 4 PM ET"
+      }
+    ],
+    "opens": {
+      "y": 2027,
+      "m": 1,
+      "d": 4
+    }
+  },
+  {
+    "last_verified": "2026-11-30",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇨🇦",
+    "country": "Canada",
+    "region": "Canada",
+    "approx": false,
+    "slug": "laval-citizens-of-the-world-scholarships",
+    "name": "Université Laval Citizens of the World Scholarships",
+    "kind": "school",
+    "scope": "all",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Natural Sciences",
+      "Medicine & Health",
+      "Business & Economics",
+      "Social Sciences & Law",
+      "Arts & Humanities",
+      "Agriculture & Environment"
+    ],
+    "types": [
+      "Merit"
+    ],
+    "levels": [
+      "Master's",
+      "PhD"
+    ],
+    "funding": "C$20,000 for international students starting a research master's with thesis in 2027: the Excellence component is awarded from admission files, and the Commitment component pays C$5,000 a term for up to four terms (C$30,000 for a PhD).",
+    "deadline": "Commitment component: your form by Jan 15, 2027 and your referee's by Jan 20, 2027; Excellence component: no form, faculties contact recipients by the end of March 2027",
+    "link": "https://www.ulaval.ca/en/student-zone/student-awards-and-financial-aid/scholarships/citizens-of-the-world-scholarships-excellence-and-commitment-components",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 15,
+        "for": "Commitment component form"
+      },
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 20,
+        "for": "Referee's form"
+      }
+    ]
+  },
+  {
+    "last_verified": "2026-11-30",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇨🇦",
+    "country": "Canada",
+    "region": "Canada",
+    "approx": false,
+    "slug": "uottawa-differential-tuition-fee-exemption",
+    "name": "University of Ottawa Differential Tuition Fee Exemption Scholarship (master's)",
+    "kind": "school",
+    "scope": "all",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Natural Sciences",
+      "Medicine & Health",
+      "Business & Economics",
+      "Social Sciences & Law",
+      "Arts & Humanities",
+      "Agriculture & Environment"
+    ],
+    "types": [
+      "Tuition Waiver"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "C$5,500 to C$11,000 off international tuition each term for up to six terms, for international master's students in a programme taught only in French or with at least two years of earlier study in French.",
+    "deadline": "Comes with your offer of admission, so your programme's admission deadline is the one that counts",
+    "link": "https://www.uottawa.ca/study/fees-financial-support/differential-tuition-fee-exemption-scholarship",
+    "varies": true
+  },
+  {
+    "last_verified": "2026-11-30",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇨🇦",
+    "country": "Canada",
+    "region": "Canada",
+    "approx": false,
+    "slug": "university-of-manitoba-graduate-fellowship",
+    "name": "University of Manitoba Graduate Fellowship (UMGF)",
+    "kind": "school",
+    "scope": "all",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Natural Sciences",
+      "Medicine & Health",
+      "Business & Economics",
+      "Social Sciences & Law",
+      "Arts & Humanities",
+      "Agriculture & Environment"
+    ],
+    "types": [
+      "Merit"
+    ],
+    "levels": [
+      "Master's",
+      "PhD"
+    ],
+    "funding": "C$20,000 a year for 12 or 24 months for a master's (up to C$40,000), or C$25,000 a year for up to four years for a PhD; every citizenship is eligible, on your department's recommendation.",
+    "deadline": "Set by each department: ask the department you apply to for its UMGF process and deadline",
+    "link": "https://www.umanitoba.ca/graduate-studies/funding-awards/university-manitoba-graduate-fellowship-umgf",
+    "varies": true
+  },
+  {
+    "last_verified": "2026-11-30",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇨🇦",
+    "country": "Canada",
+    "region": "Canada",
+    "approx": false,
+    "slug": "canada-graduate-research-scholarships-masters",
+    "name": "Canada Graduate Research Scholarship, Master's (CGRS M)",
+    "kind": "program",
+    "scope": "all",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Natural Sciences",
+      "Medicine & Health",
+      "Business & Economics",
+      "Social Sciences & Law",
+      "Arts & Humanities",
+      "Agriculture & Environment"
+    ],
+    "types": [
+      "Merit"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "C$27,000 for 12 months of a research master's at a Canadian university, for Canadian citizens, permanent residents and protected persons; up to 3,298 awards a year in every discipline.",
+    "deadline": "Dec 1, 2026, before 8 PM ET, through the Research Portal; universities also set their own admission deadlines",
+    "link": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-masters-program",
+    "deadlines": [
+      {
+        "y": 2026,
+        "m": 12,
+        "d": 1,
+        "for": "Research Portal, before 8 PM ET"
+      }
+    ]
+  },
+  {
+    "last_verified": "2026-11-30",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇨🇦",
+    "country": "Canada",
+    "region": "Canada",
+    "approx": false,
+    "slug": "laval-leadership-and-commitment-scholarships",
+    "name": "Université Laval Leadership and Commitment Scholarships",
+    "kind": "school",
+    "scope": "all",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Natural Sciences",
+      "Medicine & Health",
+      "Business & Economics",
+      "Social Sciences & Law",
+      "Arts & Humanities",
+      "Agriculture & Environment"
+    ],
+    "types": [
+      "Merit"
+    ],
+    "levels": [
+      "Master's",
+      "PhD"
+    ],
+    "funding": "C$10,000 for a research master's with thesis (C$2,500 a term for up to four terms) or C$30,000 for a PhD, for Canadian citizens and permanent residents with exceptional volunteer commitment.",
+    "deadline": "Your form by Mar 15, 2027 and your referee's by Mar 20, 2027",
+    "link": "https://www.ulaval.ca/en/student-zone/student-awards-and-financial-aid/scholarships/leadership-and-commitment-scholarships",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 3,
+        "d": 15,
+        "for": "Your form"
+      },
+      {
+        "y": 2027,
+        "m": 3,
+        "d": 20,
+        "for": "Referee's form"
+      }
+    ]
   }
 ]
