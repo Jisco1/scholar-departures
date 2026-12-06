@@ -1028,7 +1028,9 @@ class BuiltSite(unittest.TestCase):
         retired = {f.stem for f in (self.dir / "content" / "retired").glob("*.json")}  # closed schemes: no Share
         shared = [p for p in self.pages if p.parent.parent.name in ("routes", "guides", "news", "positions")
                   and not (p.parent.parent.name == "routes" and p.parent.name in retired)]
-        self.assertGreaterEqual(len([p for p in shared if p.parent.parent.name == "positions"]), 10, "every funded position can be shared")
+        # positions drop off the site as their deadlines pass (4 open on 6 Dec 2026), so the loop below checks every
+        # open one rather than relying on a fixed count
+        self.assertGreaterEqual(len([p for p in shared if p.parent.parent.name == "positions"]), 1, "every funded position can be shared")
         self.assertGreaterEqual(len([p for p in shared if p.parent.parent.name == "news"]), 9, "every news story can be shared")
         self.assertGreaterEqual(len(shared), 70)
         for path in shared:

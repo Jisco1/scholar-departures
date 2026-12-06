@@ -5751,5 +5751,1553 @@
         "for": "Referee's form"
       }
     ]
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "wintour-erasmus-mundus-wine-tourism",
+    "name": "WINTOUR: Erasmus Mundus Master in Wine Tourism Innovation",
+    "fields": [
+      "Business & Economics",
+      "Social Sciences & Law",
+      "Agriculture & Environment"
+    ],
+    "types": [
+      "Full Scholarship",
+      "Tuition Waiver"
+    ],
+    "funding": "Erasmus Mundus scholarships (participation fees plus €1,400 a month) and 50% fee waivers for a two-year wine tourism master's in Tarragona, Bordeaux and Porto.",
+    "deadline": "Dec 17, 2026, 23:59 CET: first call, the one with Erasmus Mundus scholarships, for 2027-2029",
+    "link": "https://www.wintour-master.eu/en/apply/",
+    "deadlines": [
+      {
+        "y": 2026,
+        "m": 12,
+        "d": 17,
+        "for": "first call with scholarships"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 11,
+      "d": 10
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "noha-erasmus-mundus-humanitarian-action",
+    "name": "NOHA: Erasmus Mundus Joint Master in International Humanitarian Action",
+    "fields": [
+      "Social Sciences & Law",
+      "Medicine & Health"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Erasmus Mundus scholarships covering the €16,000 participation costs plus €1,400 a month for a two-year humanitarian action master's across eight European universities.",
+    "deadline": "Dec 15, 2026, 23:59 GMT: Erasmus Mundus scholarship applications for 2027-2029",
+    "link": "https://www.nohanet.org/masters",
+    "deadlines": [
+      {
+        "y": 2026,
+        "m": 12,
+        "d": 15,
+        "for": "Erasmus Mundus scholarship applications"
+      }
+    ],
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "emphid-erasmus-mundus-public-health-disasters",
+    "name": "EMJM PHID: Erasmus Mundus Master in Public Health in Disasters",
+    "fields": [
+      "Medicine & Health",
+      "Social Sciences & Law"
+    ],
+    "types": [
+      "Full Scholarship",
+      "Tuition Waiver"
+    ],
+    "funding": "Erasmus Mundus scholarships (tuition, insurance and €1,400 a month) and fee waivers for a two-year public health in disasters master's with Oviedo, Karolinska Institutet and Nicosia.",
+    "deadline": "Dec 31, 2026: applications for the 2027 intake (opened Oct 1, 2026)",
+    "link": "https://masterpublichealthdisasters.eu/admission-and-selection-criteria/",
+    "deadlines": [
+      {
+        "y": 2026,
+        "m": 12,
+        "d": 31,
+        "for": "applications close"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 10,
+      "d": 1
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "plant-health-erasmus-mundus",
+    "name": "PlantHealth: Erasmus Mundus Master in Plant Health in Sustainable Cropping Systems",
+    "fields": [
+      "Agriculture & Environment",
+      "Natural Sciences"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Erasmus Mundus and PlantHealth consortium scholarships for a two-year plant health master's at two of five universities in Spain, Italy, France and Germany, with a double degree.",
+    "deadline": "Dec 31, 2026: first call, the only one with scholarships, for intake 12 (2027-2029)",
+    "link": "https://www.planthealth.upv.es/web/apply/calendar-deadlines/",
+    "deadlines": [
+      {
+        "y": 2026,
+        "m": 12,
+        "d": 31,
+        "for": "first call with scholarships"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 10,
+      "d": 1
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "emle-erasmus-mundus-law-and-economics",
+    "name": "EMLE: European Master in Law and Economics",
+    "fields": [
+      "Social Sciences & Law",
+      "Business & Economics"
+    ],
+    "types": [
+      "Merit"
+    ],
+    "funding": "Scholarships may be available for top-scored EU and non-EU applicants to this one-year Erasmus Mundus law and economics master's at two or three of ten universities; fees €12,000 (non-EU) or €7,500 (EU).",
+    "deadline": "Dec 31, 2026 (non-European applicants) and Jan 15, 2027 (European applicants), 23:59 CET, for 2027-2028",
+    "link": "https://emle.org/application-2/",
+    "deadlines": [
+      {
+        "y": 2026,
+        "m": 12,
+        "d": 31,
+        "for": "non-European applicants"
+      },
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 15,
+        "for": "European applicants"
+      }
+    ],
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "floodrisk-erasmus-mundus-flood-risk-management",
+    "name": "FLOODRisk: Erasmus Mundus Master in Flood Risk Management",
+    "fields": [
+      "Engineering & Tech",
+      "Agriculture & Environment",
+      "Natural Sciences"
+    ],
+    "types": [
+      "Full Scholarship",
+      "Tuition Waiver"
+    ],
+    "funding": "Erasmus Mundus scholarships (fees plus €1,400 a month) and reduced-fee scholarships (€3,000 instead of €18,000) for a two-year flood risk master's at TU Dresden, IHE Delft, UPC Barcelona and Ljubljana.",
+    "deadline": "Jan 3, 2027 (non-European applicants) and Feb 7, 2027 (European applicants), 23:59 CET: Erasmus Mundus scholarships",
+    "link": "https://www.floodriskmaster.org/apply",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 3,
+        "for": "scholarship, non-European applicants"
+      },
+      {
+        "y": 2027,
+        "m": 2,
+        "d": 7,
+        "for": "scholarship, European applicants"
+      },
+      {
+        "y": 2027,
+        "m": 4,
+        "d": 15,
+        "for": "reduced-fee scholarship"
+      }
+    ],
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "groundwatch-erasmus-mundus-groundwater",
+    "name": "GroundwatCh: Erasmus Mundus Master in Groundwater and Global Change",
+    "fields": [
+      "Natural Sciences",
+      "Engineering & Tech",
+      "Agriculture & Environment"
+    ],
+    "types": [
+      "Full Scholarship",
+      "Tuition Waiver"
+    ],
+    "funding": "Around 15 Erasmus Mundus scholarships (tuition plus €1,400 a month) and reduced-fee places for a two-year groundwater and global change master's with IHE Delft and TU Dresden.",
+    "deadline": "Jan 3, 2027 (non-European applicants) and Feb 7, 2027 (European applicants), 23:59 CET: Erasmus Mundus scholarships",
+    "link": "https://www.groundwatermaster.eu/how-to-apply",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 3,
+        "for": "scholarship, non-European applicants"
+      },
+      {
+        "y": 2027,
+        "m": 2,
+        "d": 7,
+        "for": "scholarship, European applicants"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 10,
+      "d": 1
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "ilspsd-erasmus-mundus-international-law",
+    "name": "ILSPSD: Erasmus Mundus Master in International Law of Security, Peace and Sustainable Development",
+    "fields": [
+      "Social Sciences & Law"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Erasmus Mundus scholarships (fees plus €1,400 a month) for a two-year international law, security and sustainability master's at Leuphana Lüneburg, IBEI Barcelona and a specialist partner.",
+    "deadline": "Jan 4, 2027, 23:59 CET: Erasmus Mundus scholarship applications for 2027-2029",
+    "link": "https://master-international-law-erasmusmundus.eu/step-by-step-application-guide/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 4,
+        "for": "Erasmus Mundus scholarship applications"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 10,
+      "d": 1
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "imim-erasmus-mundus-innovative-medicine",
+    "name": "IMIM: Erasmus Mundus International Master in Innovative Medicine",
+    "fields": [
+      "Medicine & Health",
+      "Natural Sciences"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "About 20 Erasmus Mundus scholarships (participation fees of €9,000 or €4,500 a year plus €1,400 a month) for a two-year translational biomedicine master's at Groningen, Heidelberg, Tartu and Uppsala.",
+    "deadline": "Jan 4, 2027: applications for 2027-2028",
+    "link": "https://www.innovativemedicine.eu/scholarships",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 4,
+        "for": "applications close"
+      }
+    ],
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "codas-erasmus-mundus-communications-data-science",
+    "name": "CoDaS: Erasmus Mundus Master in Communications Engineering and Data Science",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science"
+    ],
+    "types": [
+      "Full Scholarship",
+      "Tuition Waiver"
+    ],
+    "funding": "Erasmus Mundus scholarships cover the €8,000 a year programme fee plus €1,400 a month; CoDaS fee waivers are also awarded. Two years at two of five technical universities.",
+    "deadline": "Jan 5, 2027, 15:00 (GMT+2): applications for autumn 2027; documents by Jan 12, 2027",
+    "link": "https://www.unite-codas-master.eu/admission.html",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 5,
+        "for": "application form"
+      },
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 12,
+        "for": "application documents and language test results"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 12,
+      "d": 1
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "janus-erasmus-mundus-security-defence",
+    "name": "JANUS: Erasmus Mundus Joint Master in Applied Security and Defence",
+    "fields": [
+      "Social Sciences & Law"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Up to 20 Erasmus Mundus scholarships for 2027-2029: tuition (€9,000 a year) covered plus €1,400 a month for 24 months, €33,600 in all.",
+    "deadline": "Jan 6, 2027, 23:59 (UTC+1): applications for the 2027-2029 cohort",
+    "link": "https://master-janus-security-defense.eu/how-to-apply-janus/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 6,
+        "for": "applications for 2027-2029"
+      }
+    ],
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "geotech-erasmus-mundus-geospatial-technologies",
+    "name": "GeoTech: Erasmus Mundus Master of Science in Geospatial Technologies",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Agriculture & Environment"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "About 17 Erasmus Mundus scholarships per intake: tuition, insurance and diploma fees covered plus €1,400 a month for 18 months (€25,200).",
+    "deadline": "Jan 7, 2027, 18:00 CET: Erasmus Mundus scholarship applications for September 2027",
+    "link": "https://mastergeotech.info/how-to-apply/dates-and-deadlines/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 7,
+        "for": "Erasmus Mundus scholarship applications"
+      }
+    ],
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "mespom-erasmus-mundus-environmental-policy",
+    "name": "MESPOM: Erasmus Mundus Master in Environmental Sciences, Policy and Management",
+    "fields": [
+      "Agriculture & Environment",
+      "Natural Sciences",
+      "Social Sciences & Law"
+    ],
+    "types": [
+      "Merit",
+      "Tuition Waiver"
+    ],
+    "funding": "Financial aid for outstanding students: partial tuition fee waivers and living stipends. Apply by the January deadline to be considered.",
+    "deadline": "Jan 7, 2027, 23:59 CET: applicants for financial aid and from visa-sensitive countries",
+    "link": "https://mespom.eu/call-applications-2027-2029",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 7,
+        "for": "financial aid and visa-sensitive countries"
+      },
+      {
+        "y": 2027,
+        "m": 4,
+        "d": 15,
+        "for": "self-financing, non-EU/EEA needing a visa"
+      },
+      {
+        "y": 2027,
+        "m": 7,
+        "d": 15,
+        "for": "self-financing, EU/EEA and visa-free"
+      }
+    ],
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "replay-erasmus-mundus-games",
+    "name": "REPLAY: Erasmus Mundus European Joint Masters in Games",
+    "fields": [
+      "Arts & Humanities",
+      "Computer Science"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Erasmus Mundus scholarships cover the €15,000 tuition plus the standard €1,400 a month, for a two-year game design master's in Lisbon, Genk and Helsinki.",
+    "deadline": "Jan 8, 2027: applications for the September 2027 intake",
+    "link": "https://www.replaymasters.eu/admissions-and-requirements.html",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 8,
+        "for": "applications for September 2027"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 10,
+      "d": 7
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "deai-erasmus-mundus-data-engineering-ai",
+    "name": "DEAI: Erasmus Mundus Joint Master in Data Engineering and Artificial Intelligence",
+    "fields": [
+      "Computer Science",
+      "Engineering & Tech"
+    ],
+    "types": [
+      "Full Scholarship",
+      "Tuition Waiver"
+    ],
+    "funding": "Full scholarships (participation costs plus €1,400 a month for 24 months) and partial scholarships covering all participation costs, at ULB, UPC, TU Wien, Lyon 1 and Padova.",
+    "deadline": "Jan 11, 2027, 11:00 UTC: scholarship applications for 2027-2029 (strict); reference letters by Jan 18",
+    "link": "https://deai.ulb.be/home/students/admission/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 11,
+        "for": "scholarship applications (strict)"
+      },
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 18,
+        "for": "reference letters"
+      },
+      {
+        "y": 2027,
+        "m": 5,
+        "d": 15,
+        "for": "self-funded and partial grant, non-EU"
+      },
+      {
+        "y": 2027,
+        "m": 5,
+        "d": 30,
+        "for": "self-funded and partial grant, EU"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 10,
+      "d": 20
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "imaging-erasmus-mundus-imaging",
+    "name": "Erasmus Mundus Joint Master in Imaging (Tampere, Mid Sweden, Politecnico di Milano)",
+    "fields": [
+      "Computer Science",
+      "Engineering & Tech"
+    ],
+    "types": [
+      "Full Scholarship",
+      "Tuition Waiver"
+    ],
+    "funding": "Erasmus Mundus scholarships: full tuition waiver, insurance and €1,400 a month for 24 months. Up to 10 more candidates may receive a full tuition waiver.",
+    "deadline": "Jan 12, 2027, 15:00 UTC+2: first round, open to all nationalities",
+    "link": "https://www.emjm-imaging.eu/application-and-admission/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 12,
+        "for": "first round, all nationalities"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 11,
+      "d": 23
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "resound-erasmus-mundus-sound-design",
+    "name": "ReSound: Erasmus Mundus Joint Master of Arts in Sound Design for Media Arts",
+    "fields": [
+      "Arts & Humanities"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Erasmus Mundus scholarships: no tuition (€15,000 for self-funded students) plus €1,400 a month, for a two-year sound design master's in Ireland, Portugal and Lithuania.",
+    "deadline": "Jan 12, 2027: applications for ReSound 2027",
+    "link": "https://resound-ma.eu/application/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 12,
+        "for": "applications for 2027"
+      }
+    ],
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "imlex-erasmus-mundus-imaging-light-xr",
+    "name": "IMLEX: Erasmus Mundus Master in Imaging and Light in Extended Reality",
+    "fields": [
+      "Computer Science",
+      "Engineering & Tech",
+      "Natural Sciences"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Full Erasmus Mundus scholarships for intake 2027: consortium fees (€9,000 a year for non-EU/EEA students) and insurance covered, plus a monthly allowance, open to all nationalities.",
+    "deadline": "Jan 13, 2027, 23:59 (UTC+2): applications and scholarships for intake 2027",
+    "link": "https://www.imlex.org/how-to-apply/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 13,
+        "for": "applications and scholarships for 2027"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 12,
+      "d": 2
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "msc-european-forestry-erasmus-mundus",
+    "name": "MSc European Forestry: Erasmus Mundus Joint Master (seven forestry universities)",
+    "fields": [
+      "Agriculture & Environment",
+      "Natural Sciences"
+    ],
+    "types": [
+      "Full Scholarship",
+      "Tuition Waiver"
+    ],
+    "funding": "Erasmus Mundus scholarships cover the consortium fees (€9,000 a year for non-EU/EEA students) and insurance plus a monthly allowance; 50% or 100% fee waivers go to some other non-EU applicants.",
+    "deadline": "Jan 13, 2027: applications on Studyinfo for August 2027; motivation video by Jan 20, 23:59 (UTC+2)",
+    "link": "https://sites.uef.fi/europeanforestry/how-to-apply/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 13,
+        "for": "applications on Studyinfo"
+      },
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 20,
+        "for": "motivation video"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 12,
+      "d": 2
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "choreomundus-erasmus-mundus-dance",
+    "name": "Choreomundus: Erasmus Mundus Master in Dance and Movement as Practical Knowledge and Heritage",
+    "fields": [
+      "Arts & Humanities",
+      "Social Sciences & Law"
+    ],
+    "types": [
+      "Full Scholarship",
+      "Tuition Waiver"
+    ],
+    "funding": "Every admitted student gets a tuition waiver worth €18,000; 17 also receive €1,400 a month for 24 months. There are no fee-paying places.",
+    "deadline": "Jan 15, 2027, 23:59:59 EET: applications for 2027-2028, with scholarships and tuition waivers",
+    "link": "https://choreomundus.org/for-applicants/deadlines/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 15,
+        "for": "applications with scholarships and tuition waivers"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 10,
+      "d": 15
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "emabg-erasmus-mundus-animal-biodiversity-genomics",
+    "name": "EMABG: Erasmus Mundus Master in Animal Biodiversity and Genomics",
+    "fields": [
+      "Agriculture & Environment",
+      "Natural Sciences"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Around 15 Erasmus Mundus scholarships per intake: tuition and insurance covered plus €1,400 a month for 24 months, at two of six European life science universities.",
+    "deadline": "Jan 15, 2027: applications for the third intake, starting 2027",
+    "link": "https://www.emabg.eu/application/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 15,
+        "for": "applications for the 2027 intake"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 9,
+      "d": 15
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "gem-erasmus-mundus-geo-information-earth-observation",
+    "name": "GEM: Erasmus Mundus Master in Geo-Information Science and Earth Observation for Environmental Modelling",
+    "fields": [
+      "Agriculture & Environment",
+      "Natural Sciences",
+      "Computer Science"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "About 17 to 18 Erasmus Mundus scholarships for 2027-2029: full tuition waiver (€19,800 for non-EU students), insurance and €1,400 a month for up to 24 months.",
+    "deadline": "Jan 15, 2027, 23:59 CET: applications and scholarships for 2027-2029",
+    "link": "https://www.gem-msc.eu/apply-to-gem/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 15,
+        "for": "applications and scholarships for 2027-2029"
+      }
+    ],
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "idoh-erasmus-mundus-infectious-diseases-one-health",
+    "name": "IDOH: Erasmus Mundus Master in Infectious Diseases and One Health",
+    "fields": [
+      "Medicine & Health",
+      "Natural Sciences"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Erasmus Mundus scholarships for top candidates among the 24 students: the €4,500 a year tuition covered plus €1,400 a month, in Tours, Barcelona and Hannover.",
+    "deadline": "Jan 15, 2027: applications for the 2027-2029 cohort",
+    "link": "https://www.infectious-diseases-one-health.eu/how-to-apply-1/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 15,
+        "for": "applications for 2027-2029"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 12,
+      "d": 1
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "multidiverse-erasmus-mundus-multilingualism",
+    "name": "MultiDiverse: Erasmus Mundus Joint Master in Multilingualism and Cultural Diversity",
+    "fields": [
+      "Arts & Humanities",
+      "Social Sciences & Law"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Around 12 Erasmus Mundus scholarships a year for any country: participation costs waived, insurance and €1,400 a month for 24 months.",
+    "deadline": "Jan 15, 2027: applications for the 2027-2029 intake",
+    "link": "https://www.multidiverse.eu/applications",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 15,
+        "for": "applications for 2027-2029"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 11,
+      "d": 23
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "sufonama-erasmus-mundus-forest-nature-management",
+    "name": "SUFONAMA: Erasmus Mundus Master in Sustainable Forest and Nature Management",
+    "fields": [
+      "Agriculture & Environment",
+      "Natural Sciences"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Erasmus Mundus scholarships of €1,400 a month for 24 months (€33,600) with participation costs covered; the first year is at the University of Copenhagen.",
+    "deadline": "Jan 15, 2027, 23:59 CET: applicants from outside the EU/EEA/Switzerland; EU/EEA/Swiss by Mar 1",
+    "link": "https://sufonama-em.eu/application/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 15,
+        "for": "citizens outside the EU/EEA/Switzerland"
+      },
+      {
+        "y": 2027,
+        "m": 3,
+        "d": 1,
+        "for": "EU/EEA/Swiss citizens"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 11,
+      "d": 15
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "cybersure-erasmus-mundus-cybersecurity",
+    "name": "CYBERSURE: Erasmus Mundus Master in Cybersecurity and Assurance",
+    "fields": [
+      "Computer Science",
+      "Engineering & Tech"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Erasmus Mundus scholarships for students from all countries: tuition covered plus €16,800 a year (€1,400 a month), at seven technical universities from Norway to Austria.",
+    "deadline": "Jan 4, 2027, 23:59 (GMT+1): applications for the 2027 intake; English test results by Jan 18",
+    "link": "https://www.cybersure-master.eu/admission",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 4,
+        "for": "applications and documents"
+      },
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 18,
+        "for": "English test results"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 11,
+      "d": 16
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "europubhealth-erasmus-mundus-public-health",
+    "name": "Europubhealth+: Erasmus Mundus European Master in Public Health",
+    "fields": [
+      "Medicine & Health",
+      "Social Sciences & Law"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Erasmus Mundus scholarships cover participation costs (€18,000 for non-Europeans, €13,000 for Europeans) plus €1,400 a month, across eight public health schools.",
+    "deadline": "Jan 8, 2027, 13:00 CET: Erasmus Mundus scholarship applications for 2027-2029",
+    "link": "https://www.europubhealth.org/applications/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 8,
+        "for": "Erasmus Mundus scholarship applications"
+      },
+      {
+        "y": 2027,
+        "m": 3,
+        "d": 24,
+        "for": "self-funded applications"
+      }
+    ],
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "ectplus-erasmus-mundus-environmental-toxicology-one-health",
+    "name": "ECT+ One Health: Erasmus Mundus Master in Environmental Contamination and Toxicology",
+    "fields": [
+      "Natural Sciences",
+      "Agriculture & Environment",
+      "Medicine & Health"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Erasmus Mundus scholarships with the standard €1,400 a month and participation costs covered, at six universities in Spain, France, Belgium, Norway and Portugal.",
+    "deadline": "Jan 15, 2027: Step 1 eligibility check for 2027-2029; scholarship application (Step 2A) by Mar 1",
+    "link": "https://www.ectplus.eu/application-enrolment/timeline-application-process/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 15,
+        "for": "Step 1: eligibility check"
+      },
+      {
+        "y": 2027,
+        "m": 3,
+        "d": 1,
+        "for": "Step 2A: Erasmus Mundus scholarship application"
+      }
+    ],
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "mitra-erasmus-mundus-transnational-migrations",
+    "name": "MITRA: Erasmus Mundus International Master in Transnational Migrations",
+    "fields": [
+      "Social Sciences & Law",
+      "Arts & Humanities"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Erasmus Mundus scholarships of €1,400 a month for 24 months, with university fees waived, in a bilingual French and English master's coordinated by the University of Lille.",
+    "deadline": "Jan 17, 2027, midnight (Paris time): applications for the 2027-2029 cohort",
+    "link": "https://www.master-mitra.eu/en/candidature-et-admission/translate-to-english-admission-et-selection",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 17,
+        "for": "applications for 2027-2029"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 10,
+      "d": 16
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "response-able-futures-erasmus-mundus-design-care",
+    "name": "Response_Able Futures: Erasmus Mundus Joint Master in Design and Care",
+    "fields": [
+      "Arts & Humanities",
+      "Social Sciences & Law"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Erasmus Mundus scholarships cover the €10,000 tuition plus the standard €1,400 a month, for a two-year design and care master's across Belgium, Portugal and the UK.",
+    "deadline": "Jan 20, 2027: applications for the September 2027 intake",
+    "link": "https://www.response-able-futures.eu/application",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 20,
+        "for": "applications for September 2027"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 10,
+      "d": 20
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "filmmemory-erasmus-mundus-film-heritage",
+    "name": "FilmMemory: Erasmus Mundus Joint Master in European Film Heritage, History and Cultures",
+    "fields": [
+      "Arts & Humanities"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Full Erasmus Mundus scholarships: no tuition (€10,000 for self-funded students) plus €1,400 a month, studying in Belgium, Portugal, Ireland and Estonia.",
+    "deadline": "Jan 20, 2027, 23:59 CET: applications for 2027-2029",
+    "link": "https://filmmemory.eu/application/call-for-applicants",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 20,
+        "for": "applications for 2027-2029"
+      }
+    ],
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "live-erasmus-mundus-vaccinology",
+    "name": "LIVE: Erasmus Mundus Master in Leading International Vaccinology Education",
+    "fields": [
+      "Medicine & Health",
+      "Natural Sciences"
+    ],
+    "types": [
+      "Full Scholarship",
+      "Tuition Waiver"
+    ],
+    "funding": "Erasmus Mundus scholarships for most admitted students, plus a 50% fee waiver for self-funded Europeans, in a vaccinology master's at five universities in France, Spain and Belgium.",
+    "deadline": "Jan 20, 2027: applications on MyLIVE for 2027-28 (one year) and 2027-29 (two years)",
+    "link": "https://masterlive-vaccinology.eu/how-to-apply/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 20,
+        "for": "applications on MyLIVE"
+      }
+    ],
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "levels": [
+      "Master's"
+    ],
+    "slug": "spacemed-erasmus-mundus-space-medicine",
+    "name": "SpaceMed: Erasmus Mundus Master in Physiology and Medicine of Humans in Space and Extreme Environments",
+    "fields": [
+      "Medicine & Health",
+      "Natural Sciences"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Around 20 Erasmus Mundus scholarships a year: participation fees waived plus €1,400 a month for 24 months, in Caen, Berlin and Ljubljana.",
+    "deadline": "Jan 21, 2027, 23:59 CET: applications for the 2027 intake",
+    "link": "https://space-med.eu/apply-to-spacemed/application-procedure",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 21,
+        "for": "applications for 2027"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 10,
+      "d": 21
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇹🇼",
+    "country": "Taiwan",
+    "region": "Asia",
+    "kind": "program",
+    "scope": "limited",
+    "levels": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "slug": "taiwanicdf-international-higher-education-scholarship",
+    "name": "TaiwanICDF International Higher Education Scholarship (Taiwan)",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Medicine & Health",
+      "Agriculture & Environment",
+      "Business & Economics",
+      "Social Sciences & Law"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "funding": "Full scholarship for nationals of 52 partner countries: tuition and compulsory fees, a monthly living allowance, university housing, insurance and airfare, for 35 English-taught degrees in Taiwan.",
+    "deadline": "Mar 15, 2027: TaiwanICDF online application (open since Dec 1, 2026); university deadlines run from Jan 28 to Mar 31, 2027",
+    "link": "https://www.icdf.org.tw/wSite/ct?xItem=12505&ctNode=31562&mp=2",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 3,
+        "d": 15,
+        "for": "TaiwanICDF online scholarship application"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 12,
+      "d": 1
+    },
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇺🇸",
+    "country": "United States",
+    "region": "USA",
+    "kind": "school",
+    "scope": "all",
+    "levels": [
+      "Bachelor's"
+    ],
+    "slug": "williams-college",
+    "name": "Williams College",
+    "fields": [
+      "Arts & Humanities",
+      "Social Sciences & Law",
+      "Natural Sciences"
+    ],
+    "types": [
+      "Need-Based Aid"
+    ],
+    "funding": "Meets 100% of demonstrated need for admitted internationals, guaranteed for four years; about 70% of international students get aid averaging over $90,000 a year.",
+    "deadline": "Nov 15, 2026 (Early Decision) · Jan 4, 2027 (Regular Decision)",
+    "link": "https://www.williams.edu/admission-aid/how-to-apply/additional-applicant-information/international/",
+    "deadlines": [
+      {
+        "y": 2026,
+        "m": 11,
+        "d": 15,
+        "for": "Early Decision"
+      },
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 4,
+        "for": "Regular Decision"
+      }
+    ],
+    "depends": "the admission round you choose",
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇺🇸",
+    "country": "United States",
+    "region": "USA",
+    "kind": "school",
+    "scope": "all",
+    "levels": [
+      "Bachelor's"
+    ],
+    "slug": "swarthmore-college",
+    "name": "Swarthmore College",
+    "fields": [
+      "Natural Sciences",
+      "Engineering & Tech",
+      "Social Sciences & Law",
+      "Arts & Humanities"
+    ],
+    "types": [
+      "Need-Based Aid"
+    ],
+    "funding": "Meets 100% of need for admitted internationals with no loans, up to full tuition, housing and food; average aid over $93,000 for the Class of 2030.",
+    "deadline": "Nov 15, 2026 (Fall Early Decision) · Jan 4, 2027 (Winter Early Decision and Regular Decision)",
+    "link": "https://www.swarthmore.edu/admissions-aid/international-students",
+    "deadlines": [
+      {
+        "y": 2026,
+        "m": 11,
+        "d": 15,
+        "for": "Fall Early Decision"
+      },
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 4,
+        "for": "Winter Early Decision and Regular Decision"
+      }
+    ],
+    "depends": "the admission round you choose",
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇺🇸",
+    "country": "United States",
+    "region": "USA",
+    "kind": "school",
+    "scope": "all",
+    "levels": [
+      "Bachelor's"
+    ],
+    "slug": "wellesley-college",
+    "name": "Wellesley College",
+    "fields": [
+      "Arts & Humanities",
+      "Social Sciences & Law",
+      "Natural Sciences"
+    ],
+    "types": [
+      "Need-Based Aid"
+    ],
+    "funding": "Women's college near Boston that meets 100% of calculated need for admitted international students who applied for aid during admission.",
+    "deadline": "Nov 1, 2026 (Early Decision I) · Jan 5, 2027 (Early Decision II) · Jan 8, 2027 (Regular Decision)",
+    "link": "https://www.wellesley.edu/admission-aid/apply/first-year-applicants/international-applicants",
+    "deadlines": [
+      {
+        "y": 2026,
+        "m": 11,
+        "d": 1,
+        "for": "Early Decision I"
+      },
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 5,
+        "for": "Early Decision II"
+      },
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 8,
+        "for": "Regular Decision"
+      }
+    ],
+    "depends": "the admission round you choose",
+    "approx": false
+  },
+  {
+    "last_verified": "2026-12-06",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇺🇸",
+    "country": "United States",
+    "region": "USA",
+    "kind": "school",
+    "scope": "all",
+    "levels": [
+      "Bachelor's"
+    ],
+    "slug": "pomona-college",
+    "name": "Pomona College",
+    "fields": [
+      "Natural Sciences",
+      "Social Sciences & Law",
+      "Arts & Humanities"
+    ],
+    "types": [
+      "Need-Based Aid",
+      "Fee Waiver"
+    ],
+    "funding": "Meets the full need of every admitted international student without loans; 41% of internationals get aid averaging nearly $74,000 a year.",
+    "deadline": "Nov 8, 2026 (Early Decision I) · Jan 8, 2027 (Early Decision II and Regular Decision)",
+    "link": "https://www.pomona.edu/admissions/paths-apply",
+    "deadlines": [
+      {
+        "y": 2026,
+        "m": 11,
+        "d": 8,
+        "for": "Early Decision I"
+      },
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 8,
+        "for": "Early Decision II and Regular Decision"
+      }
+    ],
+    "depends": "the admission round you choose",
+    "approx": false
   }
 ]

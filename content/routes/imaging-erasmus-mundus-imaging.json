@@ -1,0 +1,81 @@
+{
+  "summary": "The Erasmus Mundus Joint Master in Imaging is a two-year, 120-credit programme in visual media processing with machine learning and deep learning, taught by Tampere University in Finland, Mid Sweden University and Politecnico di Milano. The first application round for the 2027 intake runs from 23 November 2026 to 12 January 2027 and is the only one open to applicants from outside the EU/EEA.",
+  "meta_title": "EMJM Imaging 2027: Erasmus Mundus imaging master scholarship",
+  "meta_description": "Erasmus Mundus master in imaging at Tampere, Mid Sweden and Politecnico di Milano: €1,400 a month and free tuition. Apply by 12 January 2027.",
+  "covers": [
+    "Erasmus Mundus scholarship: full tuition fee waiver, health insurance and €1,400 a month for up to 24 months.",
+    "The monthly amount contributes to travel and installation as well as living costs.",
+    "Up to 10 excellent candidates without an Erasmus Mundus scholarship may get a full tuition fee waiver."
+  ],
+  "eligibility": [
+    "A bachelor's degree in ICT, computer or electrical engineering, or a related field.",
+    "At least 30 ECTS in mathematics (including probability, statistics and linear algebra) and 60 ECTS in computer engineering (including object-oriented programming).",
+    "English: TOEFL iBT 78, IELTS Academic 6, or a degree taught in English.",
+    "No more than 10% of the scholarships go to one nationality."
+  ],
+  "how_to_apply": [
+    "Apply in the portal between 23 November 2026, 09:00 and 12 January 2027, 15:00 (UTC+2).",
+    "Shortlisted applicants must also apply to Politecnico di Milano by 25 February 2027; they are contacted by email.",
+    "Shortlisted candidates have an online interview, planned for mid-March.",
+    "Results are announced in April 2027. A second round later is for EU/EEA and Swiss citizens only."
+  ],
+  "watch_out": [
+    "Each uploaded file must be smaller than 2 MB.",
+    "Only the listed English tests are accepted; other statements from universities are not.",
+    "There is no consortium application fee, but individual universities may charge one."
+  ],
+  "costs": [
+    [
+      "Tuition (€8,000 a year for non-EU, €2,000 for EU self-funded students)",
+      "Waived for scholarship holders"
+    ],
+    [
+      "Living costs",
+      "€1,400 a month for scholarship holders"
+    ],
+    [
+      "Health insurance",
+      "Covered for scholarship holders"
+    ]
+  ],
+  "documents": [
+    "Passport or ID",
+    "CV of up to two pages",
+    "Motivation letter of up to 2,000 characters",
+    "Bachelor's diploma with an English translation",
+    "Transcripts with an English translation",
+    "One recommendation letter",
+    "Proof of English"
+  ],
+  "faq": [
+    {
+      "q": "When is the EMJM Imaging deadline?",
+      "a": "12 January 2027 at 15:00 UTC+2 for the first round, the only round open to non-EU/EEA applicants."
+    },
+    {
+      "q": "Which universities teach the Imaging master's?",
+      "a": "Tampere University, Mid Sweden University and Politecnico di Milano."
+    },
+    {
+      "q": "Is there a tuition waiver without the scholarship?",
+      "a": "Yes. Up to 10 excellent candidates who miss an Erasmus Mundus scholarship may get a full tuition fee waiver."
+    }
+  ],
+  "related": [
+    "erasmus-mundus-joint-masters",
+    "codas-erasmus-mundus-communications-data-science",
+    "deai-erasmus-mundus-data-engineering-ai",
+    "intermaths-erasmus-mundus-mathematics"
+  ],
+  "sources": [
+    {
+      "title": "EMJM Imaging: Application and admission",
+      "url": "https://www.emjm-imaging.eu/application-and-admission/"
+    },
+    {
+      "title": "EMJM Imaging: Costs and scholarship",
+      "url": "https://www.emjm-imaging.eu/costs-and-scholarship/"
+    }
+  ],
+  "reviewed": "2026-12-06"
+}

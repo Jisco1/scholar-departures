@@ -1,0 +1,79 @@
+{
+  "summary": "DEAI is a two-year Erasmus Mundus master's in data engineering and artificial intelligence. Students spend the first semester at Université Libre de Bruxelles and the second at Universitat Politècnica de Catalunya, then specialise at TU Wien, Université Claude Bernard Lyon 1 or the University of Padova. Scholarship applications for the 2027-2029 cohort close on 11 January 2027 at 11:00 UTC.",
+  "meta_title": "DEAI 2027: Erasmus Mundus data engineering and AI scholarship",
+  "meta_description": "DEAI Erasmus Mundus master in data engineering and AI: full scholarships with €1,400 a month. Apply by 11 January 2027, 11:00 UTC.",
+  "covers": [
+    "Full scholarship: all participation costs, including insurance, plus €1,400 a month for up to 24 months.",
+    "Partial scholarship: all participation costs, with no monthly allowance.",
+    "Self-funded fees are €4,500 a year for EU and associated countries and €9,000 a year for other countries."
+  ],
+  "eligibility": [
+    "A bachelor's degree (180 ECTS) from a university listed in the World Higher Education Database or the THE, ARWU or QS rankings.",
+    "A major in computer science is expected; points are given for the share of computer science credits in your degree.",
+    "English at B2 through an internationally recognised test.",
+    "No more than 10% of selected applicants share a nationality, and earlier EMJM scholars cannot hold a full scholarship."
+  ],
+  "how_to_apply": [
+    "Apply in the grant period, 20 October 2026 to 11 January 2027 at 11:00 UTC.",
+    "Your referees upload their letters by 18 January 2027.",
+    "Final-year bachelor's students may apply before receiving the diploma.",
+    "Selected applicants who miss a scholarship are offered self-funded places; a second period from 1 March 2027 is for self-funded and partial grant applicants."
+  ],
+  "watch_out": [
+    "The 11 January deadline is strict.",
+    "Reference letters are scored partly on the referees' standing, so choose academics who know your work.",
+    "Students without a scholarship who need a Belgian visa need a financial guarantor."
+  ],
+  "costs": [
+    [
+      "Participation costs (€4,500 or €9,000 a year)",
+      "Covered by full and partial scholarships"
+    ],
+    [
+      "Living costs",
+      "€1,400 a month with a full scholarship"
+    ],
+    [
+      "Living costs with a partial scholarship",
+      "You"
+    ]
+  ],
+  "documents": [
+    "Bachelor's diploma or proof of final-year enrolment",
+    "Transcripts",
+    "English test result (B2)",
+    "Reference letters",
+    "Passport"
+  ],
+  "faq": [
+    {
+      "q": "When is the DEAI scholarship deadline?",
+      "a": "11 January 2027 at 11:00 UTC, strictly. Reference letters are due by 18 January 2027."
+    },
+    {
+      "q": "What is a DEAI partial scholarship?",
+      "a": "It covers all participation costs but pays no monthly allowance."
+    },
+    {
+      "q": "Which universities teach DEAI?",
+      "a": "ULB in Brussels, UPC in Barcelona, then TU Wien, Lyon 1 or Padova for the specialisation."
+    }
+  ],
+  "related": [
+    "erasmus-mundus-joint-masters",
+    "codas-erasmus-mundus-communications-data-science",
+    "ediss-erasmus-mundus-software-systems",
+    "emildai-erasmus-mundus-law-data-ai"
+  ],
+  "sources": [
+    {
+      "title": "DEAI: Admission",
+      "url": "https://deai.ulb.be/home/students/admission/"
+    },
+    {
+      "title": "DEAI: Tuition fees and scholarships",
+      "url": "https://deai.ulb.be/home/students/tuition-fees-scholarships/"
+    }
+  ],
+  "reviewed": "2026-12-06"
+}

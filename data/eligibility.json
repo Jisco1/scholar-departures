@@ -1647,6 +1647,65 @@
       "countries": [
         "Canada"
       ]
+    },
+    "taiwanicdf": {
+      "name": "TaiwanICDF 2027 beneficiary countries",
+      "source": "https://www.icdf.org.tw/wSite/ct?xItem=12505&ctNode=31562&mp=2",
+      "as_of": "2026-12-06",
+      "note": "The 2027 guidebook lists 52 countries; Somaliland is also on it. Bachelor's programmes are open to fewer of them.",
+      "countries": [
+        "Belize",
+        "Guatemala",
+        "Mexico",
+        "Haiti",
+        "Saint Kitts and Nevis",
+        "Saint Lucia",
+        "Saint Vincent and the Grenadines",
+        "Argentina",
+        "Bolivia",
+        "Brazil",
+        "Colombia",
+        "Ecuador",
+        "Paraguay",
+        "Peru",
+        "Uruguay",
+        "Albania",
+        "Bosnia and Herzegovina",
+        "Hungary",
+        "Kosovo",
+        "Latvia",
+        "Montenegro",
+        "North Macedonia",
+        "Poland",
+        "Serbia",
+        "Côte d'Ivoire",
+        "Djibouti",
+        "Eswatini",
+        "Ethiopia",
+        "Kenya",
+        "Senegal",
+        "South Africa",
+        "Tanzania",
+        "Uganda",
+        "Fiji",
+        "India",
+        "Indonesia",
+        "Laos",
+        "Malaysia",
+        "Marshall Islands",
+        "Myanmar",
+        "Palau",
+        "Philippines",
+        "Sri Lanka",
+        "Thailand",
+        "Timor-Leste",
+        "Tuvalu",
+        "Vietnam",
+        "Jordan",
+        "Mongolia",
+        "Russia",
+        "Türkiye"
+      ]
     }
   },
   "routes": {
@@ -2274,6 +2333,120 @@
     },
     "laval-leadership-and-commitment-scholarships": {
       "list": "laval_ble"
+    },
+    "wintour-erasmus-mundus-wine-tourism": {
+      "all": true
+    },
+    "noha-erasmus-mundus-humanitarian-action": {
+      "all": true
+    },
+    "emphid-erasmus-mundus-public-health-disasters": {
+      "all": true
+    },
+    "plant-health-erasmus-mundus": {
+      "all": true
+    },
+    "emle-erasmus-mundus-law-and-economics": {
+      "all": true
+    },
+    "floodrisk-erasmus-mundus-flood-risk-management": {
+      "all": true
+    },
+    "groundwatch-erasmus-mundus-groundwater": {
+      "all": true
+    },
+    "ilspsd-erasmus-mundus-international-law": {
+      "all": true
+    },
+    "imim-erasmus-mundus-innovative-medicine": {
+      "all": true
+    },
+    "codas-erasmus-mundus-communications-data-science": {
+      "all": true
+    },
+    "janus-erasmus-mundus-security-defence": {
+      "all": true
+    },
+    "geotech-erasmus-mundus-geospatial-technologies": {
+      "all": true
+    },
+    "mespom-erasmus-mundus-environmental-policy": {
+      "all": true
+    },
+    "replay-erasmus-mundus-games": {
+      "all": true
+    },
+    "deai-erasmus-mundus-data-engineering-ai": {
+      "all": true
+    },
+    "imaging-erasmus-mundus-imaging": {
+      "all": true
+    },
+    "resound-erasmus-mundus-sound-design": {
+      "all": true
+    },
+    "imlex-erasmus-mundus-imaging-light-xr": {
+      "all": true
+    },
+    "msc-european-forestry-erasmus-mundus": {
+      "all": true
+    },
+    "choreomundus-erasmus-mundus-dance": {
+      "all": true
+    },
+    "emabg-erasmus-mundus-animal-biodiversity-genomics": {
+      "all": true
+    },
+    "gem-erasmus-mundus-geo-information-earth-observation": {
+      "all": true
+    },
+    "idoh-erasmus-mundus-infectious-diseases-one-health": {
+      "all": true
+    },
+    "multidiverse-erasmus-mundus-multilingualism": {
+      "all": true
+    },
+    "sufonama-erasmus-mundus-forest-nature-management": {
+      "all": true
+    },
+    "cybersure-erasmus-mundus-cybersecurity": {
+      "all": true
+    },
+    "europubhealth-erasmus-mundus-public-health": {
+      "all": true
+    },
+    "ectplus-erasmus-mundus-environmental-toxicology-one-health": {
+      "all": true
+    },
+    "mitra-erasmus-mundus-transnational-migrations": {
+      "all": true
+    },
+    "response-able-futures-erasmus-mundus-design-care": {
+      "all": true
+    },
+    "filmmemory-erasmus-mundus-film-heritage": {
+      "all": true
+    },
+    "live-erasmus-mundus-vaccinology": {
+      "all": true
+    },
+    "spacemed-erasmus-mundus-space-medicine": {
+      "all": true
+    },
+    "taiwanicdf-international-higher-education-scholarship": {
+      "list": "taiwanicdf"
+    },
+    "williams-college": {
+      "all": true
+    },
+    "swarthmore-college": {
+      "all": true
+    },
+    "wellesley-college": {
+      "all": true
+    },
+    "pomona-college": {
+      "all": true
     }
   }
 }
