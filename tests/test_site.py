@@ -1011,11 +1011,15 @@ class BuiltSite(unittest.TestCase):
         dark = css[css.index(":root {"):css.index("}", css.index(":root {"))]
         light = css[css.index(':root[data-theme="light"] {'):]
         light = light[:light.index("}")]
+        # the second dark theme, charcoal and lime (7 Dec 2026), also sets every colour
+        lime = css[css.index(':root[data-theme="lime"] {'):]
+        lime = lime[:lime.index("}")]
         colours = {n for n, v in re.findall(r"(--[\w-]+):\s*([^;]+);", dark) if n not in ("--serif", "--sans", "--mono")}
-        missing = colours - set(re.findall(r"(--[\w-]+):", light))
-        self.assertFalse(missing, f"light theme lacks {sorted(missing)}")
-        # outside the two token blocks, colours come from tokens, so a new rule cannot stay dark in the light theme
-        rest = css.replace(dark, "").replace(light, "") + "".join(
+        for name, block in (("light", light), ("lime", lime)):
+            missing = colours - set(re.findall(r"(--[\w-]+):", block))
+            self.assertFalse(missing, f"{name} theme lacks {sorted(missing)}")
+        # outside the token blocks, colours come from tokens, so a new rule cannot stay dark in the light theme
+        rest = css.replace(dark, "").replace(light, "").replace(lime, "") + "".join(
             (ROOT / "src" / "assets" / name).read_text(encoding="utf-8") for name in ("app.css", "landing.css"))
         rest = re.sub(r'url\("data:[^"]*"\)', "", rest)
         stray = set(re.findall(r"#[0-9A-Fa-f]{6}\b|rgba\((?!215,169,76)[^)]*\)", rest)) - {"#000"}
@@ -1024,6 +1028,12 @@ class BuiltSite(unittest.TestCase):
         home = (self.site / "index.html").read_text(encoding="utf-8")
         self.assertRegex(home, r'<script nonce="[^"]+">try\{var t=localStorage\.getItem\(.sd-theme.\);if\(t===.dark.\|\|')
         self.assertIn("prefers-color-scheme: dark", home)
+        self.assertIn("else if(t==='lime'){document.documentElement.setAttribute('data-theme','lime');", home)
+        # the button beside Menu goes light, dark, lime and back to light
+        js = (ROOT / "src" / "assets" / "site.js").read_text(encoding="utf-8")
+        self.assertEqual(re.findall(r'(\w+): \{ next: "(\w+)"', js), [("light", "dark"), ("dark", "lime"), ("lime", "light")])
+        for icon in ("ico-moon", "ico-alt", "ico-sun"):
+            self.assertIn(f'class="{icon}"', home)
         self.assertIn('osDark.addEventListener("change", followDevice)', (ROOT / "src" / "assets" / "site.js").read_text(encoding="utf-8"))
 
     def test_share_on_every_route_guide_and_story(self):

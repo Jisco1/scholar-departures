@@ -1,5 +1,5 @@
 /* DegreeStep - the home (landing) page and the What's new page. Loaded after site.css.
-   Every colour comes from the tokens in site.css, so the light theme needs nothing extra. */
+   Every colour comes from the tokens in site.css, so each theme needs nothing extra here. */
 .btn-lg { padding: 14px 22px; font-size: 16px; border-radius: 999px; }
 
 /* -  -  - Hero -  -  - */
@@ -14,7 +14,7 @@
 .lp-hero .eyebrow-s { color: var(--hero-gold); }
 .lp-hero h1 { color: var(--hero-ink); }
 .lp-hero .lede { color: var(--hero-dim); }
-.lp-hero .btn-primary { background: var(--hero-gold); color: var(--hero-night); }
+.lp-hero .btn-primary { background: var(--hero-fill); color: var(--on-hero-fill); }
 .lp-hero-grid { display: grid; gap: 40px; align-items: center; }
 /* News sits in the top corner of the photo, in the sky above the trees */
 .lp-hero-top { position: absolute; top: 16px; left: 0; right: 0; display: flex; justify-content: flex-end; }
@@ -39,7 +39,7 @@
 .lp-search svg { flex: none; }
 .lp-search input { flex: 1; min-width: 0; padding: 9px 2px; border: 0; outline: 0; background: transparent; color: var(--text); font: inherit; font-size: 16px; }
 .lp-search input::placeholder { color: var(--faint); }
-.lp-search button { flex: none; min-height: 40px; padding: 0 18px; border: 0; border-radius: 999px; background: var(--brass); color: var(--bg);
+.lp-search button { flex: none; min-height: 40px; padding: 0 18px; border: 0; border-radius: 999px; background: var(--brass-fill); color: var(--on-brass);
   font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
 .lp-search button:hover { filter: brightness(1.1); }
 .lp-search + .lp-cta { margin-top: 16px; }
@@ -91,7 +91,7 @@
 .pass { display: block; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 20px;
   box-shadow: 0 24px 60px -28px var(--shadow); overflow: hidden; transition: transform .25s ease, border-color .25s ease; }
 .pass:hover { transform: translateY(-3px); border-color: var(--line-hi); }
-.pass-top { display: flex; justify-content: space-between; gap: 12px; padding: 9px 18px; background: var(--brass); color: var(--bg);
+.pass-top { display: flex; justify-content: space-between; gap: 12px; padding: 9px 18px; background: var(--brass-fill); color: var(--on-brass);
   font-family: var(--mono); font-size: 9.5px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; }
 .pass-name { display: block; padding: 12px 18px 2px; font-family: var(--serif); font-size: 21px; line-height: 1.18; color: var(--text); }
 .pass-round { display: block; padding: 2px 18px 0; font-size: 12.5px; line-height: 1.35; color: var(--dim); }
@@ -149,7 +149,7 @@
 .lp-tabs button { border: 1px solid var(--line); background: var(--card); color: var(--dim); border-radius: 999px; padding: 9px 16px;
   font-size: 14.5px; font-weight: 600; transition: border-color .15s, color .15s; }
 .lp-tabs button:hover { border-color: var(--brass); color: var(--text); }
-.lp-tabs button[aria-selected="true"] { background: var(--brass); border-color: var(--brass); color: var(--bg); }
+.lp-tabs button[aria-selected="true"] { background: var(--brass-fill); border-color: var(--brass-fill); color: var(--on-brass); }
 .lp-panel { display: grid; gap: 24px; margin-top: 32px; align-items: start; }
 .lp-panel[hidden] { display: none; }
 @media (min-width: 900px) { .lp-panel { grid-template-columns: .9fr 1.1fr; gap: 40px; } }

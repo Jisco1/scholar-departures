@@ -1,53 +1,72 @@
 /* DegreeStep - shared styles for every page.
    The home app adds app.css on top of this. */
 :root {
-  --bg: #0B1322;
-  --plate: #FFFFFF;                  /* the white plate behind partner logos, in both themes */
-  --bg-2: #0D1730;
-  --card: #121F35;
-  --line: #243450;
-  --text: #E9EEF7;
+  --bg: #080808;
+  --plate: #FFFFFF;                  /* the white plate behind partner logos, in every theme */
+  --bg-2: #0B1020;
+  --card: #0C1222;
+  --line: #222B42;
+  --text: #FFFFFF;
   --logo: #FFFFFF;
-  --dim: #A4B4CC;
-  --faint: #7D8EAD;
-  --brass: #D7A94C;
-  --brass-soft: rgba(215,169,76,0.12);
-  --approaching: #EFA94A;
-  --approaching-soft: rgba(239,169,74,0.14);
-  --closed: #9AA8C0;
-  --closed-soft: rgba(154,168,192,0.14);
-  --rolling: #7FD1AE;
-  --rolling-soft: rgba(127,209,174,.14);
-  --warn: #E8919E;
-  --rule: rgba(36,52,80,.6);          /* hairlines inside cards and tables */
-  --line-hi: #3A5282;                 /* a border on hover */
-  --tint: rgba(255,255,255,.015);     /* the faintest raised surface */
-  --wash: rgba(215,169,76,.045);      /* a row under the pointer */
-  --prose: #D5DDEA;
-  --topbar: rgba(11,19,34,.96);
-  --board: #0D1730;
-  --flap-a: #18243C; --flap-b: #101B30;    /* split-flap cell, top and bottom halves */
-  --flap2-a: #16223A; --flap2-b: #121D33;  /* pager tiles */
+  --dim: #C9CED8;
+  --faint: #8D96AB;
+  --brass: #5B97FF;
+  --brass-soft: rgba(91,151,255,.14);
+  --brass-fill: #146EF5;             /* a button filled with the accent, and the text on it */
+  --on-brass: #FFFFFF;
+  --solid: #146EF5;                  /* the strongest buttons: View, the chosen month, the current page */
+  --on-solid: #FFFFFF;
+  --approaching: #FFB547;
+  --approaching-soft: rgba(255,181,71,.14);
+  --closed: #9AA3B8;
+  --closed-soft: rgba(154,163,184,.14);
+  --rolling: #3DDC97;
+  --rolling-soft: rgba(61,220,151,.14);
+  --warn: #FF6B7D;
+  --rule: rgba(34,43,66,.7);          /* hairlines inside cards and tables */
+  --line-hi: #3A5BA8;                 /* a border on hover */
+  --tint: rgba(255,255,255,.02);      /* the faintest raised surface */
+  --wash: rgba(20,110,245,.08);       /* a row under the pointer */
+  --prose: #DCE1EA;
+  --topbar: rgba(8,8,8,.96);
+  --board: #0B1020;
+  --flap-a: #141C30; --flap-b: #0D1424;    /* split-flap cell, top and bottom halves */
+  --flap2-a: #131B2E; --flap2-b: #0F1626;  /* pager tiles */
   --shadow: rgba(0,0,0,.85);
-  --backdrop: rgba(5,9,17,.72);
-  --ad-line: rgba(125,142,173,.3);
-  /* the home hero sits on a photograph at golden hour, the look the app shares, so it keeps these in both themes */
-  --hero-night: #0E0C0A;
-  --hero-ink: #FFF8EE;
-  --hero-dim: rgba(255,248,238,.86);
-  --hero-gold: #F2C37A;
-  --hero-warm: rgba(255,150,70,.32);
-  --hero-shade: rgba(14,12,10,.84);
-  --hero-shade-mid: rgba(14,12,10,.52);
-  --hero-shade-lo: rgba(14,12,10,.22);
-  --hero-glass: rgba(255,248,238,.14);
-  --hero-glass-line: rgba(255,248,238,.34);
+  --backdrop: rgba(4,6,12,.75);
+  --ad-line: rgba(141,150,171,.3);
+  /* the light behind the top of every page */
+  --glow: linear-gradient(180deg, #080808 0, #080808 140px, #0B2466 640px, #091640 1150px, #080808 1900px);
+  /* the filter pane on the scholarships page */
+  --pane: #0C1222;
+  --pane-text: #FFFFFF;
+  --pane-faint: #8D96AB;
+  --pane-line: #222B42;
+  --pane-rule: rgba(34,43,66,.7);
+  --pane-hover: #080808;
+  --pane-accent: #5B97FF;
+  --pane-solid: #146EF5;
+  --pane-on-solid: #FFFFFF;
+  --pane-scheme: dark;
+  /* the home hero sits on a photograph: golden hour in the light theme, tinted to match each dark one */
+  --hero-night: #080808;
+  --hero-ink: #FFFFFF;
+  --hero-dim: rgba(255,255,255,.86);
+  --hero-gold: #8DB7FF;
+  --hero-fill: #146EF5;
+  --on-hero-fill: #FFFFFF;
+  --hero-warm: rgba(20,110,245,.32);
+  --hero-shade: rgba(8,8,8,.84);
+  --hero-shade-mid: rgba(8,8,8,.52);
+  --hero-shade-lo: rgba(8,8,8,.22);
+  --hero-glass: rgba(255,255,255,.12);
+  --hero-glass-line: rgba(255,255,255,.3);
   color-scheme: dark;
   --serif: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
   --sans: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   --mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 }
-/* Light theme: chosen from the menu, remembered on this device */
+/* Light theme: the first one; the button beside Menu moves on to dark, then lime, and the choice is remembered */
 :root[data-theme="light"] {
   --bg: #F3F5F9;
   --plate: #FFFFFF;
@@ -89,18 +108,97 @@
   --hero-shade-lo: rgba(14,12,10,.22);
   --hero-glass: rgba(255,248,238,.14);
   --hero-glass-line: rgba(255,248,238,.34);
+  --brass-fill: #8C6414;
+  --on-brass: #F3F5F9;
+  --solid: #14213A;
+  --on-solid: #FFFFFF;
+  --glow: none;
+  --pane: #FFFFFF;
+  --pane-text: #14213A;
+  --pane-faint: #5E6E87;
+  --pane-line: #D3DAE5;
+  --pane-rule: rgba(20,33,58,.1);
+  --pane-hover: #F3F5F9;
+  --pane-accent: #8C6414;
+  --pane-solid: #14213A;
+  --pane-on-solid: #FFFFFF;
+  --pane-scheme: light;
+  --hero-fill: #F2C37A;
+  --on-hero-fill: #0E0C0A;
   color-scheme: light;
+}
+/* Charcoal and lime: the second dark theme, chosen from the button beside Menu */
+:root[data-theme="lime"] {
+  --bg: #0F1012;
+  --plate: #FFFFFF;
+  --bg-2: #141518;
+  --card: #18191C;
+  --line: #2A2C31;
+  --text: #F4F4F2;
+  --logo: #F4F4F2;
+  --dim: #B9BBC0;
+  --faint: #82858C;
+  --brass: #D4F36B;
+  --brass-soft: rgba(212,243,107,.12);
+  --brass-fill: #D4F36B;
+  --on-brass: #0F1012;
+  --solid: #D4F36B;
+  --on-solid: #0F1012;
+  --approaching: #F5C451;
+  --approaching-soft: rgba(245,196,81,.14);
+  --closed: #8E9198;
+  --closed-soft: rgba(142,145,152,.14);
+  --rolling: #D4F36B;
+  --rolling-soft: rgba(212,243,107,.12);
+  --warn: #FF7A6B;
+  --rule: rgba(255,255,255,.07);
+  --line-hi: #55585F;
+  --tint: rgba(255,255,255,.02);
+  --wash: rgba(212,243,107,.06);
+  --prose: #E2E3E0;
+  --topbar: rgba(15,16,18,.96);
+  --board: #141518;
+  --flap-a: #1E1F23; --flap-b: #17181B;
+  --flap2-a: #1C1D21; --flap2-b: #18191C;
+  --shadow: rgba(0,0,0,.8);
+  --backdrop: rgba(8,8,10,.75);
+  --ad-line: rgba(130,133,140,.3);
+  --glow: radial-gradient(circle at 6% 0, #17181B 0 300px, transparent 301px), radial-gradient(circle at 96% 6%, #141518 0 220px, transparent 221px);
+  --pane: #FFFFFF;
+  --pane-text: #0F1012;
+  --pane-faint: #6B6E75;
+  --pane-line: #E3E4E0;
+  --pane-rule: #ECEDEA;
+  --pane-hover: #F1F2EE;
+  --pane-accent: #0F1012;
+  --pane-solid: #0F1012;
+  --pane-on-solid: #FFFFFF;
+  --pane-scheme: light;
+  --hero-night: #0F1012;
+  --hero-ink: #F4F4F2;
+  --hero-dim: rgba(244,244,242,.86);
+  --hero-gold: #D4F36B;
+  --hero-fill: #D4F36B;
+  --on-hero-fill: #0F1012;
+  --hero-warm: rgba(15,16,18,.3);
+  --hero-shade: rgba(15,16,18,.84);
+  --hero-shade-mid: rgba(15,16,18,.52);
+  --hero-shade-lo: rgba(15,16,18,.22);
+  --hero-glass: rgba(244,244,242,.12);
+  --hero-glass-line: rgba(244,244,242,.3);
+  color-scheme: dark;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-body { background: var(--bg); color: var(--text); font-family: var(--sans); min-height: 100vh; overflow-x: hidden; }
-::selection { background: var(--brass); color: var(--bg); }
+body { background-color: var(--bg); background-image: var(--glow); background-repeat: no-repeat; background-size: 100% 1900px;
+  color: var(--text); font-family: var(--sans); min-height: 100vh; overflow-x: hidden; }
+::selection { background: var(--brass-fill); color: var(--on-brass); }
 button { font-family: inherit; cursor: pointer; background: none; border: none; color: inherit; }
 a { color: inherit; }
 img, svg { max-width: 100%; }
 :focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
-.skip { position: absolute; left: -999px; top: 8px; z-index: 200; background: var(--brass); color: var(--bg); padding: 8px 12px; border-radius: 6px; font-weight: 600; text-decoration: none; }
+.skip { position: absolute; left: -999px; top: 8px; z-index: 200; background: var(--brass-fill); color: var(--on-brass); padding: 8px 12px; border-radius: 6px; font-weight: 600; text-decoration: none; }
 .skip:focus { left: 8px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
@@ -169,7 +267,7 @@ img, svg { max-width: 100%; }
 .chip.closed { color: var(--closed); border-color: var(--closed); background: var(--closed-soft); }
 .chip.rolling { color: var(--rolling); border-color: var(--rolling); background: var(--rolling-soft); }
 .btn { display: inline-flex; align-items: center; gap: 8px; border-radius: 8px; padding: 11px 16px; font-size: 15px; font-weight: 600; text-decoration: none; transition: filter .15s, border-color .15s, color .15s; }
-.btn-primary { background: var(--brass); color: var(--bg); }
+.btn-primary { background: var(--brass-fill); color: var(--on-brass); }
 .btn-primary:hover { filter: brightness(1.1); }
 .btn-line { border: 1px solid var(--line); color: var(--dim); }
 .btn-line:hover { border-color: var(--brass); color: var(--brass); }
@@ -349,12 +447,12 @@ img, svg { max-width: 100%; }
 .menu-sub[open] > summary::after { transform: translateY(2px) rotate(-135deg); }
 .menu-sub ul { padding: 0 0 8px 10px; }
 .menu-sub ul a { min-height: 40px; padding: 8px 12px; font-size: 14.5px; color: var(--dim); }
-/* the theme button sits beside Menu: a moon in the light theme, a sun in the dark one */
+/* the theme button sits beside Menu and shows where it goes next: a moon in light, a half circle in dark, a sun in lime */
 .top-actions { display: flex; align-items: center; gap: 8px; }
-.adv-btn { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; flex: none; border: 1px solid var(--brass);
+.adv-btn { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; flex: none; border: 1px solid var(--brass-fill);
   border-radius: 999px; font-family: var(--mono); font-size: 11px; letter-spacing: .2em; text-transform: uppercase;
-  font-weight: 700; background: var(--brass); color: var(--bg); text-decoration: none;
-  box-shadow: 0 0 0 3px var(--brass-soft), 0 6px 18px -6px var(--brass); transition: filter .15s; }
+  font-weight: 700; background: var(--brass-fill); color: var(--on-brass); text-decoration: none;
+  box-shadow: 0 0 0 3px var(--brass-soft), 0 6px 18px -6px var(--brass-fill); transition: filter .15s; }
 .adv-btn:hover { filter: brightness(1.1); }
 /* phones: the Menu button keeps its icon (its word stays for screen readers) so Advertise fits beside it */
 @media (max-width: 480px) {
@@ -370,8 +468,9 @@ img, svg { max-width: 100%; }
   border: 1px solid var(--line); border-radius: 999px; color: var(--text); cursor: pointer; transition: border-color .15s, color .15s; }
 .theme-toggle:hover { border-color: var(--brass); color: var(--brass); }
 .theme-toggle[hidden] { display: none; }
-.theme-toggle .ico-sun, :root:not([data-theme="light"]) .theme-toggle .ico-moon { display: none; }
-:root:not([data-theme="light"]) .theme-toggle .ico-sun { display: block; }
+.theme-toggle svg { display: none; }
+:root[data-theme="light"] .theme-toggle .ico-moon, :root:not([data-theme]) .theme-toggle .ico-alt,
+:root[data-theme="lime"] .theme-toggle .ico-sun { display: block; }
 @media (max-width: 640px) {
   .menu-panel { position: fixed; left: 12px; right: 12px; top: 64px; width: auto; max-height: calc(100vh - 80px); max-height: calc(100dvh - 80px); }
   .menu-list a, .menu-sub > summary { font-size: 16px; }
@@ -491,7 +590,7 @@ img, svg { max-width: 100%; }
 .partner-points .src { font-size: 12.5px; color: var(--faint); }
 .partner-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
 .partner-code { font-size: 14px; color: var(--dim); }
-.prose .partner-cta .btn-primary { color: var(--bg); text-decoration: none; }
+.prose .partner-cta .btn-primary { color: var(--on-brass); text-decoration: none; }
 .prose .partner-points { margin-top: 14px; }
 .partner-cta { margin: 16px 0; }
 .partner-cta .share { margin-left: auto; }

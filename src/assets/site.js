@@ -128,24 +128,32 @@
     });
   }
 
-  /* ---- theme: follows the phone or computer's light or dark mode until the visitor picks one with the button
-     beside Menu, which is remembered on this device (the head script applies it before first paint) ---- */
+  /* ---- theme: follows the phone or computer's light or dark mode until the visitor picks light, dark or lime with
+     the button beside Menu, which is remembered on this device (the head script applies it before first paint) ---- */
   var toggle = document.querySelector(".theme-toggle");
   if (toggle) {
     var themeMeta = document.querySelector('meta[name="theme-color"]');
-    var paintTheme = function (theme) {
-      if (theme === "light") document.documentElement.setAttribute("data-theme", "light");
-      else document.documentElement.removeAttribute("data-theme");
-      if (themeMeta) themeMeta.setAttribute("content", theme === "light" ? "#F3F5F9" : "#0B1322");
-      var label = theme === "light" ? "Switch to dark theme" : "Switch to light theme";
-      toggle.setAttribute("aria-label", label);
-      toggle.setAttribute("title", label);
+    // light, then dark (black and blue), then lime (charcoal and lime), then light again
+    var THEMES = {
+      light: { next: "dark", bar: "#F3F5F9", label: "Switch to dark theme" },
+      dark: { next: "lime", bar: "#080808", label: "Switch to charcoal and lime theme" },
+      lime: { next: "light", bar: "#0F1012", label: "Switch to light theme" }
     };
-    var current = function () { return document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark"; };
+    var paintTheme = function (theme) {
+      if (theme === "dark") document.documentElement.removeAttribute("data-theme");
+      else document.documentElement.setAttribute("data-theme", theme);
+      if (themeMeta) themeMeta.setAttribute("content", THEMES[theme].bar);
+      toggle.setAttribute("aria-label", THEMES[theme].label);
+      toggle.setAttribute("title", THEMES[theme].label);
+    };
+    var current = function () {
+      var t = document.documentElement.getAttribute("data-theme");
+      return t === "light" || t === "lime" ? t : "dark";
+    };
     paintTheme(current());
     toggle.hidden = false;
     toggle.addEventListener("click", function () {
-      var theme = current() === "light" ? "dark" : "light";
+      var theme = THEMES[current()].next;
       paintTheme(theme);
       try { localStorage.setItem("sd-theme", theme); } catch (err) {}
       try { document.dispatchEvent(new CustomEvent("sd-theme", { detail: theme })); } catch (err) {}
