@@ -246,7 +246,10 @@ class BuiltSite(unittest.TestCase):
     def test_board_prerenders_first_page_only(self):
         # the static page must match what the script shows first, or the page jumps on load
         html = (self.site / "scholarships" / "index.html").read_text(encoding="utf-8")
-        self.assertEqual(html.count('class="card slim in ready"'), 6)
+        self.assertEqual(html.count('<article class="item">'), 6)
+        grid = html.split('id="grid"')[1].split('id="gridPager"')[0]
+        self.assertIn('<div class="mg-head"><h2>', grid)  # the first page sits under its deadline month
+        self.assertIn('aria-pressed="true"><span>All months</span>', html)
         self.assertEqual(html.count('class="dir-row in"'), 10)
         self.assertIn('id="gridPager"', html)
         self.assertIn('id="dirPager"', html)
@@ -255,24 +258,24 @@ class BuiltSite(unittest.TestCase):
 
     def test_phone_layout(self):
         html = (self.site / "scholarships" / "index.html").read_text(encoding="utf-8")
-        # 11 Oct 2026: filters are one row of dropdowns, as in the app, on the board and in the schools directory
-        for hook in ('class="filterrow"', 'id="fieldSel"', 'id="levelSel"', 'id="kindSel"', 'id="regionSel"',
-                     'id="deadlineSel"', 'id="typeSel"', 'id="dirRegionSel"', 'id="dirCountrySel"', 'id="dirLevelSel"',
-                     'id="dirFieldSel"', 'id="boardMore"', 'class="dgo"'):
+        # 7 Dec 2026: the scholarships have their filters in a side pane (the owner picked design B2), folded under one
+        # button on a phone; the schools directory keeps its row of dropdowns
+        for hook in ('id="pane"', 'id="paneToggle"', 'id="paneBody"', 'id="paneDone"', 'id="fLevel"', 'id="fType"',
+                     'id="fRegion"', 'id="fKind"', 'id="fField"', 'id="months"', 'class="filterrow"', 'id="dirRegionSel"',
+                     'id="dirCountrySel"', 'id="dirLevelSel"', 'id="dirFieldSel"', 'class="dgo"'):
             self.assertIn(hook, html, f"layout hook missing: {hook}")
         css = (ROOT / "src" / "assets" / "app.css").read_text(encoding="utf-8")
         js = (ROOT / "src" / "assets" / "app.js").read_text(encoding="utf-8")
         # the script and the stylesheet must agree on what counts as a phone
         js_bp = re.search(r'PHONE_MQ = window\.matchMedia\("\(max-width: (\d+)px\)"\)', js)
         self.assertIsNotNone(js_bp, "phone breakpoint missing from app.js")
-        self.assertIn(f"@media (max-width: {js_bp.group(1)}px) {{\n  /* hero", css, "app.js and app.css disagree on the phone breakpoint")
-        # on a phone the dropdown row scrolls sideways instead of wrapping
-        self.assertIn(".filterrow { flex-wrap: nowrap; overflow-x: auto;", css)
-        # the board's row limits in the script match the stylesheet (8 on desktop, 5 on phones)
-        rows = {k: int(v) for k, v in re.findall(r"var (BOARD_\w+_ROWS) = (\d+);", js)}
-        self.assertEqual(rows, {"BOARD_PHONE_ROWS": 5, "BOARD_DESKTOP_ROWS": 8})
-        self.assertIn("#boardBody > .brow.r:nth-child(n+%d)" % (rows["BOARD_DESKTOP_ROWS"] + 1), css)
-        self.assertIn("#boardBody > .brow.r:nth-child(n+%d)" % (rows["BOARD_PHONE_ROWS"] + 1), css)
+        marker = f"@media (max-width: {js_bp.group(1)}px) {{\n  /* phone"
+        self.assertIn(marker, css, "app.js and app.css disagree on the phone breakpoint")
+        phone = css[css.index(marker):]
+        # on a phone the pane folds away, and the months and the directory's dropdowns scroll sideways instead of wrapping
+        self.assertIn(".sb-pane:not(.open) .pane-body { display: none; }", phone)
+        self.assertIn(".months { flex-wrap: nowrap; overflow-x: auto;", phone)
+        self.assertIn(".filterrow { flex-wrap: nowrap; overflow-x: auto;", phone)
         # 16px text in fields on touch screens, or iPhones zoom the page when you tap them
         coarse = css[css.index("@media (pointer: coarse) {"):]
         coarse = coarse[:coarse.index("\n}\n")]
@@ -312,7 +315,7 @@ class BuiltSite(unittest.TestCase):
         # the board's script builds every route link from the site root, so links work from /scholarships/
         js = (ROOT / "src" / "assets" / "app.js").read_text(encoding="utf-8")
         self.assertNotRegex(js, r'href="routes/|(?<!ROOT \+ )"routes/" \+')
-        self.assertEqual(js.count('ROOT + "routes/"') + js.count("esc(ROOT) + 'routes/"), 3)
+        self.assertEqual(js.count('ROOT + "routes/"') + js.count("esc(ROOT) + 'routes/"), 2)
         for name in ("level", "type", "kind", "region"):  # the home page's paths open a filtered board
             self.assertIn(f'p.get("{name}")', js)
 
@@ -390,7 +393,7 @@ class BuiltSite(unittest.TestCase):
         self.assertEqual(out.stdout.splitlines()[-3:], ["Restrictive Early Action · then Regular Decision Jan 1", "Regular Decision", "''"], out.stderr)
         app = (self.site / "assets" / "app.js").read_text(encoding="utf-8")
         self.assertNotIn("toUpperCase().slice(", app)
-        self.assertIn('note.className = "round"', app)
+        self.assertIn('\'<span class="round">\'', app)
 
     def test_european_tuition_waivers_can_be_found(self):
         # 1 Nov 2026: the owner could not find European fee waivers: the only "Fee Waiver" routes were American, because

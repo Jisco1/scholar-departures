@@ -1,96 +1,79 @@
 <script type="application/json" id="sd-config">{{CONFIG_JSON}}</script>
 
-<!-- === Preloader === -->
-<div id="preloader" aria-hidden="true">
-  <div id="preBoard"></div>
-  <div id="preLine"></div>
-  <div id="preTag">Boarding</div>
-</div>
+<div class="wrap sb">
+  <h1 class="sb-title">Scholarships for international students</h1>
 
-<div id="progress" aria-hidden="true"></div>
-
-<!-- === Hero === -->
-<section class="hero">
-  <canvas id="fx" aria-hidden="true"></canvas>
-  <div class="inner">
-    <div class="seal">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path class="draw" pathLength="1" d="M22 10v6M2 10l10-5 10 5-10 5z"/>
-        <path class="draw" pathLength="1" d="M6 12v5c3 3 9 3 12 0v-5"/>
-      </svg>
-    </div>
-    <div class="eyebrow">Funded study abroad · Europe · USA · Canada</div>
-    <h1 id="title">Every funded route,<br> <em>on one board</em></h1>
-    <div class="stats">
-      <div class="stat"><b data-count id="statRoutes">{{N_ROUTES}}</b><span>Funded routes</span></div>
-      <div class="stat"><b data-count id="statCountries">{{N_COUNTRIES}}</b><span>Countries</span></div>
-      <div class="stat hot"><b data-count id="statApproaching">–</b><span>Approaching</span></div>
-      <div class="stat"><b data-count id="statSchools">{{N_SCHOOLS}}</b><span>Universities indexed</span></div>
-    </div>
-    <div class="heronav"><a href="#controls">Funded routes</a><a href="{{ROOT}}deadlines/">Deadlines</a><a href="#directory">Schools directory</a></div>
-    <div class="cue"><span>Scroll</span><i></i></div>
-  </div>
-</section>
-
-<!-- === Departures board === -->
-<section class="depart wrap" aria-label="Approaching deadlines">
-  <div class="depart-head">
-    <h2 class="depart-title"><span class="dot"></span> Departures: closing soon</h2>
-    <div id="clock"></div>
-  </div>
-  <div class="board">
-    <div class="board-inner">
-      <div class="brow h"><span>Route</span><span>Country</span><span>Closes</span><span>Days</span></div>
-      <div id="boardBody"></div>
-    </div>
-  </div>
-  <button type="button" class="board-more" id="boardMore" aria-expanded="false" hidden></button>
-</section>
-
-<div class="wrap">{{SPONSORED}}</div>
-
-<div class="wrap">
-  <h2 class="section-tag">All funded routes</h2>
-
-  <div class="natbar" id="natbar">
-    <label class="fieldbar-lab" for="natSel">Your nationality</label>
-    <select id="natSel"><option value="">Any nationality</option></select>
-    <span class="natnote" id="natNote" aria-live="polite">Pick your country to see only what you can apply for.</span>
-  </div>
-
-  <div class="controls" id="controls">
+  <div class="sb-search" id="controls">
     <div class="searchbox">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-      <input id="q" type="search" placeholder="Search a school, country, or keyword…" autocomplete="off" aria-label="Search routes" maxlength="80" />
-    </div>
-    <div class="filterrow" role="group" aria-label="Filter routes">
-      <select id="fieldSel" class="fsel" aria-label="Subject"></select>
-      <select id="levelSel" class="fsel" aria-label="Study level"></select>
-      <select id="kindSel" class="fsel" aria-label="Funded by"></select>
-      <select id="regionSel" class="fsel" aria-label="Region"></select>
-      <select id="deadlineSel" class="fsel" aria-label="Deadline"></select>
-      <select id="typeSel" class="fsel" aria-label="Funding type"></select>
-    </div>
-    <div class="toolrow">
-      <button class="savedbtn" id="savedBtn">
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
-        <span id="savedLabel">Saved</span>
-      </button>
-      <button class="savedbtn" id="btnCompare" title="Compare your saved routes side by side" aria-label="Compare saved routes">Compare</button>
-      <button class="savedbtn" id="btnCalendar" title="Download all saved deadlines as a calendar file with reminders" aria-label="Add saved deadlines to your calendar">Calendar</button>
-      <a class="fieldguide" id="fieldGuide" href="#" hidden></a>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search a school, country or keyword" autocomplete="off" aria-label="Search scholarships" maxlength="80" />
     </div>
   </div>
 
-  <div class="page-hits" id="pageHits" hidden></div>
+  <aside class="sb-pane" id="pane" aria-label="Filters">
+    <button type="button" class="pane-toggle" id="paneToggle" aria-expanded="false" aria-controls="paneBody">
+      <span>Filters <b class="fcount" id="fCountPhone"></b></span>
+      <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+    </button>
+    <div class="pane-body" id="paneBody">
+      <div class="pane-head">
+        <h2>Filters <b class="fcount" id="fCount"></b></h2>
+        <button type="button" class="pane-clear" id="clearBtn" hidden>Clear all</button>
+      </div>
+      <div class="fgroup fnat">
+        <label class="fgroup-title" for="natSel">Your nationality</label>
+        <select id="natSel"><option value="">Any nationality</option></select>
+      </div>
+      <details class="fgroup" open>
+        <summary>Study level<svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="fopts" id="fLevel"></div>
+      </details>
+      <details class="fgroup" open>
+        <summary>Funding type<svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="fopts" id="fType"></div>
+      </details>
+      <details class="fgroup" open>
+        <summary>Destination<svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="fopts" id="fRegion"></div>
+      </details>
+      <details class="fgroup" open>
+        <summary>Funded by<svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="fopts" id="fKind"></div>
+      </details>
+      <details class="fgroup" id="fieldGroup">
+        <summary>Subject<svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="fopts" id="fField"></div>
+      </details>
+      <button type="button" class="pane-done" id="paneDone">Show results</button>
+    </div>
+  </aside>
 
-  <div class="countline">
-    <span id="count"></span>
-    <button class="clear" id="clearBtn" hidden>Clear filters</button>
+  <div class="sb-main">
+    <div class="months" id="months" role="group" aria-label="Deadline month">{{MONTHS}}</div>
+
+    <div class="sb-tools">
+      <div class="countline">
+        <p id="count" aria-live="polite">{{COUNT}}</p>
+        <div class="fchips" id="chips"></div>
+      </div>
+      <div class="toolrow">
+        <button type="button" class="savedbtn" id="savedBtn" aria-pressed="false">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+          <span id="savedLabel">Saved</span>
+        </button>
+        <button type="button" class="savedbtn" id="btnCompare" aria-label="Compare saved scholarships">Compare</button>
+        <button type="button" class="savedbtn" id="btnCalendar" aria-label="Add saved deadlines to your calendar">Calendar</button>
+      </div>
+    </div>
+    <a class="fieldguide" id="fieldGuide" href="#" hidden></a>
+
+    {{SPONSORED}}
+
+    <div class="page-hits" id="pageHits" hidden></div>
+
+    <div class="list" id="grid">{{GRID}}</div>
+    <nav class="pager" id="gridPager" aria-label="Scholarship pages"><a class="pager-all" href="{{ROOT}}routes/">See all {{N_ROUTES}} scholarships by country</a></nav>
   </div>
-
-  <div class="grid" id="grid">{{GRID}}</div>
-  <nav class="pager" id="gridPager" aria-label="Route pages"><a class="pager-all" href="{{ROOT}}routes/">See all {{N_ROUTES}} funded routes by country &rarr;</a></nav>
 </div>
 
 
@@ -120,4 +103,3 @@
 
 <div class="modal-back" id="modalBack"><div class="modal" id="modalBox" role="dialog" aria-modal="true"></div></div>
 <div id="toast" role="status" aria-live="polite"></div>
-

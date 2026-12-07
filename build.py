@@ -1024,26 +1024,86 @@ def sponsored_box(place, root, country=None):
 # ---------------------------------------------------------------- pages
 
 def build_board(routes, schools, directory, pages=()):
-    """The live board: search, filters, the departures board and the schools directory."""
+    """The scholarships page: search, the filter pane, deadlines by month and the schools directory."""
     root = "../"
     tpl = (SRC / "board.html").read_text(encoding="utf-8")
     config_json = json.dumps({"root": root, "directorySize": DIRECTORY_SIZE, "pages": list(pages), "premium": {
         "gumroadProductId": (CONFIG.get("premium") or {}).get("gumroad_product_id", ""),
         "purchaseUrl": (CONFIG.get("premium") or {}).get("purchase_url", "")}}).replace("</", "<\\/")
 
-    def card(r):
-        return (f'<article class="card slim in ready"><div class="country">{e(r["flag"])} {e(r["country"])}</div>'
-                f'<h3><a class="card-title" href="{root}routes/{r["slug"]}/">{e(r["name"])}</a></h3>'
-                f'<span class="card-go" aria-hidden="true">→</span></article>')
+    # The first page as the page script draws it with no filter on: soonest deadline first, under its month.
+    # Must match itemHTML, statusOf and roundNote in src/assets/app.js, or the page jumps on load.
+    bm = ('<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
+          'stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>')
+    cal = ('<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" '
+           'stroke-linejoin="round" role="img" aria-label="No fixed date"><rect x="3" y="5" width="18" height="16" rx="2"/>'
+           '<path d="M16 3v4M8 3v4M3 11h18"/></svg>')
 
-    uni = [r for r in routes if r["kind"] != "program"]
-    prog = [r for r in routes if r["kind"] == "program"]
-    first = (uni + prog)[:PER_PAGE_ALL]  # the board's first page; the rest arrive through the pager
-    grid = ""
-    for kind, label in (("school", "Universities"), ("program", "Scholarship programmes")):
-        cards = [r for r in first if (r["kind"] == "program") == (kind == "program")]
-        if cards:
-            grid += f'<div class="grid-sep">{label}</div>' + "".join(map(card, cards))
+    def order(r):
+        nd, days, status = next_deadline(r)
+        return days if nd else 10000 + {"rolling": 0, "varies": 1}.get(status, 2)
+
+    def month_key(r):
+        nd = next_deadline(r)[0]
+        return f"{nd.year}-{nd.month:02d}" if nd else "none"
+
+    def month_title(k, short=False):
+        if k == "none":
+            return "No fixed date"
+        name = MONTHS[int(k[5:]) - 1]
+        return f"{name[:3] if short else name} {k[:4]}"
+
+    def status(r):
+        nd, days, st = next_deadline(r)
+        if nd:
+            text = ("Closes today" if days == 0 else "Closes tomorrow" if days == 1
+                    else f"Closes in {'about ' if r.get('approx') else ''}{days} days")
+            return text, "soon" if days <= 7 else "near" if days <= 30 else "far"
+        if st == "rolling":
+            return "Open year-round", "far"
+        return ("Deadline varies", "none") if st == "varies" else ("Next call not yet announced", "none")
+
+    def iso_code(flag):
+        n = [ord(c) - 0x1F1E6 for c in flag or ""]
+        return "".join(chr(65 + x) for x in n) if len(n) == 2 and all(0 <= x < 26 for x in n) else ""
+
+    def item(r):
+        nd = next_deadline(r)[0]
+        text, cls = status(r)
+        opens = opens_date(r)
+        note = " · ".join(x for x in ((f"Opens {fmt_date(opens, False)}" if opens and opens > TODAY else ""), round_note(r)) if x)
+        tile = (f'<div class="tile"><span class="t-mon">{nd.strftime("%b").upper()}</span><span class="t-day">{nd.day}</span>'
+                f'<span class="t-wd">{nd.strftime("%a").upper()}</span></div>') if nd else f'<div class="tile none">{cal}</div>'
+        code = iso_code(r["flag"])
+        href = f'{root}routes/{r["slug"]}/'
+        levels = ", ".join(r.get("levels") or [])
+        types = "".join(f'<span class="ity" style="--tc:{TYPE_COLORS.get(t, "var(--faint)")}">{e(t)}</span>' for t in r.get("types") or [])
+        return (f'<article class="item">{tile}<div class="ibody"><h3><a class="iname" href="{href}">{e(r["name"])}</a></h3>'
+                f'<p class="imeta">{f"""<span class="icode">{code}</span>""" if code else ""}{e(r["country"])}'
+                f'{" · " + e(levels) if levels else ""}</p><p class="ifund">{e(r["funding"])}</p><div class="itypes">{types}</div></div>'
+                f'<div class="iside"><span class="ist {cls}">{text}</span>{f"""<span class="round">{e(note)}</span>""" if note else ""}'
+                f'<div class="iact"><button type="button" class="bookmark" data-save="{e(r["name"])}" aria-pressed="false" '
+                f'aria-label="Save {e(r["name"])}">{bm}</button><a class="iview" href="{href}" aria-label="View {e(r["name"])}">View</a>'
+                f'</div></div></article>')
+
+    ranked = [r for _, r in sorted(enumerate(routes), key=lambda x: (order(x[1]), x[0]))]
+    per_month = {}
+    for r in ranked:
+        per_month[month_key(r)] = per_month.get(month_key(r), 0) + 1
+    grid, cur = "", None
+    for r in ranked[:PER_PAGE_ALL]:  # the first page; the rest arrive through the pager
+        k = month_key(r)
+        if k != cur:
+            grid += ("</section>" if cur else "") + (f'<section class="mgroup"><div class="mg-head"><h2>{month_title(k)}</h2>'
+                                                    f'<span>{per_month[k]} scholarship{"" if per_month[k] == 1 else "s"}</span></div>')
+            cur = k
+        grid += item(r)
+    grid += "</section>" if cur else ""
+    keys = sorted(per_month, key=lambda k: (k == "none", k))
+    months = "".join(f'<button type="button" class="mchip" aria-pressed="{"true" if not k else "false"}"><span>'
+                     f'{month_title(k, True) if k else "All months"}</span><span class="mnum">{per_month[k] if k else len(routes)}</span></button>'
+                     for k in [""] + keys)
+    count = f'<b>{len(routes)}</b> scholarship{"" if len(routes) == 1 else "s"}'
     slug_of = {(d["name"], d["country"]): d["slug"] for d in directory}
     dsorted = sorted(schools, key=lambda s: (s["country"], s["name"]))
     dir_rows = "".join(
@@ -1053,6 +1113,8 @@ def build_board(routes, schools, directory, pages=()):
         for s in dsorted[:PER_PAGE_DIR])
     body = (tpl.replace("{{CONFIG_JSON}}", config_json)
             .replace("{{GRID}}", grid)
+            .replace("{{MONTHS}}", months)
+            .replace("{{COUNT}}", count)
             .replace("{{SPONSORED}}", sponsored_box("board", root))
             .replace("{{DIR_ROWS}}", dir_rows)
             .replace("{{AD_HOME}}", ad_bay("between", wide=True))

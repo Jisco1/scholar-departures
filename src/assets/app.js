@@ -2,14 +2,9 @@
   "use strict";
 
   var RM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var FINE = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-  /* Phones (narrow screens, any brand) get two-line board rows, a folding
-     filter panel and a shorter intro. Rotating the phone re-checks it. */
+  /* Phones (narrow screens, any brand) get the filter pane folded under one button and a month row that
+     scrolls sideways. Rotating the phone re-checks it. */
   var PHONE_MQ = window.matchMedia("(max-width: 640px)");
-  var PHONE = PHONE_MQ.matches;
-  var BOARD_PHONE_ROWS = 5;    // must match the nth-child(n+6) rule in app.css
-  var BOARD_DESKTOP_ROWS = 8;  // must match the nth-child(n+9) rule in app.css
-
   var SCHOOLS = window.SCHOLAR_DATA || [];
   var DIR = window.SCHOLAR_SCHOOLS || [];
   var HORIZON_DAYS = 120;
@@ -95,7 +90,6 @@
   /* search-end */
   var PREMIUM_ENABLED = !!(PREMIUM.gumroadProductId && PREMIUM.purchaseUrl);
   var LIC_KEY = "scholar-departures:license";
-  var CHARSET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789·≈ ";
 
   var TYPE_COLORS = {
     "Tuition-Free": "#7FD1AE",
@@ -106,11 +100,15 @@
     "Fee Waiver": "#E8919E",
     "Tuition Waiver": "#EDA56F"
   };
-  var REGIONS = ["All", "Europe", "USA", "Canada", "Asia", "Africa", "Oceania", "Global"];
-  var LEVELS = ["All levels", "Bachelor's", "Master's", "PhD"];
-  var TYPES = ["All funding"].concat(Object.keys(TYPE_COLORS));
-  var DFILTERS = ["All deadlines", "Approaching", "Closed"];
-  var KINDS = ["All kinds", "Universities", "Programmes"];
+  var REGIONS = ["Europe", "USA", "Canada", "Asia", "Africa", "Oceania", "Global"];
+  var LEVELS = ["Bachelor's", "Master's", "PhD"];
+  var TYPES = Object.keys(TYPE_COLORS);
+  // who pays: the link words the home page uses (?kind=Universities), and what the pane calls them
+  var KINDS = { Universities: "school", Programmes: "program" };
+  var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
+                "September", "October", "November", "December"];
+  var MON = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
+  var WD = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
   var FIELDS = ["Engineering & Tech", "Computer Science", "Natural Sciences", "Medicine & Health",
                 "Business & Economics", "Social Sciences & Law", "Arts & Humanities", "Agriculture & Environment"];
   // each field's guide page, at subjects/<slug>/ (content/subjects/<slug>.html)
@@ -118,11 +116,6 @@
     "Engineering & Tech": "engineering-technology", "Computer Science": "computer-science", "Natural Sciences": "natural-sciences",
     "Medicine & Health": "medicine-health", "Business & Economics": "business-economics", "Social Sciences & Law": "social-sciences-law",
     "Arts & Humanities": "arts-humanities", "Agriculture & Environment": "agriculture-environment"
-  };
-  var FIELD_ICON = {
-    "Engineering & Tech": "\u2699", "Computer Science": "\u2328", "Natural Sciences": "\u269B",
-    "Medicine & Health": "\u2695", "Business & Economics": "\u25F4", "Social Sciences & Law": "\u2696",
-    "Arts & Humanities": "\u270E", "Agriculture & Environment": "\u2698"
   };
 
   /* Who can apply: each route's "open" holds positions in this list (build.py writes both from data/eligibility.json) */
@@ -155,18 +148,21 @@
              round: ahead[0].label, thenRound: then && then.label, thenDate: then && then.date };
   }
   var enriched = SCHOOLS.map(function (s) {
-    return Object.assign({}, s, s.rolling
+    var x = Object.assign({}, s, s.rolling
       ? { daysUntil: 9999, status: "rolling", nextDate: null }
       : computeStatus(s.deadlines));
+    x._mk = x.nextDate ? x.nextDate.getFullYear() + "-" + pad2(x.nextDate.getMonth() + 1) : "none";
+    x.opensDate = s.opens ? new Date(s.opens.y, s.opens.m - 1, s.opens.d) : null;
+    // dated routes by date, then the ones open year-round, then "varies", then the ones not yet announced
+    x._order = x.nextDate ? x.daysUntil : 10000 + (x.status === "rolling" ? 0 : s.varies ? 1 : 2);
+    return x;
   });
-  var approaching = enriched.filter(function (s) { return s.status === "approaching"; })
-                            .sort(function (a, b) { return a.daysUntil - b.daysUntil; });
 
   /* ============ state ============ */
+  // each pane group holds the boxes ticked in it: a route needs one of them in every group that has any
   var state = {
-    q: "", region: "All", level: "All levels", type: "All funding",
-    dstatus: "All deadlines", kind: "All kinds", field: "", savedOnly: false, saved: loadSaved(), page: 1,
-    nat: loadNat()
+    q: "", level: new Set(), type: new Set(), region: new Set(), kind: new Set(), field: new Set(), month: "",
+    savedOnly: false, saved: loadSaved(), page: 1, nat: loadNat()
   };
   var lastToggled = null;
   var lastFilterKey = "";
@@ -233,11 +229,7 @@
     if (withYear) opts.year = "numeric";
     return d.toLocaleDateString("en-US", opts);
   }
-  function fmtVerified(iso) {
-    if (!iso) return "";
-    var p = iso.split("-");
-    return fmtDate(new Date(+p[0], +p[1] - 1, +p[2]), true);
-  }
+
 
   var I = {
     cal: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>',
@@ -250,351 +242,13 @@
     zap: '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 3 14h7l-1 8 11-13h-8l1-7z"/></svg>',
     calplus: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M12 14v4M10 16h4"/></svg>',
     cols: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18"/></svg>',
-    x: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>'
+    x: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>',
+    calBig: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="No fixed date"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg>',
+    xs: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>'
   };
 
-  /* ============ split-flap engine ============ */
-  function flap(el, finalText, baseDelay) {
-    el.textContent = "";
-    var chars = finalText.split("");
-    var word = null;   /* a long name wraps between words, never inside one */
-    chars.forEach(function (ch, i) {
-      var s = document.createElement("span");
-      s.className = "fchar";
-      if (ch === " ") { s.classList.add("sp"); s.innerHTML = "&nbsp;"; el.appendChild(s); word = null; return; }
-      s.textContent = "\u00A0";
-      if (!word) { word = document.createElement("span"); word.className = "fword"; el.appendChild(word); }
-      word.appendChild(s);
-      if (RM) { s.textContent = ch; s.classList.add("set"); return; }
-      var ticks = 3 + Math.floor(i * 0.45) + Math.floor(Math.random() * 4);
-      var n = 0;
-      setTimeout(function cycle() {
-        n++;
-        if (n >= ticks) { s.textContent = ch; s.classList.add("set"); return; }
-        s.textContent = CHARSET[Math.floor(Math.random() * CHARSET.length)];
-        s.classList.add("tick");
-        requestAnimationFrame(function () { s.classList.remove("tick"); });
-        setTimeout(cycle, 42);
-      }, baseDelay + i * 26);
-    });
-  }
-
-  /* ============ kinetic headline ============ */
-  (function splitTitle() {
-    var h = document.getElementById("title");
-    h.setAttribute("aria-label", h.textContent.replace(/\s+/g, " ").trim());
-    var idx = 0;
-    function split(text, into) {
-      text.split(/(\s+)/).forEach(function (part) {
-        if (!part) return;
-        if (/^\s+$/.test(part)) { into.appendChild(document.createTextNode(" ")); return; }
-        var w = document.createElement("span"); w.className = "w"; w.setAttribute("aria-hidden", "true");
-        part.split("").forEach(function (ch) {
-          var l = document.createElement("span"); l.className = "l";
-          l.style.setProperty("--i", idx++);
-          l.textContent = ch;
-          w.appendChild(l);
-        });
-        into.appendChild(w);
-      });
-    }
-    Array.prototype.slice.call(h.childNodes).forEach(function (node) {
-      if (node.nodeType === 3) {
-        var frag = document.createDocumentFragment();
-        split(node.textContent, frag);
-        h.replaceChild(frag, node);
-      } else if (node.nodeType === 1 && node.tagName !== "BR") {  // the gold <em>: split inside it
-        var text = node.textContent;
-        node.textContent = "";
-        split(text, node);
-      }
-    });
-  })();
-
-  /* ============ preloader ============ */
-  var pre = document.getElementById("preloader");
-  function liftPreloader() {
-    if (!pre || pre.classList.contains("lift")) return;
-    pre.classList.add("lift");
-    document.body.classList.add("loaded");
-    setTimeout(function () { pre.remove(); }, 900);
-  }
-  var introSeen = false;
-  try { introSeen = sessionStorage.getItem("scholar-departures:intro") === "1"; } catch (e) {}
-  /* someone who searched from the home page came for results, not the intro */
-  var searched = /[?&]q=/.test(window.location.search);
-  if (RM || (PHONE && introSeen) || searched) {
-    if (pre) pre.remove();
-    document.body.classList.add("loaded");
-  } else {
-    flap(document.getElementById("preBoard"), "DEGREESTEP", PHONE ? 60 : 120);
-    setTimeout(liftPreloader, PHONE ? 1000 : 1650);
-    pre.addEventListener("click", liftPreloader);
-  }
-  try { sessionStorage.setItem("scholar-departures:intro", "1"); } catch (e) {}
-
-  /* ============ progress + scroll flag ============ */
-    var progress = document.getElementById("progress");
-  window.addEventListener("scroll", function () {
-    var h = document.documentElement;
-    var max = h.scrollHeight - h.clientHeight;
-    progress.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
-    if (h.scrollTop > 40) document.body.classList.add("scrolled");
-  }, { passive: true });
-
-  /* ============ hero canvas: night flight map ============ */
-  (function flightMap() {
-    var canvas = document.getElementById("fx");
-    var ctx = canvas.getContext("2d");
-    var W = 0, H = 0, DPR = Math.min(window.devicePixelRatio || 1, PHONE ? 1.5 : 2);
-    var stars = [];
-    var HUB = { fx: 0.14, fy: 0.82 };
-    var DESTS = [
-      { fx: 0.46, fy: 0.18 }, { fx: 0.60, fy: 0.30 }, { fx: 0.74, fy: 0.16 },
-      { fx: 0.86, fy: 0.34 }, { fx: 0.30, fy: 0.30 }
-    ];
-    var routeIdx = 0, prog = 0, SPEED = 0.0042, dashShift = 0, pulse = 0;
-    var running = false, visible = true;
-
-    function resize() {
-      var r = canvas.parentElement.getBoundingClientRect();
-      W = r.width; H = r.height;
-      canvas.width = W * DPR; canvas.height = H * DPR;
-      canvas.style.width = W + "px"; canvas.style.height = H + "px";
-      ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
-      stars = [];
-      var n = Math.floor((W * H) / (PHONE ? 16000 : 11000));
-      for (var i = 0; i < n; i++) {
-        stars.push({ x: Math.random() * W, y: Math.random() * H, r: Math.random() * 1.3 + 0.3,
-                     ph: Math.random() * Math.PI * 2, sp: 0.4 + Math.random() * 0.9 });
-      }
-    }
-    function pt(p) { return { x: p.fx * W, y: p.fy * H }; }
-    function ctrl(a, b) {
-      return { x: (a.x + b.x) / 2 + (b.y - a.y) * 0.22, y: (a.y + b.y) / 2 - Math.abs(b.x - a.x) * 0.28 };
-    }
-    function bez(a, c, b, t) {
-      var u = 1 - t;
-      return { x: u * u * a.x + 2 * u * t * c.x + t * t * b.x,
-               y: u * u * a.y + 2 * u * t * c.y + t * t * b.y };
-    }
-    function ease(t) { return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2; }
-
-    // night sky by default; a pale morning sky when the reader picks the light theme
-    var SKY = {
-      dark: { glow: "rgba(21,35,61,0.9)", glowEnd: "rgba(11,19,34,0)", star: "164,180,204", route: "215,169,76",
-              dest: "rgba(126,184,232,0.8)", hub: "rgba(215,169,76,0.95)", label: "rgba(110,128,160,0.9)", plane: "#D7A94C" },
-      light: { glow: "rgba(215,169,76,0.14)", glowEnd: "rgba(243,245,249,0)", star: "94,110,135", route: "140,100,20",
-               dest: "rgba(46,110,170,0.8)", hub: "rgba(140,100,20,0.95)", label: "rgba(94,110,135,0.95)", plane: "#8C6414" }
-    };
-    function draw(t) {
-      var C = SKY[document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark"];
-      ctx.clearRect(0, 0, W, H);
-      // glow wash
-      var g = ctx.createRadialGradient(W / 2, -H * 0.1, 0, W / 2, -H * 0.1, H * 1.1);
-      g.addColorStop(0, C.glow); g.addColorStop(1, C.glowEnd);
-      ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-      // stars
-      stars.forEach(function (s) {
-        var a = 0.25 + 0.45 * (0.5 + 0.5 * Math.sin(t * 0.001 * s.sp + s.ph));
-        ctx.fillStyle = "rgba(" + C.star + "," + a.toFixed(3) + ")";
-        ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, 7); ctx.fill();
-      });
-      var hub = pt(HUB);
-      // routes
-      dashShift -= 0.25;
-      DESTS.forEach(function (D, i) {
-        var d = pt(D), c = ctrl(hub, d);
-        ctx.strokeStyle = "rgba(" + C.route + (i === routeIdx ? ",0.5)" : ",0.16)");
-        ctx.lineWidth = 1;
-        ctx.setLineDash([3, 7]); ctx.lineDashOffset = dashShift;
-        ctx.beginPath(); ctx.moveTo(hub.x, hub.y);
-        ctx.quadraticCurveTo(c.x, c.y, d.x, d.y); ctx.stroke();
-        ctx.setLineDash([]);
-        // destination marker
-        ctx.fillStyle = C.dest;
-        ctx.beginPath(); ctx.arc(d.x, d.y, 2.4, 0, 7); ctx.fill();
-        if (i === routeIdx && pulse > 0) {
-          ctx.strokeStyle = "rgba(" + C.route + "," + (pulse * 0.6).toFixed(3) + ")";
-          ctx.beginPath(); ctx.arc(d.x, d.y, 4 + (1 - pulse) * 16, 0, 7); ctx.stroke();
-        }
-      });
-      if (pulse > 0) pulse -= 0.025;
-      // hub
-      ctx.fillStyle = C.hub;
-      ctx.beginPath(); ctx.arc(hub.x, hub.y, 3.2, 0, 7); ctx.fill();
-      ctx.font = "9px ui-monospace, Menlo, monospace";
-      ctx.fillStyle = C.label;
-      ctx.fillText("GLOBAL", hub.x + 8, hub.y + 3);
-      // plane along current route
-      var D2 = pt(DESTS[routeIdx]), c2 = ctrl(hub, D2);
-      prog += SPEED;
-      if (prog >= 1) { prog = 0; pulse = 1; routeIdx = (routeIdx + 1) % DESTS.length; }
-      var te = ease(Math.min(prog, 1));
-      var p = bez(hub, c2, D2, te);
-      var p2 = bez(hub, c2, D2, Math.min(te + 0.015, 1));
-      var ang = Math.atan2(p2.y - p.y, p2.x - p.x);
-      // trail
-      for (var k = 1; k <= 9; k++) {
-        var tp = bez(hub, c2, D2, Math.max(te - k * 0.012, 0));
-        ctx.fillStyle = "rgba(" + C.route + "," + (0.32 - k * 0.033).toFixed(3) + ")";
-        ctx.beginPath(); ctx.arc(tp.x, tp.y, 1.4, 0, 7); ctx.fill();
-      }
-      // paper plane
-      ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(ang);
-      ctx.fillStyle = C.plane;
-      ctx.beginPath(); ctx.moveTo(7, 0); ctx.lineTo(-5, 4); ctx.lineTo(-2, 0); ctx.lineTo(-5, -4); ctx.closePath(); ctx.fill();
-      ctx.restore();
-    }
-    function frame(t) {
-      if (!running) return;
-      if (visible && !document.hidden) draw(t);
-      requestAnimationFrame(frame);
-    }
-    resize();
-    window.addEventListener("resize", resize, { passive: true });
-    document.addEventListener("sd-theme", function () { if (!running) draw(0); });
-    if (RM) { draw(0); return; }  // static frame only
-    new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }).observe(canvas);
-    running = true; requestAnimationFrame(frame);
-  })();
-
-  /* ============ count-up stats ============ */
-  function countUp(el, target) {
-    if (RM) { el.textContent = target.toLocaleString("en-US"); return; }
-    var start = null, DUR = 1200;
-    function step(ts) {
-      if (!start) start = ts;
-      var p = Math.min((ts - start) / DUR, 1);
-      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))).toLocaleString("en-US");
-      if (p < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
-  }
-  var countriesN = new Set(SCHOOLS.map(function (s) { return s.country; })).size;
-  setTimeout(function () {
-    countUp(document.getElementById("statRoutes"), SCHOOLS.length);
-    countUp(document.getElementById("statCountries"), countriesN);
-    countUp(document.getElementById("statApproaching"), approaching.length);
-    countUp(document.getElementById("statSchools"), CONFIG.directorySize || DIR.length);
-  }, RM ? 0 : 1900);
-
-  /* ============ departures board ============ */
-  var clockEl = document.getElementById("clock");
-  function tickClock() {
-    var d = new Date();
-    var days = ["SUN","MON","TUE","WED","THU","FRI","SAT"];
-    var mons = ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
-    var hh = String(d.getHours()).padStart(2, "0"), mm = String(d.getMinutes()).padStart(2, "0");
-    clockEl.textContent = days[d.getDay()] + " " + d.getDate() + " " + mons[d.getMonth()] + " · " + hh + ":" + mm;
-  }
-  tickClock(); setInterval(tickClock, 15000);
-
-  var boardBody = document.getElementById("boardBody");
-  var boardData = approaching.length ? approaching : null;
-  function buildBoard() {
-    boardBody.innerHTML = "";
-    if (!boardData) {
-      var r0 = document.createElement("div");
-      r0.className = "brow";
-      r0.innerHTML = "<span>NO DEPARTURES: ALL WINDOWS CLOSED</span><span></span><span></span><span></span>";
-      boardBody.appendChild(r0);
-      return [];
-    }
-    return boardData.map(function (s) {
-      var row = document.createElement("a");
-      row.className = "brow r";
-      row.href = ROOT + "routes/" + s.slug + "/";
-      ["route", "country", "closes", "days"].forEach(function (cls) {
-        var c = document.createElement("span"); c.className = cls; row.appendChild(c);
-      });
-      /* a date closes one round, not the school: say which, and what comes after it */
-      if (s.round) {
-        var note = document.createElement("span");
-        note.className = "round";
-        note.textContent = s.round.charAt(0).toUpperCase() + s.round.slice(1) + (s.thenDate ? " \u00B7 then " + (s.thenRound ? s.thenRound + " " : "") + fmtDate(s.thenDate, false) : "");
-        row.appendChild(note);
-      }
-      boardBody.appendChild(row);
-      return { row: row, s: s };
-    });
-  }
-  var boardRows = buildBoard();
-  var boardFlipped = false;
-  function paintBoardRow(item, base) {
-    var s = item.s, row = item.row;
-    if (PHONE) {
-      row.querySelector(".route").textContent = s.name;
-      row.querySelector(".country").textContent = s.flag + " " + s.country + " \u00B7 closes " +
-        (s.approx ? "\u2248 " : "") + fmtDate(s.nextDate, false);
-      row.querySelector(".closes").textContent = "";
-      flap(row.querySelector(".days"), s.daysUntil + "D", base);
-      return;
-    }
-    flap(row.querySelector(".route"), s.name.toUpperCase(), base);
-    flap(row.querySelector(".country"), s.country.toUpperCase(), base + 60);
-    flap(row.querySelector(".closes"), (s.approx ? "≈" : "") + fmtDate(s.nextDate, false).toUpperCase(), base + 120);
-    flap(row.querySelector(".days"), s.daysUntil + "D", base + 170);
-  }
-  function flipBoard() {
-    if (boardFlipped) return;
-    boardFlipped = true;
-    boardRows.forEach(function (item, r) { paintBoardRow(item, r * (PHONE ? 90 : 130)); });
-  }
-  /* The board shows the soonest few (8, or 5 on a phone); the rest are one tap away. */
-  var boardMoreUpdate = function () {};
-  (function boardMoreButton() {
-    var board = document.querySelector(".board");
-    var more = document.getElementById("boardMore");
-    if (!board || !more) return;
-    function setOpen(open) {
-      board.classList.toggle("expanded", open);
-      more.setAttribute("aria-expanded", String(open));
-      more.textContent = open ? "Show fewer departures" : "Show all " + boardRows.length + " departures";
-    }
-    boardMoreUpdate = function () {
-      more.hidden = boardRows.length <= (PHONE ? BOARD_PHONE_ROWS : BOARD_DESKTOP_ROWS);
-    };
-    setOpen(false);
-    boardMoreUpdate();
-    more.addEventListener("click", function () {
-      var open = !board.classList.contains("expanded");
-      setOpen(open);
-      if (!open) board.scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "start" });
-    });
-  })();
-
-  /* ============ scroll reveals ============ */
-  var revealIO = new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) {
-      if (!en.isIntersecting) return;
-      en.target.classList.add("in");
-      if (en.target.classList.contains("board")) flipBoard();
-      if (en.target.classList.contains("card")) {
-        en.target.addEventListener("transitionend", function te(e) {
-          if (e.propertyName === "transform") { en.target.classList.add("ready"); en.target.removeEventListener("transitionend", te); }
-        });
-        if (RM) en.target.classList.add("ready");
-      }
-      revealIO.unobserve(en.target);
-    });
-  }, { threshold: 0.12, rootMargin: "0px 0px -4% 0px" });
-
-  [".depart-head", ".board", ".section-tag", ".fieldbar", ".controls"].forEach(function (sel) {
-    document.querySelectorAll(sel).forEach(function (el) { revealIO.observe(el); });
-  });
-
-  /* ============ controls ============ */
-  // One dropdown per filter, as in the app's Explore tab. Each option is [value, label]; the first is "no filter".
-  function fillSelect(el, options, onChange) {
-    options.forEach(function (o) {
-      var opt = document.createElement("option");
-      opt.value = o[0]; opt.textContent = o[1];
-      el.appendChild(opt);
-    });
-    el.addEventListener("change", function () { onChange(el.value); render(); });
-  }
-  // Each dropdown is as wide as the label it shows, like the app's filter buttons (a plain select takes the width of
+  /* ============ filter pane ============ */
+  // The schools directory keeps its dropdowns, each as wide as the label it shows (a plain select takes the width of
   // its longest option, so "All subjects" would fill a phone's row).
   var fitCtx = document.createElement("canvas").getContext("2d");
   function fitSelect(el) {
@@ -606,24 +260,89 @@
                                parseFloat(cs.paddingRight) + 2) + "px";
   }
   window.addEventListener("resize", function () { document.querySelectorAll(".fsel").forEach(fitSelect); });
-  var fieldSel = document.getElementById("fieldSel"), levelSel = document.getElementById("levelSel");
-  var kindSel = document.getElementById("kindSel"), regionSel = document.getElementById("regionSel");
-  var deadlineSel = document.getElementById("deadlineSel"), typeSel = document.getElementById("typeSel");
-  fillSelect(fieldSel, [["", "All subjects"]].concat(FIELDS.map(function (f) { return [f, f]; })), function (v) { state.field = v; });
-  fillSelect(levelSel, LEVELS.map(function (l) { return [l, l]; }), function (v) { state.level = v; });
-  fillSelect(kindSel, [["All kinds", "All funders"], ["Universities", "Universities"], ["Programmes", "Organisations"]],
-             function (v) { state.kind = v; });
-  fillSelect(regionSel, [["All", "All regions"]].concat(REGIONS.slice(1).map(function (r) { return [r, r]; })),
-             function (v) { state.region = v; });
-  fillSelect(deadlineSel, [["All deadlines", "Any deadline"], ["Approaching", "Approaching"], ["Closed", "Closed"]],
-             function (v) { state.dstatus = v; });
-  fillSelect(typeSel, [["All funding", "All funding types"]].concat(TYPES.slice(1).map(function (t) { return [t, t]; })),
-             function (v) { state.type = v; });
-  function syncSelects() {
-    [[fieldSel, state.field, ""], [levelSel, state.level, "All levels"], [kindSel, state.kind, "All kinds"],
-     [regionSel, state.region, "All"], [deadlineSel, state.dstatus, "All deadlines"], [typeSel, state.type, "All funding"]]
-      .forEach(function (x) { x[0].value = x[1]; x[0].classList.toggle("on", x[1] !== x[2]); fitSelect(x[0]); });
+
+  function kindOf(s) { return s.kind === "program" ? "program" : "school"; }
+  var FACETS = [
+    { key: "level", box: "fLevel", opts: LEVELS.map(function (v) { return [v, v]; }),
+      has: function (s, v) { return (s.levels || []).indexOf(v) !== -1; } },
+    { key: "type", box: "fType", dot: true, opts: TYPES.map(function (v) { return [v, v]; }),
+      has: function (s, v) { return (s.types || []).indexOf(v) !== -1; } },
+    { key: "region", box: "fRegion", opts: REGIONS.map(function (v) { return [v, v]; }),
+      has: function (s, v) { return s.region === v; } },
+    { key: "kind", box: "fKind", opts: [["school", "Universities"], ["program", "Organisations"]],
+      has: function (s, v) { return kindOf(s) === v; } },
+    { key: "field", box: "fField", opts: FIELDS.map(function (v) { return [v, v]; }),
+      has: function (s, v) { return (s.fields || []).indexOf(v) !== -1; } }
+  ];
+  // the boxes are drawn once; each render only moves the ticks and the counts, so focus stays where it was
+  FACETS.forEach(function (f) {
+    var box = document.getElementById(f.box);
+    f.inputs = {}; f.nums = {}; f.rows = {};
+    f.opts.forEach(function (o) {
+      var row = document.createElement("label");
+      row.className = "fopt";
+      var input = document.createElement("input");
+      input.type = "checkbox"; input.value = o[0];
+      input.addEventListener("change", function () {
+        if (input.checked) state[f.key].add(o[0]); else state[f.key].delete(o[0]);
+        render();
+      });
+      row.appendChild(input);
+      if (f.dot) {
+        var dot = document.createElement("span");
+        dot.className = "fdot"; dot.setAttribute("aria-hidden", "true");
+        dot.style.setProperty("--tc", TYPE_COLORS[o[0]]);
+        row.appendChild(dot);
+      }
+      var name = document.createElement("span");
+      name.className = "fname"; name.textContent = o[1];
+      var num = document.createElement("span");
+      num.className = "fnum";
+      row.appendChild(name); row.appendChild(num);
+      box.appendChild(row);
+      f.inputs[o[0]] = input; f.nums[o[0]] = num; f.rows[o[0]] = row;
+    });
+  });
+  function facetLabel(f, v) {
+    for (var i = 0; i < f.opts.length; i++) if (f.opts[i][0] === v) return f.opts[i][1];
+    return v;
   }
+  // passes every ticked group except `skip` ("month" leaves out the month chips)
+  function facetOk(s, skip) {
+    for (var i = 0; i < FACETS.length; i++) {
+      var f = FACETS[i], sel = state[f.key];
+      if (f.key === skip || !sel.size) continue;
+      var hit = false;
+      sel.forEach(function (v) { if (!hit && f.has(s, v)) hit = true; });
+      if (!hit) return false;
+    }
+    return skip === "month" || !state.month || s._mk === state.month;
+  }
+
+  /* months with a deadline, soonest first, then the routes with no fixed date */
+  function monthTitle(k) { return k === "none" ? "No fixed date" : MONTHS[+k.slice(5) - 1] + " " + k.slice(0, 4); }
+  function monthShort(k) { return k === "none" ? "No fixed date" : MONTHS[+k.slice(5) - 1].slice(0, 3) + " " + k.slice(0, 4); }
+  var monthKeys = [];
+  enriched.forEach(function (s) { if (monthKeys.indexOf(s._mk) === -1) monthKeys.push(s._mk); });
+  monthKeys.sort(function (a, b) { return a === "none" ? 1 : b === "none" ? -1 : a < b ? -1 : 1; });
+  var monthBox = document.getElementById("months");
+  monthBox.innerHTML = "";  // the build drew them for the first paint; these ones count your filters
+  var monthBtns = [""].concat(monthKeys).map(function (k) {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "mchip";
+    var label = document.createElement("span");
+    label.textContent = k ? monthShort(k) : "All months";
+    var num = document.createElement("span");
+    num.className = "mnum";
+    b.appendChild(label); b.appendChild(num);
+    b.addEventListener("click", function () {
+      state.month = state.month === k ? "" : k;
+      render();
+      if (PHONE_MQ.matches) b.scrollIntoView({ block: "nearest", inline: "center", behavior: RM ? "auto" : "smooth" });
+    });
+    monthBox.appendChild(b);
+    return { k: k, el: b, num: num };
+  });
 
   var natSel = document.getElementById("natSel");
   COUNTRIES.forEach(function (c, i) { var o = document.createElement("option"); o.value = String(i); o.textContent = c; natSel.appendChild(o); });
@@ -637,36 +356,76 @@
   document.getElementById("savedBtn").addEventListener("click", function () { state.savedOnly = !state.savedOnly; render(); });
   document.getElementById("clearBtn").addEventListener("click", clearAll);
 
-  function onPhoneChange() {
-    PHONE = PHONE_MQ.matches;
-    if (boardFlipped) boardRows.forEach(function (item) { paintBoardRow(item, 0); });
-    boardMoreUpdate();
+  // on a phone the pane folds under one button, so the list starts near the top
+  var pane = document.getElementById("pane"), paneToggle = document.getElementById("paneToggle");
+  function setPane(open) {
+    pane.classList.toggle("open", open);
+    paneToggle.setAttribute("aria-expanded", String(open));
   }
-  if (PHONE_MQ.addEventListener) PHONE_MQ.addEventListener("change", onPhoneChange);
-  else if (PHONE_MQ.addListener) PHONE_MQ.addListener(onPhoneChange);
+  paneToggle.addEventListener("click", function () { setPane(!pane.classList.contains("open")); });
+  document.getElementById("paneDone").addEventListener("click", function () {
+    setPane(false);
+    document.getElementById("months").scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "start" });
+  });
 
   function clearAll() {
-    state.q = ""; state.region = "All"; state.level = "All levels";
-    state.type = "All funding"; state.dstatus = "All deadlines"; state.kind = "All kinds"; state.field = ""; state.savedOnly = false;
+    state.q = ""; state.month = ""; state.savedOnly = false;
+    FACETS.forEach(function (f) { state[f.key].clear(); });
     document.getElementById("q").value = "";
     render();
   }
 
-
-  /* ============ cards ============ */
-  function cardHTML(s, idx) {
+  /* ============ list items ============ */
+  // the flag's two letters ("DE"), which every screen can show
+  function isoCode(flag) {
+    var n = Array.from(String(flag || "")).map(function (c) { return c.codePointAt(0) - 0x1F1E6; });
+    return n.length === 2 && n.every(function (x) { return x >= 0 && x < 26; }) ? String.fromCharCode(65 + n[0], 65 + n[1]) : "";
+  }
+  function statusOf(s) {
+    if (s.nextDate) {
+      var n = s.daysUntil;
+      return [n === 0 ? "Closes today" : n === 1 ? "Closes tomorrow" : "Closes in " + (s.approx ? "about " : "") + n + " days",
+              n <= 7 ? "soon" : n <= 30 ? "near" : "far"];
+    }
+    if (s.status === "rolling") return ["Open year-round", "far"];
+    if (s.varies) return ["Deadline varies", "none"];
+    return ["Next call not yet announced", "none"];
+  }
+  // a date closes one round, not the school: which round it is, and the next one after it
+  function roundNote(s) {
+    var parts = [];
+    if (s.opensDate && s.opensDate > t0) parts.push("Opens " + fmtDate(s.opensDate));
+    if (s.round) {
+      var first = s.round.charAt(0).toUpperCase() + s.round.substring(1);
+      parts.push(s.thenDate ? first + " · then " + (s.thenRound ? s.thenRound + " " : "") + fmtDate(s.thenDate) : first);
+    }
+    return parts.join(" · ");
+  }
+  function itemHTML(s) {
     var isSaved = state.saved.has(s.name);
-    var d = Math.min(idx, 9) * 45;
     var pop = lastToggled === s.name ? " pop" : "";
+    var d = s.nextDate, st = statusOf(s), note = roundNote(s), code = isoCode(s.flag);
+    var href = esc(ROOT) + 'routes/' + esc(s.slug) + '/';
     var check = state.nat >= 0 && openFor(s, state.nat) === "check"
-      ? '<span class="natcheck" title="' + esc((s.open && s.open.c) || "Confirm your country on the route page") + '">Check your country</span>' : "";
-    return '<article class="card slim' + (isSaved ? " saved" : "") + '" style="--d:' + d + 'ms" data-name="' + esc(s.name) + '">' +
-      '<div class="country">' + esc(s.flag) + " " + esc(s.country) + check + "</div>" +
-      '<h3><a class="card-title" href="' + esc(ROOT) + 'routes/' + esc(s.slug) + '/">' + esc(s.name) + "</a></h3>" +
-      '<span class="card-go" aria-hidden="true">\u2192</span>' +
-      '<button class="bookmark' + (isSaved ? " saved" : "") + pop + '" data-save="' + esc(s.name) + '" aria-label="' +
-        (isSaved ? "Remove from shortlist" : "Save to shortlist") + '">' + (isSaved ? I.bmFill : I.bm) + "</button>" +
-      "</article>";
+      ? '<span class="natcheck" title="' + esc((s.open && s.open.c) || "Confirm your country on the scholarship page") + '">Check your country</span>' : "";
+    var tile = d
+      ? '<div class="tile"><span class="t-mon">' + MON[d.getMonth()] + '</span><span class="t-day">' + d.getDate() +
+        '</span><span class="t-wd">' + WD[d.getDay()] + "</span></div>"
+      : '<div class="tile none">' + I.calBig + "</div>";
+    var levels = (s.levels || []).join(", ");
+    return '<article class="item' + (isSaved ? " saved" : "") + '">' + tile +
+      '<div class="ibody"><h3><a class="iname" href="' + href + '">' + esc(s.name) + "</a></h3>" +
+      '<p class="imeta">' + (code ? '<span class="icode">' + code + "</span>" : "") + esc(s.country) +
+        (levels ? " · " + esc(levels) : "") + check + "</p>" +
+      '<p class="ifund">' + esc(s.funding) + "</p>" +
+      '<div class="itypes">' + (s.types || []).map(function (t) {
+        return '<span class="ity" style="--tc:' + (TYPE_COLORS[t] || "var(--faint)") + '">' + esc(t) + "</span>";
+      }).join("") + "</div></div>" +
+      '<div class="iside"><span class="ist ' + st[1] + '">' + st[0] + "</span>" +
+        (note ? '<span class="round">' + esc(note) + "</span>" : "") +
+        '<div class="iact"><button type="button" class="bookmark' + (isSaved ? " saved" : "") + pop + '" data-save="' + esc(s.name) +
+          '" aria-pressed="' + isSaved + '" aria-label="' + (isSaved ? "Remove " : "Save ") + esc(s.name) + '">' + (isSaved ? I.bmFill : I.bm) + "</button>" +
+        '<a class="iview" href="' + href + '" aria-label="View ' + esc(s.name) + '">View</a></div></div></article>';
   }
 
   /* ============ render ============ */
@@ -714,121 +473,119 @@
     var pageHits = renderPageHits(terms);
     // a nationality typed in the search ("for ghanaians") filters like the nationality menu, unless one is already chosen
     var natQ = state.nat < 0 && terms.nat ? COUNTRIES.indexOf(terms.nat) : -1;
-    var out = enriched.filter(function (s) {
+    var base = enriched.filter(function (s) {
       if (terms.all.length) {
         var score = routeScore(routeHay(s), terms, routeHome(s));
         if (score < 0) return false;
         scores[s.slug] = score;
       }
       if (natQ >= 0 && openFor(s, natQ) === "no") return false;
-      if (state.region !== "All" && s.region !== state.region) return false;
-      if (state.level !== "All levels" && (s.levels || []).indexOf(state.level) === -1) return false;
-      if (state.type !== "All funding" && (s.types || []).indexOf(state.type) === -1) return false;
-      if (state.field && (s.fields || []).indexOf(state.field) === -1) return false;
-      if (state.kind === "Universities" && s.kind === "program") return false;
-      if (state.kind === "Programmes" && s.kind !== "program") return false;
-      if (state.dstatus === "Approaching" && s.status !== "approaching" && s.status !== "rolling") return false;
-      if (state.dstatus === "Closed" && s.status !== "closed") return false;
       if (state.savedOnly && !state.saved.has(s.name)) return false;
-      if (openFor(s, state.nat) === "no") return false;
-      return true;
+      return openFor(s, state.nat) !== "no";
     });
-    if (state.field) {
-      out.sort(function (a, b) {
-        var sa = a.scope === "limited" ? 0 : 1, sb = b.scope === "limited" ? 0 : 1;
-        return sa !== sb ? sa - sb : a.daysUntil - b.daysUntil;
-      });
-    } else if (state.dstatus !== "All deadlines") {
-      out.sort(function (a, b) { return a.daysUntil - b.daysUntil; });
-    }
-    if (terms.all.length) {  // best matches first: the word itself, the route's own country, the generic words too
-      out = out.map(function (s, i) { return [s, i]; })
-        .sort(function (a, b) { return (scores[b[0].slug] || 0) - (scores[a[0].slug] || 0) || a[1] - b[1]; })
-        .map(function (x) { return x[0]; });
-    }
 
-    var hasFilters = state.q || state.region !== "All" || state.level !== "All levels" ||
-      state.type !== "All funding" || state.dstatus !== "All deadlines" || state.kind !== "All kinds" || state.field || state.savedOnly;
-    var grouped = state.kind === "All kinds" && state.dstatus === "All deadlines" && !state.field;
-    if (grouped) {
-      out = out.filter(function (s) { return s.kind !== "program"; })
-               .concat(out.filter(function (s) { return s.kind === "program"; }));
-    }
+    // each box counts what you would see if you ticked it, with everything else kept
+    FACETS.forEach(function (f) {
+      var pool = base.filter(function (s) { return facetOk(s, f.key); });
+      f.opts.forEach(function (o) {
+        var n = pool.filter(function (s) { return f.has(s, o[0]); }).length, on = state[f.key].has(o[0]);
+        f.inputs[o[0]].checked = on;
+        f.nums[o[0]].textContent = n;
+        f.rows[o[0]].classList.toggle("zero", !n && !on);
+      });
+    });
+    var inMonths = base.filter(function (s) { return facetOk(s, "month"); });
+    monthBtns.forEach(function (m) {
+      var n = m.k ? inMonths.filter(function (s) { return s._mk === m.k; }).length : inMonths.length, on = state.month === m.k;
+      m.el.setAttribute("aria-pressed", String(on));
+      m.el.disabled = !n && !on;
+      m.num.textContent = n;
+    });
+
+    var out = inMonths.filter(function (s) { return !state.month || s._mk === state.month; })
+      .map(function (s, i) { return [s, i]; })
+      .sort(function (a, b) {  // a search ranks best matches first; otherwise the soonest deadline comes first
+        var x = a[0], y = b[0];
+        return (terms.all.length ? (scores[y.slug] || 0) - (scores[x.slug] || 0) : 0) || x._order - y._order || a[1] - b[1];
+      })
+      .map(function (p) { return p[0]; });
+
+    var active = [];
+    FACETS.forEach(function (f) {
+      state[f.key].forEach(function (v) { active.push({ label: facetLabel(f, v), drop: function () { state[f.key].delete(v); } }); });
+    });
+    if (state.month) active.push({ label: monthShort(state.month), drop: function () { state.month = ""; } });
+    var hasFilters = !!(state.q.trim() || active.length || state.savedOnly);
+
     // a new filter starts again at page 1; saving or unsaving a route keeps your page
-    var filterKey = [state.q.trim().toLowerCase(), state.region, state.level, state.type,
-                     state.dstatus, state.kind, state.field, state.savedOnly, state.nat].join("|");
+    var filterKey = [state.q.trim().toLowerCase(), state.month, state.savedOnly, state.nat].concat(FACETS.map(function (f) {
+      return Array.from(state[f.key]).sort().join(",");
+    })).join("|");
     if (filterKey !== lastFilterKey) { state.page = 1; lastFilterKey = filterKey; }
     var pg = paginate(out.length, state.page, hasFilters ? PER_PAGE_FILTERED : PER_PAGE_ALL);
     state.page = pg.page;
     var shown = out.slice(pg.start, pg.end);
 
     var grid = document.getElementById("grid");
-    if (out.length === 0) {
-      var msg = (state.savedOnly && state.saved.size === 0)
-        ? "Nothing saved yet. Tap the bookmark on any card to build your shortlist."
-        : (state.field ? "No " + state.field + " routes match the other filters. Try clearing one."
-          : pageHits ? "No funded routes match all these words. The guides and lists above cover them."
-          : "No matches yet. Clear a filter, or try a country like “Germany” or a word like “tuition”.");
-      grid.innerHTML = '<div class="empty"><p>' + msg + '</p><button id="emptyClear">Clear all filters</button></div>';
+    if (!out.length) {
+      var msg = state.savedOnly && state.saved.size === 0 ? "Nothing saved yet"
+        : pageHits ? "No scholarships match all these words" : "No scholarships match these filters";
+      grid.innerHTML = '<div class="empty"><p>' + msg + '</p><button type="button" id="emptyClear">Clear all filters</button></div>';
       document.getElementById("emptyClear").addEventListener("click", clearAll);
     } else {
-      var html = "", group = null;
-      shown.forEach(function (s, i) {
-        var g = s.kind === "program" ? "program" : "school";
-        if (grouped && g !== group) {
-          html += g === "school"
-            ? '<div class="grid-sep">Universities</div>'
-            : '<div class="grid-sep">Scholarship programmes</div>';
-          group = g;
+      // grouped by the month each deadline falls in; a search lists best matches first, so it has no months
+      var grouped = !terms.all.length, perMonth = {}, html = "", cur = null;
+      out.forEach(function (s) { perMonth[s._mk] = (perMonth[s._mk] || 0) + 1; });
+      shown.forEach(function (s) {
+        if (grouped && s._mk !== cur) {
+          if (cur !== null) html += "</section>";
+          cur = s._mk;
+          html += '<section class="mgroup"><div class="mg-head"><h2>' + monthTitle(cur) + "</h2><span>" + perMonth[cur] +
+            (perMonth[cur] === 1 ? " scholarship" : " scholarships") + "</span></div>";
         }
-        html += cardHTML(s, i);
+        html += itemHTML(s);
       });
-      grid.innerHTML = html;
-      grid.querySelectorAll(".card").forEach(function (c) { revealIO.observe(c); });
+      grid.innerHTML = html + (cur !== null ? "</section>" : "");
     }
     renderPager(document.getElementById("gridPager"), pg, function (p) {
       state.page = p;
       render();
-      afterPageTurn("gridPager", document.getElementById("count"));
+      afterPageTurn("gridPager", document.getElementById("months"));
     });
     lastToggled = null;
 
-    grid.querySelectorAll("[data-save]").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var name = btn.getAttribute("data-save");
-        if (state.saved.has(name)) state.saved.delete(name); else state.saved.add(name);
-        lastToggled = name;
-        persistSaved(); render();
-      });
+    var n = out.length, word = n === 1 ? " scholarship" : " scholarships";
+    document.getElementById("paneDone").textContent = n ? "Show " + n + word : "No matches";
+    document.getElementById("count").innerHTML = !n ? "No matching scholarships"
+      : "<b>" + n + "</b>" + word + (natQ >= 0 ? " open to citizens of " + esc(COUNTRIES[natQ]) : state.nat >= 0 ? " open to you" : "");
+    var chips = document.getElementById("chips");
+    chips.innerHTML = "";
+    if (state.q.trim()) active.unshift({ label: "“" + state.q.trim() + "”", drop: function () {
+      state.q = ""; document.getElementById("q").value = "";
+    } });
+    active.forEach(function (a) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "fchip";
+      b.setAttribute("aria-label", "Remove filter " + a.label);
+      b.innerHTML = "<span>" + esc(a.label) + "</span>" + I.xs;
+      b.addEventListener("click", function () { a.drop(); render(); });
+      chips.appendChild(b);
     });
-
-    var range = rangeText(pg);
-    document.getElementById("count").textContent = !out.length ? "No matching routes"
-      : natQ >= 0 ? range + " of " + out.length + " open to citizens of " + COUNTRIES[natQ]
-      : hasFilters ? range + " of " + out.length + " matching"
-      : state.nat >= 0 ? range + " of " + out.length + " open to you" : range + " of " + SCHOOLS.length + " routes";
-    var natNote = document.getElementById("natNote");
-    if (state.nat < 0) {
-      natNote.textContent = "Pick your country to see only what you can apply for.";
-    } else {
-      var all = enriched.map(function (s) { return openFor(s, state.nat); });
-      var yes = all.filter(function (v) { return v === "yes"; }).length, chk = all.filter(function (v) { return v === "check"; }).length;
-      var who = COUNTRIES[state.nat];
-      if (/^United |^(Netherlands|Philippines)$/.test(who)) who = "the " + who;
-      natNote.textContent = "Citizens of " + who + " can apply to " + yes + " of " + SCHOOLS.length + " routes" +
-        (chk ? ", and " + chk + " more depend on a call for your country." : ".");
-    }
-
+    var ticked = active.length - (state.q.trim() ? 1 : 0);
+    document.getElementById("fCount").textContent = ticked ? "(" + ticked + ")" : "";
+    document.getElementById("fCountPhone").textContent = ticked ? "(" + ticked + ")" : "";
     document.getElementById("clearBtn").hidden = !hasFilters;
-    syncSelects();
-    var guide = document.getElementById("fieldGuide");
-    guide.hidden = !FIELD_PAGE[state.field];
-    if (FIELD_PAGE[state.field]) {
-      guide.href = ROOT + "subjects/" + FIELD_PAGE[state.field] + "/";
-      guide.textContent = "Read our guide to funding in " + state.field + " →";
+
+    var fields = Array.from(state.field), guide = document.getElementById("fieldGuide");
+    var guidePage = fields.length === 1 && FIELD_PAGE[fields[0]];
+    guide.hidden = !guidePage;
+    if (guidePage) {
+      guide.href = ROOT + "subjects/" + guidePage + "/";
+      guide.textContent = "Read our guide to funding in " + fields[0] + " →";
     }
     var sb = document.getElementById("savedBtn");
     sb.classList.toggle("active", state.savedOnly);
+    sb.setAttribute("aria-pressed", String(state.savedOnly));
     document.getElementById("savedLabel").textContent = "Saved" + (state.saved.size ? " (" + state.saved.size + ")" : "");
   }
 
@@ -858,43 +615,6 @@
     var cur = document.querySelector("#" + pagerId + " [aria-current]");
     if (cur) cur.focus({ preventScroll: true });
     if (anchor) anchor.scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "start" });
-  }
-
-  /* ============ 3D tilt + glare + magnetic (fine pointers only) ============ */
-  if (FINE && !RM) {
-    var grid = document.getElementById("grid");
-    var tiltPending = false;
-    grid.addEventListener("mousemove", function (e) {
-      var card = e.target.closest(".card");
-      if (!card || !card.classList.contains("ready")) return;
-      if (tiltPending) return;
-      tiltPending = true;
-      requestAnimationFrame(function () {
-        tiltPending = false;
-        var r = card.getBoundingClientRect();
-        var px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
-        card.style.transform = "perspective(950px) rotateX(" + ((py - 0.5) * -6).toFixed(2) + "deg) rotateY(" + ((px - 0.5) * 6).toFixed(2) + "deg) translateY(-4px)";
-        card.style.setProperty("--gx", (px * 100).toFixed(1) + "%");
-        card.style.setProperty("--gy", (py * 100).toFixed(1) + "%");
-        // magnetic apply button
-        var ap = card.querySelector(".apply");
-        if (ap) {
-          var ar = ap.getBoundingClientRect();
-          var dx = e.clientX - (ar.left + ar.width / 2), dy = e.clientY - (ar.top + ar.height / 2);
-          var dist = Math.hypot(dx, dy);
-          if (dist < 110) { ap.style.transform = "translate(" + (dx * 0.12).toFixed(1) + "px," + (dy * 0.12).toFixed(1) + "px)"; }
-          else ap.style.transform = "";
-        }
-      });
-    }, { passive: true });
-    grid.addEventListener("mouseout", function (e) {
-      var card = e.target.closest(".card");
-      if (!card) return;
-      if (card.contains(e.relatedTarget)) return;
-      card.style.transform = "";
-      var ap = card.querySelector(".apply");
-      if (ap) ap.style.transform = "";
-    });
   }
 
   /* ============ schools directory ============ */
@@ -1030,7 +750,6 @@
       : '<div class="dir-empty">' + (genericOnly ? "Type a university, city or country to search the directory, like “Ghana” or “Harvard”."
         : dirLoading && !dirFull ? "Loading every university…"
         : "No universities match. Try a country name like “Ghana”.") + "</div>";
-    list.querySelectorAll(".dir-row").forEach(function (r) { revealIO.observe(r); });
     var range = rangeText(pg);
     document.getElementById("dirCount").textContent = !out.length ? (genericOnly || (dirLoading && !dirFull) ? "" : "No matching universities")
       : (needle || dirState.region !== "All" || dirState.country || dirState.level || dirState.field) ? range + " of " + out.length.toLocaleString("en-US") + " matching"
@@ -1104,7 +823,7 @@
         if (ok) {
           prem.licensed = true;
           try { localStorage.setItem(LIC_KEY, key); } catch (e) {}
-          applyPremiumUI(); setStatus("Unlocked. Welcome aboard.", "ok");
+          applyPremiumUI(); setStatus("Unlocked.", "ok");
           setTimeout(closeModal, 800);
         } else setStatus(why || "That key didn\u2019t verify.", "err");
       });
@@ -1260,6 +979,14 @@
   document.getElementById("btnCompare").addEventListener("click", requirePremium(compareModal));
   document.getElementById("btnCalendar").addEventListener("click", requirePremium(exportSavedICS));
   document.getElementById("grid").addEventListener("click", function (e) {
+    var sv = e.target.closest("[data-save]");
+    if (sv) {
+      var saveName = sv.getAttribute("data-save");
+      if (state.saved.has(saveName)) state.saved.delete(saveName); else state.saved.add(saveName);
+      lastToggled = saveName;
+      persistSaved(); render();
+      return;
+    }
     var b = e.target.closest("[data-plan]");
     if (!b) return;
     var name = b.getAttribute("data-plan");
@@ -1273,12 +1000,12 @@
     try { p = new URLSearchParams(window.location.search); } catch (e) { return; }
     var level = p.get("level"), type = p.get("type"), kind = p.get("kind"), region = p.get("region");
     var field = p.get("field"), nat = COUNTRIES.indexOf(p.get("nat") || "");
-    if (field && FIELDS.indexOf(field) !== -1) state.field = field;
+    if (field && FIELDS.indexOf(field) !== -1) { state.field.add(field); document.getElementById("fieldGroup").open = true; }
     if (nat !== -1) { state.nat = nat; natSel.value = String(nat); persistNat(); }
-    if (level && LEVELS.indexOf(level) > 0) state.level = level;
-    if (type && TYPES.indexOf(type) > 0) state.type = type;
-    if (kind && KINDS.indexOf(kind) > 0) state.kind = kind;
-    if (region && REGIONS.indexOf(region) > 0) state.region = region;
+    if (level && LEVELS.indexOf(level) !== -1) state.level.add(level);
+    if (type && TYPES.indexOf(type) !== -1) state.type.add(type);
+    if (kind && KINDS[kind]) state.kind.add(KINDS[kind]);
+    if (region && REGIONS.indexOf(region) !== -1) state.region.add(region);
     /* a search from the home page looks through the routes and all the universities */
     var q = (p.get("q") || "").trim().slice(0, 80);
     if (q) {
@@ -1290,10 +1017,4 @@
 
   render();
   renderDir();
-  if (searched) {
-    setTimeout(function () {
-      var controls = document.getElementById("controls");
-      if (controls) controls.scrollIntoView({ behavior: "auto", block: "start" });
-    }, 80);
-  }
 })();
