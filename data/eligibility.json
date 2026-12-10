@@ -1706,6 +1706,169 @@
         "Russia",
         "Türkiye"
       ]
+    },
+    "commonwealth": {
+      "name": "Commonwealth member countries",
+      "source": "https://thecommonwealth.org/our-member-countries",
+      "as_of": "2026-12-09",
+      "note": "The 56 Commonwealth member countries. Refugees recognised by one of them can apply too, and the award is held outside your own country.",
+      "countries": [
+        "Antigua and Barbuda",
+        "Australia",
+        "Bahamas",
+        "Bangladesh",
+        "Barbados",
+        "Belize",
+        "Botswana",
+        "Brunei",
+        "Cameroon",
+        "Canada",
+        "Cyprus",
+        "Dominica",
+        "Eswatini",
+        "Fiji",
+        "Gabon",
+        "Gambia",
+        "Ghana",
+        "Grenada",
+        "Guyana",
+        "India",
+        "Jamaica",
+        "Kenya",
+        "Kiribati",
+        "Lesotho",
+        "Malawi",
+        "Malaysia",
+        "Maldives",
+        "Malta",
+        "Mauritius",
+        "Mozambique",
+        "Namibia",
+        "Nauru",
+        "New Zealand",
+        "Nigeria",
+        "Pakistan",
+        "Papua New Guinea",
+        "Rwanda",
+        "Saint Kitts and Nevis",
+        "Saint Lucia",
+        "Saint Vincent and the Grenadines",
+        "Samoa",
+        "Seychelles",
+        "Sierra Leone",
+        "Singapore",
+        "Solomon Islands",
+        "South Africa",
+        "Sri Lanka",
+        "Tanzania",
+        "Togo",
+        "Tonga",
+        "Trinidad and Tobago",
+        "Tuvalu",
+        "Uganda",
+        "United Kingdom",
+        "Vanuatu",
+        "Zambia"
+      ]
+    },
+    "nottingham_developing_solutions": {
+      "name": "Developing Solutions countries",
+      "source": "https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-fees-and-finance/scholarships/masters-scholarships/dev-sol-masters.aspx",
+      "as_of": "2026-12-09",
+      "note": "Africa (all nations), India and the listed Commonwealth countries and territories, by where you are domiciled. Pitcairn Islands and Tristan da Cunha are on the list too.",
+      "countries": [
+        "Algeria",
+        "Angola",
+        "Anguilla",
+        "Antigua and Barbuda",
+        "Bangladesh",
+        "Barbados",
+        "Belize",
+        "Benin",
+        "Bermuda",
+        "Botswana",
+        "British Virgin Islands",
+        "Brunei",
+        "Burkina Faso",
+        "Burundi",
+        "Cabo Verde",
+        "Cameroon",
+        "Cayman Islands",
+        "Central African Republic",
+        "Chad",
+        "Comoros",
+        "Côte d'Ivoire",
+        "Democratic Republic of the Congo",
+        "Djibouti",
+        "Dominica",
+        "Egypt",
+        "Equatorial Guinea",
+        "Eritrea",
+        "Eswatini",
+        "Ethiopia",
+        "Falkland Islands",
+        "Fiji",
+        "Gabon",
+        "Gambia",
+        "Ghana",
+        "Gibraltar",
+        "Grenada",
+        "Guinea",
+        "Guinea-Bissau",
+        "Guyana",
+        "India",
+        "Jamaica",
+        "Kenya",
+        "Kiribati",
+        "Lesotho",
+        "Liberia",
+        "Libya",
+        "Madagascar",
+        "Malawi",
+        "Malaysia",
+        "Maldives",
+        "Mali",
+        "Mauritania",
+        "Mauritius",
+        "Montserrat",
+        "Morocco",
+        "Mozambique",
+        "Namibia",
+        "Nauru",
+        "Nepal",
+        "Niger",
+        "Nigeria",
+        "Pakistan",
+        "Papua New Guinea",
+        "Republic of the Congo",
+        "Rwanda",
+        "Saint Helena",
+        "Saint Kitts and Nevis",
+        "Saint Lucia",
+        "Saint Vincent and the Grenadines",
+        "Samoa",
+        "Senegal",
+        "Seychelles",
+        "Sierra Leone",
+        "Solomon Islands",
+        "Somalia",
+        "South Africa",
+        "South Sudan",
+        "Sri Lanka",
+        "Sudan",
+        "São Tomé and Príncipe",
+        "Tanzania",
+        "Togo",
+        "Tonga",
+        "Trinidad and Tobago",
+        "Tunisia",
+        "Turks and Caicos Islands",
+        "Tuvalu",
+        "Uganda",
+        "Vanuatu",
+        "Zambia",
+        "Zimbabwe"
+      ]
     }
   },
   "routes": {
@@ -1844,7 +2007,7 @@
       ]
     },
     "master-mind-scholarships-flanders": {
-      "check": "The scheme is under review for 2027–28; the last call kept places for Japan, Mexico, Palestine and the United States."
+      "check": "KU Leuven lists Master Mind for 2027-28 for every nationality; the Flemish government's last call kept places for Japan, Mexico, Palestine and the United States and says the scheme is under review."
     },
     "mastercard-foundation-scholars-asu": {
       "groups": [
@@ -2446,6 +2609,33 @@
       "all": true
     },
     "pomona-college": {
+      "all": true
+    },
+    "queen-elizabeth-commonwealth-scholarships": {
+      "list": "commonwealth"
+    },
+    "nottingham-developing-solutions-masters-scholarship": {
+      "list": "nottingham_developing_solutions"
+    },
+    "bristol-think-big-postgraduate-scholarships": {
+      "all": true,
+      "except": [
+        "United Kingdom",
+        "Ireland"
+      ]
+    },
+    "tue-scholarship-for-excellence": {
+      "all": true
+    },
+    "university-of-amsterdam-merit-scholarships": {
+      "all": true,
+      "except_groups": [
+        "eu",
+        "eea",
+        "ch"
+      ]
+    },
+    "ku-leuven-masters-scholarships": {
       "all": true
     }
   }

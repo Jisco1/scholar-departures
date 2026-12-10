@@ -847,10 +847,10 @@
     "levels": [
       "Master's"
     ],
-    "funding": "€10,225 a year plus a tuition waiver for master's study in Flanders; scheme under review for 2027–28, with recent places focused on priority countries.",
-    "deadline": "2027–28 call not announced; the scheme is under review by the Flemish Ministry of Education",
+    "funding": "A grant plus a tuition waiver for master's study in Flanders (€10,225 a year in 2026-27); for 2027-28 KU Leuven lists €10,750 with fees at the EEA rate, while the Flemish government says the scheme is under review.",
+    "deadline": "2027-28: KU Leuven takes Master Mind candidates until Jan 15, 2027 through its own scholarship application; Study in Flanders has not published a general call",
     "link": "https://www.studyinflanders.be/",
-    "last_verified": "2026-10-12",
+    "last_verified": "2026-12-09",
     "content_hash": "50e42e009280ba1f6d0b8bcbb8f8521fae41af7c5ad6efe0625013853c34d657",
     "needs_review": false,
     "kind": "program",
@@ -866,7 +866,7 @@
       "Agriculture & Environment"
     ],
     "slug": "master-mind-scholarships-flanders",
-    "last_checked": "2026-11-01",
+    "last_checked": "2026-12-09",
     "tbc": true,
     "approx": false
   },
@@ -7299,5 +7299,251 @@
     ],
     "depends": "the admission round you choose",
     "approx": false
+  },
+  {
+    "last_verified": "2026-12-09",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "queen-elizabeth-commonwealth-scholarships",
+    "name": "Queen Elizabeth Commonwealth Scholarships (QECS)",
+    "flag": "🌍",
+    "country": "Commonwealth countries",
+    "region": "Global",
+    "kind": "program",
+    "scope": "limited",
+    "fields": [
+      "Engineering & Tech",
+      "Natural Sciences",
+      "Medicine & Health",
+      "Business & Economics",
+      "Agriculture & Environment",
+      "Arts & Humanities"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "A fully funded two-year master's in another low- or middle-income Commonwealth country: tuition, a monthly stipend, return flights and an arrival allowance, at seven host universities in Eswatini, Ghana, Jamaica, Kenya, Lesotho, Sri Lanka and Uganda.",
+    "deadline": "2027-28 cycle 1: Nov 26, 2026 to Jan 13, 2027, 15:00 UTC; apply to the host university at the same time",
+    "link": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 13
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 11,
+      "d": 26
+    },
+    "approx": false,
+    "last_checked": "2026-12-09"
+  },
+  {
+    "last_verified": "2026-12-09",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "nottingham-developing-solutions-masters-scholarship",
+    "name": "University of Nottingham Developing Solutions Masters Scholarship",
+    "flag": "🇬🇧",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "kind": "school",
+    "scope": "limited",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Natural Sciences",
+      "Medicine & Health",
+      "Business & Economics",
+      "Social Sciences & Law",
+      "Agriculture & Environment"
+    ],
+    "types": [
+      "Tuition Waiver",
+      "Merit"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "50% or 100% of the tuition fees for one year of a full-time master's at Nottingham, for students domiciled in Africa, India and selected Commonwealth countries.",
+    "deadline": "Apr 14, 2027: apply on NottinghamHub once you hold an offer for a September 2027 master's",
+    "link": "https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-fees-and-finance/scholarships/masters-scholarships/dev-sol-masters.aspx",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 4,
+        "d": 14
+      }
+    ],
+    "approx": false,
+    "last_checked": "2026-12-09"
+  },
+  {
+    "last_verified": "2026-12-09",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "bristol-think-big-postgraduate-scholarships",
+    "name": "University of Bristol Think Big Scholarships (master's)",
+    "flag": "🇬🇧",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "kind": "school",
+    "scope": "all",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Natural Sciences",
+      "Medicine & Health",
+      "Business & Economics",
+      "Social Sciences & Law",
+      "Arts & Humanities",
+      "Agriculture & Environment"
+    ],
+    "types": [
+      "Merit"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "£3,000, £6,500, £13,000 or £26,000 off the first year's tuition of a one-year master's at Bristol, for overseas fee-paying students; one form also covers Bristol's faculty and GREAT awards.",
+    "deadline": "Mar 19, 2027, 1 pm UK time, for September 2027 entry (open since Oct 27, 2026; you need a Bristol offer by Apr 8, 2027)",
+    "link": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-postgraduate",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 3,
+        "d": 19
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 10,
+      "d": 27
+    },
+    "approx": false,
+    "last_checked": "2026-12-09"
+  },
+  {
+    "last_verified": "2026-12-09",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "tue-scholarship-for-excellence",
+    "name": "TU/e Scholarship for Excellence (Eindhoven)",
+    "flag": "🇳🇱",
+    "country": "Netherlands",
+    "region": "Europe",
+    "kind": "school",
+    "scope": "limited",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Natural Sciences"
+    ],
+    "types": [
+      "Merit"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "€7,500 a year for two years for about 35 students (15 from outside the EEA) starting one of 12 microchip-related master's at Eindhoven University of Technology in September 2027.",
+    "deadline": "Jan 1, 2027, 23:59 CET: complete master's application with the scholarship option ticked",
+    "link": "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants/tue-scholarship-for-excellence-shaping-the-future-of-microchip-innovation",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 1
+      }
+    ],
+    "approx": false,
+    "last_checked": "2026-12-09"
+  },
+  {
+    "last_verified": "2026-12-09",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "university-of-amsterdam-merit-scholarships",
+    "name": "University of Amsterdam: Amsterdam Merit Scholarships (AMS and LLAMS)",
+    "flag": "🇳🇱",
+    "country": "Netherlands",
+    "region": "Europe",
+    "kind": "school",
+    "scope": "limited",
+    "fields": [
+      "Arts & Humanities",
+      "Natural Sciences",
+      "Computer Science",
+      "Social Sciences & Law"
+    ],
+    "types": [
+      "Merit"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "For students from outside the EU/EEA starting a UvA master's in 2027: four €23,500 tuition scholarships and one €40,000 full ride in Humanities (LLAMS), one €26,125 award in Science, and one in Law (amount to be announced).",
+    "deadline": "Jan 15, 2027, 23:59 CET: complete master's application with the scholarship option ticked",
+    "link": "https://gsh.uva.nl/fees-funding/scholarships/amsterdam-merit-scholarship/ams-scholarships-for-students-humanities.html",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 15
+      }
+    ],
+    "approx": false,
+    "last_checked": "2026-12-09"
+  },
+  {
+    "last_verified": "2026-12-09",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "ku-leuven-masters-scholarships",
+    "name": "KU Leuven master's scholarships (Inspiring the Outstanding, Master Mind, Africa)",
+    "flag": "🇧🇪",
+    "country": "Belgium",
+    "region": "Europe",
+    "kind": "school",
+    "scope": "all",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Natural Sciences",
+      "Medicine & Health",
+      "Business & Economics",
+      "Social Sciences & Law",
+      "Arts & Humanities",
+      "Agriculture & Environment"
+    ],
+    "types": [
+      "Full Scholarship",
+      "Tuition Waiver",
+      "Merit"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "One application for KU Leuven's 2027-28 master's awards: Inspiring the Outstanding (full fee waiver plus €13,200 a year, any nationality), Master Mind (€10,750, with fees at the EEA rate of about €1,200 a year) and the Scholarship for Africa (full fee waiver plus €4,000).",
+    "deadline": "Jan 15, 2027, 23:59 CET: master's application with the candidacy form, plus online scholarship registration (open since Oct 15, 2026)",
+    "link": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 15
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 10,
+      "d": 15
+    },
+    "approx": false,
+    "last_checked": "2026-12-09"
   }
 ]

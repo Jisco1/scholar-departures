@@ -101,7 +101,8 @@
     "United Arab Emirates": "Các Tiểu vương quốc Ả Rập Thống nhất",
     "United Kingdom": "Anh",
     "United States": "Mỹ",
-    "Worldwide": "Toàn cầu"
+    "Worldwide": "Toàn cầu",
+    "Commonwealth countries": "Các nước Khối Thịnh vượng chung"
    }
   },
   "id": {
@@ -204,7 +205,8 @@
     "United Arab Emirates": "Uni Emirat Arab",
     "United Kingdom": "Inggris",
     "United States": "Amerika Serikat",
-    "Worldwide": "Seluruh dunia"
+    "Worldwide": "Seluruh dunia",
+    "Commonwealth countries": "Negara Persemakmuran"
    }
   },
   "es": {
@@ -342,7 +344,8 @@
     "United Arab Emirates": "Emiratos Árabes Unidos",
     "United Kingdom": "Reino Unido",
     "United States": "Estados Unidos",
-    "Worldwide": "Todo el mundo"
+    "Worldwide": "Todo el mundo",
+    "Commonwealth countries": "Países de la Commonwealth"
    }
   },
   "pt": {
@@ -452,7 +455,8 @@
     "United Arab Emirates": "Emirados Árabes Unidos",
     "United Kingdom": "Reino Unido",
     "United States": "Estados Unidos",
-    "Worldwide": "Mundo todo"
+    "Worldwide": "Mundo todo",
+    "Commonwealth countries": "Países da Commonwealth"
    }
   },
   "fr": {
@@ -576,7 +580,8 @@
     "United Arab Emirates": "Émirats arabes unis",
     "United Kingdom": "Royaume-Uni",
     "United States": "États-Unis",
-    "Worldwide": "Monde entier"
+    "Worldwide": "Monde entier",
+    "Commonwealth countries": "Pays du Commonwealth"
    }
   },
   "de": {
@@ -679,7 +684,8 @@
     "United Arab Emirates": "Vereinigte Arabische Emirate",
     "United Kingdom": "Vereinigtes Königreich",
     "United States": "USA",
-    "Worldwide": "Weltweit"
+    "Worldwide": "Weltweit",
+    "Commonwealth countries": "Commonwealth-Länder"
    }
   },
   "ja": {
@@ -782,7 +788,8 @@
     "United Arab Emirates": "アラブ首長国連邦",
     "United Kingdom": "イギリス",
     "United States": "アメリカ",
-    "Worldwide": "世界各地"
+    "Worldwide": "世界各地",
+    "Commonwealth countries": "英連邦諸国"
    }
   },
   "ko": {
@@ -885,7 +892,8 @@
     "United Arab Emirates": "아랍에미리트",
     "United Kingdom": "영국",
     "United States": "미국",
-    "Worldwide": "전 세계"
+    "Worldwide": "전 세계",
+    "Commonwealth countries": "영연방 국가"
    }
   },
   "tr": {
@@ -988,7 +996,8 @@
     "United Arab Emirates": "Birleşik Arap Emirlikleri",
     "United Kingdom": "Birleşik Krallık",
     "United States": "ABD",
-    "Worldwide": "Dünya geneli"
+    "Worldwide": "Dünya geneli",
+    "Commonwealth countries": "Commonwealth ülkeleri"
    }
   },
   "th": {
@@ -1091,7 +1100,8 @@
     "United Arab Emirates": "สหรัฐอาหรับเอมิเรตส์",
     "United Kingdom": "สหราชอาณาจักร",
     "United States": "สหรัฐอเมริกา",
-    "Worldwide": "ทั่วโลก"
+    "Worldwide": "ทั่วโลก",
+    "Commonwealth countries": "ประเทศในเครือจักรภพ"
    }
   },
   "pl": {
@@ -1194,7 +1204,8 @@
     "United Arab Emirates": "Zjednoczone Emiraty Arabskie",
     "United Kingdom": "Wielka Brytania",
     "United States": "Stany Zjednoczone",
-    "Worldwide": "Cały świat"
+    "Worldwide": "Cały świat",
+    "Commonwealth countries": "Kraje Wspólnoty Narodów"
    }
   },
   "it": {
@@ -1297,7 +1308,8 @@
     "United Arab Emirates": "Emirati Arabi Uniti",
     "United Kingdom": "Regno Unito",
     "United States": "Stati Uniti",
-    "Worldwide": "Tutto il mondo"
+    "Worldwide": "Tutto il mondo",
+    "Commonwealth countries": "Paesi del Commonwealth"
    }
   },
   "uk": {
@@ -1400,7 +1412,8 @@
     "United Arab Emirates": "Об'єднані Арабські Емірати",
     "United Kingdom": "Велика Британія",
     "United States": "США",
-    "Worldwide": "Увесь світ"
+    "Worldwide": "Увесь світ",
+    "Commonwealth countries": "Країни Співдружності"
    }
   },
   "zh": {
@@ -1503,7 +1516,8 @@
     "United Arab Emirates": "阿拉伯联合酋长国",
     "United Kingdom": "英国",
     "United States": "美国",
-    "Worldwide": "全球"
+    "Worldwide": "全球",
+    "Commonwealth countries": "英联邦国家"
    }
   }
  }
