@@ -1,0 +1,85 @@
+{
+  "summary": "EU-CORE is a two-year Erasmus Mundus master's in the control of renewable energy systems, taught in English at Centrale Nantes (France), the University of Zagreb (Croatia) and BTU Cottbus-Senftenberg (Germany). Erasmus Mundus scholarships cover tuition, living expenses and travel, and consortium scholarships cover part of the fee. Apply by 31 January 2027, 11:59 pm (GMT+1), to be considered for both; self-funded applicants have until 15 May 2027.",
+  "meta_title": "EU-CORE 2027: Erasmus Mundus renewable energy control master's",
+  "meta_description": "EU-CORE Erasmus Mundus scholarships cover tuition, living and travel for a renewable energy control master's in France, Croatia and Germany. Apply by 31 Jan.",
+  "covers": [
+    "Erasmus Mundus scholarship: the tuition fee plus living expenses and travel costs for the two years.",
+    "Consortium scholarship: part of the tuition fee, for applicants at the top of the reserve list.",
+    "Without a scholarship, tuition is €18,000 for the two years for partner-country students (such as Ghana, India or Brazil) and €9,000 for students from EU and associated countries."
+  ],
+  "eligibility": [
+    "Students of every nationality.",
+    "A bachelor's of at least three years and 180 ECTS in a field related to electrical engineering, such as electrical, mechanical or process engineering. Knowledge of automatic control is required.",
+    "Graduation before 31 July 2027 for non-European students, or 30 September 2027 for European students.",
+    "English for non-native speakers: IELTS 6.5, TOEFL iBT 80, TOEIC 800 or Cambridge Advanced at grade B or higher."
+  ],
+  "how_to_apply": [
+    "Apply online at eu-core.ec-nantes.fr by 31 January 2027, 11:59 pm (GMT+1), to be considered for Erasmus Mundus and consortium scholarships.",
+    "Send a complete file: no documents are accepted after the deadline.",
+    "Scholarship results come in April as a main list (Erasmus Mundus scholarships) and a reserve list (consortium scholarships, with upgrades possible until September).",
+    "Self-funded applicants can apply until 15 May 2027."
+  ],
+  "watch_out": [
+    "Each semester is in a different country: wind energy in Nantes, solar energy and smart grids in Zagreb, then thermal energy, hydrogen and storage in Cottbus, before a thesis semester at a partner or in industry.",
+    "A place on the reserve list is not an Erasmus Mundus scholarship: you move up only if someone on the main list withdraws.",
+    "Extra EU funding windows (NDICI and IPA) add scholarships for many countries in Africa, Asia and Latin America, but not for the USA, Canada or the Eastern Neighbourhood."
+  ],
+  "costs": [
+    [
+      "Tuition (€18,000 partner countries, €9,000 programme countries)",
+      "Waived for Erasmus Mundus scholarship holders"
+    ],
+    [
+      "Living and travel",
+      "Covered by the Erasmus Mundus scholarship"
+    ],
+    [
+      "Insurance and other national fees",
+      "You"
+    ]
+  ],
+  "documents": [
+    "Bachelor's diploma, or proof that you will graduate in time",
+    "Transcripts showing your engineering and automatic control courses",
+    "An English test result, if English is not your first language"
+  ],
+  "faq": [
+    {
+      "q": "When is the EU-CORE scholarship deadline for 2027?",
+      "a": "31 January 2027, 11:59 pm (GMT+1), for both Erasmus Mundus and consortium scholarships. Self-funded applicants can apply until 15 May 2027."
+    },
+    {
+      "q": "Where is EU-CORE taught?",
+      "a": "At Centrale Nantes in France, the University of Zagreb in Croatia and BTU Cottbus-Senftenberg in Germany, one semester each, then a thesis semester at a partner or in industry."
+    },
+    {
+      "q": "Can a mechanical engineer apply to EU-CORE?",
+      "a": "Yes. EU-CORE names mechanical and process engineering among the accepted bachelor's fields, but knowledge of automatic control is required."
+    }
+  ],
+  "related": [
+    "steps-erasmus-mundus-electric-power",
+    "imesc-erasmus-mundus-energy-materials",
+    "grenfin-erasmus-mundus-energy-finance",
+    "erasmus-mundus-joint-masters"
+  ],
+  "sources": [
+    {
+      "title": "EU-CORE: Deadlines",
+      "url": "https://master-eu-core.ec-nantes.fr/admission/students/deadlines"
+    },
+    {
+      "title": "EU-CORE: Fees and scholarships",
+      "url": "https://master-eu-core.ec-nantes.fr/admission/students/fees-scholarships"
+    },
+    {
+      "title": "EU-CORE: Scholarships FAQ",
+      "url": "https://master-eu-core.ec-nantes.fr/en/scholarships"
+    },
+    {
+      "title": "Centrale Nantes: European Master on Control of Renewable Energy Systems (EU-CORE)",
+      "url": "https://www.ec-nantes.fr/study/erasmus-mundus-joint-master-degrees/european-master-on-control-of-renewable-energy-systems-eu-core"
+    }
+  ],
+  "reviewed": "2026-12-14"
+}

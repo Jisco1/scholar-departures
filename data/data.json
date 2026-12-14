@@ -342,9 +342,9 @@
       "PhD"
     ],
     "funding": "The Hungarian state covers tuition, a monthly stipend, a dorm place or housing contribution and insurance across thousands of places each year.",
-    "deadline": "2027/28 call not yet published; on Nov 26, 2026 Stipendium Hungaricum said applications will open soon (the 2026/27 deadline was Jan 15, 2026)",
+    "deadline": "Jan 15, 2027, 2 p.m. CET: online application for 2027/28, plus any steps your sending partner sets",
     "link": "https://stipendiumhungaricum.hu/",
-    "last_verified": "2026-11-26",
+    "last_verified": "2026-12-14",
     "content_hash": "1c48a6e4d260eb8df98a1fe74580d228a53aa02f24cf5d30e9026b2d94d1befa",
     "needs_review": false,
     "kind": "program",
@@ -360,9 +360,16 @@
       "Agriculture & Environment"
     ],
     "slug": "stipendium-hungaricum",
-    "last_checked": "2026-11-26",
-    "tbc": true,
-    "approx": false
+    "last_checked": "2026-12-14",
+    "approx": false,
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 15,
+        "for": "online application, 2 p.m. CET"
+      }
+    ]
   },
   {
     "name": "Romanian Government Scholarship",
@@ -7545,5 +7552,256 @@
     },
     "approx": false,
     "last_checked": "2026-12-09"
+  },
+  {
+    "last_verified": "2026-12-14",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "eu-core-erasmus-mundus-renewable-energy-control",
+    "name": "EU-CORE: Erasmus Mundus Master on Control of Renewable Energy Systems",
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "fields": [
+      "Engineering & Tech"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "Erasmus Mundus scholarships cover tuition (€18,000, or €9,000 for programme-country students), living expenses and travel for a two-year master's in France, Croatia and Germany; consortium scholarships cover part of the fee.",
+    "deadline": "Jan 31, 2027, 11:59 pm (GMT+1): applications for Erasmus Mundus and consortium scholarships; self-funded applicants until May 15, 2027",
+    "link": "https://master-eu-core.ec-nantes.fr/admission/students/deadlines",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 31,
+        "for": "Erasmus Mundus and consortium scholarships"
+      },
+      {
+        "y": 2027,
+        "m": 5,
+        "d": 15,
+        "for": "self-funded applications"
+      }
+    ],
+    "approx": false,
+    "last_checked": "2026-12-14"
+  },
+  {
+    "last_verified": "2026-12-14",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "emotion-erasmus-mundus-skin-health",
+    "name": "EMOTION: Erasmus Mundus Master in Skin Health and Care",
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "fields": [
+      "Medicine & Health",
+      "Natural Sciences"
+    ],
+    "types": [
+      "Full Scholarship",
+      "Tuition Waiver"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "Erasmus Mundus scholarships of up to €1,400 a month for up to 24 months with no participation costs, plus fee-free self-funded places, for a two-year master's in Italy, Spain and Belgium.",
+    "deadline": "Jan 31, 2027, 23:59 CET: Erasmus Mundus scholarships and fee-free places; fee-paying places May 1 to 31, 2027",
+    "link": "https://www.emotion-master.eu/application/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 31,
+        "for": "scholarships and fee-free places"
+      },
+      {
+        "y": 2027,
+        "m": 5,
+        "d": 31,
+        "for": "fee-paying places"
+      }
+    ],
+    "approx": false,
+    "last_checked": "2026-12-14"
+  },
+  {
+    "last_verified": "2026-12-14",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "bim-a-plus-masters-scholarships",
+    "name": "BIM A+: European Master in Building Information Modelling scholarships",
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "fields": [
+      "Engineering & Tech"
+    ],
+    "types": [
+      "Tuition Waiver",
+      "Merit"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "Consortium scholarships for a one-year BIM master's at the University of Minho (Portugal) and the University of Ljubljana (Slovenia): up to 2 of €14,000 (the €9,000 fee plus €5,000), up to 12 of €5,000, and company-sponsored full-tuition awards.",
+    "deadline": "Jan 31, 2027, 23:59 UTC: first call, the only one with industry scholarships; second call Jun 15, 2027",
+    "link": "https://bimaplus.org/application/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 31,
+        "for": "first call, the only one with industry scholarships"
+      },
+      {
+        "y": 2027,
+        "m": 6,
+        "d": 15,
+        "for": "second call"
+      }
+    ],
+    "approx": false,
+    "last_checked": "2026-12-14"
+  },
+  {
+    "last_verified": "2026-12-14",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "arurcohe-erasmus-mundus-contemporary-heritage",
+    "name": "ARURCOHE: Erasmus Mundus Master in Architectural and Urban Contemporary Heritage",
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "fields": [
+      "Arts & Humanities",
+      "Engineering & Tech"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "18 Erasmus Mundus scholarships of €1,400 a month for 18 months, with no participation costs, for a master's in Spain, Italy and Lithuania; 12 more students pay €6,000.",
+    "deadline": "Feb 28, 2027: applications for the fifth edition (October 2027 to March 2029) open Jan 1, 2027",
+    "link": "https://www.arurcohe.com/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 2,
+        "d": 28,
+        "for": "applications for the fifth edition"
+      }
+    ],
+    "opens": {
+      "y": 2027,
+      "m": 1,
+      "d": 1
+    },
+    "approx": false,
+    "last_checked": "2026-12-14"
+  },
+  {
+    "last_verified": "2026-12-14",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "relic-erasmus-mundus-cultural-heritage",
+    "name": "RELIC: Erasmus Mundus Master in Responsible Leadership in Cultural and Religious Heritage",
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "fields": [
+      "Arts & Humanities",
+      "Social Sciences & Law"
+    ],
+    "types": [
+      "Full Scholarship",
+      "Tuition Waiver"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "No tuition or participation fees for any of up to 30 students a year, plus €1,400 a month for Erasmus Mundus scholarship holders, for a two-year heritage master's in Europe, India or Mexico.",
+    "deadline": "Feb 28, 2027: applications for the 2027-2029 intake open Jan 15, 2027",
+    "link": "https://www.relic-ma.eu/copia-de-degree-policy",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 2,
+        "d": 28,
+        "for": "applications for 2027-2029"
+      }
+    ],
+    "opens": {
+      "y": 2027,
+      "m": 1,
+      "d": 15
+    },
+    "approx": false,
+    "last_checked": "2026-12-14"
+  },
+  {
+    "last_verified": "2026-12-14",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "microscom-erasmus-mundus-microscopy-ai",
+    "name": "MICROSCOM: Erasmus Mundus Master in Advanced Microscopy with AI",
+    "flag": "🇪🇺",
+    "country": "EU-wide",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "fields": [
+      "Natural Sciences",
+      "Computer Science",
+      "Engineering & Tech"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "16 Erasmus Mundus scholarships covering all programme costs (€24,000 a year for partner-country students) plus €1,400 a month for up to 24 months, for a master's in Ireland, Spain and Scotland.",
+    "deadline": "Mar 15, 2027: Erasmus Mundus scholarship applications (open from Dec 15, 2026); self-funded applicants until May 15, 2027",
+    "link": "https://microscom.eu/apply",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 3,
+        "d": 15,
+        "for": "Erasmus Mundus scholarship applications"
+      },
+      {
+        "y": 2027,
+        "m": 5,
+        "d": 15,
+        "for": "self-funded applications"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 12,
+      "d": 15
+    },
+    "approx": false,
+    "last_checked": "2026-12-14"
   }
 ]

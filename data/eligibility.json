@@ -2637,6 +2637,24 @@
     },
     "ku-leuven-masters-scholarships": {
       "all": true
+    },
+    "eu-core-erasmus-mundus-renewable-energy-control": {
+      "all": true
+    },
+    "emotion-erasmus-mundus-skin-health": {
+      "all": true
+    },
+    "bim-a-plus-masters-scholarships": {
+      "all": true
+    },
+    "arurcohe-erasmus-mundus-contemporary-heritage": {
+      "all": true
+    },
+    "relic-erasmus-mundus-cultural-heritage": {
+      "all": true
+    },
+    "microscom-erasmus-mundus-microscopy-ai": {
+      "all": true
     }
   }
 }
