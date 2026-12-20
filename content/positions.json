@@ -1,5 +1,310 @@
 [
   {
+    "id": "lund-economics-phd-2027",
+    "title": "PhD in Economics, Lund University School of Economics and Management",
+    "institution": "Lund University",
+    "country": "Sweden",
+    "flag": "🇸🇪",
+    "level": "PhD",
+    "field": "Business & Economics",
+    "funding": "Salaried four-year doctoral post at Lund University, with annual leave and an occupational pension",
+    "summary": "Doctoral positions in economics at Lund University, starting September 2027. The department has funded four to eight new PhD students a year recently; the exact number for 2027 is not yet set. Apply by 15 January 2027.",
+    "meta_title": "PhD in Economics, Lund University: salaried, start Sep 2027",
+    "meta_description": "Salaried four-year PhD positions in economics at Lund University School of Economics and Management. Starts September 2027; apply by 15 January 2027.",
+    "deadline": "2027-01-15",
+    "posted": "2026-12-20",
+    "link": "https://lu.varbi.com/en/what:job/jobID:989787/",
+    "source": "Official university vacancy",
+    "details": {
+      "about": [
+        "The Department of Economics at Lund University School of Economics and Management, one of the business schools with EQUIS, AMBA and AACSB accreditation, is recruiting doctoral students for its PhD programme in economics, starting on 1 September 2027.",
+        "The number of positions has not been decided yet. In recent years the department has funded four to eight new doctoral students each year."
+      ],
+      "tasks": [
+        "Complete the PhD programme in economics, ending with a doctoral thesis.",
+        "Take part in the department's research seminars and present your own work.",
+        "Teaching or other departmental work of up to 20% of your time."
+      ],
+      "requirements": [
+        "A second-cycle (master's level) degree, or at least 240 credits of which 60 are at second-cycle level, or equivalent knowledge gained in Sweden or abroad.",
+        "At least 90 credits in economics and independent projects (degree projects) worth at least 15 credits in economics.",
+        "Proof of English, such as TOEFL, unless you are a native speaker or meet the department's other exemptions.",
+        "GRE or GMAT results are not required, but applicants are encouraged to include them."
+      ],
+      "offer": [
+        "Employment as a doctoral student for up to four years of full-time study, with a monthly salary on Lund University's doctoral scale.",
+        "The benefits of a Swedish public employer, including generous annual leave and an occupational pension."
+      ],
+      "apply": [
+        "Apply through Lund University's recruitment portal, linked below, quoting reference PA2026/3293, by 15 January 2027.",
+        "Upload the department's complementary information form, degree certificates, a short CV, any test results, a statement of up to 1,000 words on your research interests and why Lund, and one or two independent projects in economics.",
+        "Two referees with a PhD in economics, or equivalent experience, must complete their recommendations in the Refensa system by 15 January 2027."
+      ]
+    }
+  },
+  {
+    "id": "lund-llimit-lectin-inhibitors-chemistry-phd",
+    "title": "PhD in chemistry: designing lectin inhibitors in the EU LLIMIT network",
+    "institution": "Lund University",
+    "country": "Sweden",
+    "flag": "🇸🇪",
+    "level": "PhD",
+    "field": "Natural Sciences",
+    "funding": "Fully funded, salaried doctoral post in an EU Marie Skłodowska-Curie Doctoral Network, paid under MSCA rules",
+    "summary": "Design, make and test new lectin inhibitors with high affinity, selectivity and oral availability, as one of 14 doctoral candidates in LLIMIT, an EU network on immunomodulatory glycoscience. Four years at Lund's Department of Chemistry; apply by 15 January 2027.",
+    "meta_title": "PhD in chemistry: lectin inhibitors, EU LLIMIT network, Lund",
+    "meta_description": "Salaried four-year PhD at Lund University in the EU-funded LLIMIT network, designing lectin inhibitors as drug leads. Apply by 15 January 2027.",
+    "deadline": "2027-01-15",
+    "posted": "2026-12-20",
+    "link": "https://lu.varbi.com/en/what:job/jobID:994752/",
+    "source": "Official university vacancy",
+    "details": {
+      "about": [
+        "LLIMIT is a Marie Skłodowska-Curie doctoral network of seven academic institutions in Slovenia, France, Italy, Germany and Sweden, training 14 doctoral candidates in immune lectins and carbohydrate ligands, from target identification through glycochemistry and drug design to hit and lead development.",
+        "This project designs, synthesises and evaluates new lectin inhibitors with high affinity, selectivity, oral availability and optimised PK-ADMET properties, using both structure-based and de novo design. You will be supervised by Professor Ulf Nilsson and Derek Logan at Lund's Department of Chemistry."
+      ],
+      "tasks": [
+        "Design and synthesise lectin inhibitors and test them in biochemical and biological assays.",
+        "Take part in the network's training events and complete work placements in partner academic and industrial laboratories.",
+        "Attend doctoral courses, seminars and conferences."
+      ],
+      "requirements": [
+        "A second-cycle (master's level) degree, or at least 240 credits of which 60 are at second-cycle level, or equivalent knowledge.",
+        "120 credits relevant to the project, typically in chemistry, including passed courses in advanced theoretical and advanced practical organic chemistry (or equivalent).",
+        "Marie Skłodowska-Curie mobility rule: no doctorate, and you must not have lived or had your main activity in Sweden for more than 12 months in the 3 years before your start date.",
+        "Very good spoken and written English.",
+        "Valued: practical experience in carbohydrate or medicinal chemistry, carbohydrate-protein interactions, analytical methods (LCMS, NMR, HPLC, IR) and time abroad."
+      ],
+      "offer": [
+        "Full-time, fixed-term employment as a doctoral student for four years, starting as agreed, with salary under the MSCA rules.",
+        "Training across the LLIMIT network, with placements in academic and industrial teams in five countries.",
+        "Swedish public-sector benefits, including generous annual leave and an occupational pension."
+      ],
+      "apply": [
+        "Apply through Lund University's recruitment system, linked below, quoting reference PA2026/3459, by 15 January 2027.",
+        "Write in English: a CV and a cover letter on why the project fits your interests and background, plus degree certificates showing you meet the entry requirements.",
+        "Give at least three references."
+      ]
+    }
+  },
+  {
+    "id": "lund-ai4grids-mathematical-statistics-phd",
+    "title": "Three PhD positions in mathematical statistics: AI for future power grids (AI4GRIDS)",
+    "institution": "Lund University",
+    "country": "Sweden",
+    "flag": "🇸🇪",
+    "level": "PhD",
+    "field": "Natural Sciences",
+    "funding": "Salaried four-year doctoral posts at Lund University in the Novo Nordisk Foundation's AI4GRIDS project",
+    "summary": "Three doctoral posts developing statistical and AI methods for the power grids of the future, in AI4GRIDS, a Nordic project with DTU and NTNU funded by the Novo Nordisk Foundation. Projects cover jump models, forecast reconciliation and weather nowcasting for wind and solar. Apply by 18 January 2027.",
+    "meta_title": "3 PhDs in statistics and AI for power grids, Lund University",
+    "meta_description": "Three salaried PhD posts at Lund University in AI4GRIDS: statistical and AI methods for future power grids, wind and solar. Apply by 18 January 2027.",
+    "deadline": "2027-01-18",
+    "posted": "2026-12-20",
+    "link": "https://lu.varbi.com/en/what:job/jobID:992452/",
+    "source": "Official university vacancy",
+    "details": {
+      "about": [
+        "AI4GRIDS is a Nordic research collaboration between the Technical University of Denmark, Lund University and the Norwegian University of Science and Technology, funded by the Novo Nordisk Foundation, that will train more than 30 PhD students and researchers in statistical and AI methods for future power grids.",
+        "The three Lund posts sit in the Division of Mathematical Statistics at the Centre for Mathematical Sciences. Project 1 builds deep statistical jump models to catch abrupt changes in grid behaviour; Project 2 combines statistics and machine learning for forecast reconciliation; both are supervised by Erik Lindström.",
+        "Project 3, supervised by Johan Lindström, fuses satellite, radar, lidar and on-site measurements with weather forecasts, using stochastic partial differential equations and weather foundation models, to improve nowcasts of wind and cloud cover for renewable power."
+      ],
+      "tasks": [
+        "Carry out research in one of the three projects.",
+        "Take doctoral courses and join seminars and conferences, in Lund and across the AI4GRIDS network."
+      ],
+      "requirements": [
+        "A second-cycle (master's level) degree, or at least 240 credits of which 60 are at second-cycle level, or equivalent knowledge.",
+        "At least 90 credits relevant to the subject, 45 of them at second-cycle level.",
+        "At least one second-cycle course in stochastic processes, machine learning, time-series analysis, statistical finance, spatial statistics or statistical learning, and at least one programming course.",
+        "Very good spoken and written English, independence and good communication and teamwork.",
+        "Valued: further statistics courses with good grades, a thesis applying statistical methods to data, and programming in Python, Matlab or R."
+      ],
+      "offer": [
+        "Full-time, fixed-term employment as a doctoral student for four years, extended for any teaching or departmental duties.",
+        "A place in an international network of more than 30 researchers across Denmark, Sweden and Norway.",
+        "Swedish public-sector benefits, including generous annual leave and an occupational pension."
+      ],
+      "apply": [
+        "Apply through Lund University's recruitment system, linked below, quoting reference PA2026/3393, by 18 January 2027.",
+        "Write in English: a CV and a cover letter saying which of the three projects interest you and how they match your background.",
+        "Add degree and study certificates showing you meet the entry requirements, and any transcripts, references or recommendation letters."
+      ]
+    }
+  },
+  {
+    "id": "lund-selfsense-neural-models-phd",
+    "title": "PhD in computational neuroscience: neural network models of touch for sensorized artificial tissue",
+    "institution": "Lund University",
+    "country": "Sweden",
+    "flag": "🇸🇪",
+    "level": "PhD",
+    "field": "Computer Science",
+    "funding": "Salaried four-year doctoral post at Lund University in the EU's EIC Pathfinder project SELFSENSE",
+    "summary": "Simulate the sensory information that arises in biological tissue and build neural network models of how the brain uses it, then connect them to sensorized artificial biotissue for robots. Part of the EU EIC Pathfinder project SELFSENSE; starts April 2027. Apply by 31 January 2027.",
+    "meta_title": "PhD in neural network models of touch, SELFSENSE, Lund",
+    "meta_description": "Salaried four-year PhD at Lund University building neural network models of touch for sensorized artificial tissue (EU SELFSENSE). Apply by 31 Jan 2027.",
+    "deadline": "2027-01-31",
+    "posted": "2026-12-20",
+    "link": "https://lu.varbi.com/en/what:job/jobID:1000898/",
+    "source": "Official university vacancy",
+    "details": {
+      "about": [
+        "The Neural Basis for Sensorimotor Control lab at Lund's Department of Experimental Medical Science studies how the brain interacts through the body to build models of the world, mixing neurophysiology, biomechanics, mathematics and computer science.",
+        "This post belongs to SELFSENSE, an EIC Pathfinder Open project developing sensorized artificial biotissue that gives robots sensing properties like those of living systems, and neuronal network models of how the brain draws advantage of the information richness in such tissue."
+      ],
+      "tasks": [
+        "Simulate the sensory information richness in biological tissue.",
+        "Develop neuronal network models that show how the brain uses this information.",
+        "Connect the models to the artificial biotissue built elsewhere in SELFSENSE, to demonstrate them in hardware."
+      ],
+      "requirements": [
+        "A second-cycle (master's level) degree, or at least 240 credits of which 60 are at second-cycle level, or equivalent knowledge.",
+        "At least 60 second-cycle credits in computer science, physics, mathematics or equivalent, and a master's in one of these fields.",
+        "Good knowledge of linear algebra and multidimensional analysis, independence and a collaborative approach.",
+        "English equivalent to at least three years of upper secondary school.",
+        "Valued: analysis of neurophysiological data, dynamics of brain activity in time series, PCA or neural networks on multichannel data, and teaching skill."
+      ],
+      "offer": [
+        "Full-time, fixed-term employment as a doctoral student for four years, from 1 April 2027 or as agreed, on site in Lund.",
+        "A cross-disciplinary group of 10 to 20 people spanning mathematics, computer science, physics, psychiatry and neurology.",
+        "Swedish public-sector benefits, generous parental leave support and an occupational pension."
+      ],
+      "apply": [
+        "Apply through Lund University's recruitment system, linked below, quoting reference PA2026/3673, by 31 January 2027.",
+        "Include a personal letter on why you want the position and how it matches your qualifications, a degree certificate and a CV, plus any grades, references or recommendation letters.",
+        "Interviews with Professor Henrik Jörntell are planned for early March 2027."
+      ]
+    }
+  },
+  {
+    "id": "lund-political-science-phd-2027",
+    "title": "PhD in Political Science, Lund University",
+    "institution": "Lund University",
+    "country": "Sweden",
+    "flag": "🇸🇪",
+    "level": "PhD",
+    "field": "Social Sciences & Law",
+    "funding": "Salaried four-year doctoral post at Lund University, with annual leave and an occupational pension",
+    "summary": "A salaried four-year doctoral post in political science at Lund University, where research covers democracy, power and administration, diplomacy, peace and conflict, intelligence analysis, political psychology, gender, environmental policy and welfare. The programme runs in English. Apply by 7 February 2027.",
+    "meta_title": "PhD in Political Science, Lund University: salaried, 2027",
+    "meta_description": "Salaried four-year PhD in political science at Lund University, taught in English. Starts September 2027; apply by 7 February 2027.",
+    "deadline": "2027-02-07",
+    "posted": "2026-12-20",
+    "link": "https://lu.varbi.com/en/what:job/jobID:999027/",
+    "source": "Official university vacancy",
+    "details": {
+      "about": [
+        "Lund University's Department of Political Science is recruiting a doctoral student for its four-year, 240-credit PhD programme, ending with the public defence of a doctoral thesis.",
+        "The department's research fields include democracy and democratisation, power and administration, diplomacy, peace and conflict, intelligence analysis, political psychology, gender, environmental policy and welfare."
+      ],
+      "tasks": [
+        "Complete the PhD programme in political science and write your doctoral thesis.",
+        "Take part in the department's research and teaching environment; departmental duties such as teaching may take up to 20% of your time."
+      ],
+      "requirements": [
+        "A second-cycle (master's level) degree, or at least 240 credits of which 60 are at second-cycle level, or equivalent knowledge.",
+        "At least 60 credits in political science, and an examined and graded thesis of at least 15 second-cycle credits in political science or an equivalent discipline.",
+        "The programme's main language is English; students who do not speak Swedish are expected to learn basic Swedish during the post, with courses available."
+      ],
+      "offer": [
+        "Fixed-term employment for four years from 1 September 2027, or as agreed, with a salary paid by the university.",
+        "Swedish public-sector benefits, including generous annual leave and an occupational pension."
+      ],
+      "apply": [
+        "Apply through Lund University's recruitment portal, linked below, quoting reference PA2026/3612, by 7 February 2027. Documents cannot be added after the deadline.",
+        "Include a cover letter of up to 1,000 words, a CV, degree and grade certificates, your thesis of at least 15 second-cycle credits, and a research plan of up to 2,000 words, all in English or Swedish.",
+        "Give the names and contact details of two referees, preferably academics; letters are not needed at this stage."
+      ]
+    }
+  },
+  {
+    "id": "lund-social-work-phd-2027",
+    "title": "2 to 5 PhD positions in Social Work, Lund University",
+    "institution": "Lund University",
+    "country": "Sweden",
+    "flag": "🇸🇪",
+    "level": "PhD",
+    "field": "Social Sciences & Law",
+    "funding": "Salaried four-year doctoral posts at Lund University's School of Social Work",
+    "summary": "Between two and five salaried doctoral posts in social work at Lund University, for four years from September 2027. Applicants propose their own dissertation research, judged on its quality, their study results and publications. Apply by 8 February 2027.",
+    "meta_title": "2 to 5 PhD positions in Social Work, Lund University",
+    "meta_description": "Two to five salaried four-year PhD posts in social work at Lund University. Starts 1 September 2027; apply by 8 February 2027.",
+    "deadline": "2027-02-08",
+    "posted": "2026-12-20",
+    "link": "https://lu.varbi.com/en/what:job/jobID:1001726/",
+    "source": "Official university vacancy",
+    "details": {
+      "about": [
+        "Lund University's School of Social Work, active in Lund and Helsingborg, is recruiting two to five doctoral candidates for its four-year PhD programme in social work, starting on 1 September 2027.",
+        "The programme comprises 240 credits: 75 credits of courses and a thesis worth 165 credits, completed with a public defence."
+      ],
+      "tasks": [
+        "Carry out your own dissertation research in social work.",
+        "Take part in the research environment at the School of Social Work.",
+        "Departmental duties, mainly teaching and administration, of up to 20% of full time, with the employment extended to match."
+      ],
+      "requirements": [
+        "A second-cycle (master's level) degree, or at least 240 credits of which 60 are at second-cycle level, or equivalent knowledge.",
+        "At least 30 second-cycle credits in social work or an equivalent qualification, and a second-cycle independent project worth 15 credits.",
+        "Selection weighs your ability to do independent, creative and critical social work research, judged on study results, publications, the research plan and research experience."
+      ],
+      "offer": [
+        "Fixed-term employment as a doctoral student with a monthly salary, for four years of full-time study (up to five with departmental duties).",
+        "Swedish public-sector benefits, including generous annual leave and an occupational pension."
+      ],
+      "apply": [
+        "Apply through Lund University's recruitment system, linked below, quoting reference PA2026/3699, by 8 February 2027.",
+        "Include a 4 to 5 page dissertation research plan, a cover letter on why social work and why Lund, a CV, degree certificates and transcripts, your master's thesis and other publications.",
+        "Only complete applications are assessed. A video presentation or work sample may be requested, and shortlisted applicants are interviewed."
+      ]
+    }
+  },
+  {
+    "id": "lund-digirights-children-digital-media-phd",
+    "title": "PhD in Media and Communication: children's digital rights (DigiRights)",
+    "institution": "Lund University",
+    "country": "Sweden",
+    "flag": "🇸🇪",
+    "level": "PhD",
+    "field": "Social Sciences & Law",
+    "funding": "Salaried four-year doctoral post at Lund University in a Swedish Research Council project",
+    "summary": "Research how children aged 8 to 16 understand and exercise their digital rights in Sweden, amid smartphone bans, screen-time rules and social media age limits, using participatory and creative methods. Part of DigiRights, with the University of Southampton. Apply by 28 February 2027.",
+    "meta_title": "PhD on children's digital rights (DigiRights), Lund University",
+    "meta_description": "Salaried four-year PhD at Lund University on children's digital rights, with the University of Southampton. Starts August 2027; apply by 28 Feb 2027.",
+    "deadline": "2027-02-28",
+    "posted": "2026-12-20",
+    "link": "https://lu.varbi.com/en/what:job/jobID:994380/",
+    "source": "Official university vacancy",
+    "details": {
+      "about": [
+        "Digital Childhoods: Rights, Regulations and Resistance (DigiRights) studies how children understand and experience their digital rights as school smartphone bans, screen-time guidelines and age limits on social media reshape their digital lives. The project is funded by the Swedish Research Council and run with the University of Southampton.",
+        "The post is in Lund University's Department of Communication, an interdisciplinary department covering media and communication studies, strategic communication and journalism."
+      ],
+      "tasks": [
+        "Research the digital practices of children aged 8 to 16 in Sweden with participatory, qualitative and creative methods, with emphasis on children from underrepresented groups.",
+        "Work with external stakeholders and build expertise in research ethics from a children's rights perspective.",
+        "Take doctoral courses; teaching and other departmental duties may take up to 20% of your time."
+      ],
+      "requirements": [
+        "A second-cycle (master's level) degree, or at least 240 credits of which 60 are at second-cycle level, or equivalent knowledge.",
+        "At least 30 second-cycle credits in media and communication studies, or equivalent knowledge, and independent work of at least 15 second-cycle credits.",
+        "English good enough for academic literature, doctoral courses and seminars.",
+        "Valued: knowledge of children's media culture, experience with this age group, creative practice and excellent English."
+      ],
+      "offer": [
+        "Fixed-term employment for four years from 30 August 2027 (up to five with departmental duties).",
+        "Training in innovative methods for studying children and digital media, with opportunities for international exchange.",
+        "Swedish public-sector benefits, including generous annual leave and an occupational pension."
+      ],
+      "apply": [
+        "Apply through Lund University's recruitment system, linked below, quoting reference PA2026/3454, by 28 February 2027.",
+        "Include a CV with certified degree certificates and transcripts, your master's thesis and any publications, a personal statement, and a dissertation proposal of up to five pages tied to DigiRights; say how AI was used if you used it.",
+        "Give contact details for two referees. Online interviews are in May and decisions in June; the person offered the post must provide a police record extract."
+      ]
+    }
+  },
+  {
     "id": "lund-huntingtons-circadian-biomarkers",
     "title": "PhD in biomarkers for neurodegenerative diseases: the body clock in Huntington's disease",
     "institution": "Lund University",
