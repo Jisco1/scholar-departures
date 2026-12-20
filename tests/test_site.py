@@ -39,6 +39,16 @@ def source_routes(where):
                      for p in sorted((where / "data" / "incoming").glob("*.json"))]
 
 
+def open_position_ids(where):
+    """The positions the builder lists today: deadline not passed and listed no more than POSITION_DAYS ago.
+    Listings expire with time, so a test must not need any to be open: an empty board shows its own message,
+    and on 5-6 and 16-20 Dec 2026 a test that wanted some open stopped every daily deploy."""
+    days = int(re.search(r"^POSITION_DAYS = (\d+)", (where / "build.py").read_text(encoding="utf-8"), re.M).group(1))
+    today = dt.date.today()
+    return {x["id"] for x in json.loads((where / "content" / "positions.json").read_text(encoding="utf-8"))
+            if dt.date.fromisoformat(x["deadline"]) >= today and (today - dt.date.fromisoformat(x["posted"])).days <= days}
+
+
 def build(where, *args):
     return subprocess.run([sys.executable, str(where / "build.py"), *args], capture_output=True, text=True,
                           encoding="utf-8", cwd=where)
@@ -445,7 +455,8 @@ class BuiltSite(unittest.TestCase):
                 self.assertIn(k, r, f"{r.get('slug')}: no {k}")
             self.assertTrue(r["url"].startswith("https://degreestep.com/routes/"), r["slug"])
         self.assertEqual(len(feed["subjects"]), 8)
-        self.assertTrue(feed["news"] and feed["positions"] and feed["guides"])
+        self.assertTrue(feed["news"] and feed["guides"])
+        self.assertEqual({x["id"] for x in feed["positions"]}, open_position_ids(self.dir))  # may be none
         # the app shows guides, stories, subject pages and listings itself (11 Oct 2026: the owner did not want taps
         # to open the website), so each one travels whole, with no HTML left for the app to stumble over
         for r in feed["routes"]:
@@ -1041,9 +1052,10 @@ class BuiltSite(unittest.TestCase):
         retired = {f.stem for f in (self.dir / "content" / "retired").glob("*.json")}  # closed schemes: no Share
         shared = [p for p in self.pages if p.parent.parent.name in ("routes", "guides", "news", "positions")
                   and not (p.parent.parent.name == "routes" and p.parent.name in retired)]
-        # positions drop off the site as their deadlines pass (4 open on 6 Dec 2026), so the loop below checks every
-        # open one rather than relying on a fixed count
-        self.assertGreaterEqual(len([p for p in shared if p.parent.parent.name == "positions"]), 1, "every funded position can be shared")
+        # positions drop off the site as their deadlines pass (none open from 16 Dec 2026), so the loop below checks
+        # every open one rather than relying on a count
+        self.assertEqual({p.parent.name for p in shared if p.parent.parent.name == "positions"}, open_position_ids(self.dir),
+                         "every open funded position has a page that can be shared")
         self.assertGreaterEqual(len([p for p in shared if p.parent.parent.name == "news"]), 9, "every news story can be shared")
         self.assertGreaterEqual(len(shared), 70)
         for path in shared:
@@ -1104,7 +1116,11 @@ class BuiltSite(unittest.TestCase):
         # the More boxes rotate, so no story or position hangs off a single link from its list page
         for folder, least in (("news", 3), ("positions", 2)):
             pages = {p.parent.name: self.pages[p] for p in self.site.glob(f"{folder}/*/index.html")}
-            self.assertGreater(len(pages), 3)
+            if folder == "news":
+                self.assertGreater(len(pages), 3)
+            else:  # open positions come and go, and with n of them each can be linked from n - 1 at most
+                self.assertEqual(set(pages), open_position_ids(self.dir))
+                least = min(least, len(pages) - 1)
             for name in pages:
                 links = sum(1 for other, html in pages.items() if other != name and f'href="../{name}/"' in html)
                 self.assertGreaterEqual(links, least, f"{folder}/{name}: linked from only {links} other {folder} pages")
