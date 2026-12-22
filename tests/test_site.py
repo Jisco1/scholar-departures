@@ -704,10 +704,17 @@ class BuiltSite(unittest.TestCase):
         us = self.pages[self.site / "for" / "united-states" / "index.html"]
         self.assertIn("<h1>Scholarships for Indian students</h1>", india)
         self.assertIn("<title>Fully funded scholarships for Indian students · DegreeStep</title>", india)
-        for page, country in ((india, "India"), (us, "United States")):
-            for slug, lst in (("chevening-scholarships", "chevening"), ("australia-awards-scholarships", "australia_awards")):
-                ok = country in elig["lists"][lst]["countries"]
-                self.assertRegex(page, rf'routes/{slug}/">[^<]+</a></td><td>{"<b>Yes</b>" if ok else "No"}</td>', (country, slug))
+        # what a page lists is exactly what the official lists say its readers can win
+        by_list = {s: elig["lists"][r["list"]]["countries"] for s, r in elig["routes"].items() if "list" in r}
+        live = {p.parent.name for p in self.site.glob("routes/*/index.html")}
+        slugs = {p["country"]: p for p in json.loads((self.dir / "data" / "nationality_pages.json").read_text(encoding="utf-8"))["pages"]}
+        for country, folder in (("India", "india"), ("United States", "united-states"), ("Peru", "peru"), ("South Africa", "south-africa")):
+            self.assertIn(country, slugs)
+            page = self.pages[self.site / "for" / folder / "index.html"]
+            rows = page.split("Limited to some countries, open to", 1)[1].split("</div></a></div>")[0] if "Limited to some countries, open to" in page else ""
+            for slug, names in by_list.items():
+                if slug in live:
+                    self.assertEqual(f'routes/{slug}/"' in rows, country in names, (country, slug))
         self.assertIn('href="../../scholarships/?nat=India"', india)
         self.assertIn('href="../../scholarships/?nat=United%20States"', us)
         # a college whose aid excludes US citizens is listed as not open on the American page only
@@ -734,8 +741,8 @@ class BuiltSite(unittest.TestCase):
             self.assertIn('<link rel="alternate" hreflang="vi" href="https://degreestep.com/vi/for/vietnam/">', page)
             self.assertIn('<link rel="alternate" hreflang="en" href="https://degreestep.com/for/vietnam/">', page)
         self.assertIn('href="../../vi/for/vietnam/" hreflang="vi" lang="vi">Tiếng Việt</a>', en)
-        yes_en = re.findall(r'routes/([^/]+)/">[^<]+</a></td><td><b>Yes</b>', en)
-        yes_vi = re.findall(r'routes/([^/]+)/">[^<]+</a></td><td><b>Có</b>', vi)
+        rows = lambda page: re.findall(r'<a class="row" href="[./]*routes/([^/]+)/"', page)
+        yes_en, yes_vi = rows(en), rows(vi)
         self.assertTrue(yes_en)
         self.assertEqual(yes_en, yes_vi)
         self.assertNotIn("Next call not yet announced", vi)
@@ -747,6 +754,53 @@ class BuiltSite(unittest.TestCase):
         self.assertNotIn('<link rel="alternate" hreflang', self.pages[self.site / "for" / "india" / "index.html"])
         sitemap = (self.site / "sitemap.xml").read_text(encoding="utf-8")
         self.assertIn("https://degreestep.com/ja/for/japan/", sitemap)
+
+    def test_nationality_pages_say_something_of_their_own(self):
+        # 22 Dec 2026: 53 pages built from one template shared about 82% of their wording, the kind of page AdSense
+        # calls low value. Each one now opens with facts true of that country only, and no two tell the same story
+        notes = json.loads((self.dir / "data" / "nationality_notes.json").read_text(encoding="utf-8"))["countries"]
+        pages = json.loads((self.dir / "data" / "nationality_pages.json").read_text(encoding="utf-8"))["pages"]
+        phrases, seen = {}, {}
+        for p in pages:
+            n = notes[p["country"]]
+            text = re.sub(r"\]\([^)]*\)", "", " ".join([n["intro"]] + [x for s in n["sections"] for x in s])).lower().split()
+            self.assertGreaterEqual(len(text), 100, p["country"])
+            phrases[p["country"]] = {tuple(text[i:i + 8]) for i in range(len(text) - 7)}
+            for x in [n["intro"]] + [s[0] for s in n["sections"] if len(s[0].split()) > 5]:
+                self.assertNotIn(x, seen, (p["country"], seen.get(x)))
+                seen[x] = p["country"]
+        names = sorted(phrases)
+        for i, a in enumerate(names):
+            for b in names[i + 1:]:
+                self.assertLess(len(phrases[a] & phrases[b]) / min(len(phrases[a]), len(phrases[b])), .05, (a, b))
+        page = self.pages[self.site / "for" / "thailand" / "index.html"]
+        self.assertIn(html_mod.escape(notes["Thailand"]["intro"], quote=True), page)
+        self.assertNotIn("](r:", page)
+        # the paperwork table answers for the country, from data/nationality_rules.json
+        self.assertIn("Embassy legalisation for now; apostille from Feb 28, 2027" if dt.date.today() < dt.date(2027, 2, 28)
+                      else "Apostille since 2027", page)
+        japan = self.pages[self.site / "for" / "japan" / "index.html"]
+        self.assertIn("Not needed: apply for the residence permit once you&#x27;re there", japan)
+        self.assertNotIn("TB test for a UK student visa", self.pages[self.site / "for" / "ireland" / "index.html"])
+        self.assertIn("APS certificate</a></td>", self.pages[self.site / "for" / "india" / "index.html"])
+        self.assertNotIn("APS certificate</a></td>", self.pages[self.site / "for" / "nepal" / "index.html"])
+
+    def test_shared_pages_speak_to_every_nationality(self):
+        # 22 Dec 2026, the owner: "the website is international, dont make it about me and my country and continet".
+        # A question on a page everyone reads never assumes one nationality; the /for/ pages are where that belongs
+        pages = json.loads((self.dir / "data" / "nationality_pages.json").read_text(encoding="utf-8"))["pages"]
+        demonyms = "|".join(sorted(p["demonym"] for p in pages if p["demonym"] not in ("American", "British", "Australian", "German",
+                                   "French", "Dutch", "Irish", "Italian", "Japanese", "Chinese", "Korean", "Polish", "Spanish")))
+        countries = "|".join(sorted(p["country"] for p in pages))
+        one = re.compile(rf"\b(?:Can|Do|Are) (?:{demonyms})s?\b|\bIs (?:{countries}) (?:eligible|on)\b|\bapply from (?:{countries})\b")
+        asked = 0
+        for folder in ("routes", "countries"):
+            for f in (self.dir / "content" / folder).glob("*.json"):
+                for x in json.loads(f.read_text(encoding="utf-8")).get("faq") or []:
+                    asked += 1
+                    self.assertNotRegex(x["q"], one, f.name)
+        self.assertGreater(asked, 300)
+        self.assertNotIn("“Ghana”", (self.dir / "src" / "assets" / "app.js").read_text(encoding="utf-8"))
 
     def test_guides_in_the_readers_language(self):
         # 10 Nov 2026: the motivation-letter guide in nine languages. Each translation names the English edition it
@@ -1502,6 +1556,37 @@ class PoisonedData(unittest.TestCase):
             shutil.rmtree(tmp, ignore_errors=True)
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("is not in eligibility.json's countries", result.stderr)
+
+    def rejected_json(self, name, mutate, needle):
+        tmp = make_copy()
+        try:
+            path = tmp / "data" / name
+            doc = json.loads(path.read_text(encoding="utf-8"))
+            mutate(doc)
+            path.write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
+            result = build(tmp)
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+        self.assertNotEqual(result.returncode, 0, needle)
+        self.assertIn(needle, result.stderr)
+
+    def test_country_text_that_an_official_list_contradicts_rejected(self):
+        # Bangladesh's page says the Swedish Institute takes Bangladeshis; the day the list drops them, the text must change
+        self.rejected_json("eligibility.json", lambda d: d["lists"]["si"]["countries"].remove("Bangladesh"),
+                           "Bangladesh says the country is on the si list")
+        self.rejected_json("eligibility.json", lambda d: d["lists"]["chevening"]["countries"].append("Cameroon"),
+                           "Cameroon says the country is not on the chevening list")
+
+    def test_country_page_without_enough_of_its_own_rejected(self):
+        self.rejected_json("nationality_notes.json", lambda d: d["countries"].pop("Nepal"), "needs a section of its own")
+        self.rejected_json("nationality_notes.json", lambda d: d["countries"]["Kenya"].update(sections=[["Hungary", "Apply."]]),
+                           "has under 100 words of its own")
+        self.rejected_json("nationality_notes.json", lambda d: d["countries"]["Kenya"]["sections"][0].append("[X](r:no-such-route)"),
+                           "links a route that does not exist: no-such-route")
+
+    def test_stale_country_translation_rejected(self):
+        self.rejected_json("nationality_notes.json", lambda d: d["countries"]["Vietnam"].update(intro="Vietnam has a new rule."),
+                           "vi Vietnam translates an older English text")
 
     def test_javascript_link_rejected(self):
         self.assertRejected(lambda d: d[0].__setitem__("link", "javascript:alert(1)"), "plain https:// URL")

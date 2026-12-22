@@ -1,0 +1,735 @@
+{
+  "_help": "The country section of each /for/ page. intro is the opening line; sections are a heading then its paragraphs; [text](r:slug) links one of our route pages; links are the official pages listed last. on and off name lists in eligibility.json this country must be on or off for the text to be true: the build stops when a list changes. Pages with under 100 words of their own are kept out of search.",
+  "countries": {
+    "India": {
+      "intro": "Two ministries in Delhi pay for degrees abroad, and Germany now sets an extra test for some Indian master's applicants.",
+      "sections": [
+        ["National Overseas Scholarship for Scheduled Tribe students", "The Ministry of Tribal Affairs funds 20 people a year for a master's or PhD at a university in the QS top 1,000. Family income can be up to ₹6 lakh, you need 55% or more, and the age limit on 1 July is 32 for a master's and 35 for a PhD.", "Get your offer before you apply. People who already hold one are placed first, in the order of their university's QS rank. Ten of the 20 places are for science, engineering and mathematics. The Ministry of Social Justice runs a separate scheme for Scheduled Castes."],
+        ["Germany: the APS certificate and the dMAT", "German universities ask for an APS certificate with Indian school or degree papers, for every level except a PhD. In certain master's fields APS also wants a dMAT score. The 2027 sittings are on 16 January and 13 March, both in time for the winter semester, and you can send the rest of your file while you wait for the result."],
+        ["Hungary through the UGC", "The University Grants Commission nominates Indians for [Stipendium Hungaricum](r:stipendium-hungaricum). The places are mainly in natural and life sciences, IT, economics, business and engineering. Single-cycle master's degrees, such as medicine, aren't on offer to India."]
+      ],
+      "links": [
+        ["Scheduled Tribe scheme, Press Information Bureau", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342523"],
+        ["National Overseas Scholarship portal", "https://overseas.tribal.gov.in/"],
+        ["APS India", "https://aps-india.de/"]
+      ],
+      "on": [],
+      "off": []
+    },
+    "Pakistan": {
+      "intro": "Hungary's full scholarship means two applications and a written test for Pakistanis, and missing any one of the three ends it.",
+      "sections": [
+        ["Hungary: the HEC test decides", "Apply for [Stipendium Hungaricum](r:stipendium-hungaricum) on Hungary's site and again on the Higher Education Commission's scholarship portal, by the same closing date. Then register for HEC's written test, because HEC picks its nominees on that score. All levels are open, from a bachelor's to a PhD, in any field on offer."],
+        ["A British PhD list India isn't on", "The [Commonwealth PhD scholarships](r:commonwealth-phd-scholarships) for least developed countries and fragile states cover 17 nationalities, and Pakistan is one. They pay for a full doctorate at a UK university."],
+        ["Stamping your degree", "Pakistan joined the Apostille Convention in March 2023, so a single stamp issued at home can replace a round of embassies. Some member countries object to Pakistan's entry, so ask the university which one it wants before you pay."]
+      ],
+      "links": [
+        ["HEC scholarship portal", "https://scholarship.hec.gov.pk/"],
+        ["HEC test registration", "https://etc.hec.gov.pk"]
+      ],
+      "on": ["csc_phd"],
+      "off": []
+    },
+    "Bangladesh": {
+      "intro": "One Swedish government list names Bangladesh and nobody else in South Asia.",
+      "sections": [
+        ["Sweden and Britain", "The [Swedish Institute's scholarships](r:swedish-institute-scholarships) take Bangladeshis but turn away Indians, Pakistanis, Nepalis and Sri Lankans. Bangladesh is also one of the 17 countries whose citizens can win a [Commonwealth PhD scholarship](r:commonwealth-phd-scholarships)."],
+        ["Hungary", "The Secondary and Higher Education Division of the Ministry of Education nominates for [Stipendium Hungaricum](r:stipendium-hungaricum). Its deadline is the same as Hungary's, and every field is open, medicine included."],
+        ["Don't plan around the Prime Minister Fellowship", "The fellowship's 2024-25 notice is marked cancelled on its own site."],
+        ["Apostille, new in 2025", "Bangladesh has been in the Apostille Convention since 30 March 2025. If a university still tells you to have papers legalised at its embassy, ask whether an apostille will do."]
+      ],
+      "links": [
+        ["Secondary and Higher Education Division", "https://shed.gov.bd/"]
+      ],
+      "on": ["csc_phd", "si"],
+      "off": []
+    },
+    "Nepal": {
+      "intro": "Before anything else, a Nepali student needs a No Objection Certificate. It's the law, and it applies to India as well.",
+      "sections": [
+        ["The No Objection Certificate", "The Scholarships Act requires the education ministry's approval before you go abroad for higher study. For medical subjects you also need an eligibility letter from the Medical Education Commission.", "If you've paid fees in one country and then change your mind, the ministry will want a bank statement showing the refund before it approves a different one. So settle on the country first."],
+        ["Which lists Nepal is on", "Nepal isn't in the Commonwealth and isn't a partner in Hungary's scholarship, so neither will take an application from you. It is on Britain's [Chevening](r:chevening-scholarships) list, on [Australia Awards](r:australia-awards-scholarships) and on the [World Bank's](r:joint-japan-world-bank-graduate-scholarship) list for master's degrees in development subjects."]
+      ],
+      "links": [
+        ["Ministry of Education: No Objection Certificate questions", "https://moest.gov.np/pages/faq/"]
+      ],
+      "on": ["chevening", "australia_awards", "jjwbgsp"],
+      "off": ["commonwealth", "stipendium_hungaricum"]
+    },
+    "Sri Lanka": {
+      "intro": "The education ministry in Colombo posts foreign government awards one by one, and it has just tightened the rules for India's.",
+      "sections": [
+        ["India's ICCR scholarships now need an English score", "From the 2027/28 academic year, proof of English is compulsory for Sri Lankans applying to India's ICCR scholarships. Book the test before the call opens, not after."],
+        ["Hungary: check your field first", "For Sri Lankans, [Stipendium Hungaricum](r:stipendium-hungaricum) covers bachelor's degrees in agriculture, engineering and economics only. A master's adds water management, and a PhD can be in anything. Medicine isn't available. For a postgraduate place your first degree has to sit at SLQF level 6."],
+        ["Britain and Taiwan", "Sri Lankans can go for a [Commonwealth PhD](r:commonwealth-phd-scholarships), which is closed to Indians, and Sri Lanka is on the list for [TaiwanICDF's](r:taiwanicdf-international-higher-education-scholarship) full scholarships too."]
+      ],
+      "links": [
+        ["Ministry of Education, Higher Education Division: scholarships", "https://mohe.gov.lk/index.php?option=com_content&view=category&layout=blog&id=42&Itemid=210&lang=en"]
+      ],
+      "on": ["csc_phd", "taiwanicdf"],
+      "off": []
+    },
+    "Indonesia": {
+      "intro": "LPDP, the finance ministry's education fund, pays the whole cost of a master's or PhD abroad. In return you come home to work.",
+      "sections": [
+        ["LPDP", "The age limit on 31 December of the year you apply is 35 for a master's and 40 for a PhD, with more room for permanent lecturers. The latest general round took applications from 30 June to 31 July 2026.", "LPDP asks for a written commitment to return to Indonesia and a plan for what you'll do there. On its track for leading universities, master's applicants need their admission letter when they apply. PhD applicants can send theirs later."],
+        ["Hungary without a second form", "Indonesians apply for [Stipendium Hungaricum](r:stipendium-hungaricum) on Hungary's site and that's all. The higher education ministry doesn't want a separate application, and any field is open."],
+        ["Also open to Indonesians", "Indonesia is on the lists of the [Swedish Institute](r:swedish-institute-scholarships), [Belgium's ICP Connect](r:vlir-uos-icp-connect-scholarships) and [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship)."]
+      ],
+      "links": [
+        ["LPDP", "https://lpdp.kemenkeu.go.id/"]
+      ],
+      "on": ["si", "vlir_uos", "taiwanicdf"],
+      "off": []
+    },
+    "Vietnam": {
+      "intro": "Vietnam joined the Apostille Convention on 11 September 2026, which takes a slow step out of every application abroad.",
+      "sections": [
+        ["Your documents just got simpler", "A Vietnamese diploma with an apostille is now valid in most member countries without a trip to their embassy. Some members object to Vietnam's entry, so ask each university which stamp it accepts."],
+        ["Hungary through the ministry", "For [Stipendium Hungaricum](r:stipendium-hungaricum) you register twice: on Hungary's site and in the online system of the International Cooperation Department at the Ministry of Education and Training. Both close on the same day. All levels and all fields are open."],
+        ["Germany wants an APS certificate", "With a Vietnamese school certificate or degree you need an APS certificate before a German university will look at a bachelor's or master's application. PhD applicants don't."],
+        ["Also open to Vietnamese", "Belgium's [ICP Connect](r:vlir-uos-icp-connect-scholarships) and the [Swedish Institute](r:swedish-institute-scholarships) both name Vietnam."]
+      ],
+      "links": [
+        ["Ministry registration system for foreign scholarships", "https://tuyensinh.vied.vn"],
+        ["Apostille Convention: contracting parties", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"]
+      ],
+      "on": ["vlir_uos", "si"],
+      "off": []
+    },
+    "Philippines": {
+      "intro": "The Commission on Higher Education gives Filipinos an extra week for Hungary's scholarship, but it asks for its own set of papers.",
+      "sections": [
+        ["Hungary: two deadlines, a week apart", "File your [Stipendium Hungaricum](r:stipendium-hungaricum) application on Hungary's site first. Then send CHED its additional requirements, due one week after Hungary's portal closes in January. Any field is open, and so are single-cycle degrees in medicine."],
+        ["A scholarship that sounds foreign and isn't", "The science department's graduate scholarships under DOST-SEI are for study at partner universities in the Philippines. They won't pay for a degree overseas."],
+        ["Lists that name the Philippines", "Belgium's [ICP Connect](r:vlir-uos-icp-connect-scholarships), the [Swedish Institute](r:swedish-institute-scholarships), [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship) and Ghent University's [doctoral scholarships](r:ghent-university-doctoral-scholarships) all do."]
+      ],
+      "links": [
+        ["CHED international education", "https://ieducationphl.ched.gov.ph/"]
+      ],
+      "on": ["vlir_uos", "si", "taiwanicdf", "ghent"],
+      "off": []
+    },
+    "Malaysia": {
+      "intro": "The King's Scholarship sends Malaysians abroad for a master's or PhD, and it doesn't tie you to a government job afterwards.",
+      "sections": [
+        ["Biasiswa Yang di-Pertuan Agong", "You need a first-class degree or a CGPA of 3.75, an unconditional offer from a university on the Public Service Department's list, and to be 35 or under on 1 January. A master's has to be by research. There's no bond to the civil service, but you do have to work in Malaysia when you finish."],
+        ["Hungary", "The Ministry of Higher Education nominates Malaysians for [Stipendium Hungaricum](r:stipendium-hungaricum), in any field and at any level."],
+        ["The Commonwealth advantage", "Membership puts Malaysians in line for [Commonwealth master's scholarships](r:commonwealth-masters-scholarships), [Commonwealth shared scholarships](r:commonwealth-shared-scholarships) and the [Queen Elizabeth](r:queen-elizabeth-commonwealth-scholarships) awards, none of which Indonesians or Thais can apply for."]
+      ],
+      "links": [
+        ["BYDPA, Public Service Department", "https://penajaan.jpa.gov.my/info-penajaan/latihan-dalam-perkhidmatan-ldp/program-penjawat-awam/biasiswa-yang-di-pertuan-agong-bydpa.html"]
+      ],
+      "on": ["csc_masters", "csc_shared", "commonwealth"],
+      "off": []
+    },
+    "Thailand": {
+      "intro": "From 28 February 2027 Thai documents can carry an apostille. If your deadline falls before that, you're still on the old embassy route.",
+      "sections": [
+        ["Time your paperwork", "Thailand's entry to the Apostille Convention takes effect on 28 February 2027. Applications with January and February deadlines still need whatever legalisation the embassy asks for, so order those papers now. For anything later, the apostille could save you the trip."],
+        ["Hungary: one form, full degrees only", "Thais apply for [Stipendium Hungaricum](r:stipendium-hungaricum) on Hungary's site and send nothing separate to the ministry in Bangkok. It has to be a whole degree: exchange semesters aren't part of the Thai agreement."],
+        ["Lists that include Thailand", "The [Swedish Institute](r:swedish-institute-scholarships) and [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship) take Thais. Australia Awards and the Commonwealth schemes don't."]
+      ],
+      "links": [
+        ["Ministry of Higher Education, international affairs", "https://www.ops.go.th/th/inter"],
+        ["Apostille Convention: contracting parties", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"]
+      ],
+      "on": ["si", "taiwanicdf"],
+      "off": ["australia_awards", "commonwealth"]
+    },
+    "China": {
+      "intro": "The China Scholarship Council funds PhDs abroad on a large scale, but it pays living costs, not tuition. You need a fee waiver to go with it.",
+      "sections": [
+        ["CSC's high-level universities programme", "The 2026 plan had 6,600 places: full doctorates for 36 to 48 months and joint PhD training for 6 to 24. You find the foreign university yourself and must be 35 or younger. Applications ran from 10 March to 1 April.", "CSC says plainly that this programme gives no tuition support. Universities that charge PhD students nothing, or waive the fee, are the natural match."],
+        ["Germany: APS first", "Chinese school and degree certificates go through APS before a German university will consider you for a bachelor's or master's. Doctoral applicants are exempt."],
+        ["Hungary", "CSC also nominates for [Stipendium Hungaricum](r:stipendium-hungaricum). Fields are set for bachelor's and master's degrees, while a PhD can be in any subject."],
+        ["What you can't apply for", "Fulbright's student programme, the Swedish Institute and Ghent's doctoral scholarships leave China off their lists."]
+      ],
+      "links": [
+        ["CSC high-level universities programme 2026", "https://origin-www.csc.edu.cn/article/4034"],
+        ["TUM: who needs an APS certificate", "https://www.tum.de/en/studies/application/application-info-portal/aps"]
+      ],
+      "on": [],
+      "off": ["fulbright", "si", "ghent"]
+    },
+    "Cambodia": {
+      "intro": "Fifty-five Cambodians won Australia Awards for 2027, and the American and Hungarian governments run their own competitions in Phnom Penh.",
+      "sections": [
+        ["Fulbright in Phnom Penh", "The US embassy's [Fulbright](r:fulbright-foreign-student-program) competition covers master's and doctoral degrees. It asks for 7.0 in IELTS or 88 in TOEFL iBT. The last round, for 2027-28 entry, closed on 30 April 2026."],
+        ["Australia Awards", "More than 1,100 Cambodians have studied in Australia on [Australia Awards](r:australia-awards-scholarships) and the programmes before it. Five of this year's winners came through the Mekong Australia Partnership."],
+        ["Hungary", "Watch the Ministry of Education, Youth and Sport for its [Stipendium Hungaricum](r:stipendium-hungaricum) notice: that's where the Cambodian instructions are published. Any field and any level is open."],
+        ["Also open to Cambodians", "The [World Bank's](r:joint-japan-world-bank-graduate-scholarship) master's scholarships and Wageningen's [Anne van den Ban Fund](r:wageningen-anne-van-den-ban-fund) name Cambodia, while neighbouring Thailand is on neither."]
+      ],
+      "links": [
+        ["US embassy: Fulbright for Cambodians", "https://kh.usembassy.gov/fulbright-foreign-student-program-2026-2027/"],
+        ["Ministry of Education, Youth and Sport: scholarships", "https://moeys.gov.kh/en/scholarship"]
+      ],
+      "on": ["jjwbgsp", "anne_van_den_ban", "australia_awards"],
+      "off": []
+    },
+    "Mongolia": {
+      "intro": "Mongolia's Education Loan Fund already pays for bachelor's degrees abroad, and a new 2+2 route starts next year.",
+      "sections": [
+        ["Start at home, finish abroad", "From 2027 the National University of Mongolia and the NCUK partnership offer a 2+2 degree: two years in Ulaanbaatar, then two at one of about 100 universities in Britain, Australia, New Zealand and elsewhere. It comes with government financing under Resolution No. 215."],
+        ["The loan fund and the President's scholarship", "The Education Loan Fund has paid for three- and four-year bachelor's degrees overseas. Of roughly 600 Mongolians in UK universities, 75 are on the President's scholarship and 52 on Education Loan Fund loans."],
+        ["Hungary", "The Ministry of Education nominates for [Stipendium Hungaricum](r:stipendium-hungaricum). Every field is open, for full degrees and for exchange semesters."],
+        ["Australia and Taiwan", "[Australia Awards](r:australia-awards-scholarships) and [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship) both name Mongolia."]
+      ],
+      "links": [
+        ["Ministry of Education: study in the UK", "https://en.moe.gov.mn/post/180020"]
+      ],
+      "on": ["australia_awards", "taiwanicdf"],
+      "off": []
+    },
+    "Uzbekistan": {
+      "intro": "The US embassy in Tashkent wants two years of work behind you, and it says exactly which fields go to the front of the queue.",
+      "sections": [
+        ["Fulbright's priorities for Uzbekistan", "The [Fulbright](r:fulbright-foreign-student-program) student programme pays for a master's of up to two years. You must be a citizen living in Uzbekistan, with a bachelor's degree and two years of professional experience.", "All fields can apply, but AI and data science, chips and critical minerals, nuclear engineering and space come first, then engineering, energy and agriculture. Doctors can't take programmes with patient care, though public health is fine."],
+        ["Hungary: what's excluded", "[Stipendium Hungaricum](r:stipendium-hungaricum) is open to Uzbeks at every level, with one catch: a bachelor's can't be in law, sport or the arts. A master's can, and medicine is allowed."],
+        ["Also open to Uzbeks", "The [World Bank's](r:joint-japan-world-bank-graduate-scholarship) master's scholarships and the [Swedish Institute](r:swedish-institute-scholarships) name Uzbekistan. Kazakhstan is on neither list."]
+      ],
+      "links": [
+        ["US embassy: Fulbright for Uzbekistan", "https://uz.usembassy.gov/fulbright-foreign-student-program/"]
+      ],
+      "on": ["jjwbgsp", "si"],
+      "off": []
+    },
+    "Kazakhstan": {
+      "intro": "Kazakhstan's agreement with Hungary sets aside 250 full scholarships a year, and there are more for China.",
+      "sections": [
+        ["250 places in Hungary", "The [Stipendium Hungaricum](r:stipendium-hungaricum) quota is 110 bachelor's, 30 combined bachelor's and master's, 90 master's and 20 PhD places. The Bolashak centre handles the Kazakh side and plans to take documents in December and January."],
+        ["Up to 150 places in China", "The Chinese government offers up to 150 grants a year to Kazakh citizens for bachelor's, master's and doctoral study in Chinese or English. Papers are usually collected in January and February."],
+        ["Fulbright's extra conditions", "The US embassy's [Fulbright](r:fulbright-foreign-student-program) master's needs at least two years of real work after graduation and a home address in Kazakhstan. If you already hold a degree from an American university you can't apply. Third- and fourth-year students are turned away too, so work first."]
+      ],
+      "links": [
+        ["Intergovernmental grants", "https://oq.gov.kz/en/b-grants"],
+        ["US embassy: Fulbright for Kazakhstan", "https://kz.usembassy.gov/fulbright-foreign-student-program/"]
+      ],
+      "on": [],
+      "off": []
+    },
+    "Japan": {
+      "intro": "JASSO pays for whole graduate degrees abroad. The deadline that matters, though, is your own university's, and it comes first.",
+      "sections": [
+        ["JASSO's graduate degree scholarship", "For study starting between April 2027 and March 2028, online entry closed on 1 October 2026 and documents on 8 October. Most people apply through their Japanese university, which sets an earlier date of its own. Interviews are on 23 to 25 January, with results in early March."],
+        ["Hungary, with fields set for Japan", "[Stipendium Hungaricum](r:stipendium-hungaricum) is open to Japanese applicants in health, art and music, science, IT and engineering, and business or European studies. A PhD can be in any field taught in English."],
+        ["Fewer hurdles at the border", "Japanese students can fly to Germany and sort out the residence permit there, and can enter the Netherlands without the usual entry visa. For Britain there's no ATAS check on science subjects."],
+        ["Not for Japanese citizens", "The [MEXT scholarship](r:mext-japanese-government-scholarship) brings foreigners to Japan, so it's closed to you."]
+      ],
+      "links": [
+        ["JASSO graduate degree scholarship 2027", "https://www.jasso.go.jp/ryugaku/scholarship_a/daigakuin/2027.html"]
+      ],
+      "on": [],
+      "off": []
+    },
+    "South Korea": {
+      "intro": "Korea's government sends graduates abroad through the 국비유학 selection, and your Korean history certificate counts for a fifth of the first-round score.",
+      "sections": [
+        ["How the government picks", "NIIED scores the first round out of 100: 20 points each for a foreign language, Korean history, your grades, activities in your field and your study plan. The interview is another 100, and 40 of those are for responsibility, creativity and drive.", "In 2026 the online form was open from 7 to 20 May, first results came on 22 June, interviews on 10 July and the final list on 20 July. If you're already enrolled abroad in the degree you want funded, you can't apply."],
+        ["Hungary: one form", "Koreans apply for [Stipendium Hungaricum](r:stipendium-hungaricum) on Hungary's site only. NIIED is the partner but asks for no separate package, and any field is open."],
+        ["Skipping visas", "Koreans can enter Germany and the Netherlands for study without a visa issued beforehand."]
+      ],
+      "links": [
+        ["NIIED: 2026 government scholarship notice", "https://www.niied.go.kr/web/main/nid/niied_board/5628"]
+      ],
+      "on": [],
+      "off": []
+    },
+    "Iran": {
+      "intro": "Iranians can win a full degree in Hungary at any level and in any field, and the nomination comes from the Iranian embassy in Budapest.",
+      "sections": [
+        ["Hungary", "Iran's partner for [Stipendium Hungaricum](r:stipendium-hungaricum) is its embassy in Hungary, not a ministry in Tehran. After the January deadline the embassy sends its list of nominees to Budapest by 28 February. Without a place on that list an application goes no further. Ask the embassy whether it wants papers from you directly."],
+        ["Britain: science subjects need clearance", "There's no TB test for Iranians going to the UK. For some science and engineering courses you do need an ATAS certificate, so check your course before you pay a deposit."],
+        ["Belgium and the Netherlands", "Ghent University's [doctoral scholarships](r:ghent-university-doctoral-scholarships) and Groningen's [Eric Bleumink Fellowship](r:eric-bleumink-fellowship-groningen) both list Iran."],
+        ["Off the list", "Fulbright's student programme and the Swedish Institute don't include Iran, and nor does Australia Awards."]
+      ],
+      "links": [
+        ["Hungary's 2027/28 call for bachelor's and master's", "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf"]
+      ],
+      "on": ["ghent", "eric_bleumink"],
+      "off": ["fulbright", "si", "australia_awards"]
+    },
+    "Türkiye": {
+      "intro": "Türkiye pays for master's and PhD study abroad under Law 1416, and you repay it by working for the institution that sent you.",
+      "sections": [
+        ["The 1416 scholarships", "The education ministry offered 509 places in 2026, each tied to a Turkish university or public body that needs someone in that field. Compulsory service there comes after the degree. Applications ran from 2 to 22 December on the ministry's REBUS system, so look for the next round's preference tables around the same time of year."],
+        ["Hungary", "[Stipendium Hungaricum](r:stipendium-hungaricum) is nominated by the ministry's Directorate General for European Union and Foreign Relations. For Turkish applicants the single-cycle master's covers medical and health subjects only. A PhD can be in any field."],
+        ["Not for Turkish citizens", "[Türkiye Bursları](r:turkiye-burslari) is for foreigners coming in, so look past it."],
+        ["Taiwan", "Türkiye is on the [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship) list for 2027, with 35 programmes taught in English."]
+      ],
+      "links": [
+        ["1416 scholarships 2026 guide, Ministry of National Education", "https://yyegm.meb.gov.tr/www/2026-yili-1416-burslari-basvuru-ve-tercih-kilavuzu/icerik/1205/tr"]
+      ],
+      "on": ["taiwanicdf"],
+      "off": []
+    },
+    "Jordan": {
+      "intro": "For Hungary's scholarship, Jordan wants something Hungary doesn't ask everyone for: an IELTS or TOEFL iBT certificate, handed in on time.",
+      "sections": [
+        ["Hungary: bring the English certificate", "The Ministry of Education and Human Resources Development nominates Jordanians for [Stipendium Hungaricum](r:stipendium-hungaricum). It requires IELTS or TOEFL iBT by its own cut-off in mid-February, a month after Hungary's portal closes. Every field and every level is open."],
+        ["Sweden, Belgium and the Netherlands", "Jordan is one of the few countries in the region on the [Swedish Institute's](r:swedish-institute-scholarships) list. Ghent's [doctoral scholarships](r:ghent-university-doctoral-scholarships) and Groningen's [Eric Bleumink Fellowship](r:eric-bleumink-fellowship-groningen) take Jordanians as well."],
+        ["Taiwan", "[TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship) covers bachelor's degrees as well as postgraduate ones, and names Jordan."],
+        ["Where Jordan is missing", "It isn't on Australia Awards or the World Bank's list for the coming rounds."]
+      ],
+      "links": [
+        ["Stipendium Hungaricum: Jordan and other partners", "https://stipendiumhungaricum.hu/partners/"]
+      ],
+      "on": ["si", "ghent", "eric_bleumink", "taiwanicdf"],
+      "off": ["australia_awards", "jjwbgsp"]
+    },
+    "United States": {
+      "intro": "Your federal loans can follow you to a foreign university, but only to some of them, and the rules changed for graduate students in July 2026.",
+      "sections": [
+        ["Which foreign schools take federal loans", "The Department of Education lists every school abroad as Eligible or Deferment Only. Eligible means you can borrow for the degree. Deferment Only means you can pause old loans and nothing more. The Australian National University is Eligible, for example, and Deakin isn't."],
+        ["Grad PLUS has closed to new borrowers", "Since 1 July 2026 you can only take a Grad PLUS loan if you were already enrolled on 30 June and had already borrowed for that same program, and then for three academic years at most. Anyone starting a master's abroad now has to plan without it."],
+        ["Easier entry than most", "Americans don't sit an English test for the UK student visa, don't need ATAS clearance, and can enter Germany and the Netherlands to study without a visa issued beforehand."],
+        ["Free tuition still means free for you", "Norway charges non-Europeans, but [Freie Universität Berlin](r:freie-universitat-berlin) and [Universität Hamburg](r:universitat-hamburg) don't ask Americans for tuition."]
+      ],
+      "links": [
+        ["Foreign schools in the federal loan programs (PDF)", "https://studentaid.gov/sites/default/files/international-schools-in-federal-loan-programs.pdf"],
+        ["Grad PLUS loans", "https://studentaid.gov/understand-aid/types/loans/plus/grad"]
+      ],
+      "on": [],
+      "off": []
+    },
+    "Canada": {
+      "intro": "Canadians have awards of their own at home, and government student aid that can still go abroad with you, though no longer to every school.",
+      "sections": [
+        ["Student aid outside Canada", "From the 2026/27 program year, federal aid no longer covers private for-profit schools outside the country. If you already had funding for one, you can finish the same program at the same school, up to 31 July 2029. In British Columbia the money for a foreign school comes to you, not to the school, so plan for paying the fees yourself."],
+        ["Awards only Canadians and permanent residents can win", "The [Canada Graduate Research Scholarship for master's students](r:canada-graduate-research-scholarships-masters) and Laval's [Leadership and Commitment Scholarships](r:laval-leadership-and-commitment-scholarships) are closed to international students."],
+        ["Going to Britain", "Canadian nationals are exempt from proving their English for a UK student visa, even though Canada isn't on the list of countries whose degrees count as proof. ATAS clearance isn't needed either."],
+        ["Apostille since 2024", "Canada joined the convention on 11 January 2024. Older university pages may still ask Canadians for embassy legalisation."]
+      ],
+      "links": [
+        ["StudentAid BC policy manual 2026/27 (PDF)", "https://studentaidbc.ca/sites/all/files/school-officials/policy_manual.pdf"]
+      ],
+      "on": ["cgrs_masters", "laval_ble"],
+      "off": []
+    },
+    "Mexico": {
+      "intro": "Mexicans can reach Hungary's full scholarship through more than one door, and the science ministry at home funds graduate degrees abroad each spring.",
+      "sections": [
+        ["SECIHTI's grants for study abroad", "The 2026 call for science and humanities degrees took applications from 23 March to 22 May, and results were set for 7 August. Have your admission letter and language score ready by early spring."],
+        ["Hungary: choose your framework", "[Stipendium Hungaricum](r:stipendium-hungaricum) accepts Mexicans nominated by the foreign ministry's agency AMEXCID, and also lists the Ibero-American General Secretariat and the Pacific Alliance as partners. Fields differ between them, so pick the framework before you pick the course."],
+        ["Sweden and Taiwan", "Mexico is on the [Swedish Institute's](r:swedish-institute-scholarships) list for master's degrees and on [TaiwanICDF's](r:taiwanicdf-international-higher-education-scholarship)."]
+      ],
+      "links": [
+        ["SECIHTI: 2026 call for degrees abroad", "https://secihti.mx/convocatoria/becas-al-extranjero/convocatoria-2026-becas-de-posgrado-en-ciencia-y-humanidades-en-el-extranjero/"]
+      ],
+      "on": ["si", "taiwanicdf"],
+      "off": []
+    },
+    "United Kingdom": {
+      "intro": "British students are back in Erasmus+ in 2027, and it's organisations that apply, not you.",
+      "sections": [
+        ["Erasmus+ returns", "The UK has signed up for 2027, with the British Council lined up to run it. Universities and colleges bid for the money, so ask your international office what it has applied for before you build your own plan."],
+        ["Ireland is different from everywhere else", "Under the Common Travel Area you can live and study in Ireland without a visa. The two governments have also agreed that British students there keep the right to qualify for student loans and support under the schemes that apply."],
+        ["Germany and the Netherlands", "You're outside the EU now, but you can still enter both to study without getting a visa first."],
+        ["Awards that exclude you", "[Chevening](r:chevening-scholarships) and [Gates Cambridge](r:gates-cambridge-scholarship) are for people coming to Britain. [Fulbright](r:fulbright-foreign-student-program) and the [Queen Elizabeth Commonwealth Scholarships](r:queen-elizabeth-commonwealth-scholarships) are the two that take British citizens out."]
+      ],
+      "links": [
+        ["GOV.UK: the UK joins Erasmus+ in 2027", "https://www.gov.uk/government/news/uk-and-eu-finalise-agreement-to-bring-uk-into-erasmus-in-2027"],
+        ["GOV.UK: Common Travel Area", "https://www.gov.uk/government/publications/common-travel-area-guidance/common-travel-area-guidance"]
+      ],
+      "on": ["fulbright", "commonwealth"],
+      "off": ["chevening"]
+    },
+    "Ireland": {
+      "intro": "SUSI, the Irish student grant, can travel with you for a first degree. For a master's it mostly stays on the island.",
+      "sections": [
+        ["Undergraduate, anywhere in the EU or UK", "SUSI pays its maintenance grant for approved undergraduate courses in other EU countries and in the UK. It doesn't pay the fees there. Applications for 2026/27 have closed."],
+        ["Postgraduate, close to home", "For a master's, SUSI funds study in the State and at four approved institutions in Northern Ireland. That's a €4,500 contribution to fees, or a fee grant of up to €6,270 with maintenance on top."],
+        ["Britain without a visa", "Irish citizens live and study in the UK under the Common Travel Area, with no student visa, English test or ATAS clearance. [Chevening](r:chevening-scholarships) lists Ireland as well."],
+        ["Closed to Irish applicants", "The [Government of Ireland scholarships](r:government-of-ireland-international-education-scholarships) are for students from outside the EU, and Bristol's [Think Big awards](r:bristol-think-big-postgraduate-scholarships) leave out both Britain and Ireland."]
+      ],
+      "links": [
+        ["SUSI: income limits and grants outside the State", "https://www.susi.ie/eligibility-criteria/income/outside-the-state-income-thresholds-and-grant-award-rates/"],
+        ["SUSI: which grants are available", "https://www.susi.ie/how-to-apply/what-grants-are-available/"]
+      ],
+      "on": ["chevening"],
+      "off": []
+    },
+    "Germany": {
+      "intro": "Auslands-BAföG can pay for a whole degree in another EU country or Switzerland, from the first semester to the last.",
+      "sections": [
+        ["BAföG for a degree abroad", "Outside the EU and Switzerland it normally stops after one year, but that year can be a complete one-year master's. On top of the usual rate there's up to €5,600 for tuition, for one year at most, and travel money: €250 each way inside Europe, €500 beyond it."],
+        ["Apply even if you were turned down at home", "The extra costs of living abroad are counted, so students who miss out on BAföG in Germany sometimes qualify for a degree elsewhere."],
+        ["Britain and America", "Germans aren't asked for a TB test or ATAS clearance by the UK, only the visa. [Chevening](r:chevening-scholarships) and [Fulbright](r:fulbright-foreign-student-program) both list Germany."]
+      ],
+      "links": [
+        ["BAföG abroad", "https://www.xn--bafg-7qa.de/bafoeg/de/das-bafoeg-alle-infos-auf-einen-blick/europa-oder-der-rest-der-welt/europa-oder-der-rest-der-welt_node.html"]
+      ],
+      "on": ["chevening", "fulbright"],
+      "off": []
+    },
+    "France": {
+      "intro": "A French means-tested grant doesn't have to be spent in France. It can follow you to any country in the Council of Europe.",
+      "sections": [
+        ["Taking your bourse with you", "You can keep the grant based on social criteria while studying in a Council of Europe country, which takes in the UK, Switzerland, Norway and Türkiye as well as the EU. The school has to be officially recognised there and the course has to lead to a national diploma."],
+        ["Awards built for people coming to France", "[Eiffel](r:eiffel-excellence-scholarship) is closed to French citizens, and Sciences Po's [Émile Boutmy](r:sciences-po-emile-boutmy-scholarship) is for students from outside the EU."],
+        ["What does list France", "[Chevening](r:chevening-scholarships) for a master's in Britain, [Fulbright](r:fulbright-foreign-student-program) for the United States, and Oxford's [Weidenfeld-Hoffmann](r:oxford-weidenfeld-hoffmann-scholarships). For the UK there's a visa to get, but no TB test and no ATAS clearance."]
+      ],
+      "links": [
+        ["Service-Public: grant for study in Europe", "https://www.service-public.gouv.fr/particuliers/vosdroits/F15077?lang=en"]
+      ],
+      "on": ["chevening", "fulbright", "weidenfeld_hoffmann"],
+      "off": []
+    },
+    "Italy": {
+      "intro": "Italy's foreign ministry pays for Italians to take a one-year master's at a European law and governance school with campuses in Greece, Portugal and Georgia.",
+      "sections": [
+        ["Six places at the ELGS", "For 2026-27 the ministry offered six scholarships for Italian citizens only, at the European Law and Governance School. Classes are in English and in person. The LLM in EU Law and the MA in Governance are taught in Legraina, near Athens, and the school also teaches in Cascais and Tbilisi. Italy recognises the degrees as equal to Italian ones."],
+        ["Fulbright in Rome", "Italy has its own [Fulbright](r:fulbright-foreign-student-program) commission, which runs the competitions for Italians heading to American universities."],
+        ["At home and in Britain", "Padua's [excellence scholarship](r:padua-international-excellence-scholarship) and Bocconi's [tuition waivers](r:bocconi-tuition-waivers) on this site are for international students, not Italians. [Chevening](r:chevening-scholarships) does take Italians for a UK master's."]
+      ],
+      "links": [
+        ["Foreign ministry: scholarships at the ELGS (PDF)", "https://www.esteri.it/wp-content/uploads/2026/04/2026_27_ELGS-Maeci-Scholarships-Brochure.pdf"],
+        ["Fulbright Italy", "https://www.fulbright.it/"]
+      ],
+      "on": ["fulbright", "chevening"],
+      "off": []
+    },
+    "Spain": {
+      "intro": "Spain's Fulbright competition for master's and PhD degrees opens in January and closes in April, a full 16 months before classes start.",
+      "sections": [
+        ["Fulbright from Madrid", "The round for 2027-28 ran from 15 January to 14 April 2026. Applicants had to be Spanish, with a degree finished between January 2019 and September 2026, and needed 97 in TOEFL, 7 in IELTS or 125 in Duolingo. If you're aiming for 2028, the English test is the thing to do this winter."],
+        ["Britain and Oxford", "[Chevening](r:chevening-scholarships) takes Spaniards for any one-year UK master's, and Oxford's [Weidenfeld-Hoffmann](r:oxford-weidenfeld-hoffmann-scholarships) list includes Spain. The visa is all you need: no TB test and no ATAS clearance."],
+        ["Awards to skip", "Many Dutch and Nordic scholarships on the board are fee waivers for people from outside the EU. As a Spaniard you already pay the lower EU fee, so they aren't open to you."]
+      ],
+      "links": [
+        ["Fulbright Spain: master's and PhD 2027-28", "https://fulbright.es/programas-y-becas/convocatorias/programa-propio-ampliacion-de-estudios-master-ph-d/2027/1968/"]
+      ],
+      "on": ["chevening", "weidenfeld_hoffmann"],
+      "off": []
+    },
+    "Portugal": {
+      "intro": "Portugal's science foundation and Fulbright will put up to US$40,000 towards the first year of an American doctorate, and the call closes on 15 January 2027.",
+      "sections": [
+        ["FCT and Fulbright", "The call covers doctorates and research stays in the United States for 2027/28. The form closes at 23:59 Lisbon time on 15 January. You don't need an admission letter to apply, but you must show one by 15 April 2027."],
+        ["Going to Britain", "Portuguese students need a visa for the UK, without a TB test or ATAS clearance. [Chevening](r:chevening-scholarships) pays for a one-year master's and lists Portugal."],
+        ["Going to Oxford", "The [Weidenfeld-Hoffmann](r:oxford-weidenfeld-hoffmann-scholarships) scholarships include Portuguese applicants and cover fees and living costs."],
+        ["Hungary isn't an option", "Portugal isn't a sending partner for Stipendium Hungaricum, though Brazil is."]
+      ],
+      "links": [
+        ["FCT and Fulbright scholarships 2027/28", "https://www.fct.pt/bolsas-fulbright-para-investigacao-e-doutoramento-para-2027-2028-com-o-apoio-da-fct/"]
+      ],
+      "on": ["chevening", "weidenfeld_hoffmann"],
+      "off": ["stipendium_hungaricum"]
+    },
+    "Netherlands": {
+      "intro": "Dutch student finance isn't limited to Dutch universities. DUO will pay for a full degree abroad if the programme passes one check.",
+      "sections": [
+        ["Studiefinanciering abroad", "Nuffic has to approve the programme, so send it in before you accept a place. You normally need to have lived in the Netherlands for three of the last six years, with some exceptions. You can't combine it with student finance from another government."],
+        ["Scholarships at home aren't for you", "The [NL Scholarship](r:nl-scholarship), the [Maastricht High Potential](r:maastricht-holland-high-potential) award and Leiden's [LExS](r:leiden-excellence-scholarship) are for students from outside the EU and EEA."],
+        ["Britain and America", "Dutch citizens can apply for [Chevening](r:chevening-scholarships) and [Fulbright](r:fulbright-foreign-student-program). For the UK you need a student visa these days, but no TB test and no ATAS clearance."]
+      ],
+      "links": [
+        ["DUO: full degree abroad", "https://duo.nl/particulier/student-finance/full-university-or-hbo-programme-abroad.jsp"]
+      ],
+      "on": ["chevening", "fulbright"],
+      "off": []
+    },
+    "Poland": {
+      "intro": "NAWA's Bekker programme sends Polish PhD students and researchers abroad for up to two years, to any country they choose.",
+      "sections": [
+        ["The Bekker programme", "Stays run from 3 to 24 months. It's for people already doing a doctorate or working in research, so it adds time abroad to a Polish career and doesn't pay for a first or master's degree somewhere else."],
+        ["Taiwan", "Poland is one of the few EU countries on [TaiwanICDF's](r:taiwanicdf-international-higher-education-scholarship) list, which means a full bachelor's, master's or PhD taught in English. The online form closes on 15 March 2027."],
+        ["Britain and America", "[Chevening](r:chevening-scholarships) and [Fulbright](r:fulbright-foreign-student-program) both take Poles. The UK asks for a visa but not for ATAS clearance or a TB test."],
+        ["Hungary isn't an option", "Stipendium Hungaricum works through sending partners, and Poland isn't one of them."]
+      ],
+      "links": [
+        ["NAWA: the Bekker programme", "https://nawa.gov.pl/en/scientists/the-bekker-programme"]
+      ],
+      "on": ["taiwanicdf", "chevening", "fulbright"],
+      "off": ["stipendium_hungaricum"]
+    },
+    "Ukraine": {
+      "intro": "Hungary's full scholarship is open to Ukrainians for medicine, engineering, teaching and more. Law only opens up at master's level.",
+      "sections": [
+        ["Hungary, field by field", "For Ukrainians, [Stipendium Hungaricum](r:stipendium-hungaricum) covers bachelor's degrees in agriculture, the humanities, social science, IT, economics, engineering, health, teaching, sport, natural science and the arts. Law is missing there, but you can take it as a master's. A PhD can be in anything. The Ministry of Education and Science makes the nominations."],
+        ["Sweden, Belgium and the Netherlands", "The [Swedish Institute](r:swedish-institute-scholarships), Ghent's [doctoral scholarships](r:ghent-university-doctoral-scholarships) and Groningen's [Eric Bleumink Fellowship](r:eric-bleumink-fellowship-groningen) all name Ukraine."],
+        ["The World Bank", "Ukraine is on the list for the [Joint Japan/World Bank](r:joint-japan-world-bank-graduate-scholarship) scholarship, for people who already work in development. The first 2027 window opens on 18 January, after you've been admitted to one of its master's programmes."]
+      ],
+      "links": [
+        ["Stipendium Hungaricum: Ukraine and other partners", "https://stipendiumhungaricum.hu/partners/"]
+      ],
+      "on": ["si", "ghent", "eric_bleumink", "jjwbgsp"],
+      "off": []
+    },
+    "Australia": {
+      "intro": "The John Monash Scholarship pays Australians up to A$300,000 for a master's or PhD at any university outside the country.",
+      "sections": [
+        ["John Monash Scholarship", "It's worth A$100,000 a year, in any field. The 2027 round closed on 30 June 2026, so if you're thinking of the year after, line up referees in the autumn."],
+        ["Britain", "Australians skip the English test and ATAS clearance for a UK student visa. [Chevening](r:chevening-scholarships) lists Australia, and as Commonwealth citizens you can also go for the [Queen Elizabeth Commonwealth Scholarships](r:queen-elizabeth-commonwealth-scholarships), which send people to other member countries. Cycle 1 for 2027-28 closes on 13 January 2027."],
+        ["Germany and the Netherlands", "You can fly in and arrange the residence permit there. Neither country makes Australians get a visa first."],
+        ["Staying for a research degree", "The [Research Training Program](r:australian-research-training-program) funds domestic students as well as international ones. The big university scholarships for overseas students at [UNSW](r:unsw-international-research-scholarships) and [Western Sydney](r:western-sydney-city-campus-scholarship) don't."]
+      ],
+      "links": [
+        ["John Monash Foundation", "https://www.johnmonash.com/scholarship/apply/"]
+      ],
+      "on": ["chevening", "commonwealth"],
+      "off": []
+    },
+    "Brazil": {
+      "intro": "CAPES pays for part of a Brazilian doctorate to be done abroad. Hungary's full degrees are open too, but not through Brasília.",
+      "sections": [
+        ["A PhD period abroad with CAPES", "The PDSE funds 4 to 9 months at a foreign university while you stay enrolled in Brazil. Your graduate programme chooses first. This round, that had to be done by 16 October 2026, CAPES took applications from 20 October to 18 November, and people leave from September 2027."],
+        ["Hungary: the detail that catches people", "Brazil's own agreement for [Stipendium Hungaricum](r:stipendium-hungaricum), run by the Instituto Guimarães Rosa, covers exchange periods for master's and doctoral students only. For a complete degree, Brazilians apply through the Ibero-American General Secretariat."],
+        ["Germany without a visa in advance", "If you're going to study, a Brazilian passport lets you enter Germany and apply for the residence permit there. The same rule doesn't cover people going to take a job."],
+        ["Sweden and Taiwan", "The [Swedish Institute](r:swedish-institute-scholarships) and [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship) both include Brazil."]
+      ],
+      "links": [
+        ["CAPES: doctoral period abroad (PDSE)", "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-doutorado-sanduiche-no-exterior-pdse"]
+      ],
+      "on": ["si", "taiwanicdf"],
+      "off": []
+    },
+    "Colombia": {
+      "intro": "COLFUTURO lends Colombians up to US$50,000 for a degree abroad, and as much as 65% of it can become a scholarship if you graduate and come home.",
+      "sections": [
+        ["COLFUTURO's Crédito Beca", "The 2027 round opens on 4 January, closes on 4 March and gives results on 18 May. You need Colombian nationality, a university degree and a programme already chosen. You only have to prove a second language if you're selected. The application costs COP 75,000, and winners have until the end of 2028 to finish the paperwork."],
+        ["Hungary goes through ICETEX as well", "For [Stipendium Hungaricum](r:stipendium-hungaricum) every Colombian has to file in ICETEX's system at the same time as on Hungary's site. One without the other doesn't count. Any field and level is open."],
+        ["Sweden and Taiwan", "Colombians are on the [Swedish Institute's](r:swedish-institute-scholarships) list, and on [TaiwanICDF's](r:taiwanicdf-international-higher-education-scholarship), where the online form closes on 15 March 2027."]
+      ],
+      "links": [
+        ["COLFUTURO: Crédito Beca 2027", "https://www.colfuturo.org/programas/credito-beca/convocatoria"]
+      ],
+      "on": ["si", "taiwanicdf"],
+      "off": []
+    },
+    "Peru": {
+      "intro": "Pronabec's Bicentenario scholarship pays for a graduate degree at one of the world's top 400 universities, with no age limit.",
+      "sections": [
+        ["Beca Generación del Bicentenario", "The extra 2026 call had 20 awards, 17 for master's degrees and 3 for doctorates, and closed on 13 November. The university has to have been in the top 400 of QS, ARWU or THE at some point in the last five years. You also need two years of work behind you and a family income of no more than S/7,910 a month per person."],
+        ["Hungary", "Pronabec is also where [Stipendium Hungaricum](r:stipendium-hungaricum) nominations are handled. Every field on offer is open to Peruvians."],
+        ["Belgium, Sweden and Taiwan", "Peru is the only South American country on Belgium's [ICP Connect](r:vlir-uos-icp-connect-scholarships) page here, and it's on the lists of the [Swedish Institute](r:swedish-institute-scholarships) and [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship). Ghent also takes Peruvians for its [doctoral scholarships](r:ghent-university-doctoral-scholarships)."]
+      ],
+      "links": [
+        ["Pronabec: Beca Generación del Bicentenario", "https://www.gob.pe/institucion/pronabec/campa%C3%B1as/145205-beca-generacion-del-bicentenario-convocatoria-2026"],
+        ["Pronabec: international cooperation scholarships", "https://www.pronabec.gob.pe/becas-de-cooperacion-internacional/"]
+      ],
+      "on": ["vlir_uos", "si", "taiwanicdf", "ghent"],
+      "off": []
+    },
+    "Argentina": {
+      "intro": "Argentina's education ministry shares the cost of graduate study with two foreign partners, one in Washington and one in Beijing.",
+      "sections": [
+        ["Master's or PhD in the United States", "The ministry and Fulbright fund Argentine graduates for a master's or doctorate at an American university. Clinical programmes, MBAs, law's JD and fully online degrees are left out."],
+        ["Study in China", "A second call, with the China Scholarship Council, covers master's degrees, doctorates and Chinese language courses. It usually runs from September to November, so use the winter to get your papers translated."],
+        ["Hungary", "The Ministry of Human Capital's international office nominates for [Stipendium Hungaricum](r:stipendium-hungaricum), in any field. Argentina can also use the Ibero-American General Secretariat's places."],
+        ["Taiwan, but not Sweden", "Argentina is on [TaiwanICDF's](r:taiwanicdf-international-higher-education-scholarship) list. The Swedish Institute takes Brazilians and Colombians and leaves Argentines out."]
+      ],
+      "links": [
+        ["Ministry and Fulbright: degrees in the United States", "https://www.argentina.gob.ar/educacion/campusglobal/becas-extranjero/me-fulbright-posgrado-usa"],
+        ["Ministry: scholarships in China", "https://www.argentina.gob.ar/educacion/campusglobal/becas-extranjero/bilaterales-argentinos-china"]
+      ],
+      "on": ["taiwanicdf"],
+      "off": ["si"]
+    },
+    "Chile": {
+      "intro": "Becas Chile had no call for a master's abroad in 2026, so for now the way out is through other governments' scholarships.",
+      "sections": [
+        ["If Becas Chile reopens", "The rules on the government's page are a degree of at least eight semesters, or a professional title of ten, and either a 5.0 average or a place in the top 30% of your class. You must already be admitted to the master's. It's open to Chileans and to foreigners with permanent residence, for any country but Chile."],
+        ["Hungary, three ways in", "[Stipendium Hungaricum](r:stipendium-hungaricum) lists Chile's cooperation agency AGCID as a partner, along with the Pacific Alliance and the Ibero-American General Secretariat. Each has its own set of courses. Through AGCID any field is open, from a bachelor's to a PhD."],
+        ["Where Chile is missing", "The Swedish Institute, TaiwanICDF and Belgium's ICP Connect don't include Chileans, though they do include Peruvians."]
+      ],
+      "links": [
+        ["ChileAtiende: master's abroad, Becas Chile", "https://www.chileatiende.gob.cl/fichas/74911-beca-de-magister-en-el-extranjero-becas-chile"],
+        ["AGCID", "https://www.agcid.gob.cl/"]
+      ],
+      "on": [],
+      "off": ["si", "taiwanicdf", "vlir_uos"]
+    },
+    "Ghana": {
+      "intro": "Hungary's scholarship is open to Ghanaians this year, but it takes an online form and a paper file delivered to the Scholarships Authority in Accra.",
+      "sections": [
+        ["Hungary: both applications", "After the online form for [Stipendium Hungaricum](r:stipendium-hungaricum), print it and send it with your certificates, birth certificate and passport copy to the Ghana Scholarships Authority. Hungary's site closes on 15 January 2027.", "For a bachelor's you need a WASSCE aggregate of 6 to 15 and must be 23 or under. For a master's the limit is 35 and for a PhD 45, with a second class upper, national service done and two years of work since graduating."],
+        ["Has the agreement ended?", "The last one ran out on 31 December 2025. On 14 December 2026 the Authority said the scheme isn't cancelled and that a renewal is being signed. It then opened the new call a week later."],
+        ["Britain", "Ghana is on the [Commonwealth master's](r:commonwealth-masters-scholarships) list but not the Commonwealth PhD one."]
+      ],
+      "links": [
+        ["Ghana Scholarships Authority: Hungary 2027/28", "https://scholarships.gov.gh/opportunities/offer-of-scholarships-by-the-government-of-hungary-under-the-educational-exchange-programme-tenable-in-hungary-1"],
+        ["Statement on the agreement", "https://scholarships.gov.gh/opportunities/press-release-ghana-hungary-scholarship-agreement-not-cancelled-as-speculated"]
+      ],
+      "on": ["csc_masters"],
+      "off": ["csc_phd"]
+    },
+    "Nigeria": {
+      "intro": "The Petroleum Technology Development Fund pays Nigerians for master's and PhD study in four countries, and a 2.2 can be enough.",
+      "sections": [
+        ["PTDF overseas scholarships", "PTDF works with chosen universities in the UK, Germany, France and Malaysia. It covers tuition, flights, insurance and living costs. For an MSc you need a 2.1, or a 2.2 with experience in the industry, plus NYSC, five O'Level credits and a verified NIN.", "British PhDs are split: part of the research happens at the College of Petroleum and Energy Studies in Kaduna. The 2026 call was posted on 18 January, so watch for the next in the new year."],
+        ["Hungary", "The education ministry's Department of Scholarship Awards nominates for [Stipendium Hungaricum](r:stipendium-hungaricum). Law, medicine, engineering and the arts are all on the list for Nigerians."],
+        ["A British PhD", "Nigeria is one of the 17 countries on the [Commonwealth PhD](r:commonwealth-phd-scholarships) list."]
+      ],
+      "links": [
+        ["PTDF: 2026 overseas scholarships", "https://scholarship.ptdf.gov.ng/news/13/2026-overseas-postgraduate-scholarship-scheme-for-universities-in-the-united-kingdom--germany--france--and-malaysia"]
+      ],
+      "on": ["csc_phd"],
+      "off": []
+    },
+    "Kenya": {
+      "intro": "Kenya's education ministry keeps one page with every foreign government offer it handles, and this year's close between November and March.",
+      "sections": [
+        ["Hungary, by 5 pm on 15 January", "Apply for [Stipendium Hungaricum](r:stipendium-hungaricum) online, then deliver two copies of the file to Telposta Towers in Nairobi, room 2701 on the 27th floor. For a bachelor's you need a KCSE mean of B plain from the last three years and must be 25 or under. A master's needs a second class upper and an age below 38, a PhD below 45."],
+        ["Cuba and China", "Medical studies in Cuba close on 26 February 2027. China's Youth of Excellence master's closes on 29 March. The main Chinese government scholarship for 2027/28 closed on 18 November."],
+        ["Degrees from abroad", "If you studied outside Kenya, the Commission for University Education has to recognise the certificate before the ministry will accept it."]
+      ],
+      "links": [
+        ["Ministry of Education: scholarships", "https://www.education.go.ke/scholarships-0"],
+        ["Hungary 2027/28 notice (PDF)", "https://www.education.go.ke/sites/default/files/2026-12/Hungary%202027-2028.pdf"]
+      ],
+      "on": [],
+      "off": []
+    },
+    "Ethiopia": {
+      "intro": "Ethiopia is missing from Fulbright's student list and isn't in the Commonwealth. Belgium, Sweden, Hungary and Taiwan are where the open doors are.",
+      "sections": [
+        ["Hungary", "The Ministry of Education nominates Ethiopians for [Stipendium Hungaricum](r:stipendium-hungaricum), in any field and at any level, for whole degrees and for exchange semesters."],
+        ["Belgium and Sweden", "[ICP Connect](r:vlir-uos-icp-connect-scholarships) pays for master's degrees in Flanders and [Ghent](r:ghent-university-doctoral-scholarships) for doctorates. For Sweden, the [Swedish Institute](r:swedish-institute-scholarships) opens its portal on 8 February 2027, but you have to apply to the master's itself by 15 January."],
+        ["Taiwan", "[TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship) takes Ethiopians for bachelor's, master's and PhD programmes, and its form is open until 15 March 2027."],
+        ["Papers", "Ethiopia isn't in the Apostille Convention. Ask each embassy early how it wants a degree authenticated, because that step can take longer than the application."]
+      ],
+      "links": [
+        ["Ministry of Education", "https://moe.gov.et/"]
+      ],
+      "on": ["vlir_uos", "ghent", "si", "taiwanicdf"],
+      "off": ["fulbright", "commonwealth"]
+    },
+    "Egypt": {
+      "intro": "Egypt's missions programme is taking applications until 15 February 2027, for a PhD abroad or a shorter research stay.",
+      "sections": [
+        ["Future Scientists missions", "The Cultural and Missions Sector funds a full doctorate abroad for three to four years, one year of joint supervision, or a postdoctoral stay of up to six months. It's for staff of universities and research centres. The age limit for the doctoral mission is 33. Applications opened on 15 November and close at 23:59 on 15 February."],
+        ["Hungary, same office", "The Cultural and Missions Sector also nominates Egyptians for [Stipendium Hungaricum](r:stipendium-hungaricum). There, students can apply as well as staff, from a bachelor's up, in any field."],
+        ["Britain and Sweden", "Egypt isn't in the Commonwealth, but [Chevening](r:chevening-scholarships) and the [Swedish Institute](r:swedish-institute-scholarships) both list it, and Manchester's [Global Futures](r:manchester-global-futures-scholarships-africa) award takes Egyptians."]
+      ],
+      "links": [
+        ["Future Scientists 2026/27 (PDF, Arabic)", "https://cdm.mohesr.gov.eg/images/pdf/alan_lma_almstqbl.pdf"]
+      ],
+      "on": ["chevening", "si", "manchester_global_futures_africa"],
+      "off": ["commonwealth"]
+    },
+    "South Africa": {
+      "intro": "For China, Mauritius and several other governments, South Africans apply through one office at home: the Department of Higher Education and Training.",
+      "sections": [
+        ["China, by 15 January 2027", "The Department puts forward candidates for the Chinese Government Scholarship 2027/28. You need an average of 60%. The age limits are under 25 for a bachelor's, 35 for a master's and 40 for a PhD. Undergraduate courses are taught in Chinese and need HSK 3."],
+        ["Mauritius, by 1 February 2027", "The Mauritius-Africa scheme takes applications through the same Department for study starting in 2027."],
+        ["Hungary: wait for word", "Hungary's 2027/28 calls don't name South Africa among the countries that can apply, although the programme's website still carries the Department's entry. Ask the Department before you spend time on the form."],
+        ["Belgium, Sweden and Taiwan", "[ICP Connect](r:vlir-uos-icp-connect-scholarships), the [Swedish Institute](r:swedish-institute-scholarships) and [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship) all list South Africa."]
+      ],
+      "links": [
+        ["DHET: Chinese Government Scholarship 2027/28", "https://www.internationalscholarships.dhet.gov.za/index.php/scholarships/undergraduate-scholarships/384-china-chinese-government-scholarship-2027-28"],
+        ["DHET: Mauritius-Africa scheme 2027", "https://www.internationalscholarships.dhet.gov.za/index.php/scholarships/undergraduate-scholarships/383-mauritius-mauritius-africa-scholarship-scheme-2027-intake"]
+      ],
+      "on": ["vlir_uos", "si", "taiwanicdf"],
+      "off": ["stipendium_hungaricum"]
+    },
+    "Uganda": {
+      "intro": "Uganda's education ministry advertises foreign scholarships on one page, from China and Algeria to Serbia and Pakistan.",
+      "sections": [
+        ["China 2027/28", "The ministry has posted separate application forms for undergraduate and postgraduate places under the Chinese Government Scholarship. The same page has carried calls for Algeria, Serbia, Egypt, Mexico, Cyprus and Pakistan over the past year, so it's worth a look every month."],
+        ["Hungary: only some subjects", "Through [Stipendium Hungaricum](r:stipendium-hungaricum) Ugandans can take a bachelor's in engineering, or a master's in engineering, computer science or agriculture. Medicine, health and veterinary science come as single long degrees. A PhD can be in anything. For the last intake the ministry had its shortlist out by 8 December."],
+        ["Two British lists, not one", "Uganda is on both the [Commonwealth master's](r:commonwealth-masters-scholarships) and the [Commonwealth PhD](r:commonwealth-phd-scholarships) lists. The ministry has already named its candidates for 2027/28."]
+      ],
+      "links": [
+        ["Ministry of Education and Sports: scholarships", "https://www.education.go.ug/scholarships/"]
+      ],
+      "on": ["csc_masters", "csc_phd"],
+      "off": []
+    },
+    "Tanzania": {
+      "intro": "Tanzania's education ministry lists scholarships from Hungary, Switzerland and several Japanese universities, and each has its own closing day.",
+      "sections": [
+        ["What the ministry has listed", "Waseda University closes on 31 December 2026 and Nagoya University's undergraduate places on 5 January 2027. Hungary follows on 15 January and GRIPS, a policy school in Tokyo, on 28 February. The Swiss Government Excellence scholarships are down for August."],
+        ["Hungary: check the subject", "Tanzanians can use [Stipendium Hungaricum](r:stipendium-hungaricum) for agriculture, computing, engineering, medicine and health, or natural science. Business, law and the arts aren't covered below PhD level, where anything goes."],
+        ["Belgium and Britain", "[ICP Connect](r:vlir-uos-icp-connect-scholarships) covers master's degrees in Flanders. Tanzania is also on the [Commonwealth PhD](r:commonwealth-phd-scholarships) list, which Kenya isn't."]
+      ],
+      "links": [
+        ["Ministry of Education, Science and Technology: scholarships", "https://www.moe.go.tz/en/scholarships"]
+      ],
+      "on": ["vlir_uos", "csc_phd"],
+      "off": []
+    },
+    "Cameroon": {
+      "intro": "Cameroon's higher education ministry shares out scholarships from partner governments. Algeria alone offered 205 for 2026/27.",
+      "sections": [
+        ["205 places in Algeria", "They cover university and postgraduate study. It also posted 150 partial scholarships at Indian universities, offered through IAESTE. Both came out as press releases on its scholarships page, which is where the next ones will appear."],
+        ["Not on Chevening's list, nor Hungary's", "Cameroon is in the Commonwealth, but Chevening, the Commonwealth master's scholarships and Stipendium Hungaricum don't include it. The [Queen Elizabeth Commonwealth Scholarships](r:queen-elizabeth-commonwealth-scholarships) do, with a cycle closing on 13 January 2027."],
+        ["Belgium and the World Bank", "[ICP Connect](r:vlir-uos-icp-connect-scholarships) and [Ghent](r:ghent-university-doctoral-scholarships) in Belgium take Cameroonians. So does the [Joint Japan/World Bank](r:joint-japan-world-bank-graduate-scholarship) scholarship."]
+      ],
+      "links": [
+        ["Ministry of Higher Education: scholarships", "https://www.minesup.gov.cm/index.php/category/bourses/"]
+      ],
+      "on": ["commonwealth", "vlir_uos", "ghent", "jjwbgsp"],
+      "off": ["chevening", "csc_masters", "stipendium_hungaricum"]
+    },
+    "Zimbabwe": {
+      "intro": "ZIMCHE accredits degrees and doesn't fund them. Government scholarships sit in the Office of the President and Cabinet.",
+      "sections": [
+        ["Fulbright is for people who already teach", "The US embassy in Harare keeps its [Fulbright](r:fulbright-foreign-student-program) student programme for staff at a Zimbabwean university, college, research institute or think tank. You need the equivalent of a four-year American bachelor's and have to commit to coming home. The 2027-28 round closed on 30 April 2026."],
+        ["Outside the Commonwealth lists", "Zimbabwe isn't a Commonwealth member, so the Commonwealth scholarships are closed. [Chevening](r:chevening-scholarships) is open, and so is Manchester's [Global Futures](r:manchester-global-futures-scholarships-africa) award."],
+        ["Belgium and the Netherlands", "[ICP Connect](r:vlir-uos-icp-connect-scholarships), [Ghent](r:ghent-university-doctoral-scholarships) and Groningen's [Eric Bleumink Fellowship](r:eric-bleumink-fellowship-groningen) all name Zimbabwe. Hungary's scheme doesn't."]
+      ],
+      "links": [
+        ["ZIMCHE: frequently asked questions", "https://zimche.ac.zw/faqs/"],
+        ["US embassy: Fulbright for Zimbabwe", "https://zw.usembassy.gov/apply-for-the-fulbright-program/"]
+      ],
+      "on": ["chevening", "manchester_global_futures_africa", "vlir_uos", "ghent", "eric_bleumink"],
+      "off": ["commonwealth", "stipendium_hungaricum"]
+    },
+    "Rwanda": {
+      "intro": "The Higher Education Council's portal is where Rwandans apply for scholarships from partner governments, and Mauritius is open until 22 February 2027.",
+      "sections": [
+        ["Mauritius-Africa scholarships", "The scheme covers everything from undergraduate study to a PhD. The file needs a birth certificate, a medical certificate signed by a registered doctor and an offer from a public university in Mauritius, or proof that you've applied and paid its fee. PhD applicants add a statement from a supervisor there."],
+        ["China and Japan's university in Egypt", "The Council also announced the China-Rwanda scholarships on 1 December and places at E-JUST, the Egypt-Japan university, on 3 December."],
+        ["Hungary", "It's the Council that nominates for [Stipendium Hungaricum](r:stipendium-hungaricum) too, and it puts its own deadline on its website. Any field is open."],
+        ["Britain", "Rwanda is on both Commonwealth lists, [master's](r:commonwealth-masters-scholarships) and [PhD](r:commonwealth-phd-scholarships)."]
+      ],
+      "links": [
+        ["Higher Education Council application portal", "https://hecmis.hec.gov.rw/"],
+        ["Council notices", "https://www.hec.gov.rw/updates/scholarships"]
+      ],
+      "on": ["csc_masters", "csc_phd"],
+      "off": []
+    },
+    "Zambia": {
+      "intro": "The US embassy in Lusaka wants five years of work from its Fulbright applicants, more than most countries ask.",
+      "sections": [
+        ["Fulbright in Lusaka", "The [Fulbright](r:fulbright-foreign-student-program) student programme pays for up to two years of a master's or PhD. Its fields are agriculture, communications and journalism, economic development, education, law and human rights, the environment, and public policy. University staff are encouraged to apply. The last deadline was 31 May 2026."],
+        ["The Loans and Scholarships Board", "HELSB posts scholarships offered to Zambia by other governments. In December 2026 the only one on its page was a closed 2025 call for 20 vocational training places in Morocco, so check back when new agreements are announced."],
+        ["Britain and Sweden", "Zambia is on the [Commonwealth master's](r:commonwealth-masters-scholarships) and [PhD](r:commonwealth-phd-scholarships) lists and the [Swedish Institute's](r:swedish-institute-scholarships). It isn't a partner in Hungary's scholarship."]
+      ],
+      "links": [
+        ["US embassy: Fulbright for Zambia", "https://zm.usembassy.gov/fulbright-foreign-student-program/"],
+        ["HELSB: available scholarships", "https://helsb.gov.zm/scholarships/available"]
+      ],
+      "on": ["csc_masters", "csc_phd", "si"],
+      "off": ["stipendium_hungaricum"]
+    },
+    "Morocco": {
+      "intro": "Hungary has set aside up to 165 full scholarships for Moroccans in 2027-2028. The government's Ma Bourse portal closes on 15 January.",
+      "sections": [
+        ["What's open on Ma Bourse", "Besides [Hungary](r:stipendium-hungaricum), which covers bachelor's, single-cycle, master's and doctoral degrees in English or Hungarian, China is offering four places for master's and PhD students until 18 January 2027. China's Youth of Excellence scheme has 200 master's places for civil servants from around the world, until 29 March."],
+        ["France", "If you live in Morocco you apply to French universities through Études en France. If you're taking a French or European baccalauréat, you enter your choices on Parcoursup as well."],
+        ["Belgium and Sweden", "[ICP Connect](r:vlir-uos-icp-connect-scholarships), [Ghent](r:ghent-university-doctoral-scholarships) and the [Swedish Institute](r:swedish-institute-scholarships) all list Morocco, which puts it on more European lists than Algeria or Tunisia."]
+      ],
+      "links": [
+        ["Ma Bourse", "https://mabourse.enssup.gov.ma/programmes"]
+      ],
+      "on": ["vlir_uos", "ghent", "si"],
+      "off": []
+    },
+    "Senegal": {
+      "intro": "France is the best-signposted route from Senegal, and for courses outside the main platform the window opens on 1 April 2027.",
+      "sections": [
+        ["Dates from Campus France Sénégal", "Applications to courses connected to Études en France closed on 15 December 2026. For the rest, such as BTS, nursing schools and private institutions, you get your admission first, then file it on the platform between 1 April and 15 July 2027.", "You need a baccalauréat from 2026 or 2027, or a Senegalese degree accredited by ANAQ-Sup. With an Arabic-stream bac you also need B2 French. A forged document means a five-year ban."],
+        ["The interview isn't always needed", "Some files are complete enough that Campus France doesn't call you in. If it does, book within seven days of the email."],
+        ["Beyond France", "Senegal is on the lists of [Chevening](r:chevening-scholarships), the [Swedish Institute](r:swedish-institute-scholarships), [ICP Connect](r:vlir-uos-icp-connect-scholarships) in Belgium and [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship). Hungary's scheme has no agreement with Senegal."]
+      ],
+      "links": [
+        ["Campus France Sénégal: 2027 calendar (PDF)", "https://www.senegal.campusfrance.org/system/files/medias/documents/2026-10/Calendrier%20proc%C3%A9dure%20rentr%C3%A9e%202027%20(2).pdf"]
+      ],
+      "on": ["chevening", "si", "vlir_uos", "taiwanicdf"],
+      "off": ["stipendium_hungaricum"]
+    }
+  }
+}

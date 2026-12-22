@@ -1,0 +1,86 @@
+{
+  "_help": "What changes with the applicant's country when they travel or send papers, for the table on each /for/ page. Each rule names the countries on one side of it ('listed') and says what the two sides read; skip leaves the row out. {c} is the country's name.",
+  "as_of": "2026-12-22",
+  "rules": [
+    {
+      "id": "uk_tb",
+      "label": "TB test for a UK student visa",
+      "listed": ["Bangladesh", "Cambodia", "Cameroon", "China", "Ethiopia", "Ghana", "India", "Indonesia", "Kazakhstan", "Kenya", "Malaysia", "Mongolia", "Morocco", "Nepal", "Nigeria", "Pakistan", "Peru", "Philippines", "Rwanda", "Senegal", "South Africa", "South Korea", "Sri Lanka", "Tanzania", "Thailand", "Uganda", "Ukraine", "Uzbekistan", "Vietnam", "Zambia", "Zimbabwe"],
+      "yes": "Needed if you live in {c} and are going for six months or more",
+      "no": "Not needed from {c}",
+      "skip": ["United Kingdom", "Ireland"],
+      "source": ["GOV.UK: TB tests for visa applicants", "https://www.gov.uk/tb-test-visa/countries-where-you-need-a-tb-test-to-enter-the-uk"]
+    },
+    {
+      "id": "uk_english",
+      "label": "English proof for a UK student visa",
+      "listed": ["Australia", "Canada", "United States"],
+      "yes": "Not needed",
+      "no": "Needed",
+      "skip": ["United Kingdom", "Ireland"],
+      "source": ["GOV.UK: knowledge of English", "https://www.gov.uk/student-visa/knowledge-of-english"]
+    },
+    {
+      "id": "uk_atas",
+      "label": "ATAS certificate for some UK science and engineering courses",
+      "listed": ["Australia", "Canada", "France", "Germany", "Italy", "Japan", "Netherlands", "Poland", "Portugal", "South Korea", "Spain", "United States"],
+      "yes": "Not needed",
+      "no": "Needed",
+      "skip": ["United Kingdom", "Ireland"],
+      "source": ["GOV.UK: ATAS", "https://www.gov.uk/guidance/academic-technology-approval-scheme"]
+    },
+    {
+      "id": "fr_eef",
+      "label": "France: the Études en France platform",
+      "listed": ["Argentina", "Bangladesh", "Brazil", "Cambodia", "Cameroon", "Canada", "Chile", "China", "Colombia", "Egypt", "Ethiopia", "Ghana", "India", "Indonesia", "Iran", "Japan", "Jordan", "Kenya", "Malaysia", "Mexico", "Morocco", "Nepal", "Nigeria", "Peru", "Rwanda", "Senegal", "South Africa", "South Korea", "Thailand", "Türkiye", "Ukraine", "United Kingdom", "United States", "Vietnam"],
+      "yes": "Required if you live in {c}",
+      "no": "Not used in {c}",
+      "skip_group": "eu",
+      "source": ["Campus France: Études en France", "https://www.campusfrance.org/en/application-etudes-en-france-procedure"]
+    },
+    {
+      "id": "nl_mvv",
+      "label": "Netherlands: entry visa (MVV)",
+      "listed": ["Australia", "Canada", "Japan", "South Korea", "United Kingdom", "United States"],
+      "yes": "Not needed",
+      "no": "Needed before you travel",
+      "skip_group": "eu",
+      "source": ["IND: who doesn't need an MVV", "https://ind.nl/en/mvv-exemptions"]
+    },
+    {
+      "id": "nl_tb",
+      "label": "Netherlands: TB test after you arrive",
+      "listed": ["Bangladesh", "Cambodia", "Cameroon", "Ethiopia", "Ghana", "India", "Indonesia", "Kenya", "Malaysia", "Mongolia", "Nepal", "Nigeria", "Pakistan", "Peru", "Philippines", "Senegal", "South Africa", "Tanzania", "Thailand", "Uganda", "Vietnam", "Zambia", "Zimbabwe"],
+      "yes": "Needed",
+      "no": "Not needed",
+      "skip_group": "eu",
+      "source": ["IND: TB test exemptions (PDF)", "https://ind.nl/en/forms/7517.pdf"]
+    },
+    {
+      "id": "de_visa",
+      "label": "Germany: student visa before you travel",
+      "listed": ["Australia", "Brazil", "Canada", "Japan", "South Korea", "United Kingdom", "United States"],
+      "yes": "Not needed: apply for the residence permit once you're there",
+      "no": "Needed",
+      "skip_group": "eu",
+      "source": ["Make it in Germany: who can enter without a visa (PDF)", "https://www.make-it-in-germany.com/pdf-privileged-citizens"]
+    },
+    {
+      "id": "de_aps",
+      "label": "Germany: APS certificate",
+      "listed": ["China", "India", "Vietnam"],
+      "yes": "Needed with school or degree papers from {c}, except for a PhD",
+      "no": "",
+      "source": ["TUM: who needs an APS certificate", "https://www.tum.de/en/studies/application/application-info-portal/aps"]
+    }
+  ],
+  "apostille": {
+    "label": "Stamping documents for use abroad",
+    "source": ["Apostille Convention: member countries", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"],
+    "since": {
+      "Argentina": "1988-02-18", "Australia": "1995-03-16", "Bangladesh": "2025-03-30", "Brazil": "2016-08-14", "Canada": "2024-01-11", "Chile": "2016-08-30", "China": "2023-11-07", "Colombia": "2001-01-30", "France": "1965-01-24", "Germany": "1966-02-13", "India": "2005-07-14", "Indonesia": "2022-06-04", "Ireland": "1999-03-09", "Italy": "1978-02-11", "Japan": "1970-07-27", "Kazakhstan": "2001-01-30", "Mexico": "1995-08-14", "Mongolia": "2009-12-31", "Morocco": "2016-08-14", "Netherlands": "1965-10-08", "Pakistan": "2023-03-09", "Peru": "2010-09-30", "Philippines": "2019-05-14", "Poland": "2005-08-14", "Portugal": "1969-02-04", "Rwanda": "2024-06-05", "Senegal": "2023-03-23", "South Africa": "1995-04-30", "South Korea": "2007-07-14", "Spain": "1978-09-25", "Thailand": "2027-02-28", "Türkiye": "1985-09-29", "Ukraine": "2003-12-22", "United Kingdom": "1965-01-24", "United States": "1981-10-15", "Uzbekistan": "2012-04-15", "Vietnam": "2026-09-11"
+    },
+    "objections": ["Bangladesh", "China", "India", "Mongolia", "Morocco", "Pakistan", "Peru", "Philippines", "Rwanda", "Senegal", "Uzbekistan", "Vietnam"],
+    "outside": ["Cambodia", "Cameroon", "Egypt", "Ethiopia", "Ghana", "Iran", "Jordan", "Kenya", "Malaysia", "Nepal", "Nigeria", "Sri Lanka", "Tanzania", "Uganda", "Zambia", "Zimbabwe"]
+  }
+}

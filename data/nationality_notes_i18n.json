@@ -1,0 +1,248 @@
+{
+  "_help": "Translations of nationality_notes.json for the pages in nationality_i18n.json. of is the fingerprint of the English text a translation was made from: when the English changes, the build stops until the translation is updated and gets the new fingerprint.",
+  "languages": {
+    "es": {
+      "Mexico": {
+        "of": "c081c20457",
+        "intro": "Los mexicanos pueden llegar a la beca completa de Hungría por más de una puerta, y la secretaría de ciencia financia posgrados en el extranjero cada primavera.",
+        "sections": [
+          ["Las becas de la SECIHTI en el extranjero", "La convocatoria 2026 de posgrados en ciencia y humanidades recibió solicitudes del 23 de marzo al 22 de mayo, con resultados previstos para el 7 de agosto. Ten lista la carta de admisión y la constancia de idioma al empezar la primavera."],
+          ["Hungría: elige tu marco", "[Stipendium Hungaricum](r:stipendium-hungaricum) acepta a mexicanos nominados por la AMEXCID, la agencia de cooperación de la cancillería. También figuran como socios la Secretaría General Iberoamericana y la Alianza del Pacífico. Las áreas cambian de uno a otro, así que elige el marco antes que la carrera."],
+          ["Suecia y Taiwán", "México está en la lista del [Instituto Sueco](r:swedish-institute-scholarships) para maestrías y en la de [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship)."]
+        ]
+      },
+      "Colombia": {
+        "of": "eccd1dd9e3",
+        "intro": "COLFUTURO presta hasta 50.000 dólares para un posgrado en el exterior, y hasta el 65 % puede convertirse en beca si te gradúas y vuelves al país.",
+        "sections": [
+          ["Crédito Beca de COLFUTURO", "La convocatoria 2027 abre el 4 de enero, cierra el 4 de marzo y publica resultados el 18 de mayo. Necesitas nacionalidad colombiana, título de pregrado y un programa ya elegido. El segundo idioma solo se certifica si te seleccionan. La inscripción cuesta $75.000 y los elegidos tienen hasta el final de 2028 para legalizar."],
+          ["Hungría también pasa por el ICETEX", "Para [Stipendium Hungaricum](r:stipendium-hungaricum), todo colombiano debe postularse en el sistema del ICETEX al mismo tiempo que en la página húngara. Una sin la otra no sirve. Vale cualquier área y cualquier nivel."],
+          ["Suecia y Taiwán", "Los colombianos están en la lista del [Instituto Sueco](r:swedish-institute-scholarships) y en la de [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship), cuyo formulario en línea cierra el 15 de marzo de 2027."]
+        ]
+      },
+      "Peru": {
+        "of": "8df7662bd9",
+        "intro": "La Beca Generación del Bicentenario de Pronabec paga un posgrado en una de las 400 mejores universidades del mundo, sin límite de edad.",
+        "sections": [
+          ["Beca Generación del Bicentenario", "La convocatoria extraordinaria de 2026 ofreció 20 becas, 17 de maestría y 3 de doctorado, y cerró el 13 de noviembre. La universidad debe haber estado entre las 400 primeras de QS, ARWU o THE al menos una vez en los últimos cinco años. También piden dos años de experiencia y un ingreso familiar de hasta S/7,910 al mes por persona."],
+          ["Hungría", "Pronabec también lleva las nominaciones de [Stipendium Hungaricum](r:stipendium-hungaricum). Los peruanos pueden elegir cualquiera de las áreas ofrecidas."],
+          ["Bélgica, Suecia y Taiwán", "El Perú está en las listas de [ICP Connect](r:vlir-uos-icp-connect-scholarships), en Bélgica, del [Instituto Sueco](r:swedish-institute-scholarships) y de [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship). Gante también admite a peruanos en sus [becas de doctorado](r:ghent-university-doctoral-scholarships)."]
+        ]
+      },
+      "Argentina": {
+        "of": "651489536a",
+        "intro": "El ministerio argentino a cargo de educación comparte el costo de los posgrados con dos socios extranjeros: Fulbright y el gobierno de China.",
+        "sections": [
+          ["Maestría o doctorado en Estados Unidos", "El ministerio y Fulbright financian a graduados argentinos para una maestría o un doctorado en una universidad estadounidense. Quedan afuera los programas con práctica clínica, los MBA, el Juris Doctor y las carreras totalmente a distancia."],
+          ["Estudiar en China", "Otra convocatoria, junto con el China Scholarship Council, cubre maestrías, doctorados y cursos de idioma. Suele abrirse entre septiembre y noviembre, así que aprovechá el invierno para traducir los papeles."],
+          ["Hungría", "La dirección de relaciones internacionales del Ministerio de Capital Humano nomina para [Stipendium Hungaricum](r:stipendium-hungaricum), en cualquier área. Los argentinos también pueden usar los lugares de la Secretaría General Iberoamericana."],
+          ["Taiwán sí, Suecia no", "La Argentina está en la lista de [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship). El Instituto Sueco acepta a brasileños y colombianos, pero no a argentinos."]
+        ]
+      },
+      "Chile": {
+        "of": "5c2abac22d",
+        "intro": "Becas Chile no tuvo convocatoria para magíster en el extranjero en 2026, así que por ahora la salida son las becas de otros gobiernos.",
+        "sections": [
+          ["Si Becas Chile vuelve a abrir", "La ficha del gobierno pide una licenciatura de al menos ocho semestres o un título profesional de diez, y además un promedio de 5,0 o estar en el 30 % superior de tu generación. Ya debes estar aceptado en el magíster. Pueden postular chilenos y extranjeros con residencia definitiva, a cualquier país menos Chile."],
+          ["Hungría, por tres caminos", "[Stipendium Hungaricum](r:stipendium-hungaricum) tiene como socios a la AGCID, a la Alianza del Pacífico y a la Secretaría General Iberoamericana. Cada uno ofrece sus propias carreras. Por la AGCID vale cualquier área, desde el pregrado hasta el doctorado."],
+          ["Dónde no está Chile", "El Instituto Sueco, TaiwanICDF e ICP Connect, de Bélgica, no incluyen a los chilenos, aunque sí a los peruanos."]
+        ]
+      },
+      "Spain": {
+        "of": "3253eddc1d",
+        "intro": "La convocatoria Fulbright de máster y doctorado para españoles abre en enero y cierra en abril, 16 meses antes de que empiecen las clases.",
+        "sections": [
+          ["Fulbright desde Madrid", "La del curso 2027-28 estuvo abierta del 15 de enero al 14 de abril de 2026. Pedía nacionalidad española, un título obtenido entre enero de 2019 y septiembre de 2026 y un 97 en el TOEFL, un 7 en el IELTS o un 125 en Duolingo. Si apuntas a 2028, el examen de inglés es lo primero."],
+          ["Reino Unido y Oxford", "[Chevening](r:chevening-scholarships) admite a españoles en cualquier máster británico de un año, y la lista de [Weidenfeld-Hoffmann](r:oxford-weidenfeld-hoffmann-scholarships), en Oxford, incluye a España. Solo necesitas el visado: ni prueba de tuberculosis ni certificado ATAS."],
+          ["Las que puedes saltarte", "Muchas becas neerlandesas y nórdicas del tablero son descuentos de matrícula para estudiantes de fuera de la UE. Como español ya pagas la tarifa europea, más baja, así que no son para ti."]
+        ]
+      }
+    },
+    "pt": {
+      "Brazil": {
+        "of": "d92bb19974",
+        "intro": "A CAPES paga parte do doutorado no exterior. As bolsas integrais da Hungria também estão abertas, mas não por Brasília.",
+        "sections": [
+          ["Doutorado-sanduíche pela CAPES", "O PDSE financia de 4 a 9 meses numa universidade estrangeira enquanto você segue matriculado no Brasil. Quem escolhe primeiro é o seu programa de pós. Nesta rodada, a seleção interna ia até 16 de outubro de 2026, a CAPES recebeu inscrições de 20 de outubro a 18 de novembro, e a viagem começa em setembro de 2027."],
+          ["Hungria: o detalhe que confunde", "O acordo do Brasil para o [Stipendium Hungaricum](r:stipendium-hungaricum), a cargo do Instituto Guimarães Rosa, cobre só períodos de intercâmbio no mestrado e no doutorado. Para um curso completo, brasileiros se candidatam pela Secretaria-Geral Ibero-Americana."],
+          ["Alemanha sem visto antecipado", "Se a viagem é para estudar, o passaporte brasileiro permite entrar na Alemanha e pedir a autorização de residência lá. A regra não vale para quem vai assumir um emprego."],
+          ["Suécia e Taiwan", "O [Instituto Sueco](r:swedish-institute-scholarships) e a [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship) incluem o Brasil."]
+        ]
+      },
+      "Portugal": {
+        "of": "308d89ec0f",
+        "intro": "A FCT e a Fulbright pagam até 40 mil dólares no primeiro ano de um doutoramento nos Estados Unidos, e o concurso fecha a 15 de janeiro de 2027.",
+        "sections": [
+          ["FCT e Fulbright", "O concurso abrange doutoramentos e estadias de investigação nos Estados Unidos em 2027/2028. O formulário fecha às 23:59, hora de Lisboa, de 15 de janeiro. Pode candidatar-se sem carta de admissão, mas tem de a apresentar até 15 de abril de 2027."],
+          ["Estudar no Reino Unido", "Os portugueses precisam de visto, mas não do teste de tuberculose nem do certificado ATAS. A [Chevening](r:chevening-scholarships) paga um mestrado de um ano e inclui Portugal."],
+          ["Estudar em Oxford", "As bolsas [Weidenfeld-Hoffmann](r:oxford-weidenfeld-hoffmann-scholarships) aceitam portugueses e cobrem propinas e despesas de vida."],
+          ["A Hungria não é opção", "Portugal não é parceiro do Stipendium Hungaricum, embora o Brasil seja."]
+        ]
+      }
+    },
+    "fr": {
+      "France": {
+        "of": "55a0d07094",
+        "intro": "Une bourse sur critères sociaux ne se dépense pas forcément en France. Elle peut vous suivre dans tout pays du Conseil de l'Europe.",
+        "sections": [
+          ["Partir avec sa bourse", "Vous gardez la bourse sur critères sociaux si vous étudiez dans un pays du Conseil de l'Europe, ce qui comprend le Royaume-Uni, la Suisse, la Norvège et la Türkiye en plus de l'UE. L'établissement doit être officiellement reconnu sur place et la formation doit mener à un diplôme national."],
+          ["Les bourses faites pour ceux qui viennent en France", "[Eiffel](r:eiffel-excellence-scholarship) est fermée aux Français, et la bourse [Émile Boutmy](r:sciences-po-emile-boutmy-scholarship) de Sciences Po s'adresse aux étudiants hors UE."],
+          ["Celles qui citent la France", "[Chevening](r:chevening-scholarships) pour un master au Royaume-Uni, [Fulbright](r:fulbright-foreign-student-program) pour les États-Unis et [Weidenfeld-Hoffmann](r:oxford-weidenfeld-hoffmann-scholarships) à Oxford. Pour le Royaume-Uni il faut un visa, mais ni test de tuberculose ni certificat ATAS."]
+        ]
+      },
+      "Senegal": {
+        "of": "f4bb67ea47",
+        "intro": "La France est la voie la mieux balisée depuis le Sénégal, et pour les formations hors plateforme la fenêtre s'ouvre le 1er avril 2027.",
+        "sections": [
+          ["Les dates de Campus France Sénégal", "Les candidatures aux formations reliées à Études en France ont fermé le 15 décembre 2026. Pour les autres, comme les BTS, les écoles d'infirmiers ou le privé, vous obtenez d'abord l'admission, puis vous déposez le dossier sur la plateforme entre le 1er avril et le 15 juillet 2027.", "Il faut un bac de 2026 ou 2027, ou un diplôme sénégalais accrédité par l'ANAQ-Sup. Avec un bac arabe L-AR, le niveau B2 de français est aussi demandé. Un faux document entraîne cinq ans d'exclusion."],
+          ["L'entretien n'est pas toujours obligatoire", "Certains dossiers sont assez complets pour que Campus France ne vous convoque pas. Sinon, prenez rendez-vous dans les sept jours qui suivent le courriel."],
+          ["Ailleurs qu'en France", "Le Sénégal figure sur les listes de [Chevening](r:chevening-scholarships), de l'[Institut suédois](r:swedish-institute-scholarships), d'[ICP Connect](r:vlir-uos-icp-connect-scholarships) en Belgique et de [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship). La bourse hongroise n'a pas d'accord avec le Sénégal."]
+        ]
+      },
+      "Cameroon": {
+        "of": "471c9b1124",
+        "intro": "Le ministère de l'Enseignement supérieur répartit les bourses offertes par les pays partenaires. L'Algérie en a proposé 205 à elle seule pour 2026/2027.",
+        "sections": [
+          ["205 places en Algérie", "Elles couvrent les études universitaires et post-universitaires. Le ministère a aussi publié 150 bourses partielles dans des universités indiennes, proposées par l'IAESTE. Les deux offres sont sorties sous forme de communiqués sur sa page des bourses, et c'est là que paraîtront les suivantes."],
+          ["Ni sur la liste de Chevening, ni sur celle de la Hongrie", "Le Cameroun est membre du Commonwealth, mais Chevening, les bourses de master du Commonwealth et Stipendium Hungaricum ne l'incluent pas. Les [bourses Queen Elizabeth](r:queen-elizabeth-commonwealth-scholarships), si, avec un cycle qui ferme le 13 janvier 2027."],
+          ["La Belgique et la Banque mondiale", "[ICP Connect](r:vlir-uos-icp-connect-scholarships) et [Gand](r:ghent-university-doctoral-scholarships) acceptent les Camerounais. La bourse [Japon/Banque mondiale](r:joint-japan-world-bank-graduate-scholarship) aussi."]
+        ]
+      },
+      "Morocco": {
+        "of": "f71c5e03a5",
+        "intro": "La Hongrie réserve jusqu'à 165 bourses complètes aux Marocains pour 2027-2028. Sur Ma Bourse, le portail du ministère, la clôture est au 15 janvier.",
+        "sections": [
+          ["Ce que propose Ma Bourse", "En plus de la [Hongrie](r:stipendium-hungaricum), qui couvre licence, cycle long, master et doctorat en anglais ou en hongrois, la Chine offre quatre places de master et de doctorat jusqu'au 18 janvier 2027. Le programme chinois Youth of Excellence compte 200 places de master pour des fonctionnaires du monde entier, jusqu'au 29 mars."],
+          ["La France", "Si vous vivez au Maroc, vous passez par Études en France. Si vous préparez un bac français ou européen, vous saisissez aussi vos vœux sur Parcoursup."],
+          ["La Belgique et la Suède", "[ICP Connect](r:vlir-uos-icp-connect-scholarships), [Gand](r:ghent-university-doctoral-scholarships) et l'[Institut suédois](r:swedish-institute-scholarships) citent tous le Maroc, qui figure ainsi sur plus de listes européennes que l'Algérie ou la Tunisie."]
+        ]
+      }
+    },
+    "de": {
+      "Germany": {
+        "of": "8f80f5416a",
+        "intro": "Auslands-BAföG kann ein ganzes Studium in einem anderen EU-Land oder in der Schweiz bezahlen, vom ersten bis zum letzten Semester.",
+        "sections": [
+          ["BAföG für einen Abschluss im Ausland", "Außerhalb der EU und der Schweiz ist normalerweise nach einem Jahr Schluss, aber dieses Jahr darf auch ein kompletter einjähriger Master sein. Zum üblichen Satz kommen bis zu 5.600 Euro Studiengebühren für höchstens ein Jahr und Reisekosten: 250 Euro je Strecke in Europa, 500 Euro außerhalb."],
+          ["Auch nach einer Absage lohnt der Antrag", "Im Ausland gelten höhere Bedarfssätze. Wer in Deutschland wegen des Einkommens der Eltern leer ausgeht, kann für ein Studium im Ausland trotzdem berechtigt sein."],
+          ["Großbritannien und USA", "Für Großbritannien brauchen Deutsche ein Visum, aber weder Tuberkulosetest noch ATAS-Zertifikat. [Chevening](r:chevening-scholarships) und [Fulbright](r:fulbright-foreign-student-program) führen Deutschland beide auf."]
+        ]
+      }
+    },
+    "it": {
+      "Italy": {
+        "of": "7a71b09e9e",
+        "intro": "La Farnesina paga agli italiani un master di un anno in una scuola europea di diritto e governance con campus in Grecia, Portogallo e Georgia.",
+        "sections": [
+          ["Sei posti alla ELGS", "Per il 2026-27 il ministero ha offerto sei borse, riservate ai cittadini italiani, alla European Law and Governance School. I corsi sono in inglese e in presenza. L'LLM in EU Law e il master in Governance si tengono a Legraina, vicino ad Atene, e la scuola insegna anche a Cascais e a Tbilisi. I titoli sono riconosciuti in Italia."],
+          ["Fulbright a Roma", "L'Italia ha una propria commissione [Fulbright](r:fulbright-foreign-student-program), che gestisce i concorsi per gli italiani diretti nelle università americane."],
+          ["In Italia e nel Regno Unito", "La [borsa di eccellenza di Padova](r:padua-international-excellence-scholarship) e gli [esoneri della Bocconi](r:bocconi-tuition-waivers) presenti su questo sito sono per studenti internazionali, non per italiani. [Chevening](r:chevening-scholarships) invece accetta gli italiani per un master britannico."]
+        ]
+      }
+    },
+    "pl": {
+      "Poland": {
+        "of": "067ae9e7e0",
+        "intro": "Program im. Bekkera, prowadzony przez NAWA, wysyła polskich doktorantów i naukowców za granicę nawet na dwa lata, do wybranego przez nich kraju.",
+        "sections": [
+          ["Program im. Bekkera", "Wyjazdy trwają od 3 do 24 miesięcy. Program jest dla osób, które już robią doktorat lub pracują naukowo, więc daje czas za granicą w trakcie kariery w Polsce, a nie opłaca studiów licencjackich czy magisterskich w innym kraju."],
+          ["Tajwan", "Polska jest jednym z nielicznych krajów UE na liście [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship), czyli pełnych studiów pierwszego stopnia, magisterskich lub doktoranckich po angielsku. Formularz zamyka się 15 marca 2027."],
+          ["Wielka Brytania i USA", "[Chevening](r:chevening-scholarships) i [Fulbright](r:fulbright-foreign-student-program) przyjmują Polaków. Do Wielkiej Brytanii potrzebna jest wiza, ale nie certyfikat ATAS ani badanie na gruźlicę."],
+          ["Węgry odpadają", "Stipendium Hungaricum działa przez kraje partnerskie, a Polska nim nie jest."]
+        ]
+      }
+    },
+    "uk": {
+      "Ukraine": {
+        "of": "1594d8cd0d",
+        "intro": "Повна стипендія Угорщини відкрита для українців у медицині, інженерії, педагогіці та інших галузях. Право доступне лише в магістратурі.",
+        "sections": [
+          ["Угорщина: які галузі", "Для українців [Stipendium Hungaricum](r:stipendium-hungaricum) охоплює бакалаврат з аграрних, гуманітарних і соціальних наук, ІТ, економіки, інженерії, охорони здоров'я, педагогіки, спорту, природничих наук і мистецтва. Права серед них немає, але його можна вивчати в магістратурі. Аспірантура можлива в будь-якій галузі. Кандидатів висуває Міністерство освіти і науки."],
+          ["Швеція, Бельгія та Нідерланди", "[Шведський інститут](r:swedish-institute-scholarships), [докторські стипендії Гента](r:ghent-university-doctoral-scholarships) і [стипендія Еріка Блеймінка](r:eric-bleumink-fellowship-groningen) в Гронінгені мають Україну у своїх списках."],
+          ["Світовий банк", "Україна є у списку [спільної стипендії Японії та Світового банку](r:joint-japan-world-bank-graduate-scholarship) для тих, хто вже працює у сфері розвитку. Перше вікно 2027 року відкривається 18 січня, але спершу потрібен вступ на одну з її магістерських програм."]
+        ]
+      }
+    },
+    "vi": {
+      "Vietnam": {
+        "of": "68491b4ff3",
+        "intro": "Việt Nam gia nhập Công ước Apostille từ ngày 11 tháng 9 năm 2026, nên hồ sơ du học bớt được một bước rất lâu.",
+        "sections": [
+          ["Giấy tờ đơn giản hơn", "Bằng tốt nghiệp Việt Nam có dấu apostille nay được chấp nhận ở phần lớn các nước thành viên mà không cần đến đại sứ quán của họ. Một số nước phản đối việc Việt Nam gia nhập, vì vậy hãy hỏi từng trường xem họ nhận loại chứng thực nào."],
+          ["Hungary: đăng ký qua Bộ", "Với [Stipendium Hungaricum](r:stipendium-hungaricum), bạn phải nộp hai nơi: trên trang của Hungary và trên hệ thống trực tuyến của Cục Hợp tác Quốc tế, Bộ Giáo dục và Đào tạo. Cả hai đóng cùng ngày. Mọi bậc học và mọi ngành đều mở."],
+          ["Đức yêu cầu chứng nhận APS", "Nếu có bằng tốt nghiệp phổ thông hoặc bằng đại học Việt Nam, bạn cần chứng nhận APS trước khi trường Đức xét hồ sơ cử nhân hoặc thạc sĩ. Ứng viên tiến sĩ thì không cần."],
+          ["Các học bổng khác có Việt Nam", "[ICP Connect](r:vlir-uos-icp-connect-scholarships) của Bỉ và [Viện Thụy Điển](r:swedish-institute-scholarships) đều có Việt Nam trong danh sách."]
+        ]
+      }
+    },
+    "id": {
+      "Indonesia": {
+        "of": "19f859fa5c",
+        "intro": "LPDP, dana pendidikan Kementerian Keuangan, menanggung seluruh biaya S2 atau S3 di luar negeri. Sebagai gantinya, kamu pulang dan berkarya di Indonesia.",
+        "sections": [
+          ["LPDP", "Batas usia per 31 Desember pada tahun pendaftaran adalah 35 tahun untuk magister dan 40 tahun untuk doktor, lebih longgar bagi dosen tetap. Putaran umum terakhir menerima pendaftaran dari 30 Juni sampai 31 Juli 2026.", "LPDP meminta komitmen tertulis untuk kembali ke Indonesia beserta rencana kontribusimu. Pada jalur khusus universitas unggulan, pendaftar magister harus sudah melampirkan surat penerimaan saat mendaftar. Pendaftar doktor boleh menyusul."],
+          ["Hungaria tanpa formulir kedua", "Pelamar Indonesia cukup mendaftar [Stipendium Hungaricum](r:stipendium-hungaricum) di situs Hungaria. Kementerian tidak meminta berkas terpisah, dan semua bidang terbuka."],
+          ["Juga terbuka untuk Indonesia", "Indonesia ada di daftar [Swedish Institute](r:swedish-institute-scholarships), [ICP Connect di Belgia](r:vlir-uos-icp-connect-scholarships), dan [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship)."]
+        ]
+      }
+    },
+    "ja": {
+      "Japan": {
+        "of": "a9304ad606",
+        "intro": "JASSOは海外の大学院で学位を取るための奨学金を出しています。ただし本当の締切は在籍・出身大学の学内締切で、JASSOの締切より先に来ます。",
+        "sections": [
+          ["JASSOの大学院学位取得型", "2027年4月から2028年3月に支援を始める人の募集は、エントリーが2026年10月1日、書類提出が10月8日で締め切られました。応募は原則として日本の大学を通すため、大学ごとの締切はもっと早くなります。面接は1月23日から25日のいずれか1日、結果は3月上旬の予定です。"],
+          ["ハンガリー政府奨学金は分野が決まっています", "[Stipendium Hungaricum](r:stipendium-hungaricum)で日本人が選べるのは、保健、芸術・音楽、理学、情報・工学、経営・ヨーロッパ研究などです。博士課程は英語で学べる分野ならどれでも応募できます。"],
+          ["入国の手続きが少なくて済みます", "ドイツへは事前のビザなしで入国し、現地で滞在許可を申請できます。オランダも入国ビザは不要です。イギリスでは、理系の一部科目に必要なATASの審査が免除されます。"],
+          ["日本国籍では応募できないもの", "[文部科学省の国費留学生制度](r:mext-japanese-government-scholarship)は外国人を日本に招く制度なので、日本人は対象外です。"]
+        ]
+      }
+    },
+    "ko": {
+      "South Korea": {
+        "of": "707409b4cd",
+        "intro": "정부는 국비유학생 선발로 대학원 유학을 지원합니다. 1차 서류심사 100점 가운데 20점이 한국사입니다.",
+        "sections": [
+          ["선발 방식", "국립국제교육원은 1차에서 외국어, 한국사, 성적, 전공 관련 활동, 수학계획서를 20점씩 평가합니다. 2차 면접도 100점이며, 그중 40점이 책임감과 창의력, 의지력, 발전 가능성입니다.", "2026년에는 5월 7일부터 20일까지 원서를 받았고, 1차 합격자를 6월 22일, 최종 합격자를 7월 20일에 발표했습니다. 면접은 7월 10일이었습니다. 지원하려는 학위 과정에 이미 해외에서 재학 중이면 지원할 수 없습니다."],
+          ["헝가리는 원서 하나로", "한국인은 [Stipendium Hungaricum](r:stipendium-hungaricum)을 헝가리 사이트에서만 신청합니다. 한국 측 협력 기관은 국립국제교육원이지만 별도 서류를 받지 않으며, 모든 분야가 열려 있습니다."],
+          ["비자를 미리 받지 않아도 되는 나라", "한국인은 독일과 네덜란드에 사전 비자 없이 입국해 유학을 시작할 수 있습니다."]
+        ]
+      }
+    },
+    "tr": {
+      "Türkiye": {
+        "of": "2406bfdc75",
+        "intro": "Türkiye, 1416 sayılı Kanun kapsamında yurt dışında yüksek lisans ve doktora masraflarını karşılıyor; karşılığında sizi gönderen kurumda çalışıyorsunuz.",
+        "sections": [
+          ["1416 bursları", "Millî Eğitim Bakanlığı 2026'da 509 kontenjan açtı. Her kontenjan, o alanda uzmana ihtiyaç duyan bir üniversiteye veya kamu kurumuna bağlı. Zorunlu hizmet diplomadan sonra başlıyor. Başvurular 2 ile 22 Aralık arasında REBUS üzerinden alındı; sonraki dönemin tercih tablolarına yılın aynı döneminde bakın."],
+          ["Macaristan", "[Stipendium Hungaricum](r:stipendium-hungaricum) için adayları Bakanlığın Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü belirliyor. Türkiye'den başvuranlar için tek kademeli yüksek lisans yalnızca tıp ve sağlık alanlarını kapsıyor. Doktora her alanda yapılabiliyor."],
+          ["Türk vatandaşlarına kapalı olan", "[Türkiye Bursları](r:turkiye-burslari) yurt dışından gelen yabancılar için, bu yüzden onu geçin."],
+          ["Tayvan", "Türkiye, 2027 için İngilizce 35 program sunan [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship) listesinde."]
+        ]
+      }
+    },
+    "th": {
+      "Thailand": {
+        "of": "b0245aefa4",
+        "intro": "ตั้งแต่วันที่ 28 กุมภาพันธ์ 2027 เอกสารไทยใช้ตราประทับ Apostille ได้ แต่ถ้ากำหนดส่งของคุณมาก่อนวันนั้น ยังต้องรับรองเอกสารผ่านสถานทูตตามเดิม",
+        "sections": [
+          ["วางแผนเรื่องเอกสาร", "อนุสัญญา Apostille มีผลกับประเทศไทยในวันที่ 28 กุมภาพันธ์ 2027 ทุนที่ปิดรับในเดือนมกราคมและกุมภาพันธ์ยังต้องใช้การรับรองตามที่สถานทูตกำหนด จึงควรขอเอกสารตั้งแต่ตอนนี้ ส่วนทุนที่ปิดหลังจากนั้น Apostille อาจช่วยให้ไม่ต้องไปสถานทูต"],
+          ["ฮังการี: สมัครที่เดียว เฉพาะหลักสูตรเต็ม", "คนไทยสมัคร [Stipendium Hungaricum](r:stipendium-hungaricum) ผ่านเว็บไซต์ของฮังการีเท่านั้น ไม่ต้องส่งใบสมัครแยกให้กระทรวงในกรุงเทพฯ แต่ต้องเรียนจนจบหลักสูตร เพราะข้อตกลงกับไทยไม่รวมการไปแลกเปลี่ยนเป็นภาคการศึกษา"],
+          ["ทุนที่มีชื่อประเทศไทย", "[สถาบันสวีเดน](r:swedish-institute-scholarships) และ [TaiwanICDF](r:taiwanicdf-international-higher-education-scholarship) รับคนไทย ส่วน Australia Awards และทุนของเครือจักรภพไม่รับ"]
+        ]
+      }
+    },
+    "zh": {
+      "China": {
+        "of": "953a09c65f",
+        "intro": "国家留学基金委大规模资助出国读博，但它支付的是生活费，不是学费，所以还需要一份学费减免。",
+        "sections": [
+          ["国家建设高水平大学公派研究生项目", "2026年计划选派6600人：攻读博士学位36至48个月，联合培养博士6至24个月。申请人自己联系国外大学，年龄不超过35岁。网上报名时间为3月10日至4月1日。", "这个项目不资助学费，因此最适合博士阶段不收学费或免学费的大学。"],
+          ["去德国先办APS", "持中国高中或大学学历申请德国本科或硕士，需要先通过APS审核。申请博士的人不需要。"],
+          ["匈牙利", "留学基金委也负责推荐[匈牙利政府奖学金](r:stipendium-hungaricum)的人选。本科和硕士限定专业领域，博士不限专业。"],
+          ["中国公民不能申请的", "富布赖特学生项目、瑞典学会奖学金和根特大学博士奖学金的国家名单里都没有中国。"]
+        ]
+      }
+    }
+  }
+}

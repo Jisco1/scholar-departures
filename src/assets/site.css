@@ -564,7 +564,11 @@ img, svg { max-width: 100%; }
 .nat-index { list-style: none; padding-left: 0 !important; columns: 2 220px; column-gap: 32px; }
 .nat-index li { break-inside: avoid; margin-bottom: 6px; }
 .lang-links { margin-top: 12px; font-size: 14px; }
+.page-head .lede + p { margin-top: 18px; }
 .lang-links a { color: var(--brass); }
+.section-title { font-family: var(--serif); font-weight: 400; font-size: 28px; line-height: 1.25; color: var(--text); margin: 1.8em 0 .7em; }
+/* Georgia has no Vietnamese letters on Windows, so its accents land beside the vowel */
+:root:lang(vi) { --serif: 'Palatino Linotype', 'Times New Roman', serif; }
 
 /* partners: the small card on the home page and the panels on /partners/ */
 .partner-strip { padding-top: 36px; }

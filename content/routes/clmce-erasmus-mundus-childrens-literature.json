@@ -10,7 +10,7 @@
   "eligibility": [
     "Students from all over the world; up to 90 scholarships over four editions, no more than six per nationality.",
     "An upper second (2:1) or equivalent in English or another modern language, literature, history, film and media, childhood studies, anthropology, sociology, library and information studies, or arts or humanities education.",
-    "English: IELTS Academic 6.5 with no part below 6.0. Glasgow exempts only degrees from the UK's majority English-speaking countries, which leaves out Ghana and Nigeria.",
+    "English: IELTS Academic 6.5 with no part below 6.0. Glasgow exempts only degrees from the UK's majority English-speaking countries. An English-taught degree from anywhere else doesn't count.",
     "Preference goes to applicants without a master's."
   ],
   "how_to_apply": [
@@ -55,8 +55,8 @@
       "a": "The first semester is at the University of Glasgow; later mobility is at Aarhus, Nantes, Tilburg or Wrocław, with optional summer schools in Vancouver or Mainz and Frankfurt."
     },
     {
-      "q": "Do Ghanaian applicants need IELTS for CLMCE?",
-      "a": "Yes. Glasgow only exempts degrees from the UK's majority English-speaking countries."
+      "q": "My degree was taught in English. Do I still need IELTS for CLMCE?",
+      "a": "Yes, unless you earned it in one of the UK's majority English-speaking countries, which are the only ones Glasgow exempts."
     }
   ],
   "related": [

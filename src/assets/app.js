@@ -747,9 +747,9 @@
     var list = document.getElementById("dirList");
     list.innerHTML = out.length
       ? out.slice(pg.start, pg.end).map(dirRowHTML).join("")
-      : '<div class="dir-empty">' + (genericOnly ? "Type a university, city or country to search the directory, like “Ghana” or “Harvard”."
+      : '<div class="dir-empty">' + (genericOnly ? "Type a university, city or country to search the directory, like “Japan” or “Harvard”."
         : dirLoading && !dirFull ? "Loading every university…"
-        : "No universities match. Try a country name like “Ghana”.") + "</div>";
+        : "No universities match. Try a country name like “Japan”.") + "</div>";
     var range = rangeText(pg);
     document.getElementById("dirCount").textContent = !out.length ? (genericOnly || (dirLoading && !dirFull) ? "" : "No matching universities")
       : (needle || dirState.region !== "All" || dirState.country || dirState.level || dirState.field) ? range + " of " + out.length.toLocaleString("en-US") + " matching"

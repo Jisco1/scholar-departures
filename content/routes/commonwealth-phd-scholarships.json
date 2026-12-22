@@ -1,7 +1,7 @@
 {
   "summary": "The UK's Commonwealth Scholarship Commission funds PhDs at UK universities for citizens of the Commonwealth's least developed and most fragile countries, among them Nigeria, Bangladesh, Pakistan, Uganda and Zambia. It pays full tuition, a stipend of £1,712 a month (£2,000 in London) for 36 months, flights and other allowances. You apply through a nominator in your country, not to the Commission. The 2027–28 round closed on 20 October 2026.",
   "meta_title": "Commonwealth PhD Scholarships: who can apply and the next round",
-  "meta_description": "UK PhD funding for citizens of 17 Commonwealth countries including Nigeria: full fees, £1,712 a month, flights. How nomination works and when it opens.",
+  "meta_description": "UK PhD funding for citizens of 17 Commonwealth countries, from Bangladesh to Zambia: full fees, £1,712 a month, flights. How nomination works and when it opens.",
   "covers": [
     "Full tuition fees, by agreement between the Commission and the UK university.",
     "A stipend of £1,712 a month, or £2,000 a month at London universities.",
@@ -12,7 +12,7 @@
     "Citizens of, or refugees in, an eligible country who live there permanently: Bangladesh, The Gambia, Kiribati, Lesotho, Malawi, Mozambique, Nigeria, Pakistan, Rwanda, Sierra Leone, Solomon Islands, Sri Lanka, Tanzania, Togo, Tuvalu, Uganda and Zambia.",
     "A first degree of at least upper second-class (2:1) honours, or a lower second plus a relevant postgraduate qualification.",
     "No age limit. For a 2027 start you must not have registered for a PhD before September or October 2026.",
-    "Ghana and Kenya are not on the list."
+    "India, Ghana, Kenya, South Africa, Malaysia and Jamaica are among the Commonwealth countries not on the list."
   ],
   "how_to_apply": [
     "Apply to a nominator, usually your country's national nominating agency or a selected NGO; the Commission does not accept direct applications.",
@@ -24,7 +24,7 @@
     "Nominating agencies set their own, earlier deadlines.",
     "Split-site PhD Scholarships for low and middle income countries are paused for 2026 and 2027.",
     "Funding covers 36 months of full-time study only.",
-    "Ghana and Kenya are not eligible for this PhD scheme; their citizens can look at the Commonwealth Master's Scholarships."
+    "Most Commonwealth countries are not eligible for this PhD scheme; check the Commonwealth Master's Scholarships, whose list is different."
   ],
   "costs": [
     [
@@ -47,8 +47,8 @@
   ],
   "faq": [
     {
-      "q": "Can Ghanaians apply for the Commonwealth PhD Scholarship?",
-      "a": "No. Ghana is not on the list of eligible countries for the PhD scheme. Nigeria, Uganda, Zambia, Malawi and Rwanda are among the African countries that are."
+      "q": "Which countries can apply for the Commonwealth PhD Scholarship?",
+      "a": "17: Bangladesh, Pakistan and Sri Lanka in Asia; Kiribati, Solomon Islands and Tuvalu in the Pacific; and The Gambia, Lesotho, Malawi, Mozambique, Nigeria, Rwanda, Sierra Leone, Tanzania, Togo, Uganda and Zambia in Africa."
     },
     {
       "q": "How do I apply?",
