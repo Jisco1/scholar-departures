@@ -3366,7 +3366,7 @@
     "approx": false
   },
   {
-    "last_verified": "2026-11-02",
+    "last_verified": "2026-12-22",
     "content_hash": null,
     "needs_review": false,
     "slug": "mbzuai-graduate-scholarships",
@@ -3387,7 +3387,7 @@
       "PhD"
     ],
     "funding": "Free tuition, a monthly stipend of AED 15,500 (M.Sc.) or AED 17,500 (Ph.D.) for international students, a yearly return flight home and health insurance.",
-    "deadline": "Dec 15, 2026, 5 p.m. Gulf time, for fall 2027 (Computational Biology: Jan 22, 2027)",
+    "deadline": "For fall 2027, 5 p.m. Gulf time: Computational Biology Jan 22, 2027 · M.Sc. Human-Computer Interaction Feb 28, 2027 · other programmes closed Dec 15, 2026",
     "link": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
     "deadlines": [
       {
@@ -3401,6 +3401,12 @@
         "m": 1,
         "d": 22,
         "for": "Computational Biology"
+      },
+      {
+        "y": 2027,
+        "m": 2,
+        "d": 28,
+        "for": "M.Sc. Human-Computer Interaction"
       }
     ],
     "approx": false

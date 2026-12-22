@@ -1,7 +1,7 @@
 {
-  "summary": "Mohamed bin Zayed University of Artificial Intelligence in Abu Dhabi offers fully funded M.Sc. and Ph.D. programmes in artificial intelligence. International students receive free tuition, a monthly stipend, a yearly flight home and health insurance. Most applications for fall 2027 close on 15 December 2026.",
+  "summary": "Mohamed bin Zayed University of Artificial Intelligence in Abu Dhabi offers fully funded M.Sc. and Ph.D. programmes in artificial intelligence. International students receive free tuition, a monthly stipend, a yearly flight home and health insurance. Most applications for fall 2027 closed on 15 December 2026; Computational Biology is open until 22 January 2027 and the M.Sc. in Human-Computer Interaction until 28 February.",
   "meta_title": "MBZUAI scholarship 2027: funded AI master's and PhD in Abu Dhabi",
-  "meta_description": "MBZUAI in Abu Dhabi funds M.Sc. and Ph.D. students in AI with free tuition and a monthly stipend of AED 15,500 or 17,500. Apply by 15 December 2026.",
+  "meta_description": "MBZUAI in Abu Dhabi funds M.Sc. and Ph.D. students in AI with free tuition and a monthly stipend of AED 15,500 or 17,500. Two programmes stay open into 2027.",
   "covers": [
     "Free tuition on the M.Sc. and Ph.D. programmes.",
     "A monthly stipend for international students: AED 15,500 for the M.Sc., AED 17,500 for the Ph.D.",
@@ -16,9 +16,10 @@
   ],
   "how_to_apply": [
     "Choose one programme: only one application per admission cycle is processed.",
-    "Apply through the MBZUAI portal, which opened on 7 September 2026, or 30 September for Computational Biology.",
+    "Apply through the MBZUAI portal. Computational Biology and Human-Computer Interaction are the funded programmes still open.",
     "Take the screening exam, then pay the AED 200 application fee.",
-    "Submit by 5 p.m. Gulf time on 15 December 2026, or 22 January 2027 for Computational Biology. Shortlisted applicants have a technical interview. Decisions come by 31 March 2027, and you reply by 15 April."
+    "Submit by 5 p.m. Gulf time: 22 January 2027 for the M.Sc. or Ph.D. in Computational Biology, 28 February 2027 for the M.Sc. in Human-Computer Interaction. Shortlisted applicants have a technical interview.",
+    "Decisions come by 31 March 2027 and you reply by 15 April, except in Human-Computer Interaction, where they come by 15 May and you reply by 30 May."
   ],
   "watch_out": [
     "The Master in Applied Artificial Intelligence is fee-based, at AED 170,000 in total, and carries no funding. Its deadline is 28 February 2027.",
@@ -59,7 +60,7 @@
     },
     {
       "q": "When is the MBZUAI deadline for fall 2027?",
-      "a": "15 December 2026 at 5 p.m. Gulf time for most graduate programmes, and 22 January 2027 for Computational Biology."
+      "a": "It was 15 December 2026 for most graduate programmes. Computational Biology closes on 22 January 2027 and the M.Sc. in Human-Computer Interaction on 28 February 2027, both at 5 p.m. Gulf time."
     },
     {
       "q": "How much is the MBZUAI stipend?",
@@ -82,5 +83,5 @@
       "url": "https://mbzuai.ac.ae/admissions-aid"
     }
   ],
-  "reviewed": "2026-11-02"
+  "reviewed": "2026-12-22"
 }

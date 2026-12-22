@@ -3662,9 +3662,11 @@ def build_partners():
 <p class="lede">Services for the step after your admission letter.</p></div>
 <div class="partner-list">{"".join(partner_card(p, root) for p in PARTNERS)}</div></div>"""
     LASTMOD["partners/"] = DATES.get("routes")
+    if len(PARTNERS) < 3:  # one card is too little to be a search result of its own; the offer page is indexed
+        NOINDEX.add("partners/")
     write("partners/", page("partners/", "Partners for students going abroad",
                             "Services for international students after the admission letter: Fintiba's blocked account and health insurance for Germany.",
-                            body, root=root, nav="partners/",
+                            body, root=root, nav="partners/", noindex=len(PARTNERS) < 3,
                             jsonld=[breadcrumb_ld([("", "Home"), ("partners/", "Partners")])]))
 
 

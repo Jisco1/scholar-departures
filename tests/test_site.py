@@ -812,6 +812,15 @@ class BuiltSite(unittest.TestCase):
             rule = json.loads((self.dir / "data" / "eligibility.json").read_text(encoding="utf-8"))["routes"][boarding.group(1)]
             self.assertEqual(boarding.group(2), "Any country" if rule.get("all") else "Eligible countries")
 
+    def test_no_nearly_empty_page_is_offered_to_search(self):
+        # AdSense turned the site down for low value content in Oct 2026; /partners/ was a single card in the index
+        sitemap = (self.site / "sitemap.xml").read_text(encoding="utf-8")
+        for url in re.findall(r"<loc>https://degreestep\.com/([^<]*)</loc>", sitemap):
+            page = self.pages[self.site / url / "index.html"]
+            main = re.sub(r"<(script|style|svg|template)\b.*?</\1>", " ", re.search(r"<main.*?</main>", page, re.S).group(0), flags=re.S)
+            text = re.sub(r"\s+", " ", html_mod.unescape(re.sub(r"<[^>]+>", " ", main)))
+            self.assertGreater(len(text), 350, url or "home")  # characters, as Chinese, Japanese and Thai have no spaces
+
     def test_updated_news_says_so(self):
         # a rewritten story shows its new date to readers, to Google and in the sitemap, and keeps its first one
         stories = json.loads((self.dir / "content" / "news.json").read_text(encoding="utf-8"))

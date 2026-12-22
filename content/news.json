@@ -141,11 +141,11 @@
     "date": "2026-11-26",
     "category": "Funding",
     "art": "scholarship",
-    "title": "Warwick offers up to 80 funded PhD scholarships for 2027, and the deadline is 10 December",
-    "summary": "The University of Warwick has opened its 2027 PhD scholarship competition. Its Chancellor's streams, open to any nationality, pay full international fees, a UKRI-rate stipend for 3.5 years and a £5,000 research grant.",
-    "meta_title": "Warwick PhD scholarships 2027: 80 places, 10 December deadline",
-    "meta_description": "Warwick's 2027 PhD scholarships: full fees for any nationality, a UKRI-rate stipend and £5,000 for research. PhD application by 7 December 2026.",
-    "why": "Fully funded PhD places open to international students are rare in the UK, and Warwick's course deadline comes before the scholarship deadline, so applicants have less time than the headline date suggests.",
+    "title": "Warwick's 2027 PhD scholarships have closed: what applicants wait for now",
+    "summary": "The University of Warwick's competition for up to 80 PhD scholarships closed on 10 December 2026. References were due by 21 December. First-stage results come by 25 January and offers by 5 March 2027.",
+    "meta_title": "Warwick PhD scholarships 2027: closed, results by 5 March",
+    "meta_description": "Warwick's 2027 PhD scholarship competition closed on 10 December 2026. When results come, what the award pays, and what to do if you missed it.",
+    "why": "A scholarship that pays full international fees for a UK PhD is worth waiting for, but the answer comes in March. Several funded PhDs elsewhere in Europe close before then, so keep applying while you wait.",
     "source_title": "University of Warwick: Postgraduate research scholarships 2027",
     "source_url": "https://warwick.ac.uk/services/dc/schols_fund/applicants/competitions/",
     "images": [
@@ -160,11 +160,14 @@
       }
     ],
     "body": [
-      "The University of Warwick is offering up to 80 postgraduate research scholarships for autumn 2027, across six streams with one application. The two Chancellor's streams, up to 30 Faculty places and 12 Interdisciplinary places, are open to any nationality or fee status.",
-      "A Chancellor's scholarship pays full academic fees at the UK or international rate, a tax-free stipend at the UKRI rate for three and a half years and a £5,000 research grant. UKRI's minimum stipend for 2026-27 is £21,805; the 2027-28 rate is not yet confirmed.",
-      "The deadlines are close together and all at 16:59 GMT: the PhD course application by 7 December 2026, the scholarship application by 10 December 2026 and references by 21 December 2026. Offers go out by 5 March 2027.",
-      "Our [Warwick Chancellor's page]({{root}}routes/warwick-chancellors-phd-scholarships/) sets out the steps, and our [funded PhD guide]({{root}}guides/funded-phd-europe/) lists other fully funded doctorates."
-    ]
+      "The University of Warwick has closed its 2027 competition for PhD scholarships. Course applications had to be in by 7 December 2026, scholarship applications by 10 December and references by 21 December, all at 16:59 UK time. Warwick does not accept anything late.",
+      "If you applied, two dates matter. Warwick tells you by 25 January 2027 whether you passed the first stage, and emails the final results by 5 March 2027. The award is for people starting in the 2027/28 academic year, and it can't be put off to a later one.",
+      "Up to 80 places were on offer across six streams. The two Chancellor's streams, with up to 30 Faculty places and up to 12 Interdisciplinary places, take any nationality and any fee status. Up to 30 more are China Scholarship Council places, and the rest are small streams with their own rules: arts and humanities research, applicants of Black heritage, and people who have sought asylum in the UK.",
+      "A Chancellor's scholarship pays your academic fees in full, whether you are charged the UK or the international rate, and a tax-free stipend for three and a half years at the rate set by UKRI, the UK's research funding body. That minimum is £21,805 for 2026-27, and the 2027-28 figure isn't confirmed yet. There is also a £5,000 research grant, and international scholars can apply for help with visa costs.",
+      "If you missed it, the competition isn't Warwick's only money for a PhD. The university points applicants to its centres for doctoral training, departmental scholarships, UK research council funding and joint PhD scholarships, each with its own dates. Ask the department you want to join which of these it uses.",
+      "For the next competition, the order of the deadlines is the thing to plan around: the course application closed three days before the scholarship one, and Warwick asks you to allow at least 48 hours for the applicant number you need in between. Our [Warwick page]({{root}}routes/warwick-chancellors-phd-scholarships/) keeps the steps, and our [funded PhD guide]({{root}}guides/funded-phd-europe/) covers doctorates that are open now."
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "holland-scholarship-now-nl-scholarship-2027-28",
@@ -205,11 +208,11 @@
     "date": "2026-11-03",
     "category": "Funding",
     "art": "scholarship",
-    "title": "OIST's funded PhD in Okinawa closes on 15 November, and a bachelor's is enough to apply",
-    "summary": "The Okinawa Institute of Science and Technology takes PhD applications until 15 November 2026 for entry in 2027. Students receive about 2.6 million yen in the first year, rising to about 3.6 million yen, with subsidised campus housing.",
-    "meta_title": "OIST PhD in Japan: applications close 15 November 2026",
-    "meta_description": "OIST's funded PhD in Okinawa takes applicants with a bachelor's or master's. Support starts at about 2.6 million yen a year. Apply by 15 November 2026.",
-    "why": "Few funded PhDs take students straight from a bachelor's. The deadline is under two weeks away, and you need at least two recommendation letters in before you can submit.",
+    "title": "OIST's PhD round has closed: shortlists are due now, interviews start on 18 January",
+    "summary": "The Okinawa Institute of Science and Technology closed its PhD applications on 15 November 2026. It tells shortlisted applicants in late December, interviews them online between 18 January and 7 February, and gives final results in mid-February 2027.",
+    "meta_title": "OIST PhD 2027: shortlist, interviews and results dates",
+    "meta_description": "OIST's PhD round closed on 15 November 2026. Shortlists come in late December, online interviews run 18 January to 7 February, results mid-February.",
+    "why": "OIST takes people with only a bachelor's degree into a funded PhD taught in English. Interviews start on 18 January, so anyone shortlisted has about three weeks to prepare.",
     "source_title": "OIST: Apply to PhD",
     "source_url": "https://www.oist.jp/admissions/phd-program/apply-phd",
     "images": [
@@ -224,24 +227,26 @@
       }
     ],
     "body": [
-      "The Okinawa Institute of Science and Technology, a graduate university in Japan that teaches in English, is taking applications for its PhD until 23:59 Japan time on 15 November 2026. Successful applicants can enrol on 1 May 2027, 1 September 2027 or 1 January 2028.",
-      "Applicants need a bachelor's or master's degree, or must expect to finish one before enrolling. OIST says its students receive financial support of about 2.6 million yen in the first year, rising with progress to about 3.6 million yen, and that this is enough for a comfortable standard of living, including the tuition fee. Campus housing is subsidised, from 21,600 yen a month for a furnished single apartment.",
-      "The application asks for transcripts, a statement of purpose of up to 800 words, a CV and 2 to 5 recommendation letters from professors. You can submit only once at least two letters have arrived. The fee is 5,000 yen and is not refundable.",
-      "Shortlisted applicants hear in late December 2026 and take part in online interviews between 18 January and 7 February 2027. Final results are due in mid-February.",
-      "Our [OIST listing]({{root}}routes/oist-phd-program/) has the details, and our [KAUST page]({{root}}routes/kaust-fellowship/) covers another funded science PhD in Asia."
-    ]
+      "The Okinawa Institute of Science and Technology, a graduate university in Japan that teaches in English, stopped taking PhD applications for this round at 23:59 Japan time on 15 November 2026. Shortlisted applicants are told in late December.",
+      "The next stage is the Admissions Workshop, held by video between 18 January and 7 February 2027. Taking part is compulsory, and OIST warns that the dates may change, so keep checking your email and allow for the time difference with Japan. There is no written entrance exam. Final results come in mid-February.",
+      "People who are accepted choose between three start dates: 1 May 2027, 1 September 2027 or 1 January 2028. OIST pays its students about 2.6 million yen in the first year, rising with progress to about 3.6 million yen, and says that covers a comfortable life including the tuition fee. A furnished single apartment on campus costs 21,600 yen a month.",
+      "OIST asks every applicant to say in the statement of purpose why it is the right place for their PhD, so expect to talk about that. Look up which professors have room for new students before the workshop. OIST says strong applicants can be turned down when the field they want has no space.",
+      "If you didn't apply this time, the next deadline hasn't been published. What takes longest is the letters: you need two to five from professors who know your work, and the system won't let you submit until two have arrived. Letters from postdocs or other lab members don't count. If your degree wasn't taught in English, you also need a TOEFL iBT or IELTS result from the last two years, although there is no minimum score. The fee is 5,000 yen, with no refunds.",
+      "Our [OIST page]({{root}}routes/oist-phd-program/) has the full requirements, and our [KAUST page]({{root}}routes/kaust-fellowship/) covers another university in Asia that funds its science students."
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "voyager-1-one-light-day-18-november-2026",
     "date": "2026-11-03",
     "category": "Breakthrough",
-    "title": "Voyager 1 is about to become the first spacecraft a full light-day from Earth",
-    "summary": "NASA expects Voyager 1 to reach one light-day from Earth on 18 November, about 25.89 billion kilometres away. Engineers recently cut its power use and recovered contact after a two-day pause in October.",
-    "meta_title": "Voyager 1 reaches one light-day from Earth on 18 November",
-    "meta_description": "NASA's Voyager 1, launched in 1977, is due to reach one light-day from Earth on 18 November 2026, about 25.89 billion km away.",
-    "why": "Voyager still returns data from interstellar space almost 50 years after launch. Keeping it running is a live engineering problem, the kind that space science graduate programmes train people for.",
-    "source_title": "NASA JPL: NASA's Voyager 1 Conserves Power, Resolves Brief Communications Pause",
-    "source_url": "https://www.jpl.nasa.gov/news/nasas-voyager-1-conserves-power-resolves-brief-communications-pause/",
+    "title": "Voyager 1 is a full light-day from Earth, and its science data is flowing again",
+    "summary": "On 18 November Voyager 1 became the first human-made object to travel one light-day from Earth. It had stopped sending data four days earlier. Engineers fixed the fault with help from a 1981 record, and the first new science data arrived on 19 December.",
+    "meta_title": "Voyager 1 passes one light-day and sends science data again",
+    "meta_description": "Voyager 1 reached one light-day from Earth on 18 November 2026 while unable to send data. How NASA fixed it, and what the spacecraft does next.",
+    "why": "The repair came from paperwork written 45 years ago by engineers who had met the same fault. Spacecraft, power systems and robots all depend on people who can diagnose something they can't touch, and that is what many funded engineering PhDs teach.",
+    "source_title": "NASA: Voyager 1 returns science data to Earth again",
+    "source_url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
     "images": [
       {
         "file": "news-voyager-2-testing.jpg",
@@ -253,30 +258,35 @@
       }
     ],
     "body": [
-      "NASA's Jet Propulsion Laboratory says Voyager 1 should be 25.89 billion kilometres (16.09 billion miles) from Earth on 18 November, the distance light travels in one day. A radio command will then take 24 hours to arrive and the reply another 24 to come back.",
-      "The spacecraft launched in 1977. In early September, engineers turned off three devices and replaced them with lower-power ones, a step they nicknamed the Big Bang. Without it, another science instrument would have had to be switched off by summer 2027. Two have already been turned off in recent years.",
-      "On 18 and 19 October, two attempts to hear from Voyager 1 found no signal. It returned on 20 October. One set of thrusters had gone offline and the backups had switched on by themselves, leaving the spacecraft stable. The cause is still being investigated.",
-      "Our subject page for [engineering and technology]({{root}}subjects/engineering-technology/) lists routes that fund a master's or PhD in fields like this one."
-    ]
+      "At 5:16 a.m. US Eastern time on 18 November 2026, NASA's Voyager 1 was 25.9 billion kilometres (16.09 billion miles) from Earth. That is how far light travels in 24 hours, and nothing made by people had been that far before. A command sent from Earth now takes a full day to arrive, and the reply takes another.",
+      "The spacecraft passed the mark while it had a fault. On 14 November the team found it had stopped sending both science and engineering data. A NASA antenna in Canberra, Australia, could still pick up the bare radio signal that normally carries that data, so the team knew Voyager 1 was pointed at Earth and its transmitter worked. They used that signal and their trajectory calculations to confirm the milestone a day later, once the signal had made the trip.",
+      "The trouble was in the flight data subsystem, the onboard computer that packs up readings before they are sent home. A list of its settings had gone wrong, which cut off the data. Voyager 1 had gone quiet like this twice before, in 1981 and 2023, for a different reason each time. The records from 1981 described the same kind of fault, and they helped the engineers find the answer. They reset the computer, put the settings right, and health data began arriving again on 8 December.",
+      "On 17 December the team told the spacecraft to switch its science data back on, and the first of it reached Earth on 19 December. The work isn't over. Two of its computers may have clocks that no longer agree, and fixes for that, and for the timing of the sequence that points the antenna, are planned for the first weeks of 2027. NASA is still investigating what upset the settings.",
+      "It had already been a hard autumn. In October the mission lost all contact for about 48 hours after a set of thrusters went offline, and in September engineers swapped three devices for lower-power ones so that another science instrument wouldn't have to be switched off by summer 2027.",
+      "Voyager 1 launched in 1977 and entered interstellar space in 2012. Its twin, Voyager 2, followed in 2018 on a different path and should reach one light-day in November 2035. No other spacecraft has sent back readings from out there.",
+      "If work like this appeals to you, our [engineering and technology]({{root}}subjects/engineering-technology/) and [natural sciences]({{root}}subjects/natural-sciences/) pages list the awards that pay for a master's or PhD in those fields."
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "mbzuai-funded-ai-masters-phd-15-december-2026",
     "date": "2026-11-02",
     "category": "Funding",
     "art": "scholarship",
-    "title": "MBZUAI's funded AI master's and PhD places in Abu Dhabi close on 15 December",
-    "summary": "Mohamed bin Zayed University of Artificial Intelligence is taking applications for fall 2027 until 15 December 2026. Its M.Sc. and Ph.D. students pay no tuition, and international students receive a monthly stipend of AED 15,500 or AED 17,500.",
-    "meta_title": "MBZUAI funded AI master's and PhD: apply by 15 December 2026",
-    "meta_description": "MBZUAI in Abu Dhabi offers funded AI master's and PhD places with free tuition and a monthly stipend. Most fall 2027 applications close on 15 December 2026.",
-    "why": "It is a funded route into AI research that is open to all nationalities. One master's at the same university charges fees, so check which programme you are choosing.",
+    "title": "MBZUAI: two funded programmes are still open after the December deadline",
+    "summary": "Most of MBZUAI's fall 2027 applications closed on 15 December 2026. Computational Biology takes master's and PhD applications until 22 January 2027, and the master's in Human-Computer Interaction stays open until 28 February.",
+    "meta_title": "MBZUAI 2027: funded programmes still open until February",
+    "meta_description": "MBZUAI in Abu Dhabi still takes applications for Computational Biology (22 January 2027) and the M.Sc. in Human-Computer Interaction (28 February 2027).",
+    "why": "Free tuition, a monthly stipend and a yearly flight home are open to students of every nationality, and there are still weeks left to prepare a good application.",
     "source_title": "MBZUAI: Graduate master's admissions",
     "source_url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
     "body": [
-      "Mohamed bin Zayed University of Artificial Intelligence in Abu Dhabi is accepting graduate applications for fall 2027. The final deadline for most programmes is 15 December 2026 at 5 p.m. Gulf time, and for the M.Sc. and Ph.D. in Computational Biology it is 22 January 2027.",
-      "The university describes its M.Sc. and Ph.D. programmes as fully funded. Students receive free tuition, a monthly stipend, one return flight home each year and health insurance, with a university-sponsored UAE residence visa where eligible. The stipend for international students is AED 15,500 on the M.Sc. and AED 17,500 on the Ph.D.",
-      "Ph.D. funding comes from the university in year 1, then moves to the student's faculty advisor. It depends on a confirmed advisor match by the end of that year and on satisfactory progress. The Master in Applied Artificial Intelligence is different: it charges AED 170,000 in total and has no university funding.",
-      "Applicants need a STEM degree and a CGPA of at least 3.0 or 3.5, depending on the programme. The process includes a screening exam, an AED 200 fee and a technical interview, and decisions are due by 31 March 2027.",
-      "Our [MBZUAI listing]({{root}}routes/mbzuai-graduate-scholarships/) has the details, and our [KAUST page]({{root}}routes/kaust-fellowship/) covers a similar funded route in Saudi Arabia."
+      "Mohamed bin Zayed University of Artificial Intelligence in Abu Dhabi closed most of its applications for fall 2027 at 5 p.m. Gulf time on 15 December 2026. Two funded options are still open, both with the same 5 p.m. cut-off: the M.Sc. and Ph.D. in Computational Biology until 22 January 2027, and the M.Sc. in Human-Computer Interaction until 28 February 2027.",
+      "The Human-Computer Interaction master's opened for applications on 23 November, later than the others, and its answers come later too: decisions by 15 May 2027 and your reply by 30 May. Computational Biology applicants hear by 31 March and reply by 15 April, like everyone who applied in December.",
+      "Students on a funded master's pay no tuition. International students get AED 15,500 a month, one return flight home each year, health insurance and, where they qualify, a residence visa sponsored by the university. On the Ph.D. the stipend is AED 17,500 a month. The university decides master's funding on academic merit, research fit and its own requirements, so read your offer letter for what you have been given.",
+      "One more programme closes on 28 February, and it's the exception. The Master in Applied Artificial Intelligence charges AED 170,000 in total and can't be funded by the university.",
+      "You need a degree in a science, technology, engineering or maths subject and a CGPA of at least 3.0 or 3.5 out of 4, depending on the programme. Final-year students can apply with a transcript. The university asks for a CV, a statement of purpose, a research statement, references and a screening exam, and there is a technical interview if you are shortlisted. You can only submit one application per admission cycle, so if you applied in December you can't add another.",
+      "Our [MBZUAI page]({{root}}routes/mbzuai-graduate-scholarships/) lists the costs and documents, and our [KAUST page]({{root}}routes/kaust-fellowship/) covers a funded university in Saudi Arabia."
     ],
     "images": [
       {
@@ -288,7 +298,8 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Masdar_City_in_March_2022_01.jpg",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
       }
-    ]
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "imperial-presidents-phd-scholarships-2027-28-rounds",
@@ -329,19 +340,20 @@
     "date": "2026-11-02",
     "category": "Funding",
     "art": "scholarship",
-    "title": "Max Planck Schools take funded PhD applications until 1 December, with 25 places in biomedical AI",
-    "summary": "Germany's Max Planck Schools are recruiting for 2027. The School of Biomedical AI has 25 PhD positions, and the Schools of Photonics and Matter to Life also close on 1 December 2026. Admission brings full funding and no tuition fees.",
-    "meta_title": "Max Planck Schools: funded PhD applications close 1 December",
-    "meta_description": "Max Planck Schools in Germany are taking funded PhD applications until 1 December 2026, including 25 places in biomedical AI. No tuition fees.",
-    "why": "These programmes recruit graduates from anywhere, and two of them accept applicants who hold only a bachelor's. Referees have their own deadlines, so ask them early.",
+    "title": "Max Planck Schools have closed for 2027, and the next round opens in September",
+    "summary": "The Max Planck Schools' joint call for funded PhD places closed on 1 December 2026. The next application period begins in September 2027, for a start the year after.",
+    "meta_title": "Max Planck Schools: closed for 2027, next round in September",
+    "meta_description": "The Max Planck Schools closed on 1 December 2026. When the next round opens, which schools take a bachelor's degree, and what the funding looks like.",
+    "why": "Few funded doctorates take people straight from a bachelor's degree, and some of these do. Applications open once a year, from 1 September to 1 December.",
     "source_title": "Max Planck Schools: Application",
     "source_url": "https://www.maxplanckschools.org/en/application",
     "body": [
-      "The Max Planck Schools, German graduate schools that link universities and research institutes, are taking applications through one portal until 1 December 2026 for a start in 2027. Admission brings full funding for up to five years and no tuition fees, with a scholarship in the first phase and a contract on the E 13 pay scale after it.",
-      "The School of Biomedical AI has 25 PhD positions on a three-year programme starting in September 2027. Applicants need a master's, or current master's enrolment, with a strong computational component in both degrees.",
-      "The School of Photonics takes graduates with a bachelor's into a two-year MSc followed by a three-year PhD, and those with a qualifying MSc straight into the PhD. Matter to Life takes bachelor's graduates into a five-year master's and PhD, with entry at the master's phase only.",
-      "The School of Cognition's own page gives a different window, running to the end of March, so check it directly if that is your field. Recommendations for Biomedical AI are due by 10 December, and those for Photonics by 15 December.",
-      "Our pages have the details for [Biomedical AI]({{root}}positions/max-planck-biomedical-ai-25-phd/), [Photonics]({{root}}positions/max-planck-school-of-photonics-phd/) and [Matter to Life]({{root}}positions/max-planck-school-matter-to-life-phd/), and the [DAAD page]({{root}}routes/daad-scholarships/) covers other funding for Germany."
+      "Germany's Max Planck Schools stopped taking applications on 1 December 2026 for doctoral students starting in 2027. Their website says the next application period begins in September 2027, for admission the following year.",
+      "The schools are joint graduate programmes that link 30 German universities with 33 research institutes outside them. You apply once, through one portal, and admission brings funding for up to five years. There are no tuition fees. Students are on a scholarship in the first phase and on an employment contract at the E 13 pay scale after that.",
+      "A bachelor's degree is enough for some of them. The School of Photonics takes bachelor's graduates into a two-year master's followed by a three-year PhD, and people who already hold a suitable master's go straight to the PhD. Matter to Life takes bachelor's graduates into a five-year master's and PhD. The School of Biomedical AI, which had 25 places this time, wants a master's, or current enrolment in one, with a strong computing component in both degrees.",
+      "If you applied to the School of Cognition, it holds its interviews online on 23 and 24 February 2027, and its selection runs until the end of March. Each of the other schools runs its own selection.",
+      "For next time, the School of Cognition's rules show what to prepare early. You name three possible supervisors in the application, but you are asked not to contact them before you are admitted. Your two referees have to meet the same deadline as you. Its support scheme, where a current PhD student comments on your CV and motivation letter once, closes at the end of October and fills up on a first-come basis.",
+      "Funded doctoral jobs in Germany that are open now are on our [positions board]({{root}}positions/), and the [DAAD page]({{root}}routes/daad-scholarships/) covers scholarships for study and research there."
     ],
     "images": [
       {
@@ -353,7 +365,8 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:MPIB_institut_header2.jpg",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
       }
-    ]
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "star-rhic-oxygen-collisions-jet-quenching",
@@ -1205,20 +1218,22 @@
     "id": "eth-ai-robotics-fellowships-2027",
     "date": "2026-10-05",
     "category": "Funding",
-    "title": "Three doctoral fellowships in AI and robotics open at ETH Zurich",
-    "summary": "ETH Zurich is recruiting for its AI Center Doctoral Fellowship (8 to 12 places, closing 27 October), the Max Planck ETH Center for Learning Systems (closing 2 November) and the RobotX PhD Fellowship in robotics (closing 27 November).",
-    "meta_title": "ETH Zurich AI Center Doctoral Fellowship 2027 and two more PhD calls",
-    "meta_description": "Apply for ETH Zurich's AI Center Doctoral Fellowship by 27 October, the Max Planck ETH Center for Learning Systems by 2 November and RobotX by 27 November.",
-    "why": "All three are funded doctoral routes into AI and robotics at one of Europe's leading technical universities.",
-    "source_title": "ETH Zurich: Jobs: ETH AI Center Doctoral Fellowship 2027",
-    "source_url": "https://jobs.ethz.ch/job/view/12136",
+    "title": "ETH Zurich's three AI and robotics fellowships have closed for 2027",
+    "summary": "ETH Zurich's AI Center Doctoral Fellowship, the Max Planck ETH Center for Learning Systems and the RobotX PhD Fellowship have all closed. The Max Planck ETH programme is already asking its long list for research videos.",
+    "meta_title": "ETH AI and robotics PhD fellowships: closed for 2027",
+    "meta_description": "ETH Zurich's AI Center, Max Planck ETH and RobotX doctoral fellowships have closed for 2027. What happens next, and how the three programmes differ.",
+    "why": "A call that opens in September and closes within weeks leaves little time to find a project idea and two or three referees. Start both before it opens.",
+    "source_title": "Max Planck ETH Center for Learning Systems: How to apply",
+    "source_url": "https://learning-systems.org/apply",
     "art": "ai",
     "body": [
-      "ETH Zurich has opened three funded doctoral programmes for 2027 in artificial intelligence, machine learning and robotics. Each takes a single application and pairs successful candidates with supervisors, so you apply to the programme rather than to one professor's project.",
-      "The [ETH AI Center Doctoral Fellowship]({{root}}positions/eth-ai-center-doctoral-fellowship/) offers about 8 to 12 places. Fellows propose their own project and are supervised jointly by two professors from different fields. Applications close at 16:00 Central European Time on 27 October 2026.",
-      "The [Max Planck ETH Center for Learning Systems]({{root}}positions/eth-max-planck-learning-systems/) gives each fellow one advisor at ETH Zurich and one at a Max Planck Institute in Stuttgart, Tübingen or Saarbrücken, or at the ELLIS Institute Tübingen, with a compulsory 12-month exchange between the two. The deadline is 23:59 Central European Time on 2 November 2026, and shortlisted applicants are invited to a selection symposium in Tübingen in March 2027.",
-      "The [RobotX PhD Fellowship]({{root}}positions/eth-robotx-phd-fellowship/) lets you apply once and name up to three robotics professors, who then review your application. It suits applicants who have already built something that works on real hardware, and it closes on 27 November 2026.",
-      "All three need a master's degree by the time you start, and ETH accepts applications only through its online portal. Our guide to [how funded PhDs work in Europe]({{root}}guides/funded-phd-europe/) explains how fellowship programmes like these differ from single-project PhD posts. If you still need the master's, the [ETH Zurich Excellence Scholarship]({{root}}routes/eth-zurich-excellence-scholarship/) funds master's study at ETH."
+      "Three funded doctoral programmes in artificial intelligence, machine learning and robotics at ETH Zurich have closed for a 2027 start. The AI Center Doctoral Fellowship closed on 27 October 2026, the Max Planck ETH Center for Learning Systems on 2 November and the RobotX PhD Fellowship on 27 November.",
+      "The Max Planck ETH programme says people on its long list have been asked for a research video of two to five minutes, and that everyone else will hear later. Shortlisted applicants go to a selection symposium in Tübingen in March 2027. Its next chance to apply is autumn 2027, and its call usually runs in September and October.",
+      "All three take one application and match you with supervisors, so you apply to a programme and not to one professor's project. What they ask of you differs.",
+      "The [ETH AI Center fellowship]({{root}}positions/eth-ai-center-doctoral-fellowship/) has about 8 to 12 places. You propose your own project and two professors from different fields supervise it together.",
+      "At the [Max Planck ETH Center]({{root}}positions/eth-max-planck-learning-systems/) you have one advisor at ETH Zurich and one in Germany, at a Max Planck Institute in Stuttgart, Tübingen or Saarbrücken or at the ELLIS Institute Tübingen, and you spend 12 months at the other one's institute.",
+      "The [RobotX fellowship]({{root}}positions/eth-robotx-phd-fellowship/) lets you name up to three robotics professors, who then read your application. It suits people who have already built something that works on real hardware.",
+      "You need a master's degree by the time you start any of them, so someone finishing a master's in 2027 or early 2028 could use the next round. If you still need the master's, the [ETH Zurich Excellence Scholarship]({{root}}routes/eth-zurich-excellence-scholarship/) pays for one at ETH. Funded PhD jobs that are open today are on our [positions board]({{root}}positions/)."
     ],
     "images": [
       {
@@ -1230,26 +1245,28 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:ETH_Z%C3%BCrich_-_Hauptgeb%C3%A4ude_-_Polyterrasse_2012-09-27_14-40-49_ShiftN.jpg",
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
       }
-    ]
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "chevening-2027-28-closing",
     "date": "2026-10-05",
     "category": "Funding",
-    "title": "Chevening Scholarships for 2027–28 closed on 6 October",
-    "summary": "Applications for the UK government's fully funded one-year master's scholarships closed on 6 October 2026 at 11:00 UTC. Shortlisting for interviews follows in mid-February 2027.",
-    "meta_title": "Chevening 2027–28 applications closed on 6 October",
-    "meta_description": "Chevening's 2027–28 round closed on 6 October 2026 at 11:00 UTC. Interview shortlisting follows in February 2027; the 2028–29 round is not yet announced.",
-    "why": "If you applied, shortlists come in mid-February 2027 and interviews in March and April. If you missed it, the 2028–29 round has not been announced yet.",
+    "title": "Chevening 2027-28: shortlists come in mid-February",
+    "summary": "Chevening closed for 2027-28 on 6 October 2026. Embassies draw up shortlists in mid-February 2027, interviews are in March and April, and results start in mid-June.",
+    "meta_title": "Chevening 2027-28: shortlists, interviews and results dates",
+    "meta_description": "Chevening 2027-28 dates: shortlists in mid-February 2027, interviews in March and April, results from mid-June and your offer deadline on 8 July.",
+    "why": "If you applied, your documents and your university offers decide how smoothly spring goes. If you didn't, the essays are the part of a future application you can start on today.",
     "source_title": "Chevening: Application timeline",
     "source_url": "https://www.chevening.org/scholarships/application-timeline/",
     "art": "scholarship",
     "body": [
-      "Chevening, the UK government's international scholarship programme, closed applications for 2027–28 at 11:00 UTC on 6 October 2026, and the online application system no longer accepts new applications.",
-      "Chevening funds a one-year master's degree at a UK university. Applications opened on 4 August 2026. Our page on [Chevening Scholarships]({{root}}routes/chevening-scholarships/) sets out who can apply and what the award covers.",
-      "After the deadline, applications are checked against the eligibility criteria, and independent reading committees assess the eligible ones from mid-October 2026 to January 2027. British embassies and high commissions draw up shortlists in mid-February 2027 and interview candidates in March and April.",
-      "Shortlisted candidates must upload their documents, including photo ID, their undergraduate certificate and their reference letters, at least seven working days before the interview. Results are announced from mid-June 2027. Successful candidates must then secure at least one unconditional offer from a UK university by 17:00 UK time on 8 July 2027, and start their studies in September or October 2027.",
-      "If you are aiming for the 2028–29 round, which has not been announced yet, our [application timeline]({{root}}guides/application-timeline/) and [document checklist]({{root}}guides/document-checklist/) help you prepare early."
+      "Chevening, the UK government's scholarship for a one-year master's, closed its 2027-28 round at 11:00 UTC on 6 October 2026. Reading committees are assessing the eligible applications now and finish in January 2027.",
+      "British embassies and high commissions draw up their shortlists in mid-February 2027 and interview people in March and April. If you are shortlisted, your documents have to be uploaded at least seven working days before your interview: photo ID, your undergraduate certificate and your reference letters.",
+      "That makes January the time to deal with the two things that take longest. Ask your university for your degree certificate if you don't have the original, and tell both referees that a letter may be needed at short notice.",
+      "Chevening doesn't get you into a university, so your three course applications run alongside it. Results are announced from mid-June 2027, and you then need at least one unconditional offer from a UK university by 17:00 UK time on 8 July 2027. If your offer depends on an English test or a final transcript, book or request it well before June. Studies begin in September or October 2027.",
+      "Before an interview, reread your own essays on leadership, networking, your choice of courses and your career plan, and have one real example ready for each that isn't already in them.",
+      "If you missed this round, the one for 2028-29 hasn't been announced. This year's opened on 4 August. Our [Chevening page]({{root}}routes/chevening-scholarships/) sets out who can apply and what it pays, and the [document checklist]({{root}}guides/document-checklist/) covers what to collect first."
     ],
     "images": [
       {
@@ -1261,7 +1278,8 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:London_Skyline_from_Waterloo_Bridge,_London,_UK_-_Diliff.jpg",
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
       }
-    ]
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "lasker-awards-2026",
