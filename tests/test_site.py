@@ -785,6 +785,47 @@ class BuiltSite(unittest.TestCase):
         self.assertIn("APS certificate</a></td>", self.pages[self.site / "for" / "india" / "index.html"])
         self.assertNotIn("APS certificate</a></td>", self.pages[self.site / "for" / "nepal" / "index.html"])
 
+    def test_facts_box_is_true_for_each_programme(self):
+        # until 22 Dec 2026 every programme said "you win the scholarship and take it to a university that admits you", which
+        # is wrong for nearly all of them, and one-subject master's said "Any discipline may apply"
+        routes = {r["slug"]: r for r in source_routes(self.dir)}
+        fact = lambda page, dt_: html_mod.unescape(re.sub(r"<[^>]+>", " ", re.search(rf"<dt>{dt_}</dt><dd>(.*?)</dd>", page, re.S).group(1)))
+        payers = {}
+        for slug, r in routes.items():
+            page = self.pages[self.site / "routes" / slug / "index.html"]
+            payer, fields = fact(page, "Who pays"), fact(page, "Fields")
+            self.assertNotIn("take it to a university that admits you", payer, slug)
+            single = "-erasmus-mundus" in slug
+            if single:
+                self.assertIn("The European Union", payer, slug)
+            elif r["kind"] == "program":
+                self.assertNotIn(payer, payers, (slug, payers.get(payer)))  # each is written for its own scheme
+                payers[payer] = slug
+            if single or len(r["fields"]) == 1:
+                self.assertNotIn("Any discipline", fields, slug)
+                self.assertIn(r["fields"][0], fields, slug)
+        self.assertGreater(len(payers), 35)
+        # the home page's boarding pass says who may board
+        home = self.pages[self.site / "index.html"]
+        boarding = re.search(r'<a class="pass" href="routes/([^/]+)/">.*?<small>From</small>([^<]+)<', home, re.S)
+        if boarding:
+            rule = json.loads((self.dir / "data" / "eligibility.json").read_text(encoding="utf-8"))["routes"][boarding.group(1)]
+            self.assertEqual(boarding.group(2), "Any country" if rule.get("all") else "Eligible countries")
+
+    def test_updated_news_says_so(self):
+        # a rewritten story shows its new date to readers, to Google and in the sitemap, and keeps its first one
+        stories = json.loads((self.dir / "content" / "news.json").read_text(encoding="utf-8"))
+        changed = [n for n in stories if n.get("updated")]
+        self.assertTrue(changed)
+        sitemap = (self.site / "sitemap.xml").read_text(encoding="utf-8")
+        for n in stories:
+            page = self.pages[self.site / "news" / n["id"] / "index.html"]
+            last = n.get("updated") or n["date"]
+            self.assertEqual(f'Updated <time datetime="{last}">' in page, "updated" in n, n["id"])
+            self.assertIn(f'"datePublished": "{n["date"]}"', page)
+            self.assertIn(f'"dateModified": "{last}"', page)
+            self.assertRegex(sitemap, rf'/news/{re.escape(n["id"])}/</loc>\s*<lastmod>{last}</lastmod>')
+
     def test_shared_pages_speak_to_every_nationality(self):
         # 22 Dec 2026, the owner: "the website is international, dont make it about me and my country and continet".
         # A question on a page everyone reads never assumes one nationality; the /for/ pages are where that belongs
@@ -1160,7 +1201,7 @@ class BuiltSite(unittest.TestCase):
         for f in (self.dir / "content" / "countries").glob("*.json"):
             self.assertEqual(sm[f"countries/{f.stem}/"], json.loads(f.read_text(encoding="utf-8"))["reviewed"], f.stem)
         for n in json.loads((self.dir / "content" / "news.json").read_text(encoding="utf-8")):
-            self.assertEqual(sm[f"news/{n['id']}/"], n["date"], n["id"])
+            self.assertEqual(sm[f"news/{n['id']}/"], n.get("updated") or n["date"], n["id"])
         import datetime
         today = datetime.date.today().isoformat()
         self.assertTrue(all(d <= today for d in sm.values()), "a page dated in the future")
@@ -1583,6 +1624,19 @@ class PoisonedData(unittest.TestCase):
                            "has under 100 words of its own")
         self.rejected_json("nationality_notes.json", lambda d: d["countries"]["Kenya"]["sections"][0].append("[X](r:no-such-route)"),
                            "links a route that does not exist: no-such-route")
+
+    def test_news_updated_in_the_future_rejected(self):
+        tmp = make_copy()
+        try:
+            path = tmp / "content" / "news.json"
+            doc = json.loads(path.read_text(encoding="utf-8"))
+            doc[0]["updated"] = (dt.date.today() + dt.timedelta(days=3)).isoformat()
+            path.write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
+            result = build(tmp)
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("'updated' must be after 'date' and not in the future", result.stderr)
 
     def test_stale_country_translation_rejected(self):
         self.rejected_json("nationality_notes.json", lambda d: d["countries"]["Vietnam"].update(intro="Vietnam has a new rule."),

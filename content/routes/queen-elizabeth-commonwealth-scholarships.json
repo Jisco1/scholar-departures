@@ -1,5 +1,6 @@
 {
   "summary": "The Queen Elizabeth Commonwealth Scholarships pay for a two-year master's at a university in a low- or middle-income Commonwealth country other than your own. Cycle 1 for 2027-28 runs from 26 November 2026 to 13 January 2027, 15:00 UTC, with courses at seven universities in Eswatini, Ghana, Jamaica, Kenya, Lesotho, Sri Lanka and Uganda.",
+  "who_pays": "The Queen Elizabeth Commonwealth Scholarships fund, run by the Association of Commonwealth Universities. You apply to it and to the host university at the same time.",
   "meta_title": "Queen Elizabeth Commonwealth Scholarships 2027: fully funded master's",
   "meta_description": "QECS 2027-28 cycle 1: a fully funded two-year master's in another Commonwealth country. Apply by 13 January 2027, 15:00 UTC, with a 2:1 degree.",
   "covers": [
@@ -11,7 +12,7 @@
   "eligibility": [
     "Citizens of a Commonwealth country, or people with refugee status in one.",
     "A finished undergraduate degree at 2:1 or equivalent; students in their final year cannot apply.",
-    "You study outside your own country: a Ghanaian cannot hold one at KNUST, and a university with a campus in your country is ruled out on all its campuses.",
+    "You study outside your own country, and a university with a campus in your country is ruled out on all its campuses.",
     "Full-time study on one of this cycle's listed courses. There is no age limit."
   ],
   "how_to_apply": [

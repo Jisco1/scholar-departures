@@ -1,5 +1,7 @@
 {
   "summary": "Mundus MAPP is a two-year Erasmus Mundus master's in public policy. You spend the first year at Central European University in Vienna or the International Institute of Social Studies in The Hague, and the second at IBEI in Barcelona or the University of York. Scholarship holders pay no tuition and receive €1,400 a month for 24 months. The scholarship deadline is 1 December 2026.",
+  "who_pays": "The European Union, through Erasmus Mundus. You apply to the master's itself and tick that you want a scholarship.",
+  "only_fields": true,
   "meta_title": "Mundus MAPP 2027: Erasmus Mundus public policy scholarship",
   "meta_description": "Mundus MAPP pays no tuition plus €1,400 a month for a two-year public policy master's in Vienna, The Hague, Barcelona or York. Deadline 1 December 2026.",
   "covers": [

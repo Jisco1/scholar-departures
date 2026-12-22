@@ -116,9 +116,9 @@
       "PhD"
     ],
     "funding": "Germany's national funding body: Study Scholarships, EPOS and doctoral grants pay €992 a month (€1,300 for doctoral candidates) plus insurance and travel.",
-    "deadline": "Set by each programme: check the call for yours in the DAAD scholarship database",
+    "deadline": "DAAD portal offline since Dec 17, 2026; deadlines before Jan 10, 2027 will be extended. Otherwise each programme sets its own date",
     "link": "https://www.daad.de/en/",
-    "last_verified": "2026-10-12",
+    "last_verified": "2026-12-22",
     "content_hash": "daedb033e19e2f35686d72f79d56002d79770eef9f28d29ca8bab8c94a8ea4c5",
     "needs_review": false,
     "kind": "program",
@@ -290,10 +290,10 @@
     "levels": [
       "Master's"
     ],
-    "funding": "Full tuition, SEK 12,000 a month, a travel grant and insurance for early-career professionals from SI's list of eligible countries.",
+    "funding": "Full tuition, SEK 12,000 a month and a travel grant for a master's in Sweden, for people with work and leadership experience from 34 countries.",
     "deadline": "Autumn 2027: apply to programmes on universityadmissions.se by Jan 15, 2027, then SI's scholarship portal Feb 8 to 24, 2027",
     "link": "https://si.se/en/apply/scholarships/",
-    "last_verified": "2026-11-01",
+    "last_verified": "2026-12-22",
     "content_hash": "8efcd3a3bd21a6cb76dce604d217bd7071897d73e596472ebcf4d43ad0900d7e",
     "needs_review": false,
     "kind": "program",
@@ -5211,7 +5211,7 @@
     "levels": [
       "PhD"
     ],
-    "funding": "Full UK PhD fees, £1,712 a month (£2,000 in London) for 36 months, flights and allowances, for citizens of 17 Commonwealth countries, Nigeria among them.",
+    "funding": "Full UK PhD fees, £1,712 a month (£2,000 in London) for 36 months, flights and allowances, for citizens of 17 Commonwealth countries, from Bangladesh to Zambia.",
     "deadline": "2027–28 applications closed Oct 20, 2026, 16:00 BST; the 2028–29 round is not yet announced",
     "link": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-phd-scholarships-for-least-developed-countries-and-fragile-states/",
     "deadlines": [
@@ -5557,6 +5557,44 @@
       "m": 1,
       "d": 4
     }
+  },
+  {
+    "last_verified": "2026-12-22",
+    "content_hash": null,
+    "needs_review": false,
+    "flag": "🇨🇦",
+    "country": "Canada",
+    "region": "Canada",
+    "approx": false,
+    "slug": "toronto-presidents-impact-scholarship",
+    "name": "University of Toronto Presidents' Impact Scholarship (PhD)",
+    "kind": "program",
+    "scope": "all",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Social Sciences & Law",
+      "Medicine & Health",
+      "Business & Economics",
+      "Arts & Humanities"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "levels": [
+      "PhD"
+    ],
+    "funding": "$80,000 (Canadian dollars) a year for four years of a PhD at the University of Toronto, open to every nationality, on the year's research theme.",
+    "deadline": "Jan 13, 2027, 11:59 p.m. Eastern time; your PhD application has to be in by then too",
+    "link": "https://www.sgs.utoronto.ca/awards/presidents-impact-scholarship-program/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 13,
+        "for": "Scholarship and PhD applications"
+      }
+    ]
   },
   {
     "last_verified": "2026-11-30",

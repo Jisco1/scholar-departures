@@ -1,5 +1,73 @@
 [
   {
+    "id": "daad-cyberattack-application-portal-offline-2026",
+    "date": "2026-12-22",
+    "category": "Funding",
+    "art": "scholarship",
+    "title": "DAAD's scholarship portal is offline after a cyberattack, and deadlines before 10 January will be extended",
+    "summary": "Germany's academic exchange service took its website, scholarship database and application portal offline after an attack on 17 December 2026. No DAAD application can be submitted for now, and deadlines that fall before 10 January 2027 will be moved.",
+    "meta_title": "DAAD cyberattack: portal offline, January deadlines extended",
+    "meta_description": "The DAAD's application portal is offline after a cyberattack on 17 December. Deadlines before 10 January 2027 will be extended. What to do if you're applying.",
+    "why": "Miss a DAAD deadline and you normally wait a year. This time the early January ones will move, but the new dates will appear on the DAAD's emergency page first.",
+    "source_title": "DAAD: information on the cyberattack of 17 December, as of 21 December 2026",
+    "source_url": "https://www.daad-interim.de/en/",
+    "images": [
+      {
+        "file": "news-daad-head-office-bonn.jpg",
+        "kind": "wide",
+        "focus": 45,
+        "name": "The DAAD's head office in Bonn",
+        "credit": "Thomas Pankau",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DAAD_Haupthaus_in_Bonn_mit_Fahnen.jpg",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "body": [
+      "The DAAD, Germany's academic exchange service, was attacked on the evening of Thursday 17 December 2026. It has since taken its website, its scholarship database and the portal students use to apply for DAAD scholarships offline. They will stay that way over the turn of the year. The usual address, daad.de, now opens an emergency page, daad-interim.de, which went up on 21 December.",
+      "Nothing can be submitted through the DAAD portal at the moment, and messages through it don't work either. The DAAD says deadlines that fall before 10 January 2027 will be extended, and that the new dates will be published on the emergency page. The German version says \"up to 10 January\", so if yours is the 10th itself, wait for the list before you count on extra days. Nothing has been said about deadlines later in January, so treat those as unchanged.",
+      "Not every DAAD scholarship goes through that portal. For the development-related master's courses, known as EPOS, you apply to the university course itself, and the course office can tell you whether it's still taking files. Your place at a German university is separate too: the DAAD doesn't decide admissions, so keep to the dates your university has given you.",
+      "The attackers got into three systems: a tool for reporting on funded projects, the DAAD's Moodle learning platform and the system that manages user accounts. Names and email addresses were taken. As far as the DAAD knows, nothing left the system that handles its funding, but it can't yet say whether passwords were affected. If you used your DAAD password anywhere else, change it there today.",
+      "Watch your inbox. The DAAD warns of emails that look like its own and asks people never to give out bank details or passwords. A message offering you an extended deadline through a link is exactly what a scammer would send this month, so type daad-interim.de into your browser yourself. Our [guide to scholarship scams]({{root}}guides/scholarship-scams/) shows what the fakes usually look like.",
+      "You can still get the file ready. For its master's scholarships the DAAD asks for a CV of up to three pages, a motivation letter of one to three pages, your transcripts and degree certificate, a language certificate no older than three years and a recommendation from a university teacher. That last one takes the longest, so ask for it now.",
+      "The DAAD says it will use the holidays to work on its systems and report again at the start of January. Our [DAAD page]({{root}}routes/daad-scholarships/) covers what each programme pays and who can apply, and the [Germany guide]({{root}}countries/germany/) has the costs and visa rules."
+    ]
+  },
+  {
+    "id": "toronto-presidents-impact-scholarship-call-open-2027",
+    "date": "2026-12-22",
+    "category": "Funding",
+    "art": "scholarship",
+    "title": "The University of Toronto's $80,000-a-year PhD scholarship is open until 13 January",
+    "summary": "The first call of the Presidents' Impact Scholarship Program is open to PhD applicants of every nationality. The theme for 2027-28 is Infrastructures for a Changing Global Order, and you don't need a supervisor yet to apply.",
+    "meta_title": "Toronto's $80,000 PhD scholarship: apply by 13 January 2027",
+    "meta_description": "U of T's Presidents' Impact Scholarship pays $80,000 a year for four years. Open to all nationalities until 13 January 2027. The theme and what to send.",
+    "why": "Few PhD awards anywhere pay this much, and this is the first group ever chosen. The scholarship form only opens once you've started a PhD application, so begin that first.",
+    "source_title": "University of Toronto School of Graduate Studies: Presidents' Impact Scholarship Program",
+    "source_url": "https://www.sgs.utoronto.ca/awards/presidents-impact-scholarship-program/",
+    "images": [
+      {
+        "file": "news-convocation-hall-toronto.jpg",
+        "kind": "wide",
+        "focus": 55,
+        "name": "Convocation Hall, University of Toronto",
+        "credit": "Afpavia",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Convocation_Hall,_University_of_Toronto_Northeastern_entrance.jpg",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ],
+    "body": [
+      "The University of Toronto [announced the money in October]({{root}}news/university-of-toronto-presidents-impact-phd-scholarships/). Now you can apply for it. The first call of the Presidents' Impact Scholarship Program closes on Wednesday 13 January 2027 at 11:59 p.m. Eastern time. It pays $80,000 a year for four years, and it's open to people from Canada and from abroad.",
+      "Each year's group works on one theme. For 2027-28 it is Infrastructures for a Changing Global Order, and the university reads that widely. Transport, power grids and supply chains count. So do hospitals, digital systems, and the social and cultural institutions that hold a society together. An engineer, a nurse, an economist and a historian could each make a case.",
+      "There are two applications. First, start the normal one for a full-time research PhD, or for the SJD in law, beginning in September 2027. That opens the door to the second, the scholarship form. If your programme closes before 13 January, its own date comes first. If it closes later, you still need to have applied to it by 13 January.",
+      "The scholarship form asks for a statement of intent of up to two pages, a one-page statement on leadership and collaboration, a CV, a bio of up to 300 words and two confidential reference letters. The letters can't be the same ones you use for the PhD, and they don't have to come from academics. A former manager is fine. The university is closed from 24 December to 5 January, so don't leave a question for the last week.",
+      "You don't need a supervisor to apply. If you win, you have 12 months from the start of the PhD to confirm two of them, from different fields. The statement should say how you'd find them, and it should be free of jargon, because the people reading it may not know your subject.",
+      "Some people are ruled out. Students already in a Toronto PhD can't apply, and neither can anyone aiming at a professional doctorate such as an EdD or DrPH, a flexible-time PhD or a winter start. The scholarship can't be deferred. You can hold another major award next to it, and you can work as a teaching assistant.",
+      "One thing to ask your programme: the scholarship pages don't say whether tuition comes out of the $80,000. Results come in April 2027. The full checklist is on our [Presidents' Impact Scholarship page]({{root}}routes/toronto-presidents-impact-scholarship/), and the [Canada guide]({{root}}countries/canada/) covers study permits and proof of funds."
+    ]
+  },
+  {
     "id": "vector-scholarship-ai-2027-28-nominations",
     "date": "2026-11-30",
     "category": "Funding",
@@ -23,11 +91,16 @@
       }
     ],
     "body": [
-      "The Vector Institute says nominations for the 2027-28 Vector Scholarship in Artificial Intelligence will open on 4 January 2027 and close on 17 March 2027 at 4 PM Eastern Time. Each scholarship is worth C$21,000 for one year of a full-time master's in an AI-related field at an Ontario university.",
-      "Students cannot apply directly. Master's programmes nominate their top incoming students, and Vector says international applicants to an Ontario university can be nominated if they meet every requirement. Programmes may set internal deadlines earlier than 17 March, so Vector advises prospective students to tell their programme early that they want to be nominated.",
-      "Nominees need first-class standing, A- or better, over their last two years of study, although a B+ with relevant work experience can be considered with a written rationale. The package includes transcripts, a CV, a 500-word statement and two referee forms, which referees send straight to the programme.",
-      "Our [Vector Scholarship page]({{root}}routes/vector-scholarship-in-ai/) sets out the steps, and our [Canada page]({{root}}countries/canada/) lists the other master's awards open to international students for 2027."
-    ]
+      "Nominations for the 2027-28 Vector Scholarship in Artificial Intelligence open on 4 January 2027 and close on 17 March at 4 p.m. Eastern time. It's worth C$21,000 for one year of a full-time AI master's at a university in Ontario, the province that includes Toronto, Waterloo and Ottawa.",
+      "You can't apply yourself. Your master's programme nominates its best new students, and Vector says international applicants can be nominated if they meet every requirement.",
+      "So timing matters. Programmes can set their own dates before 17 March, so tell yours early that you'd like to be nominated and ask for its internal date. An offer of a place is not a nomination. If nobody knows you want it, nobody puts you forward.",
+      "You need an A- or better over your last two years of full-time study. A B+ can work if you have relevant work experience and the programme explains why. You must be starting the master's in spring 2027, autumn 2027 or winter 2028. Students already on a master's can't get it.",
+      "The programme has to be one that Vector recognises. If it isn't, you can still qualify with a study plan clearly focused on AI, signed by the university. That covers fields such as health, business and engineering, not just computer science.",
+      "The programme will ask you for transcripts, a CV of one or two pages and a 500-word statement on Vector's form. Two referees, at least one of them academic, send their forms straight to the programme. Vector puts the 2027 forms online in January.",
+      "C$21,000 doesn't cover a full year of international tuition, so treat it as one part of the budget. It does come with mentoring from people in industry and access to Vector's job board. And it stays with the programme that nominated you, so switching university means losing it.",
+      "Our [Vector Scholarship page]({{root}}routes/vector-scholarship-in-ai/) has the full checklist, and the [Canada guide]({{root}}countries/canada/) lists the other master's awards open to international students for 2027."
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "cas-anso-scholarship-2027-call-open",
@@ -53,11 +126,15 @@
       }
     ],
     "body": [
-      "The Alliance of International Science Organizations (ANSO) says the 2027 CAS-ANSO Scholarship opened on 17 November 2026. Applicants and their referees have until 28 February 2027, Beijing time.",
-      "The scholarship pays for a master's or PhD at the University of Science and Technology of China or the University of Chinese Academy of Sciences. Tuition and the application fee are waived, master's students receive 3,000 CNY a month for up to 36 months, and PhD students 6,000 or 7,000 CNY a month for up to 48 months. Health insurance, one trip to China and a visa allowance are included. Each year ANSO funds 100 to 200 master's and 300 PhD students.",
-      "Anyone without Chinese citizenship can apply, but the age limits are strict: born on or after 1 January 1997 for a master's and 1 January 1992 for a PhD. You apply to USTC or UCAS, not both, and choose the scholarship in the application.",
-      "PhD applicants from developing countries can also tick the ANSO-CAS-TWAS/UNESCO option, which has up to 40 places, 10 of them with priority for climate research. Our [CAS-ANSO page]({{root}}routes/cas-anso-scholarship/) and [ANSO-CAS-TWAS page]({{root}}routes/anso-cas-twas-phd-scholarship/) explain both."
-    ]
+      "The Alliance of International Science Organizations (ANSO) opened its 2027 CAS-ANSO Scholarship on 17 November 2026. You and your referees have until 28 February 2027, Beijing time.",
+      "It pays for a master's or PhD in science at the University of Science and Technology of China (USTC) in Hefei or the University of Chinese Academy of Sciences (UCAS) in Beijing, often inside one of the academy's own institutes. Tuition and the application fee are waived. Master's students get 3,000 CNY a month for up to 36 months. PhD students get 6,000 CNY a month, rising to 7,000 once they pass the university's qualifying test, for up to 48 months.",
+      "Health insurance, one trip to China and a visa allowance are included. If you're already in China when you apply, you get no travel money.",
+      "Each year there are 100 to 200 master's places and 300 for PhDs. Anyone without Chinese citizenship can apply, in English or Chinese, but the age limits are strict: born on or after 1 January 1997 for a master's, and on or after 1 January 1992 for a PhD.",
+      "Two mistakes rule people out at once. One is applying to both USTC and UCAS, because you have to pick one. The other is applying for a master's while you're already on a master's in China, or for a PhD while on a PhD there. ANSO says it will also tell your current university.",
+      "PhD applicants from developing countries can tick one more box, for the ANSO-CAS-TWAS/UNESCO scholarship. It takes up to 40 people, 10 of them for climate research, and gives preference to women and to applicants from the least developed countries. Our [ANSO-CAS-TWAS page]({{root}}routes/anso-cas-twas-phd-scholarship/) has its rules.",
+      "You apply in the university's own admission system and choose the CAS-ANSO Scholarship there. Once you're in China, Chinese language and culture classes are compulsory, you can't take on other assignments while you hold the award, and a failed yearly assessment can end it. Our [CAS-ANSO page]({{root}}routes/cas-anso-scholarship/) goes through the documents."
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "warwick-80-phd-scholarships-2027",
@@ -100,7 +177,7 @@
     "meta_description": "The Holland Scholarship is now the NL Scholarship: €5,000 for non-EEA students at 33 Dutch universities and universities of applied sciences in 2027-28.",
     "why": "Anyone searching for the Holland Scholarship may not find it under its old name. Deadlines are set by each institution, so check yours early.",
     "source_title": "Study in NL: NL Scholarship",
-    "source_url": "https://www.studyinnl.org/finances/holland-scholarship",
+    "source_url": "https://www.studyinnl.org/finances/nl-scholarship",
     "images": [
       {
         "file": "news-amsterdam-herengracht-blue-hour.jpg",
@@ -113,11 +190,15 @@
       }
     ],
     "body": [
-      "Study in NL, the Dutch government's portal for international students, now calls the Holland Scholarship the NL Scholarship. The page says the application period for the 2027-28 academic year is open.",
-      "The scholarship is €5,000, paid in the first year of study, and Study in NL says plainly that it is not a full-tuition scholarship. It is for students with a nationality from outside the EEA who apply for a full-time bachelor's or master's at a participating institution and do not already hold a Dutch degree.",
-      "For 2027-28, 33 institutions take part: 10 research universities, including Groningen, Radboud, Twente, Utrecht, VU Amsterdam and Wageningen, and 23 universities of applied sciences and arts schools. Study in NL gives no single deadline; each institution publishes its own dates for the 2027-28 rounds.",
-      "Our [NL Scholarship page]({{root}}routes/nl-scholarship/) explains who can apply, and our [Netherlands guide]({{root}}countries/netherlands/) lists tuition fees at each Dutch university."
-    ]
+      "The Holland Scholarship has a new name. Study in NL, the Dutch government's site for international students, now calls it the NL Scholarship, and says applications for the 2027-28 academic year are open.",
+      "The money hasn't changed. It's €5,000, paid once, in your first year. Study in NL says plainly that this is not a full-tuition scholarship, and that matters, because tuition for students from outside Europe is several times that. Think of it as help with the first year's bill.",
+      "You can get it if your nationality is from outside the European Economic Area, you're applying for a full-time bachelor's or master's at a university that takes part, and you don't already have a degree from a Dutch institution.",
+      "Ten research universities take part for 2027-28: Eindhoven, Groningen, Maastricht, Radboud, Twente, Utrecht, VU Amsterdam, Wageningen, the Protestant Theological University and Utrecht Theological University. Delft, Leiden, Tilburg, Erasmus Rotterdam and the University of Amsterdam are not on this year's list.",
+      "So do 23 universities of applied sciences and art schools. Among them are Fontys, Hanze, Saxion, HAN, Rotterdam, The Hague, Breda, Zuyd, Hotelschool The Hague, Design Academy Eindhoven, the Gerrit Rietveld Academie and Codarts. The list changes every year, so an older article may name a school that has left.",
+      "There's no central form and no single deadline. Each university sets its own date, chooses which programmes the scholarship covers and adds its own requirements. Look for it on your university's site as soon as you've picked a course, and don't assume its date is the same as the one for admission.",
+      "Our [NL Scholarship page]({{root}}routes/nl-scholarship/) explains who can apply, and the [Netherlands guide]({{root}}countries/netherlands/) lists tuition at each Dutch university, so you can see how far €5,000 goes."
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "oist-phd-program-deadline-15-november-2026",
@@ -215,18 +296,20 @@
     "category": "Funding",
     "art": "scholarship",
     "title": "Imperial sets three rounds for 50 President's PhD Scholarships in 2027-28",
-    "summary": "Imperial College London will fund 50 President's PhD Scholars starting in 2027-28, with full tuition and a stipend of £27,036 a year. The rounds close on 2 November 2026, 11 January 2027 and 1 March 2027, and there is no nationality limit.",
+    "summary": "Imperial College London's next deadline for its President's PhD Scholarships is 11 January 2027, and the last is 1 March. The 50 scholarships pay full tuition and £27,036 a year, and there is no nationality limit.",
     "meta_title": "Imperial President's PhD Scholarships: 2027-28 deadlines",
-    "meta_description": "Imperial College London offers 50 fully funded PhD scholarships for 2027-28, with no nationality limit. Rounds close 2 November, 11 January and 1 March.",
-    "why": "It is a fully funded UK PhD scheme with no nationality limit. You need a supervisor's agreement first, so anyone aiming for the January round should write to supervisors now.",
+    "meta_description": "Imperial's 50 President's PhD Scholarships pay full tuition and £27,036 a year. The next rounds close on 11 January and 1 March 2027. How to apply.",
+    "why": "It is a fully funded UK PhD with no nationality limit. You need a supervisor's yes before you apply, so write to supervisors now if you're aiming for January or March.",
     "source_title": "Imperial College London: President's PhD scholarships",
     "source_url": "https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-doctoral/grants-scholarships/presidents-phd/",
     "body": [
-      "Imperial College London has set the dates for its President's PhD Scholarships for 2027-28. Applications close at 23:59 UK time on 2 November 2026, 11 January 2027 and 1 March 2027, with awards announced by 31 January, 15 April and 31 May 2027.",
-      "Each of the 50 scholarships pays full tuition for 3.5 years, a stipend of £27,036 a year at the 2027-28 rate and £2,000 a year for research consumables for the first three years. Funded places must start between 1 August and 1 November 2027.",
-      "Imperial sets no nationality limit, though some departments may be unable to support international candidates. Applicants need a first-class undergraduate or integrated master's degree, or a distinction in a standalone master's, and departments can put forward special cases.",
-      "There is no separate form. Candidates find a supervisor who agrees to take them, apply for a PhD place and select the scholarship in the funding section. The supervisor cannot also act as a referee.",
-      "Our [Imperial listing]({{root}}routes/imperial-presidents-phd-scholarships/) has the details, and our [Gates Cambridge page]({{root}}routes/gates-cambridge-scholarship/) covers another UK PhD route."
+      "Imperial College London chooses its President's PhD Scholars three times a year. The first round for 2027-28 closed on 2 November. The next two close at 23:59 UK time on 11 January and 1 March 2027. Winners hear by 15 April for the January round and by 31 May for the March one.",
+      "Each of the 50 scholarships pays full tuition for a PhD of three and a half years, £27,036 a year to live on at the 2027-28 rate, and £2,000 a year towards research costs for the first three years. You have to start between 1 August and 1 November 2027. Part-time study is allowed.",
+      "You need a first-class bachelor's or integrated master's degree, or a distinction in a separate master's. If something serious got in the way of your grades, a department can put you forward as a special case, but contact it before you apply. Imperial also keeps some places for people who came to research by an unusual path.",
+      "There's no nationality limit, though some departments may not be able to support international candidates. Ask yours first. Students already registered for an Imperial PhD can't apply.",
+      "Finding a supervisor is the real first step. Someone at Imperial has to agree to supervise your project before you apply, and each supervisor can only have one President's scholar at a time. Imperial keeps a page of supervisors who aren't available, so check it before you write. Our guide to [contacting PhD supervisors]({{root}}guides/contacting-phd-supervisors/) helps with that email.",
+      "There's no separate scholarship form. You apply for the PhD online and tick the President's PhD Scholarship in the funding section. Your personal statement has to be two pages: the first on why you want Imperial and this scholarship, the second your research proposal. Give two academic referees, and don't name your proposed supervisor as one of them.",
+      "Your department makes a shortlist, the faculty ranks it and a college panel decides, looking at your academic record and your promise as a researcher. If you miss out, you're still considered for an ordinary PhD place. Our [Imperial page]({{root}}routes/imperial-presidents-phd-scholarships/) has the checklist, and the [Gates Cambridge page]({{root}}routes/gates-cambridge-scholarship/) covers another way to fund a UK PhD."
     ],
     "images": [
       {
@@ -238,7 +321,8 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Queen%27s_Lawn_and_Imperial_College_Road_looking_west.jpg",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
       }
-    ]
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "max-planck-schools-phd-applications-1-december-2026",
@@ -306,19 +390,21 @@
     "date": "2026-11-01",
     "category": "Funding",
     "art": "scholarship",
-    "title": "ASU and the Mastercard Foundation open 50 online master's places for young Africans, based in Kigali",
-    "summary": "Arizona State University's Mastercard Foundation Scholars Program is taking applications until Sunday 22 November for 50 full-time ASU Online master's places, studied while living in Kigali, Rwanda. The scholarship covers tuition, housing and healthcare.",
+    "title": "ASU and the Mastercard Foundation fund 50 online master's degrees for young Africans, based in Kigali",
+    "summary": "Fifty young African professionals will study for an Arizona State University master's online while living together in Kigali, with tuition, housing and healthcare paid. Applications for the 2027 group closed on 22 November 2026.",
     "meta_title": "ASU Mastercard Foundation: 50 online master's places in Kigali",
     "meta_description": "ASU's Mastercard Foundation Scholars Program offers 50 online master's places for young Africans, based in Kigali. Applications close 22 November 2026.",
-    "why": "It is a fully supported master's for young African professionals who can move to Kigali, and it closes in three weeks. This call replaces on-campus study with an online degree, so read the terms first.",
+    "why": "It pays for a US degree without a US visa, but only if you can move to Kigali. The 2027 call has closed, so the thing to watch is whether the programme runs another.",
     "source_title": "Arizona State University: Mastercard Foundation Scholars, Phase III",
     "source_url": "https://mcfscholars.asu.edu/phase-three-innovation-and-technology",
     "body": [
-      "Arizona State University's Mastercard Foundation Scholars Program has opened Phase III, Innovation and Technology, with 50 graduate study places for young African professionals. Applications close on Sunday 22 November at 23:59 GMT.",
-      "Scholars take a full-time ASU Online master's degree while living in Kigali, Rwanda, and must relocate there for the whole programme. The degrees on offer are the MS Business Analytics, MCS Computer Science, MS Engineering in Sustainable Engineering, MS Global Technology and Development, MS Information Technology and MS User Experience.",
-      "The scholarship covers full tuition, housing, healthcare coverage and support during the programme. ASU also lists visa processing costs, an English test voucher if one is required, an application fee waiver, transport to and from Kigali, required books and student fees, and medical support.",
-      "This is a different offer from the program's earlier call for on-campus master's study, which closed on 27 September 2026. The page for Phase III lists no detailed eligibility criteria, so read its FAQ and flyer before applying.",
-      "Our [ASU listing]({{root}}routes/mastercard-foundation-scholars-asu/) has the details, and our [Mastercard Foundation page]({{root}}routes/mastercard-foundation-scholars-program/) lists the other partner universities."
+      "Arizona State University (ASU) and the Mastercard Foundation are paying for 50 young African professionals to take a master's online while living in Kigali, Rwanda. Applications for the 2027 group closed on 22 November 2026.",
+      "It's an unusual set-up. You study with ASU Online, the same online degrees it teaches everywhere, but you have to move to Kigali and stay for the whole programme. Kepler College there gives you advising, activities and a group of scholars around you. You get a US master's without a US visa.",
+      "Six degrees are on offer: Business Analytics, Computer Science, Sustainable Engineering, Global Technology and Development, Information Technology and User Experience. All are full time.",
+      "The scholarship pays full tuition, books, student fees, housing and medical support. It also covers visa costs, travel to and from Kigali, an English test voucher if you need one, and ASU's application fee. Leadership training and mentoring come with it.",
+      "It's the third phase of ASU's work with the foundation. The route for studying on campus in Arizona had its own call, which closed on 27 September 2026.",
+      "ASU hasn't announced another call yet. If this one suits you, the slow parts are the ones to start now: your transcripts, a passport and, if ASU asks you for one, an English test.",
+      "Other universities take Mastercard Foundation scholars too, each with its own dates. Our [Mastercard Foundation page]({{root}}routes/mastercard-foundation-scholars-program/) lists them, and the [ASU page]({{root}}routes/mastercard-foundation-scholars-asu/) has the rules for this one."
     ],
     "images": [
       {
@@ -330,7 +416,8 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Kigali2018Cropped.jpg",
         "license_url": "https://creativecommons.org/licenses/by/2.0"
       }
-    ]
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "swedish-institute-scholarships-2027-dates",
@@ -338,17 +425,21 @@
     "category": "Funding",
     "art": "scholarship",
     "title": "Swedish Institute sets its 2027 scholarship window: 8 to 24 February",
-    "summary": "The Swedish Institute has published its dates for autumn 2027. Applicants must first apply to master's programmes by 15 January 2027, then apply for the scholarship between 8 and 24 February. Results come on 22 April.",
+    "summary": "The Swedish Institute takes scholarship applications for autumn 2027 from 8 to 24 February, but you have to apply for the master's itself by 15 January. In the 2026 round, 12,922 people applied and about 2% were chosen.",
     "meta_title": "Swedish Institute Scholarships 2027: apply 8 to 24 February",
-    "meta_description": "The Swedish Institute's 2027 scholarship portal opens 8 to 24 February. Apply to your master's by 15 January first. Key dates and what the award pays.",
-    "why": "The scholarship window is only about two weeks, and you cannot use it unless you applied to a Swedish master's first. The step that catches people out is the one due on 15 January.",
+    "meta_description": "Swedish Institute scholarships 2027: apply for a master's by 15 January, then for the scholarship from 8 to 24 February. Who can apply and which forms to use.",
+    "why": "The step that catches people out is the one due on 15 January. Without a master's application in by then, there is nothing for the scholarship to pay for.",
     "source_title": "Swedish Institute: Scholarships for Global Professionals",
     "source_url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
     "body": [
-      "The Swedish Institute has published the key dates for its Scholarships for Global Professionals for study starting in autumn 2027.",
-      "Applicants first apply to Swedish master's programmes through University Admissions between 16 October 2026 and 15 January 2027. The SI scholarship portal then opens from 8 to 24 February 2027. University admission results come on 1 April 2027, and SI announces its scholarships on 22 April 2027.",
-      "The scholarship pays full tuition, SEK 12,000 a month, a travel grant and insurance, for early-career professionals from the countries on SI's list. That list can change each year, so check it for this intake.",
-      "Our [Swedish Institute listing]({{root}}routes/swedish-institute-scholarships/) has the steps. Sweden's universities also offer their own tuition waivers, which we list in our guide to [tuition fee waivers in Europe]({{root}}guides/tuition-fee-waivers-europe/)."
+      "The Swedish Institute has set the dates for its Scholarships for Global Professionals for autumn 2027. First you apply for up to four Swedish master's programmes through University Admissions, by 15 January 2027. Then SI's own portal opens from 8 to 24 February and shuts at 14:59 Swedish time on the last day. University results come on 1 April and SI's on 22 April.",
+      "The scholarship pays full tuition, SEK 12,000 a month and a one-off travel grant of SEK 15,000, or SEK 10,000 if you come from Armenia, Azerbaijan, Belarus, Georgia, Moldova or Ukraine. It doesn't include insurance, money for family members or the university application fee.",
+      "It's open to citizens of 34 countries, from Brazil, Colombia and Peru to Bangladesh, Indonesia, Vietnam, Egypt, Kenya, Nigeria and Ukraine. You don't have to be living there now. Our [Swedish Institute page]({{root}}routes/swedish-institute-scholarships/) shows the full list.",
+      "You need work experience. For most countries that means at least 3,000 hours before February 2027, from no more than three employers. That is about a year and a half full time, and part-time work and freelancing count. The six countries above have no minimum. You also need an example of leading something, at work, in your own business or in a community group.",
+      "Competition is stiff: 12,922 people applied in the 2026 round and about 2% got a scholarship. SI publishes the numbers for each country, and the odds differ a lot from one to the next.",
+      "The paperwork is where a good application can die. SI has its own templates for the CV, the proof of work and leadership and the two reference letters, and it disqualifies people who use anything else. Referees have to sign and stamp the printed forms with their organisation's stamp, or a notary's. Finding someone with a stamp takes time, so start in January.",
+      "The master's has to be on SI's list for 2027/28, which covers governance, public health, entrepreneurship and innovation, and science and engineering. A place on a waiting list doesn't count: you have to be admitted on 1 April.",
+      "If you're studying at a Swedish university, already have a degree from one, or have lived in Sweden for two years or more, you can't apply. Swedish universities also waive fees themselves, and those awards have their own dates, which are in our guide to [tuition fee waivers in Europe]({{root}}guides/tuition-fee-waivers-europe/)."
     ],
     "images": [
       {
@@ -360,24 +451,29 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Sweden,_Stockholm,_Gamla_Stan_(Old_Town),_Dusk_150628-69.jpg",
         "license_url": "https://creativecommons.org/licenses/by/4.0"
       }
-    ]
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "uk-graduate-visa-two-years-31-december-2026",
     "date": "2026-11-01",
     "category": "Policy",
     "title": "UK Graduate visa: apply by 31 December 2026 to get two years instead of 18 months",
-    "summary": "The UK's Graduate visa drops from two years to 18 months for bachelor's and master's graduates who apply on or after 1 January 2027. The date that counts is the day you apply. Doctoral graduates still get three years.",
+    "summary": "A Graduate visa lets you stay and work in the UK after your degree. It lasts two years if you apply by 31 December 2026 and 18 months if you apply from 1 January 2027. PhD graduates keep three years.",
     "meta_title": "UK Graduate visa falls to 18 months from 1 January 2027",
     "meta_description": "Apply for the UK Graduate visa by 31 December 2026 to get two years. From 1 January 2027 it lasts 18 months, while doctoral graduates still get three years.",
-    "why": "If you finish a UK degree in time to apply this year, applying before 1 January could give you six more months of work rights. If you are choosing a UK master's for 2027, plan around 18 months.",
+    "why": "If your university has already reported your result, applying before 1 January gets you six more months in the UK for about £518 more in healthcare surcharge. If you're choosing a UK master's for 2027, plan around 18 months.",
     "source_title": "GOV.UK: Graduate visa",
     "source_url": "https://www.gov.uk/graduate-visa",
     "body": [
-      "GOV.UK now sets out the change plainly. A Graduate visa lasts two years if you apply on or before 31 December 2026, and 18 months if you apply on or after 1 January 2027. If you have a PhD or other doctoral qualification, it lasts three years.",
-      "The visa starts on the day your application is approved, and you cannot extend it. So the date of your application decides how long you get, and that makes the last weeks of 2026 matter for anyone who has just finished a course.",
-      "Students on a one-year master's that began in autumn 2026 will finish in 2027, so they should plan on 18 months. The same goes for anyone starting a UK master's or bachelor's in 2027.",
-      "The change comes on top of the [higher money requirement for UK Student visas]({{root}}news/uk-student-visa-money-rises-30-november-2026/) from 30 November 2026. Our [United Kingdom guide]({{root}}countries/united-kingdom/) covers visa costs and the scholarships that can pay them."
+      "GOV.UK sets out the change plainly. A Graduate visa lasts two years if you apply on or before 31 December 2026, and 18 months if you apply on or after 1 January 2027. If you have a PhD or other doctoral qualification, it lasts three years.",
+      "What counts is the day you apply, not the day you get an answer. A decision usually takes up to eight weeks, and you can stay in the UK while you wait. The visa then starts on the day it's approved, and it can't be extended.",
+      "You can only apply once your university has told the Home Office that you finished the course. You don't have to wait for the ceremony or the certificate. Universities close over Christmas, so if you've passed and you're not sure your result has been reported, ask the international office today.",
+      "You also have to be in the UK when you apply, on a Student visa that hasn't expired. After that, stay put. If you travel outside the UK, Ireland, the Channel Islands or the Isle of Man before the decision, your application is withdrawn.",
+      "The course matters too. A UK bachelor's, master's or PhD qualifies, and so do a few professional courses such as the PGCE. If the course ran for more than 12 months, you need to have studied in the UK for at least 12 of them. If it was shorter, you need to have been here for all of it. Going home in the term breaks doesn't count against you.",
+      "The fee is £937. The healthcare surcharge comes on top: £2,070 for two years or £1,552.50 for 18 months. For a three-year PhD visa it's £3,105. Your partner and children apply separately. They need to have been your dependants on the Student visa already, unless the child was born here since.",
+      "Have three things ready: your passport, the CAS number from your Student visa and, if a sponsor paid both your fees and your living costs in the last 12 months, a letter from them agreeing to the application.",
+      "Students on a one-year master's that began in autumn 2026 finish in 2027, so they should plan on 18 months. The same goes for anyone starting a UK degree next year, who also has to show [more money for the Student visa]({{root}}news/uk-student-visa-money-rises-30-november-2026/). Our [United Kingdom guide]({{root}}countries/united-kingdom/) covers the other costs and the scholarships that can pay them."
     ],
     "images": [
       {
@@ -389,24 +485,29 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster,_London_-_Feb_2007.jpg",
         "license_url": "https://creativecommons.org/licenses/by-sa/2.5"
       }
-    ]
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "us-four-year-student-visa-rule-on-hold-2026",
     "date": "2026-11-01",
     "category": "Policy",
-    "title": "US rule capping student stays at four years is on hold after a federal court order",
-    "summary": "A US rule that would give F-1 and J-1 visitors a fixed stay of up to four years, instead of duration of status, was due to start on 15 September 2026. A federal court issued a nationwide preliminary injunction the day before, so current rules stay in place for now.",
-    "meta_title": "US four-year student visa rule on hold after court order",
-    "meta_description": "A court paused the US rule replacing duration of status with stays of up to four years. What it means for F-1 and J-1 students, and why it may not be final.",
-    "why": "If you plan to study in the US in 2027, the duration of status system still applies today. But an injunction is a pause rather than a final decision, so check your university's international office before you rely on it.",
-    "source_title": "Ohio State University: Duration of Status final rule",
-    "source_url": "https://oia.osu.edu/international-students/immigration-information/duration-status-final-rule",
+    "title": "US court strikes down the four-year limit on student stays",
+    "summary": "On 16 November 2026 a federal court in Massachusetts threw out the US rule that would have limited F-1 and J-1 students to four years at a time. Students can still stay for as long as they are enrolled, unless a higher court brings the rule back.",
+    "meta_title": "US four-year student visa limit struck down by court, November 2026",
+    "meta_description": "A US court threw out the four-year cap on F-1 and J-1 student stays on 16 November 2026. What the rule said, what applies now and what could still change.",
+    "why": "If you're planning a US degree for 2027, you can plan around the length of the course again. The government can still appeal, so listen to your university's international office.",
+    "source_title": "NAFSA: Legal challenge to the final rule ending duration of status, updated 16 November 2026",
+    "source_url": "https://www.nafsa.org/legal-defense-DS",
     "body": [
-      "The US Department of Homeland Security published a final rule on 17 July 2026 that would end duration of status for F-1 and J-1 visitors. Admission today lasts as long as a student keeps studying. Under the rule, it would be a fixed period of up to four years, with a formal extension needed beyond that.",
-      "The rule was due to take effect on 15 September 2026. On 14 September, a federal court issued a nationwide preliminary injunction that stopped it. Ohio State University's international office says F-1 and J-1 regulations remain unchanged while the case continues, and describes the injunction as a pause rather than a final decision.",
-      "DHS also said the rule would cut the grace period after a course ends from 60 days to 30. That has not taken effect either while the rule is blocked.",
-      "The case could still go either way, so the safest step is to follow your own university's international office. Our [United States guide]({{root}}countries/united-states/) covers funding and costs, and we reported separately on the proposed [fee for OPT work recommendations]({{root}}news/us-opt-fee-proposal-2026/)."
+      "If you study in the US on an F-1 or J-1 visa, you're normally let in for \"duration of status\". That means you can stay for as long as you're enrolled and following the rules, whether the degree takes two years or seven.",
+      "The US Department of Homeland Security published a rule on 17 July 2026 to end that. You would have been admitted until a fixed date: the end of your programme, but no more than four years. Anyone who needed longer would have had to apply to the immigration service, USCIS, and pay its fee, or leave the country and come back in.",
+      "The rule never started. On 14 September, the day before it was due, a federal court in Massachusetts put it on hold. On 16 November the same court went further and threw the rule out. The case was brought by NAFSA, the association of international educators, with other education groups and unions.",
+      "The court said the rule was arbitrary, and that its limits on changing course or university went beyond what the law allows the department to do. That second part would have hit people who finish one US master's and want to start another.",
+      "PhD students had the most to lose, because many US doctorates take five or six years. They'd have needed an extension partway through. The rule would also have cut the time you can stay after an F-1 course ends from 60 days to 30. It stays at 60.",
+      "This isn't certain to be the end. The government can appeal, and the University of California, Berkeley told its students to expect that. Unless a higher court pauses or reverses the ruling, the old system applies.",
+      "What to do with this: when you arrive, look at your I-94 record online. It should say D/S, for duration of status, and not a date. If it shows a date, tell your international office that week.",
+      "Our [United States guide]({{root}}countries/united-states/) covers costs and funding. We also reported on a proposed [$70,000 fee for universities]({{root}}news/us-opt-fee-proposal-2026/) that recommend international students for work after graduation."
     ],
     "images": [
       {
@@ -418,7 +519,8 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
       }
-    ]
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "mit-m13-nanoparticle-personalized-cancer-vaccines",
@@ -519,19 +621,20 @@
     "date": "2026-10-27",
     "category": "Funding",
     "title": "Eiffel scholarships for 2027: university deadlines start in November, ahead of Campus France's 6 January date",
-    "summary": "The 2027 Eiffel call is open. Campus France must receive nominations from French universities by 6 January 2027, but students apply through their university first, and some close in November: Université Paris-Saclay on 6 November for PhD and 26 November for master's.",
+    "summary": "French universities must send their Eiffel scholarship candidates to Campus France by 6 January 2027. Students can't apply directly, and many universities closed their own selection weeks earlier.",
     "meta_title": "Eiffel scholarship 2027: university deadlines come before 6 January",
     "meta_description": "Campus France takes Eiffel 2027 nominations until 6 January 2027, but universities close first. €1,200 a month for master's, €2,000 for PhD.",
-    "why": "If you want an Eiffel scholarship for September 2027, find your French university's internal deadline now; at some it is less than two weeks away.",
+    "why": "The deadline you see everywhere, 6 January, is for universities. If yours is still choosing, you have days left. If it isn't, start in September for the next round.",
     "art": "scholarship",
     "source_title": "Campus France: Eiffel scholarship programme of excellence",
-    "source_url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+    "source_url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
     "body": [
-      "France's Eiffel Excellence Scholarship programme, run by Campus France for the Ministry for Europe and Foreign Affairs, has opened its 2027 call. French universities and research organisations must submit their candidates to Campus France by 6 January 2027, and results are published from 12 April 2027.",
-      "Students cannot apply to Campus France themselves. You apply through the French institution where you want to study, which runs its own selection first and closes well before January. At Université Paris-Saclay the internal deadline is 6 November 2026 for PhD candidates and 26 November 2026 for master's candidates.",
+      "France's Eiffel Excellence Scholarship programme, run by Campus France for the Ministry for Europe and Foreign Affairs, is in the last days of its 2027 call. French universities and research organisations must submit their candidates to Campus France by 6 January 2027, and results are published from 12 April 2027.",
+      "Students cannot apply to Campus France themselves. You apply through the French institution where you want to study, which runs its own selection first and closes well before January. At Université Paris-Saclay it closed on 6 November for PhD candidates and 26 November for master's candidates. Dates differ from one university to the next, so if you've already applied for a 2027 place in France, email the international office now and ask whether it's still choosing Eiffel candidates.",
       "Under the programme rules for the 2027 session, scholars receive €1,200 a month at master's level and €2,000 a month at PhD level, although Campus France's overview page and some universities give €2,100 for PhD. The scholarship also refunds part of the flights to France and home, enrols scholars in health insurance and helps them find housing. It does not pay tuition fees.",
       "Master's awards last up to 24 months from the first year of a master's, 12 months from the second and 36 months for an engineering degree. PhD awards last 12, 18 or 36 months; the 36-month award is only for new candidates starting a doctorate in France. Funded studies must start between 1 September and 30 November 2027.",
       "The programme encourages applicants up to 29 at master's level and 35 at PhD level, in seven fields: biology and health, ecological transition, mathematics and digital technology, engineering sciences, French history, language and civilisation, law and political science, and economics and management. It cannot be combined with another French government scholarship, an Erasmus+ scholarship or an award from the Agence Universitaire de la Francophonie.",
+      "If you've missed it, the calendar repeats. The call opens in October and universities start choosing straight away, so the useful months are September and October: pick two or three programmes, ask each one whether it nominates Eiffel candidates, and have your transcripts, CV and project letter ready before they open.",
       "Our [Eiffel Excellence Scholarship page]({{root}}routes/eiffel-excellence-scholarship/) lists the documents universities ask for. For what a year in France costs beyond the allowance, see our guide to [the real cost of free tuition]({{root}}guides/real-cost-of-free-tuition/)."
     ],
     "images": [
@@ -544,7 +647,8 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg",
         "license_url": "https://creativecommons.org/licenses/by/2.0"
       }
-    ]
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "germany-record-international-students-2026",
@@ -581,10 +685,10 @@
     "id": "uk-student-visa-money-rises-30-november-2026",
     "date": "2026-10-19",
     "category": "Policy",
-    "title": "UK raises the money international students must show for a Student visa from 30 November 2026",
-    "summary": "From 30 November 2026, Student visa applicants must show £1,570 a month for living costs in London and £1,203 a month elsewhere, up from £1,529 and £1,171, for up to nine months. Applications made before that date are decided under the old amounts.",
-    "meta_title": "UK Student visa money rises on 30 November 2026: £1,570 and £1,203",
-    "meta_description": "From 30 November 2026 UK Student visa applicants must show £1,570 a month in London or £1,203 elsewhere, for up to nine months. What changes and who it affects.",
+    "title": "UK Student visa: you now need to show £1,570 a month in London and £1,203 elsewhere",
+    "summary": "Since 30 November 2026, Student visa applicants have had to show more money for living costs: £1,570 a month for courses in London and £1,203 a month for the rest of the UK, for up to nine months.",
+    "meta_title": "UK Student visa money: £1,570 a month in London, £1,203 elsewhere",
+    "meta_description": "UK Student visa applicants now show £1,570 a month for London or £1,203 elsewhere, for up to nine months. How the 28-day rule works and who is exempt.",
     "why": "If you will apply for a UK Student visa for 2027, budget for the new amounts: up to £14,130 for nine months in London or £10,827 elsewhere, on top of any course fees you have not paid.",
     "images": [
       {
@@ -601,23 +705,26 @@
     "source_title": "GOV.UK: Statement of changes to the Immigration Rules HC 584, 3 September 2026",
     "source_url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026-accessible",
     "body": [
-      "The UK government has raised the amount of money international students must show for living costs when they apply for a Student visa. The change was laid before Parliament on 3 September 2026 in a Statement of Changes to the Immigration Rules, HC 584, and applies to applications made on or after 30 November 2026.",
-      "Applicants will need £1,570 a month if they study in London, up from £1,529, and £1,203 a month elsewhere in the UK, up from £1,171. As before, you show the money for up to nine months, depending on the length of your course: up to £14,130 in London or £10,827 elsewhere. This is on top of any course fees you have not yet paid.",
-      "If you have paid your university a deposit for accommodation it arranges, the most you can count against the required funds also rises, from £1,529 to £1,570.",
-      "The date you apply decides which amount you need, not the date your course starts. Applications made before 30 November 2026 are decided under the rules in force on 29 November, so the old amounts still apply to them.",
-      "The same Statement of Changes exempts Erasmus+ participants studying at a UK sponsor from the usual limits on how long a work placement on their course can last.",
-      "Our [United Kingdom guide]({{root}}countries/united-kingdom/) covers the other visa costs, including the Immigration Health Surcharge, and the work rules. Full scholarships such as [Clarendon at Oxford]({{root}}routes/clarendon-scholarships/) and [Gates Cambridge]({{root}}routes/gates-cambridge-scholarship/) pay a living allowance on top of fees."
-    ]
+      "The amount of money you have to show for a UK Student visa went up on 30 November 2026. It's now £1,570 a month if you'll study in London, up from £1,529, and £1,203 a month anywhere else in the UK, up from £1,171.",
+      "You show it for each month of your course, up to nine. For a full academic year that comes to £14,130 in London or £10,827 elsewhere. Unpaid course fees for the first year come on top, and so does extra money for any family members you bring.",
+      "The date you apply decides which amount you need, not the date your course starts. Every application made since 30 November uses the new figures.",
+      "The money has to sit in the account for at least 28 days in a row, and the last of those days must fall within 31 days of your application. If the balance dips below the amount for even one day, the 28 days start again. So move the money in at least a month before you plan to apply, and leave it alone.",
+      "If you've paid your university a deposit for housing it arranges, you can take that off the total, up to £1,570. If a scholarship or student loan covers you, you send proof from the sponsor or lender instead.",
+      "Two groups usually don't have to send proof. One is anyone who has lived in the UK on a visa for at least 12 months. The other is citizens of the countries on GOV.UK's list, which includes Brazil, China, Indonesia, Japan, Malaysia, Mexico, Peru, Thailand, the United States and the EU. Officials can still ask for it later, so have it ready.",
+      "\"London\" means the City of London and the 32 London boroughs. A university with London in its name but a campus outside them can count as elsewhere, and the difference is over £3,300 for the year. Ask your university which one applies to your course.",
+      "The [United Kingdom guide]({{root}}countries/united-kingdom/) covers the visa fee, the healthcare surcharge and the work rules. Full scholarships such as [Clarendon at Oxford]({{root}}routes/clarendon-scholarships/) and [Gates Cambridge]({{root}}routes/gates-cambridge-scholarship/) pay living costs as well as fees."
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "university-of-toronto-presidents-impact-phd-scholarships",
     "date": "2026-10-05",
     "category": "Funding",
     "title": "University of Toronto launches a $100 million PhD scholarship paying $80,000 a year for four years",
-    "summary": "The Presidents' Impact Scholarship Program will fund 12 or more PhD students a year from Canada and around the world, starting in September 2027, each with $80,000 a year for four years. Applications open in late fall 2026.",
+    "summary": "The Presidents' Impact Scholarship Program will fund 12 or more PhD students a year from Canada and around the world, starting in September 2027, each with $80,000 a year for four years. The first call is open until 13 January 2027.",
     "meta_title": "University of Toronto's $100 million PhD scholarship: $80,000 a year",
-    "meta_description": "U of T's Presidents' Impact Scholarship pays PhD students $80,000 a year for four years, open to applicants worldwide. Applications open in late fall 2026.",
-    "why": "It is one of the largest PhD awards anywhere, it is open to international applicants, and the first call opens within weeks, so now is the time to prepare.",
+    "meta_description": "U of T's Presidents' Impact Scholarship pays PhD students $80,000 a year for four years, open to applicants worldwide. The first call closes 13 January 2027.",
+    "why": "It is one of the largest PhD awards anywhere and it is open to every nationality. The first call closes on 13 January 2027.",
     "images": [
       {
         "file": "news-university-college-toronto.jpg",
@@ -634,11 +741,12 @@
     "source_url": "https://www.utoronto.ca/news/u-t-transforms-phd-education-launch-presidents-impact-scholarship-program",
     "body": [
       "The University of Toronto announced the Presidents' Impact Scholarship Program on 5 October 2026, a $100 million fund for PhD students. An anonymous Canadian family foundation gave $50 million, and the university is matching it. Each scholar will receive $80,000 a year for four years, and the university says the program is meant to attract top PhD applicants from Canada and around the world.",
-      "The first cohort of 12 or more scholars starts in September 2027. Each year's group works on one societal challenge chosen for that year; the university gives \"AI and Health\" and \"Sovereignty and the Arctic\" as examples of the kind of theme it has in mind. The theme for 2027 has not been named yet.",
+      "The first cohort of 12 or more scholars starts in September 2027. Each year's group works on one societal challenge chosen for that year; the university gives \"AI and Health\" and \"Sovereignty and the Arctic\" as examples of the kind of theme it has in mind. The first theme, for 2027-28, is Infrastructures for a Changing Global Order.",
       "The program is built differently from a standard PhD. Each scholar has two supervisors from different disciplines and spends time outside the university, for example in a government partnership, an international placement or an industry internship. Scholars also meet researchers working on the same theme across the university.",
-      "Candidates will be judged on academic excellence and on a record of innovation and solving real-world problems. The School of Graduate Studies says applications open in late fall 2026, and that eligibility rules, the application process and deadlines will be published then. Its program page lets you sign up for an email when the call opens.",
-      "While you wait for the call, our [Canada guide]({{root}}countries/canada/) covers study permits, proof of funds and work rights, and the [Canada Graduate Research Scholarships]({{root}}routes/canada-graduate-research-scholarships-doctoral/) are another doctoral route in Canada. Our guide to [contacting PhD supervisors]({{root}}guides/contacting-phd-supervisors/) helps with the first step of most PhD applications."
-    ]
+      "Candidates will be judged on academic excellence and on a record of innovation and solving real-world problems. The call has since opened and closes on 13 January 2027; our story on [how to apply]({{root}}news/toronto-presidents-impact-scholarship-call-open-2027/) goes through the forms.",
+      "Our [Canada guide]({{root}}countries/canada/) covers study permits, proof of funds and work rights, and the [Canada Graduate Research Scholarships]({{root}}routes/canada-graduate-research-scholarships-doctoral/) are another doctoral route in Canada. Our guide to [contacting PhD supervisors]({{root}}guides/contacting-phd-supervisors/) helps with the first step of most PhD applications."
+    ],
+    "updated": "2026-12-22"
   },
   {
     "id": "machine-learning-subseasonal-weather-forecasts",

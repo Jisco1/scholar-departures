@@ -630,8 +630,8 @@
     "si": {
       "name": "Swedish Institute countries",
       "source": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
-      "as_of": "2026-10-10",
-      "note": "The 34 countries for the 2026–27 intake; the Swedish Institute publishes the next list in mid-November.",
+      "as_of": "2026-12-22",
+      "note": "The 34 countries for the 2027/28 intake.",
       "countries": [
         "Armenia",
         "Azerbaijan",
@@ -2650,6 +2650,9 @@
       "all": true
     },
     "microscom-erasmus-mundus-microscopy-ai": {
+      "all": true
+    },
+    "toronto-presidents-impact-scholarship": {
       "all": true
     }
   }

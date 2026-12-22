@@ -1,27 +1,34 @@
 {
-  "summary": "The Swedish Institute Scholarships for Global Professionals (SISGP) fund one- and two-year master's degrees in Sweden for early-career professionals from a list of eligible countries. They cover tuition, a monthly living allowance, travel and insurance.",
-  "meta_description": "Swedish Institute scholarships cover tuition, a monthly allowance, travel and insurance for a master's in Sweden, for early-career professionals.",
+  "summary": "The Swedish Institute's Scholarships for Global Professionals pay for a one- or two-year master's in Sweden. They cover full tuition, SEK 12,000 a month and a travel grant, for citizens of 34 countries who already have work and leadership experience. In the 2026 round 12,922 people applied and about 2% were chosen.",
+  "who_pays": "The Swedish Institute, a government agency. You apply for a Swedish master's first and for the scholarship separately.",
+  "only_fields": true,
+  "meta_description": "Swedish Institute scholarships pay full tuition, SEK 12,000 a month and a travel grant for a master's in Sweden. The 34 countries, dates and documents.",
   "covers": [
-    "Full tuition fees at the Swedish university.",
-    "A monthly living allowance of SEK 12,000.",
-    "A one-time travel grant and insurance while you study.",
-    "Membership of SI's Network for Future Global Professionals during and after your studies."
+    "Full tuition, paid by SI straight to your Swedish university.",
+    "SEK 12,000 a month for living costs.",
+    "A one-off travel grant of SEK 15,000, or SEK 10,000 from Armenia, Azerbaijan, Belarus, Georgia, Moldova and Ukraine. Students already living in Sweden don't get it.",
+    "Membership of SI's Network for Global Professionals while you study and of its alumni network afterwards."
   ],
   "eligibility": [
-    "Citizens of the countries on SI's eligible-countries list for the intake (the list is published each year and covers about 30 countries in Africa, Asia and Latin America).",
-    "Demonstrated work experience (at least 3,000 hours) and leadership experience.",
-    "Admission to an eligible master's programme at a Swedish university through the regular admissions round."
+    "Citizens of the 34 countries on SI's list for 2027/28. You don't have to be living there. Public sector employees in Belarus and Georgia can't apply.",
+    "Work experience: at least 3,000 hours before February 2027, from no more than three employers. Applicants from Armenia, Azerbaijan, Belarus, Georgia, Moldova and Ukraine have to show work experience, with no minimum number of hours.",
+    "Leadership experience, from a job, your own business or civil society work.",
+    "Admission on 1 April 2027 to a master's on SI's list, in governance, public health, entrepreneurship and innovation, or STEM. A place on the reserve list doesn't count.",
+    "You must be someone who has to pay tuition in Sweden.",
+    "You can't be studying at a Swedish university or hold a degree from one, have lived in Sweden for two years or more, or have had an SI scholarship for study in Sweden before."
   ],
   "how_to_apply": [
-    "Step 1: apply for up to four eligible master's programmes on universityadmissions.se in the first round for autumn 2027, which opened on 16 October 2026 and closes on 15 January 2027.",
-    "Pay the Swedish university application fee or check whether you are exempt, and submit supporting documents, both by 1 February 2027. Master's admission results come on 1 April 2027.",
-    "Step 2: apply for the scholarship on SI's own portal, open from 8 to 24 February 2027. SI announces its scholarships on 22 April 2027.",
-    "Include a CV, a motivation letter and proof of work and leadership experience in SI's format."
+    "Apply for up to four master's programmes on universityadmissions.se by 15 January 2027, and check that they're on SI's list of eligible programmes for 2027/28.",
+    "Pay the application fee, or check whether you're exempt, and send your supporting documents, both by 1 February 2027. Keep your eight-digit application number: a wrong one disqualifies your scholarship application.",
+    "Fill in SI's own templates for the CV, the proof of work and leadership, and the two reference letters. Referees sign the printed forms and add their organisation's stamp or a notary's.",
+    "Apply on SI's portal between 8 and 24 February 2027. It closes at 14:59 CET on the last day. You write your motivation in the portal and may be asked to record a short video.",
+    "University results come on 1 April and SI announces its scholarships on 22 April 2027."
   ],
   "watch_out": [
-    "The scholarship portal is open for only about two weeks, 8 to 24 February 2027, and late applications are not accepted.",
-    "Check the eligible-countries list for your intake every year: countries are added and removed.",
-    "SI values leadership and a clear plan for how you will contribute to your country's development; generic motivation letters rarely succeed."
+    "The scholarship doesn't include insurance, money for family members or the University Admissions application fee. Ask your university what insurance it gives international students.",
+    "SI disqualifies applications that use the wrong forms or have no valid stamp.",
+    "Send one scholarship application, however many programmes you chose. If you hold two eligible citizenships, pick one: applying twice disqualifies both.",
+    "The country list can change from one year to the next, so read the one for your intake."
   ],
   "related": [
     "erasmus-mundus-joint-masters",
@@ -47,6 +54,27 @@
       "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
     }
   ],
-  "reviewed": "2026-11-01",
-  "meta_title": "Swedish Institute Scholarships 2027: eligibility, stipend and dates"
+  "reviewed": "2026-12-22",
+  "meta_title": "Swedish Institute Scholarships 2027: eligibility, stipend and dates",
+  "documents": [
+    "CV on SI's 2027/28 template, three pages at most",
+    "Proof of work and leadership experience on SI's form, signed and stamped, as one PDF",
+    "Two letters of reference on SI's template from two different referees, at least one of them about your work, signed and stamped, as one PDF",
+    "A copy of your valid passport or national ID card",
+    "Your University Admissions application number"
+  ],
+  "faq": [
+    {
+      "q": "How competitive is the Swedish Institute scholarship?",
+      "a": "In the 2026 round SI received 12,922 applications and awarded scholarships to about 2% of them. SI publishes the figures for each country, and they differ a lot."
+    },
+    {
+      "q": "Does the Swedish Institute scholarship include insurance?",
+      "a": "No. SI says the scholarship doesn't include insurance and suggests asking your university what cover it gives international students."
+    },
+    {
+      "q": "Do I need a job when I apply?",
+      "a": "No. You need the work experience, but you don't have to be employed on the day you apply. Part-time work, freelancing and running a business count."
+    }
+  ]
 }

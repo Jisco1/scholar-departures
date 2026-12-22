@@ -1,5 +1,7 @@
 {
   "summary": "BIM A+ is a one-year European master's in Building Information Modelling, run by the University of Minho in Guimarães, Portugal, and the University of Ljubljana, Slovenia, with a double degree for students who study at both. Consortium scholarships cover all or part of the €9,000 fee for any nationality, and companies sponsor full-tuition industry scholarships. The first call closes on 31 January 2027, 23:59 UTC.",
+  "who_pays": "The master's consortium itself. You apply for the course and tick the scholarships you want.",
+  "only_fields": true,
   "meta_title": "BIM A+ 2027: scholarships for the European master in BIM",
   "meta_description": "BIM A+ scholarships cover all or part of the €9,000 fee for a one-year BIM master's in Portugal and Slovenia. First call closes 31 January 2027.",
   "covers": [

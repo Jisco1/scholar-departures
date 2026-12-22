@@ -1,5 +1,6 @@
 {
   "summary": "The German Academic Exchange Service (DAAD) is Germany's national funding body for international students. Its master's and doctoral scholarships pay a monthly stipend plus insurance and travel, and because most German public universities charge no tuition, that stipend effectively makes the whole degree funded.",
+  "who_pays": "The DAAD, with money from the German government. Some awards you request from the DAAD itself, others through the university course.",
   "meta_description": "DAAD scholarships pay a monthly stipend, insurance and travel for master's and PhD study in Germany, where tuition is mostly free. Eligibility and deadlines.",
   "covers": [
     "A monthly stipend of €992 for master's students. For doctoral candidates, DAAD's EPOS call gives €1,400 a month from February 2026 (up from €1,300), while its general overview still lists €1,300, so check the call for your programme.",
@@ -22,6 +23,7 @@
     "Shortlisted candidates may be interviewed; funding for master's study usually starts on 1 October 2027."
   ],
   "watch_out": [
+    "The DAAD's website, scholarship database and application portal have been offline since a cyberattack on 17 December 2026, so no application can be submitted there for now. Deadlines before 10 January 2027 will be extended, and the new dates will be posted on daad-interim.de. See our [report]({{root}}news/daad-cyberattack-application-portal-offline-2026/).",
     "DAAD is many programmes, not one scholarship. Applying to the wrong call is the most common mistake.",
     "Each programme's call sets its own deadline, often about a year before funding starts, so check yours in the DAAD database.",
     "DAAD never charges application fees and never contacts applicants through social media. See our guide to [spotting scholarship scams]({{root}}guides/scholarship-scams/).",
@@ -82,6 +84,10 @@
   ],
   "sources": [
     {
+      "title": "DAAD emergency page: information on the cyberattack of 17 December 2026",
+      "url": "https://www.daad-interim.de/en/"
+    },
+    {
       "title": "DAAD: Scholarships overview",
       "url": "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/"
     },
@@ -100,6 +106,6 @@
     "erasmus-mundus-joint-masters",
     "swiss-government-excellence-scholarships"
   ],
-  "reviewed": "2026-10-12",
+  "reviewed": "2026-12-22",
   "meta_title": "DAAD Scholarships for Germany: stipend, eligibility and deadlines"
 }

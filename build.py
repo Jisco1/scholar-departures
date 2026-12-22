@@ -1439,6 +1439,11 @@ def load_news():
             dt.date.fromisoformat(n.get("date") or "")
         except ValueError:
             fail(f"{where}: 'date' must be YYYY-MM-DD")
+        try:
+            if "updated" in n and not dt.date.fromisoformat(n["date"]) < dt.date.fromisoformat(n["updated"]) <= dt.date.today():
+                fail(f"{where}: 'updated' must be after 'date' and not in the future")
+        except (TypeError, ValueError):
+            fail(f"{where}: 'updated' must be YYYY-MM-DD")
         if n.get("art") and n["art"] not in NEWS_ART:
             fail(f"{where}: 'art' must be one of {sorted(NEWS_ART)}")
         for im in n.get("images") or []:
@@ -1555,6 +1560,8 @@ def build_news_page(n, items, live_positions):
     root = "../../"
     path = f"news/{n['id']}/"
     d = dt.date.fromisoformat(n["date"])
+    changed = n.get("updated") or n["date"]
+    updated = (f' · Updated <time datetime="{changed}">{fmt_date(dt.date.fromisoformat(changed))}</time>' if n.get("updated") else "")
     paras = [f"<p>{news_inline(x, root, live_positions)}</p>" for x in n["body"]]
     paras.insert(min(2, len(paras)), ad_bay("article"))
     i = items.index(n)  # the next three stories, wrapping round, so each story is linked from the three before it
@@ -1565,7 +1572,7 @@ def build_news_page(n, items, live_positions):
     body = f"""<div class="wrap">
 <div class="page-head">
 {crumbs(root, [("news/", "Research news"), ("", n["title"])])}
-<div class="eyebrow-s">{e(n["category"])} · <time datetime="{n["date"]}">{fmt_date(d)}</time></div>
+<div class="eyebrow-s">{e(n["category"])} · <time datetime="{n["date"]}">{fmt_date(d)}</time>{updated}</div>
 <h1>{e(n["title"])}</h1>
 <p class="lede">{e(n["summary"])}</p>
 <div class="head-share">{share_box(path, n["title"], n["title"], "story")}</div>
@@ -1583,14 +1590,14 @@ def build_news_page(n, items, live_positions):
     desc = search_description(n.get("meta_description"), n["summary"], f"news.json: {n['id']}")
     title = search_title(n.get("meta_title"), n["title"], f"news.json: {n['id']}")
     article_ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": n["title"], "description": desc,
-                  "datePublished": n["date"], "dateModified": n["date"], "mainEntityOfPage": BASE + path,
+                  "datePublished": n["date"], "dateModified": changed, "mainEntityOfPage": BASE + path,
                   "author": {"@type": "Organization", "name": SITE, "url": BASE},
                   "publisher": {"@type": "Organization", "name": SITE, "url": BASE,
                                 "logo": {"@type": "ImageObject", "url": BASE + "assets/apple-touch-icon.png"}}}
     if n.get("images"):
         # Google Discover shows a story with a big picture only when one is at least 1200 px wide: the share card is
         article_ld["image"] = [BASE + "assets/" + f"share-{n['id']}.jpg"] + [BASE + "assets/" + im["file"] for im in n["images"]]
-    LASTMOD[path] = n["date"]
+    LASTMOD[path] = changed
     # a shared link previews the story's own 1200 x 630 picture, made by tools/share_images.py
     share = f"share-{n['id']}.jpg"
     if n.get("images") and not (SRC / "assets" / share).exists():
@@ -1643,7 +1650,7 @@ def build_home(routes, schools, updates, positions, research):
         days, _, r, nd = upcoming[0]
         approx = "≈ " if r.get("approx") else ""
         when = "Today" if days == 0 else ("Tomorrow" if days == 1 else f"In {days} days")
-        frm = "Any country" if r["scope"] == "all" else "Eligible countries"
+        frm = "Any country" if ELIGIBILITY["routes"].get(r["slug"], {}).get("all") else "Eligible countries"
         note = round_note(r)
         pass_html = f"""<div class="pass-wrap">
   <a class="pass" href="routes/{r['slug']}/">
@@ -1875,8 +1882,11 @@ def build_route_pages(routes, notes, country_pages):
         low = "Low Tuition" in r["types"] and "Tuition-Free" not in r["types"]
         if n.get("who_pays"):
             kind_text = n["who_pays"]
+        elif "-erasmus-mundus" in r["slug"]:
+            kind_text = "The European Union, through Erasmus Mundus. You apply to the master's itself, and its universities choose the scholars."
         elif r["kind"] == "program":
-            kind_text = "An external award: you win the scholarship and take it to a university that admits you."
+            fail(f"content/routes/{r['slug']}.json: a scholarship programme needs 'who_pays': who funds it, and who you apply to")
+            continue
         elif tuition_only:
             kind_text = (f"{'Low-tuition' if low else 'Tuition-free'} study, not a scholarship: you apply for admission, "
                          "and living costs need separate funding.")
@@ -1895,7 +1905,9 @@ def build_route_pages(routes, notes, country_pages):
             note = f'<p class="rounds-note">Which date applies depends on {e(depends)}.</p>' if depends else ""
             rounds_html = f'<section class="rounds" aria-label="Deadlines by round"><h2>Deadlines by round</h2>{note}<ul>{lis}</ul></section>'
 
-        any_field = r["scope"] == "all" or len(r["fields"]) == len(FIELDS)   # "limited" can also mean limited by nationality
+        # scope is about nationality; a one-subject award says so with only_fields, and a single Erasmus Mundus master's always is one
+        any_field = (not n.get("only_fields") and "-erasmus-mundus" not in r["slug"] or r["slug"] == "erasmus-mundus-joint-masters") \
+            and (r["scope"] == "all" or len(r["fields"]) == len(FIELDS))
         scope_text = "Any discipline may apply" if any_field else "Only certain fields are eligible"
         fields_sub = "" if any_field else f'<span class="sub">Eligible: {e(", ".join(r["fields"]))}</span>'
         opens = opens_date(r)
