@@ -13,7 +13,7 @@
     },
     {
       "h": "Application fees: uni-assist",
-      "html": "<p>Many German universities have foreign certificates checked by <strong>uni-assist</strong> before they decide. If yours does, uni-assist charges <strong>€75</strong> for your first chosen programme in a semester and <strong>€30</strong> for each additional one, so three programmes in one semester cost €135. Applying again in a later semester starts at €75 again. The fee covers the check whatever the result, so it is not refunded if you are turned down.</p><p>Some universities pay their applicants' uni-assist fees, and then your application is free: uni-assist shows a note in your selection list when that applies. Each programme page says whether to apply through uni-assist or directly to the university.</p><p>Compare other countries in our guide to <a href=\"{{root}}guides/universities-with-no-application-fee/\">universities with no application fee</a>.</p>"
+      "html": "<p>Many German universities have foreign certificates checked by <strong>uni-assist</strong> before they decide. If yours does, uni-assist charges <strong>€75</strong> for your first chosen programme in a semester and <strong>€30</strong> for each additional one, so three programmes in one semester cost €135. Applying again in a later semester starts at €75 again. The fee covers the check whatever the result, so it is not refunded if you are turned down.</p><p>Some universities pay their applicants' uni-assist fees, and then your application is free: uni-assist shows a note in your selection list when that applies. Each programme page says whether to apply through uni-assist or directly to the university.</p><p><strong>RWTH Aachen, Bonn, Stuttgart, Jena and Hamburg University of Technology</strong> take applications directly and charge nothing. Erlangen-Nürnberg (€100) and Bamberg (€60) now charge applicants from outside the EU. The full list is in <a href=\"{{root}}guides/germany-universities-no-application-fee/\">universities in Germany with no application fee</a>, and other countries are in our guide to <a href=\"{{root}}guides/universities-with-no-application-fee/\">universities with no application fee</a>.</p>"
     },
     {
       "h": "The semester contribution",
@@ -78,7 +78,7 @@
       "url": "https://www.tum.de/en/studies/fees/tuition"
     }
   ],
-  "reviewed": "2026-11-10",
+  "reviewed": "2026-12-24",
   "glance": [
     [
       "Tuition",
@@ -104,7 +104,7 @@
   "faq": [
     {
       "q": "Do German universities charge an application fee?",
-      "a": "Public universities charge no tuition in most states, but those that use uni-assist pass on its fee: €75 for your first programme in a semester and €30 for each additional one. Some universities pay this fee for their applicants."
+      "a": "Public universities charge no tuition in most states, but those that use uni-assist pass on its fee: €75 for your first programme in a semester and €30 for each additional one. Some universities pay this fee for their applicants, and RWTH Aachen, Bonn, Stuttgart and Jena are free to apply to directly."
     },
     {
       "q": "How much does TU Munich charge international students?",

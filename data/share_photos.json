@@ -145,6 +145,12 @@
     },
     "scholarships-human-resource-management": {
       "route": "eric-bleumink-fellowship-groningen"
+    },
+    "germany-universities-no-application-fee": {
+      "route": "universitat-hamburg"
+    },
+    "uk-universities-no-application-fee": {
+      "route": "bristol-think-big-postgraduate-scholarships"
     }
   },
   "countries": {

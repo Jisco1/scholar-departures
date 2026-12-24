@@ -1,8 +1,8 @@
 {
-  "summary": "Curtis Institute of Music in Philadelphia gives every student a full-tuition scholarship, whatever their nationality or finances: $55,995 a year for undergraduates and $69,527 for graduate students in 2026–27. Need-based aid can cover living costs for students who qualify. Admission is by application and audition, and about 4 percent of applicants get in. Applications close on 10 December, with live auditions in Philadelphia in February and March.",
+  "summary": "Curtis Institute of Music in Philadelphia gives every student a full-tuition scholarship, whatever their nationality or finances: $55,995 a year for undergraduates and $69,527 for graduate students in 2026–27. Need-based aid can cover living costs for students who qualify. Admission is by application and audition, and about 4 percent of applicants get in. Applications closed on 10 December, and live auditions run in Philadelphia in February and March 2027.",
   "only_fields": true,
-  "meta_title": "Curtis Institute of Music: free tuition for international students",
-  "meta_description": "Every Curtis student, international ones included, studies tuition-free, and need-based aid can cover living costs. Apply by 10 December, then audition.",
+  "meta_title": "Curtis Institute of Music: free tuition, application fee and auditions",
+  "meta_description": "Every Curtis student studies tuition-free, whatever their nationality. The application fee is $250, plus $50 to audition. Dates, living costs and how to apply.",
   "covers": [
     "A full-tuition scholarship for every admitted student: $55,995 a year for undergraduates and $69,527 for graduate students in 2026–27.",
     "Need-based financial assistance that can cover all living expenses for students who qualify; Curtis says 85% of its students qualify for aid."
@@ -14,7 +14,7 @@
   ],
   "how_to_apply": [
     "Apply online by 10 December with prescreening recordings (every instrument except oboe) and an unofficial transcript.",
-    "If invited, audition in person in Philadelphia. For fall 2027, auditions run from 21 February to 16 March 2027, with conducting on 9 April.",
+    "If invited, audition in person in Philadelphia. For fall 2027, auditions run from 21 February to 22 March 2027, with conducting on 9 April.",
     "For help with living costs, submit the CSS Profile with your parents' information.",
     "Send recommendations and unofficial transcripts by 31 December; official transcripts and test scores are due by 15 July."
   ],
@@ -62,8 +62,12 @@
       "a": "Not automatically. Need-based assistance can cover all living expenses for students who qualify, through the CSS Profile."
     },
     {
-      "q": "Do I need TOEFL or IELTS to apply?",
-      "a": "No. Test scores are not required for admission; Curtis uses them after acceptance to place you in a programme."
+      "q": "How much is the Curtis application fee?",
+      "a": "$250, plus a $50 audition fee. Curtis can waive the application fee for significant financial need if you ask by 3 December. An application sent after the 10 December deadline is considered case by case and costs an extra $75."
+    },
+    {
+      "q": "When are the Curtis auditions for fall 2027?",
+      "a": "Voice and opera on 21 to 24 February 2027, cello on 27 and 28 February, viola on 28 February, double bass on 3 March, flute and composition on 6 March, piano from 6 to 8 March, violin from 7 to 9 March, clarinet and harp on 13 March, guitar on 22 March and conducting on 9 April. Bassoon, horn, trombone, trumpet, organ and percussion fall between 13 and 16 March. All are in Philadelphia; oboe, tuba and string quartet have no live auditions."
     }
   ],
   "related": [
@@ -106,5 +110,5 @@
       "url": "https://www.bu.edu/isso/2026/05/19/visa-integrity-fee/"
     }
   ],
-  "reviewed": "2026-11-09"
+  "reviewed": "2026-12-24"
 }

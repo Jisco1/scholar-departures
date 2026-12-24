@@ -1,70 +1,298 @@
 {
   "_help": "Universities and colleges whose own admissions pages say international applicants pay no application fee. This one list feeds the page no-application-fee/ and the table in the guide universities-with-no-application-fee (where {{NO_FEE_TABLE}} stands). Each entry: name; country (as the site names it); levels (Bachelor's, Master's, PhD); note (plain text); source (the official page that says there is no fee); and either route (a route slug, when the route is about this university) or school (its slug in the schools directory). Optional more: {href, label} for one link to another page on this site. Only add a university when its own page states the fee is zero.",
-  "updated": "2026-11-09",
+  "updated": "2026-12-24",
   "entries": [
-    {"name": "Ghent University", "country": "Belgium", "levels": ["Bachelor's", "Master's"], "school": "ghent-university",
-     "note": "No application fee, and low tuition: €2,297.40 or €7,079.40 for a non-EEA master's year in 2026–27.",
-     "source": "https://www.ugent.be/prospect/en/administration/application/application-degree/apply.htm"},
-    {"name": "University of Antwerp", "country": "Belgium", "levels": ["Bachelor's", "Master's"], "school": "university-of-antwerp",
-     "note": "The application procedure is free of charge.",
-     "source": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/"},
-    {"name": "Wageningen University", "country": "Netherlands", "levels": ["Master's"], "school": "wageningen-university",
-     "note": "Its application steps and cost table list no application fee; most other Dutch research universities charge €100.",
-     "more": {"href": "guides/netherlands-universities-no-application-fee/", "label": "Every Dutch university's fee"},
-     "source": "https://www.wur.nl/en/education/master/application-admission-masters/apply-masters-programme"},
-    {"name": "University of Twente", "country": "Netherlands", "levels": ["Bachelor's", "Master's"], "school": "university-of-twente",
-     "note": "Free to apply, except master's programmes in three faculties (BMS, EEMCS and ET), which charge €100.",
-     "source": "https://www.utwente.nl/en/education/master/how-to-apply/application-fee/"},
-    {"name": "Saxion University of Applied Sciences", "country": "Netherlands", "levels": ["Bachelor's"], "school": "saxion-universities",
-     "note": "No application fee in its cost table; €9,360 a year for a non-EU bachelor's in 2026–27.",
-     "source": "https://www.saxion.edu/studying-in-the-netherlands/finance-your-studies/total-costs"},
-    {"name": "University of Vienna", "country": "Austria", "levels": ["Bachelor's", "Master's"], "route": "university-of-vienna",
-     "note": "No fee, except €50 for bachelor's and diploma programmes with an entrance exam or aptitude test.",
-     "source": "https://aufnahmeverfahren.univie.ac.at/en/administration-fee"},
-    {"name": "ISTA (Institute of Science and Technology Austria)", "country": "Austria", "levels": ["PhD"], "route": "ista-phd-program",
-     "note": "No application fee and no tuition for its PhD programme, whose students are employed on a salary.",
-     "source": "https://phd.pages.ista.ac.at/at-a-glance/"},
-    {"name": "University of Birmingham", "country": "United Kingdom", "levels": ["Master's"], "school": "university-of-birmingham",
-     "note": "No application fee for any postgraduate taught course.",
-     "source": "https://www.birmingham.ac.uk/study/postgraduate/taught/apply"},
-    {"name": "Alliance Manchester Business School", "country": "United Kingdom", "levels": ["Master's"], "school": "university-of-manchester",
-     "note": "Master's courses are free to apply to, except eight MSc courses that charge £60, among them Accounting, Finance and Business Analytics.",
-     "source": "https://www.alliancembs.manchester.ac.uk/study/masters/how-to-apply/help-with-your-application/"},
-    {"name": "Colby College", "country": "United States", "levels": ["Bachelor's"], "route": "colby-college",
-     "note": "No application fee for anyone, and full demonstrated need met for international students.",
-     "source": "https://afa.colby.edu/apply/requirements/international-applicants/"},
-    {"name": "Berea College", "country": "United States", "levels": ["Bachelor's"], "route": "berea-college",
-     "note": "Free application, and no tuition for admitted students.",
-     "source": "https://admissions.berea.edu/"},
-    {"name": "Bates College", "country": "United States", "levels": ["Bachelor's"], "school": "bates-college",
-     "note": "Free for any student to apply, and full calculated need met for every admitted student, whatever their citizenship.",
-     "source": "https://www.bates.edu/admission/apply/"},
-    {"name": "Davidson College", "country": "United States", "levels": ["Bachelor's"], "school": "davidson-college",
-     "note": "No application fee for non-U.S. citizens; meets 100% of calculated need for admitted students, though aid for internationals is limited and competitive.",
-     "source": "https://www.davidson.edu/admission-and-financial-aid/apply/international-applicants"},
-    {"name": "Grinnell College", "country": "United States", "levels": ["Bachelor's"], "school": "grinnell-college",
-     "note": "No application fee, international applicants included, and 100% of need met for admitted international students who apply for aid.",
-     "source": "https://www.grinnell.edu/admission/apply/international"},
-    {"name": "Reed College", "country": "United States", "levels": ["Bachelor's"], "school": "reed-college",
-     "note": "Application fees waived and no tests required; meets the full demonstrated need of every admitted student.",
-     "source": "https://www.reed.edu/admission-aid/"},
-    {"name": "Oberlin College", "country": "United States", "levels": ["Bachelor's"], "school": "oberlin-college",
-     "note": "No application fee for the College of Arts and Sciences; meets 100% of calculated need for international students.",
-     "source": "https://www.oberlin.edu/admissions-and-aid/arts-and-sciences"},
-    {"name": "Denison University", "country": "United States", "levels": ["Bachelor's"], "school": "denison-university",
-     "note": "No fee to apply, and the same need-based aid and merit scholarships for international students as for everyone else.",
-     "source": "https://denison.edu/campus/admission/international-applicants"},
-    {"name": "Clark University", "country": "United States", "levels": ["Bachelor's"], "school": "clark-university",
-     "note": "No application fee for international applicants and automatic merit scholarship consideration, but it cannot admit internationals who need full funding.",
-     "source": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/"},
-    {"name": "Smith College", "country": "United States", "levels": ["Bachelor's"], "school": "smith-college",
-     "note": "No application fee for first-year applicants.",
-     "source": "https://www.smith.edu/admission-aid/apply-smith/first-year-applicants"},
-    {"name": "Tulane University", "country": "United States", "levels": ["Bachelor's"], "school": "tulane-university",
-     "note": "No application fee for any of its undergraduate programmes through the Common Application.",
-     "source": "https://tulane.edu/apply"},
-    {"name": "University of Melbourne", "country": "Australia", "levels": ["PhD"], "school": "university-of-melbourne",
-     "note": "No fee for graduate research courses; coursework applicants pay AUD 154.",
-     "source": "https://study.unimelb.edu.au/how-to-apply/fees/application-fee"}
+    {
+      "name": "University of Glasgow",
+      "country": "United Kingdom",
+      "levels": ["Master's"],
+      "school": "university-of-glasgow",
+      "note": "No fee for master's courses except the MBA (£25).",
+      "more": {
+        "href": "guides/uk-universities-no-application-fee/",
+        "label": "Every UK university's fee, and the waivers"
+      },
+      "source": "https://www.gla.ac.uk/postgraduate/feesandfunding/applicationfees/"
+    },
+    {
+      "name": "University of Sheffield",
+      "country": "United Kingdom",
+      "levels": ["Master's"],
+      "school": "the-university-of-sheffield",
+      "note": "No application fee for taught master's degrees.",
+      "source": "https://sheffield.ac.uk/international/applying/postgraduate-taught"
+    },
+    {
+      "name": "University of York",
+      "country": "United Kingdom",
+      "levels": ["Master's"],
+      "school": "university-of-york",
+      "note": "Free to apply online for taught master's courses.",
+      "source": "https://www.york.ac.uk/study/postgraduate-taught/apply/"
+    },
+    {
+      "name": "Queen Mary University of London",
+      "country": "United Kingdom",
+      "levels": ["Master's"],
+      "school": "queen-mary-university-of-london",
+      "note": "The university charges no application fee.",
+      "source": "https://www.qmul.ac.uk/postgraduate/taught/applyfortaughtprogrammes/"
+    },
+    {
+      "name": "University of Liverpool",
+      "country": "United Kingdom",
+      "levels": ["Master's"],
+      "school": "university-of-liverpool",
+      "note": "No fee to apply; international students pay a deposit after an offer.",
+      "source": "https://www.liverpool.ac.uk/courses/mechanical-engineering-with-management-msc-eng"
+    },
+    {
+      "name": "University of Surrey",
+      "country": "United Kingdom",
+      "levels": ["Master's"],
+      "school": "university-of-surrey",
+      "note": "No charge for submitting a taught postgraduate application.",
+      "source": "https://www.surrey.ac.uk/apply/postgraduate/taught-frequently-asked-questions"
+    },
+    {
+      "name": "Lancaster University",
+      "country": "United Kingdom",
+      "levels": ["Master's", "PhD"],
+      "school": "university-of-lancaster",
+      "note": "No application fee for postgraduate study.",
+      "source": "https://www.lancaster.ac.uk/study/postgraduate/applying-for-postgraduate-study/"
+    },
+    {
+      "name": "University of Reading",
+      "country": "United Kingdom",
+      "levels": ["Master's"],
+      "school": "university-of-reading",
+      "note": "No application fee for master's programmes.",
+      "source": "https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply"
+    },
+    {
+      "name": "University of Birmingham",
+      "country": "United Kingdom",
+      "levels": ["Master's"],
+      "school": "university-of-birmingham",
+      "note": "No application fee for any postgraduate taught course.",
+      "source": "https://www.birmingham.ac.uk/study/postgraduate/taught/apply"
+    },
+    {
+      "name": "Alliance Manchester Business School",
+      "country": "United Kingdom",
+      "levels": ["Master's"],
+      "school": "university-of-manchester",
+      "note": "Master's courses are free to apply to, except eight MSc courses that charge £60, among them Accounting, Finance and Business Analytics.",
+      "source": "https://www.alliancembs.manchester.ac.uk/study/masters/how-to-apply/help-with-your-application/"
+    },
+    {
+      "name": "RWTH Aachen University",
+      "country": "Germany",
+      "levels": ["Bachelor's", "Master's"],
+      "route": "rwth-aachen-university",
+      "note": "The application is free of charge, and international students pay no tuition.",
+      "more": {
+        "href": "guides/germany-universities-no-application-fee/",
+        "label": "Every German fee, and who charges it"
+      },
+      "source": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/zugangsvoraussetzungen/~bxip/besonderheiten-internationale-studienint/?lidx=1"
+    },
+    {
+      "name": "University of Bonn",
+      "country": "Germany",
+      "levels": ["Bachelor's", "Master's"],
+      "school": "rheinische-friedrich-wilhelms-universitat-bonn",
+      "note": "Applications to degree programmes are free; no tuition, about €300 a semester.",
+      "source": "https://www.uni-bonn.de/en/studying/application-admission-and-enrollment/applications-from-international-students"
+    },
+    {
+      "name": "University of Stuttgart",
+      "country": "Germany",
+      "levels": ["Bachelor's", "Master's"],
+      "school": "universitat-stuttgart",
+      "note": "No application fee; students from outside the EU and EEA pay €1,500 a semester in tuition.",
+      "source": "https://www.uni-stuttgart.de/en/study/application/international-degree/application/"
+    },
+    {
+      "name": "University of Jena",
+      "country": "Germany",
+      "levels": ["Master's"],
+      "school": "friedrich-schiller-universitat-jena",
+      "note": "The online master's application is free for all applicants, and there is no tuition.",
+      "source": "https://www.uni-jena.de/en/27755/faq"
+    },
+    {
+      "name": "Hamburg University of Technology",
+      "country": "Germany",
+      "levels": ["Master's"],
+      "school": "technische-universitat-hamburg",
+      "note": "No application fee for its English-taught master's programmes, and no uni-assist.",
+      "source": "https://www.tuhh.de/t3resources/tuhh/download/studium/studieninteressierte/How-to-apply-at-TUHH-general-2026.pdf"
+    },
+    {
+      "name": "University of Potsdam",
+      "country": "Germany",
+      "levels": ["Master's"],
+      "school": "universitat-potsdam",
+      "note": "Master's applicants who apply through uni-assist are not charged its processing fee.",
+      "source": "https://www.uni-potsdam.de/en/studium/application-enrollment/application-master/consecutive/frequently-asked-questions"
+    },
+    {
+      "name": "Ghent University",
+      "country": "Belgium",
+      "levels": ["Bachelor's", "Master's"],
+      "school": "ghent-university",
+      "note": "No application fee, and low tuition: €2,297.40 or €7,079.40 for a non-EEA master's year in 2026–27.",
+      "source": "https://www.ugent.be/prospect/en/administration/application/application-degree/apply.htm"
+    },
+    {
+      "name": "University of Antwerp",
+      "country": "Belgium",
+      "levels": ["Bachelor's", "Master's"],
+      "school": "university-of-antwerp",
+      "note": "The application procedure is free of charge.",
+      "source": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/"
+    },
+    {
+      "name": "Wageningen University",
+      "country": "Netherlands",
+      "levels": ["Master's"],
+      "school": "wageningen-university",
+      "note": "Its application steps and cost table list no application fee; most other Dutch research universities charge €100.",
+      "more": {
+        "href": "guides/netherlands-universities-no-application-fee/",
+        "label": "Every Dutch university's fee"
+      },
+      "source": "https://www.wur.nl/en/education/master/application-admission-masters/apply-masters-programme"
+    },
+    {
+      "name": "University of Twente",
+      "country": "Netherlands",
+      "levels": ["Bachelor's", "Master's"],
+      "school": "university-of-twente",
+      "note": "Free to apply, except master's programmes in three faculties (BMS, EEMCS and ET), which charge €100.",
+      "source": "https://www.utwente.nl/en/education/master/how-to-apply/application-fee/"
+    },
+    {
+      "name": "Saxion University of Applied Sciences",
+      "country": "Netherlands",
+      "levels": ["Bachelor's"],
+      "school": "saxion-universities",
+      "note": "No application fee in its cost table; €9,360 a year for a non-EU bachelor's in 2026–27.",
+      "source": "https://www.saxion.edu/studying-in-the-netherlands/finance-your-studies/total-costs"
+    },
+    {
+      "name": "University of Vienna",
+      "country": "Austria",
+      "levels": ["Bachelor's", "Master's"],
+      "route": "university-of-vienna",
+      "note": "No fee, except €50 for bachelor's and diploma programmes with an entrance exam or aptitude test.",
+      "source": "https://aufnahmeverfahren.univie.ac.at/en/administration-fee"
+    },
+    {
+      "name": "ISTA (Institute of Science and Technology Austria)",
+      "country": "Austria",
+      "levels": ["PhD"],
+      "route": "ista-phd-program",
+      "note": "No application fee and no tuition for its PhD programme, whose students are employed on a salary.",
+      "source": "https://phd.pages.ista.ac.at/at-a-glance/"
+    },
+    {
+      "name": "Colby College",
+      "country": "United States",
+      "levels": ["Bachelor's"],
+      "route": "colby-college",
+      "note": "No application fee for anyone, and full demonstrated need met for international students.",
+      "source": "https://afa.colby.edu/apply/requirements/international-applicants/"
+    },
+    {
+      "name": "Berea College",
+      "country": "United States",
+      "levels": ["Bachelor's"],
+      "route": "berea-college",
+      "note": "Free application, and no tuition for admitted students.",
+      "source": "https://admissions.berea.edu/"
+    },
+    {
+      "name": "Bates College",
+      "country": "United States",
+      "levels": ["Bachelor's"],
+      "school": "bates-college",
+      "note": "Free for any student to apply, and full calculated need met for every admitted student, whatever their citizenship.",
+      "source": "https://www.bates.edu/admission/apply/"
+    },
+    {
+      "name": "Davidson College",
+      "country": "United States",
+      "levels": ["Bachelor's"],
+      "school": "davidson-college",
+      "note": "No application fee for non-U.S. citizens; meets 100% of calculated need for admitted students, though aid for internationals is limited and competitive.",
+      "source": "https://www.davidson.edu/admission-and-financial-aid/apply/international-applicants"
+    },
+    {
+      "name": "Grinnell College",
+      "country": "United States",
+      "levels": ["Bachelor's"],
+      "school": "grinnell-college",
+      "note": "No application fee, international applicants included, and 100% of need met for admitted international students who apply for aid.",
+      "source": "https://www.grinnell.edu/admission/apply/international"
+    },
+    {
+      "name": "Reed College",
+      "country": "United States",
+      "levels": ["Bachelor's"],
+      "school": "reed-college",
+      "note": "Application fees waived and no tests required; meets the full demonstrated need of every admitted student.",
+      "source": "https://www.reed.edu/admission-aid/"
+    },
+    {
+      "name": "Oberlin College",
+      "country": "United States",
+      "levels": ["Bachelor's"],
+      "school": "oberlin-college",
+      "note": "No application fee for the College of Arts and Sciences; meets 100% of calculated need for international students.",
+      "source": "https://www.oberlin.edu/admissions-and-aid/arts-and-sciences"
+    },
+    {
+      "name": "Denison University",
+      "country": "United States",
+      "levels": ["Bachelor's"],
+      "school": "denison-university",
+      "note": "No fee to apply, and the same need-based aid and merit scholarships for international students as for everyone else.",
+      "source": "https://denison.edu/campus/admission/international-applicants"
+    },
+    {
+      "name": "Clark University",
+      "country": "United States",
+      "levels": ["Bachelor's"],
+      "school": "clark-university",
+      "note": "No application fee for international applicants and automatic merit scholarship consideration, but it cannot admit internationals who need full funding.",
+      "source": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/"
+    },
+    {
+      "name": "Smith College",
+      "country": "United States",
+      "levels": ["Bachelor's"],
+      "school": "smith-college",
+      "note": "No application fee for first-year applicants.",
+      "source": "https://www.smith.edu/admission-aid/apply-smith/first-year-applicants"
+    },
+    {
+      "name": "Tulane University",
+      "country": "United States",
+      "levels": ["Bachelor's"],
+      "school": "tulane-university",
+      "note": "No application fee for any of its undergraduate programmes through the Common Application.",
+      "source": "https://tulane.edu/apply"
+    },
+    {
+      "name": "University of Melbourne",
+      "country": "Australia",
+      "levels": ["PhD"],
+      "school": "university-of-melbourne",
+      "note": "No fee for graduate research courses; coursework applicants pay AUD 154.",
+      "source": "https://study.unimelb.edu.au/how-to-apply/fees/application-fee"
+    }
   ]
 }

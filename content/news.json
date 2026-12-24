@@ -825,11 +825,12 @@
   {
     "id": "us-opt-fee-proposal-2026",
     "date": "2026-10-08",
+    "updated": "2026-12-24",
     "category": "Policy",
     "title": "US proposes charging universities $70,000 for each international student they recommend for OPT work",
-    "summary": "The US Department of Homeland Security has proposed that universities pay $70,000 for each F-1 student they recommend for Optional Practical Training, and $30,000 for any later OPT, such as the STEM extension. It is only a proposal: public comments close on 9 November 2026, and nothing changes unless a final rule is published.",
+    "summary": "The US Department of Homeland Security has proposed that universities pay $70,000 for each F-1 student they recommend for Optional Practical Training, and $30,000 for any later OPT, such as the STEM extension. It is only a proposal: public comments closed on 9 November 2026, and nothing changes unless a final rule is published.",
     "meta_title": "US proposes a $70,000 fee for each international student's OPT",
-    "meta_description": "DHS proposes that universities pay $70,000 for each F-1 student they recommend for OPT and $30,000 for later OPT. Comments close on 9 November 2026.",
+    "meta_description": "DHS proposes that universities pay $70,000 for each F-1 student they recommend for OPT and $30,000 for later OPT. Comments have closed; no final rule yet.",
     "why": "OPT is how many international graduates in the US gain their first work experience. The proposal says universities could pass the fee on to students, so it bears on the true cost of a US degree.",
     "images": [
       {
@@ -849,7 +850,7 @@
       "The US Department of Homeland Security (DHS) published a proposed rule in the Federal Register on 8 October 2026 that would put a fee on Optional Practical Training (OPT), the programme that lets F-1 students work in their field during or after their degree. A university would pay $70,000 for each student it recommends for OPT for the first time, and $30,000 for each later OPT recommendation, including the 24-month extension for STEM graduates.",
       "The fee would fall on the school, not the student: a school official could not enter an OPT recommendation until the school had paid. DHS says schools could pass the cost on to international students, to all students or to employers, or decline to recommend a student. The money would go to the US Treasury, not to the immigration programme.",
       "DHS gives fraud and the protection of US workers as its reasons. Its figures show 165,524 F-1 students on STEM OPT in 2024 and another 194,554 on OPT before or after graduation. For a student's first five calendar years in F-1 status, employers pay no Social Security or Medicare tax on their wages, which critics cited in the proposal say gives employers a reason to hire students over US workers.",
-      "Nothing has changed yet. Anyone can comment until 9 November 2026 on regulations.gov, under docket ICEB-2026-0100. DHS would then have to publish a final rule, which it proposes would take effect 60 days later and apply to OPT recommendations dated on or after that day.",
+      "Nothing has changed yet. The public comment period closed on 9 November 2026, and no final rule had been published by 24 December. DHS proposes that a final rule would take effect 60 days later and apply to OPT recommendations dated on or after that day.",
       "Until then, OPT works as our [United States guide]({{root}}countries/united-states/) describes: up to 12 months after graduating, plus 24 months for STEM degrees. Our guide to [visas, money and work rules]({{root}}guides/visa-money-work-compared/) compares post-study work in ten countries, and [US financial aid for international students]({{root}}guides/us-financial-aid-international/) covers what US universities pay."
     ]
   },

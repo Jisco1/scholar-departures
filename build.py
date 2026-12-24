@@ -2768,14 +2768,18 @@ def no_fee_path(x):
 
 
 def no_fee_table(doc):
-    """The guide's table, with {{root}} links that build_guides fills in."""
-    rows = []
+    """The guide's tables, one for each country, with {{root}} links that build_guides fills in."""
+    groups = {}
     for x in doc["entries"]:
-        more = f' <a href="{{{{root}}}}{e(x["more"]["href"])}">{e(x["more"]["label"])}</a>' if x.get("more") else ""
-        rows.append(f'<tr><td><a href="{{{{root}}}}{no_fee_path(x)}">{e(x["name"])}</a></td><td>{e(x["country"])}</td>'
-                    f'<td>{e(", ".join(x["levels"]))}</td><td>{e(x["note"])}{more}</td></tr>')
-    return ('<div class="table-wrap"><table>\n<tr><th>University</th><th>Country</th><th>Level</th><th>What to know</th></tr>\n'
-            + "\n".join(rows) + "\n</table></div>")
+        groups.setdefault(x["country"], []).append(x)
+    out = ['<p class="jump">' + " · ".join(f'<a href="#free-{slugify(c)}">{e(c)} ({len(xs)})</a>' for c, xs in groups.items()) + "</p>"]
+    for country, xs in groups.items():
+        rows = "\n".join(f'<tr><td><a href="{{{{root}}}}{no_fee_path(x)}">{e(x["name"])}</a></td>'
+                         f'<td>{e(", ".join(x["levels"]))}</td><td>{e(x["note"])}</td></tr>' for x in xs)
+        more = "".join(f'<p><a href="{{{{root}}}}{e(x["more"]["href"])}">{e(x["more"]["label"])} →</a></p>' for x in xs if x.get("more"))
+        out.append(f'<h3 id="free-{slugify(country)}">{e(country)}</h3>\n<div class="table-wrap"><table>\n'
+                   f"<tr><th>University</th><th>Level</th><th>What to know</th></tr>\n{rows}\n</table></div>{more}")
+    return "\n".join(out)
 
 
 def build_no_fee_page(doc, directory_slugs):
@@ -2838,7 +2842,7 @@ def build_guides(guides, routes):
         mins = max(1, round(words(body) / 220))
         toc_html = ('<nav class="toc" aria-label="On this page"><p>On this page</p><ol>' +
                     "".join(f'<li><a href="#{hid}">{e(t)}</a></li>' for hid, t in toc) + "</ol></nav>") if len(toc) >= 4 else ""
-        others = [x for x in guides if x is not g][:3]
+        others = sorted((x for x in guides if x is not g), key=lambda x: x.get("kicker") != g.get("kicker"))[:3]  # same topic first
         more = '<h2>Keep reading</h2><div class="tiles">' + "".join(
             f'<a class="tile" href="{root}guides/{x["slug"]}/"><span class="tile-kicker">{e(x.get("kicker", "Guide"))}</span>'
             f'<h3>{e(x["title"])}</h3><p>{e(x["description"])}</p></a>' for x in others) + "</div>"
