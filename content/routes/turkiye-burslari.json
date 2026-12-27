@@ -17,19 +17,20 @@
   "how_to_apply": [
     "Create an account on the Türkiye Scholarships online application system; applying is free.",
     "Choose and rank your preferred universities and programmes in the form.",
-    "Submit during the single annual window: for 2026 it ran from 10 January to 20 February.",
+    "Submit during the single annual window: for 2026 it ran from 10 January to 20 February. The general 2027 call isn't out yet.",
     "Shortlisted candidates are interviewed, usually in the spring; placements are announced in the summer."
   ],
   "watch_out": [
+    "A separate joint call with the Islamic Development Bank runs from 10 January to 20 February 2027, for citizens of listed countries. It has its own page here.",
     "The stipend is set in Turkish lira, so its value in other currencies moves with the exchange rate.",
     "Age limits are strict and counted from 1 January; check your date of birth against them before you start.",
     "Applying is free. Anyone asking for a fee to 'process' your Türkiye Scholarships application is running a scam."
   ],
   "related": [
+    "turkiye-isdb-joint-scholarship",
     "stipendium-hungaricum",
     "romanian-government-scholarship",
-    "chevening-scholarships",
-    "mastercard-foundation-scholars-program"
+    "chevening-scholarships"
   ],
   "sources": [
     {
@@ -45,6 +46,6 @@
       "url": "https://www.turkiyeburslari.gov.tr/calendar"
     }
   ],
-  "reviewed": "2026-09-24",
+  "reviewed": "2026-12-27",
   "meta_title": "Türkiye Bursları 2027: eligibility, stipend and application dates"
 }

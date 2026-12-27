@@ -1,7 +1,7 @@
 {
-  "summary": "Hungary's government scholarship funds thousands of international students each year at bachelor's, master's and doctoral level. Tuition is free, housing is provided or subsidised, and there is a monthly stipend, although at bachelor's and master's level it is only a contribution to living costs. The 2027/28 call is out: submit the online application by 15 January 2027, 2 p.m. CET.",
+  "summary": "Hungary's government scholarship funds thousands of international students each year at bachelor's, master's and doctoral level. Tuition is free, housing is provided or subsidised, and there is a monthly stipend, although at bachelor's and master's level it is only a contribution to living costs. Hungary has extended the 2027/28 deadline: submit the online application by 1 February 2027, 2 p.m. CET, not 15 January.",
   "who_pays": "The Hungarian government. A partner organisation in your country nominates you, and a Hungarian university has to admit you.",
-  "meta_description": "Stipendium Hungaricum covers tuition, a monthly stipend, housing and insurance in Hungary. 2027/28 deadline: 15 January 2027, 2 p.m. CET.",
+  "meta_description": "Stipendium Hungaricum pays tuition, a stipend, housing and insurance in Hungary. The 2027/28 deadline is now 1 February 2027, 2 p.m. CET, moved from 15 January.",
   "covers": [
     "Tuition-free study at a Hungarian university.",
     "A monthly stipend of HUF 43,700 for bachelor's, master's and one-tier master's students, paid 12 months a year.",
@@ -15,14 +15,15 @@
     "Applicants must meet the entrance requirements of the programmes they choose; many are taught in English."
   ],
   "how_to_apply": [
-    "Check your sending partner's page on stipendiumhungaricum.hu: it must nominate you, and some partners set extra steps or earlier dates.",
+    "Check your sending partner's page on stipendiumhungaricum.hu: it must nominate you, and some partners set extra steps or earlier dates. That site is offline until 4 January 2027; the application guides and forms are on apply.stipendiumhungaricum.hu in the meantime.",
     "Choose up to two study programmes in the online application system, in order of preference.",
-    "Upload every compulsory document (files of at most 4 MB) by 15 January 2027, 2 p.m. CET, and apply to your sending partner too.",
-    "Sending partners nominate candidates by 28 February 2027, then universities hold entrance exams or interviews from mid-March to the end of May.",
+    "Upload every compulsory document (files of at most 4 MB) by 1 February 2027, 2 p.m. CET, and apply to your sending partner too.",
+    "The call has sending partners nominate candidates by 28 February 2027, then universities hold entrance exams or interviews from mid-March to the end of May.",
     "Results come from the end of June to mid-July 2027, for arrival in July or August and a September start."
   ],
   "watch_out": [
     "The stipend is deliberately described as only a contribution to living expenses. At HUF 43,700 a month, you will need savings or support to live comfortably.",
+    "The extension covers Hungary's own portal. Your sending partner may keep its earlier date for papers, so ask before you count on the extra days.",
     "Some sending partners have their own earlier deadlines or extra forms. Missing their step disqualifies you even if the main form is submitted.",
     "Nomination by your sending partner does not guarantee a place; the university's entrance exam decides.",
     "The order of your two programmes matters: you cannot change the programmes or their order after the deadline."
@@ -34,6 +35,10 @@
     "erasmus-mundus-joint-masters"
   ],
   "sources": [
+    {
+      "title": "Stipendium Hungaricum: application deadline extended to 1 February 2027",
+      "url": "https://apply.stipendiumhungaricum.hu/news/new/142-application-deadline-extended-1-february-2027-important-updates-applicants"
+    },
     {
       "title": "Stipendium Hungaricum: About the scholarship",
       "url": "https://stipendiumhungaricum.hu/about/"
@@ -47,6 +52,6 @@
       "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf"
     }
   ],
-  "reviewed": "2026-12-14",
-  "meta_title": "Stipendium Hungaricum 2027/28: eligibility, stipend and deadline"
+  "reviewed": "2026-12-27",
+  "meta_title": "Stipendium Hungaricum 2027/28: deadline extended to 1 February"
 }

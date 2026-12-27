@@ -342,9 +342,9 @@
       "PhD"
     ],
     "funding": "The Hungarian state covers tuition, a monthly stipend, a dorm place or housing contribution and insurance across thousands of places each year.",
-    "deadline": "Jan 15, 2027, 2 p.m. CET: online application for 2027/28, plus any steps your sending partner sets",
+    "deadline": "Feb 1, 2027, 2 p.m. CET: online application for 2027/28 (extended from Jan 15), plus any steps your sending partner sets",
     "link": "https://stipendiumhungaricum.hu/",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-27",
     "content_hash": "1c48a6e4d260eb8df98a1fe74580d228a53aa02f24cf5d30e9026b2d94d1befa",
     "needs_review": false,
     "kind": "program",
@@ -360,13 +360,13 @@
       "Agriculture & Environment"
     ],
     "slug": "stipendium-hungaricum",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-27",
     "approx": false,
     "deadlines": [
       {
         "y": 2027,
-        "m": 1,
-        "d": 15,
+        "m": 2,
+        "d": 1,
         "for": "online application, 2 p.m. CET"
       }
     ]
@@ -7847,5 +7847,503 @@
     },
     "approx": false,
     "last_checked": "2026-12-14"
+  },
+  {
+    "last_verified": "2026-12-27",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "inphinit-la-caixa-doctoral-fellowships",
+    "name": "INPhINIT \"la Caixa\" Doctoral Fellowships (Incoming)",
+    "flag": "🇪🇸",
+    "country": "Spain and Portugal",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "limited",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Natural Sciences",
+      "Medicine & Health"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "levels": [
+      "PhD"
+    ],
+    "funding": "A PhD contract at a top research centre in Spain or Portugal for up to four years: €35,800 a year for your employment, €3,500 a year for research costs, and doctoral tuition fees paid.",
+    "deadline": "2027 call: Jan 12, 2027, 2 p.m. mainland Spain time; English certificate by Jan 22",
+    "link": "https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 12,
+        "for": "Application and reference letters, 2 p.m. mainland Spain time"
+      },
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 22,
+        "for": "English certificate"
+      }
+    ],
+    "approx": false,
+    "last_checked": "2026-12-27"
+  },
+  {
+    "last_verified": "2026-12-27",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "eui-phd-florence",
+    "name": "European University Institute PhD (Florence)",
+    "flag": "🇮🇹",
+    "country": "Italy",
+    "region": "Europe",
+    "kind": "school",
+    "scope": "limited",
+    "fields": [
+      "Business & Economics",
+      "Social Sciences & Law",
+      "Arts & Humanities"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "levels": [
+      "PhD"
+    ],
+    "funding": "A funded PhD in economics, history, law or political and social sciences: tuition paid and a monthly grant from your country's scheme, Italy's foreign ministry or the EUI's Special Doctoral Fellowships (€1,685 a month).",
+    "deadline": "2027/28: Jan 15, 2027, 2 p.m. Florence time, reference letters included",
+    "link": "https://www.eui.eu/en/services/academic-service/doctoral-programme",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 15,
+        "for": "Application and references, 2 p.m. Florence time"
+      }
+    ],
+    "approx": false,
+    "last_checked": "2026-12-27"
+  },
+  {
+    "last_verified": "2026-12-27",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "kaist-scholarship",
+    "name": "KAIST Scholarship (South Korea)",
+    "flag": "🇰🇷",
+    "country": "South Korea",
+    "region": "Asia",
+    "kind": "school",
+    "scope": "limited",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Natural Sciences",
+      "Medicine & Health",
+      "Business & Economics"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "levels": [
+      "Master's",
+      "PhD"
+    ],
+    "funding": "Full tuition, a monthly stipend and national health insurance for a master's or PhD taught in English at KAIST in Daejeon. KAIST says 94% of its international students have it.",
+    "deadline": "Fall 2027: Jan 7, 10 a.m. to Feb 5, 2027, 5 p.m. Korean time",
+    "link": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 2,
+        "d": 5,
+        "for": "Online application, 5 p.m. Korean time"
+      },
+      {
+        "y": 2027,
+        "m": 2,
+        "d": 12,
+        "for": "Recommendation letters"
+      }
+    ],
+    "opens": {
+      "y": 2027,
+      "m": 1,
+      "d": 7
+    },
+    "approx": false,
+    "last_checked": "2026-12-27"
+  },
+  {
+    "last_verified": "2026-12-27",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "karolinska-institutet-global-masters-scholarship",
+    "name": "Karolinska Institutet Global Master's Scholarship",
+    "flag": "🇸🇪",
+    "country": "Sweden",
+    "region": "Europe",
+    "kind": "school",
+    "scope": "limited",
+    "fields": [
+      "Medicine & Health",
+      "Natural Sciences"
+    ],
+    "types": [
+      "Tuition Waiver",
+      "Merit"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "Tuition paid for a master's at Karolinska Institutet in Stockholm, for the strongest fee-paying students who put KI first. Living costs aren't included.",
+    "deadline": "Autumn 2027: put KI first on universityadmissions.se by Jan 15, 2027, then the scholarship form Feb 8 to 24, 2027",
+    "link": "https://education.ki.se/bachelors-masters-studies/scholarships/the-ki-global-masters-scholarships-for-fee-paying-students",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 15,
+        "for": "Master's application, with KI first"
+      },
+      {
+        "y": 2027,
+        "m": 2,
+        "d": 24,
+        "for": "Scholarship application"
+      }
+    ],
+    "approx": false,
+    "last_checked": "2026-12-27"
+  },
+  {
+    "last_verified": "2026-12-27",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "chalmers-scholarships",
+    "name": "Chalmers Scholarships (Avancez, IPOET, Adlerbert)",
+    "flag": "🇸🇪",
+    "country": "Sweden",
+    "region": "Europe",
+    "kind": "school",
+    "scope": "limited",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Natural Sciences"
+    ],
+    "types": [
+      "Tuition Waiver",
+      "Merit"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "75% or 100% off tuition for a two-year master's at Chalmers in Gothenburg, for students from outside the EU/EEA. One form covers every scholarship; living costs aren't included.",
+    "deadline": "Autumn 2027: put Chalmers first on universityadmissions.se by Jan 15, 2027, then the scholarship form by Feb 1, 2027",
+    "link": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 15,
+        "for": "Master's application, with Chalmers first"
+      },
+      {
+        "y": 2027,
+        "m": 2,
+        "d": 1,
+        "for": "Scholarship form, application fee and documents"
+      }
+    ],
+    "approx": false,
+    "last_checked": "2026-12-27"
+  },
+  {
+    "last_verified": "2026-12-27",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "stockholm-university-scholarship",
+    "name": "Stockholm University Scholarship Scheme",
+    "flag": "🇸🇪",
+    "country": "Sweden",
+    "region": "Europe",
+    "kind": "school",
+    "scope": "limited",
+    "fields": [
+      "Natural Sciences",
+      "Computer Science",
+      "Business & Economics",
+      "Social Sciences & Law",
+      "Arts & Humanities"
+    ],
+    "types": [
+      "Tuition Waiver",
+      "Merit"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "Full tuition for a master's at Stockholm University, for fee-paying students admitted in the first round. Living costs aren't included.",
+    "deadline": "Autumn 2027: apply to a master's on universityadmissions.se by Jan 15, 2027; the scholarship form is emailed to eligible students after admission results",
+    "link": "https://www.su.se/scholarships",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 15,
+        "for": "Master's application on universityadmissions.se"
+      },
+      {
+        "y": 2027,
+        "m": 2,
+        "d": 1,
+        "for": "Application fee and documents"
+      }
+    ],
+    "approx": false,
+    "last_checked": "2026-12-27"
+  },
+  {
+    "last_verified": "2026-12-27",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "brunei-darussalam-government-scholarship",
+    "name": "Brunei Darussalam Government Scholarship (BDGS)",
+    "flag": "🇧🇳",
+    "country": "Brunei",
+    "region": "Asia",
+    "kind": "program",
+    "scope": "all",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Natural Sciences",
+      "Medicine & Health",
+      "Business & Economics",
+      "Social Sciences & Law",
+      "Arts & Humanities",
+      "Agriculture & Environment"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "levels": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "funding": "Brunei's government pays tuition, accommodation, food, books, a personal allowance, treatment in government hospitals and flights for a diploma, bachelor's or master's in the country.",
+    "deadline": "2027/28: Dec 15, 2026 to Feb 15, 2027",
+    "link": "https://www.mfa.gov.bn/scholarships/government",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 2,
+        "d": 15,
+        "for": "Scholarship application"
+      }
+    ],
+    "approx": false,
+    "last_checked": "2026-12-27"
+  },
+  {
+    "last_verified": "2026-12-27",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "felix-scholarships",
+    "name": "Felix Scholarships (SOAS, Reading and Oxford)",
+    "flag": "🇬🇧",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Natural Sciences",
+      "Medicine & Health",
+      "Business & Economics",
+      "Social Sciences & Law",
+      "Arts & Humanities",
+      "Agriculture & Environment"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "levels": [
+      "Master's",
+      "PhD"
+    ],
+    "funding": "Tuition, living costs and a return flight for a master's or PhD in the UK, for students from India, plus one award at SOAS and one at Reading for other developing countries.",
+    "deadline": "2027/28: Jan 28, 2027 at Reading and Feb 26, 2027, 11:59 a.m. UK time at SOAS; Oxford runs its own round",
+    "link": "https://www.felixscholarship.org/",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 1,
+        "d": 28,
+        "for": "University of Reading"
+      },
+      {
+        "y": 2027,
+        "m": 2,
+        "d": 26,
+        "for": "SOAS University of London, 11:59 a.m. UK time"
+      }
+    ],
+    "approx": false,
+    "last_checked": "2026-12-27"
+  },
+  {
+    "last_verified": "2026-12-27",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "turkiye-isdb-joint-scholarship",
+    "name": "Türkiye Scholarships and IsDB Joint Scholarship",
+    "flag": "🇹🇷",
+    "country": "Türkiye",
+    "region": "Europe",
+    "kind": "program",
+    "scope": "all",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Natural Sciences",
+      "Medicine & Health",
+      "Business & Economics",
+      "Social Sciences & Law",
+      "Arts & Humanities",
+      "Agriculture & Environment"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "levels": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "funding": "Türkiye and the Islamic Development Bank pay tuition, a monthly stipend, help with accommodation, health insurance, a Turkish language year and a return flight.",
+    "deadline": "2027: Jan 10 to Feb 20, 2027, only on turkiyeburslari.gov.tr",
+    "link": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2027-applicaiton-period-128",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 2,
+        "d": 20,
+        "for": "Online application"
+      }
+    ],
+    "opens": {
+      "y": 2027,
+      "m": 1,
+      "d": 10
+    },
+    "approx": false,
+    "last_checked": "2026-12-27"
+  },
+  {
+    "last_verified": "2026-12-27",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "isdb-scholarships",
+    "name": "Islamic Development Bank (IsDB) Scholarships",
+    "flag": "🌍",
+    "country": "Worldwide",
+    "region": "Global",
+    "kind": "program",
+    "scope": "limited",
+    "fields": [
+      "Engineering & Tech",
+      "Computer Science",
+      "Natural Sciences",
+      "Medicine & Health",
+      "Agriculture & Environment",
+      "Business & Economics"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "levels": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "funding": "Tuition, a monthly stipend, medical care and, if you study abroad, flights, through four programmes for the bank's member countries and for Muslim communities elsewhere.",
+    "deadline": "2027/28 applications are open; IsDB gives no closing date, so apply early",
+    "link": "https://www.isdb.org/scholarships",
+    "varies": true,
+    "approx": false,
+    "last_checked": "2026-12-27"
+  },
+  {
+    "last_verified": "2026-12-27",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "schwarzman-scholars",
+    "name": "Schwarzman Scholars (Tsinghua University)",
+    "flag": "🇨🇳",
+    "country": "China",
+    "region": "Asia",
+    "kind": "program",
+    "scope": "limited",
+    "fields": [
+      "Business & Economics",
+      "Social Sciences & Law"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "A fully paid one-year master's in global affairs at Tsinghua University in Beijing: tuition, room and board, travel, a laptop, health insurance and a stipend.",
+    "deadline": "Class of 2028/29: opens April 2027 and closes in September 2027 (China: March to May); exact days not yet announced",
+    "link": "https://www.schwarzmanscholars.org/",
+    "tbc": true,
+    "approx": false,
+    "last_checked": "2026-12-27"
+  },
+  {
+    "last_verified": "2026-12-27",
+    "content_hash": null,
+    "needs_review": false,
+    "slug": "rotary-peace-fellowship",
+    "name": "Rotary Peace Fellowship",
+    "flag": "🌍",
+    "country": "Worldwide",
+    "region": "Global",
+    "kind": "program",
+    "scope": "limited",
+    "fields": [
+      "Social Sciences & Law"
+    ],
+    "types": [
+      "Full Scholarship"
+    ],
+    "levels": [
+      "Master's"
+    ],
+    "funding": "Tuition, room and board, travel and field study for a peace master's in the US, Japan, the UK, Australia or Sweden, or a one-year certificate in Uganda, Türkiye or India.",
+    "deadline": "Every year from Feb 1 to May 15; next: Feb 1 to May 15, 2027",
+    "link": "https://www.rotary.org/en/our-programs/peace-fellowships",
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 5,
+        "d": 15,
+        "for": "Online application"
+      }
+    ],
+    "opens": {
+      "y": 2027,
+      "m": 2,
+      "d": 1
+    },
+    "approx": false,
+    "last_checked": "2026-12-27"
   }
 ]

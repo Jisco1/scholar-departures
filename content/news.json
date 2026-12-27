@@ -1,5 +1,71 @@
 [
   {
+    "id": "stipendium-hungaricum-deadline-extended-1-february-2027",
+    "date": "2026-12-27",
+    "category": "Funding",
+    "art": "scholarship",
+    "title": "Stipendium Hungaricum extends its 2027 deadline to 1 February",
+    "summary": "Hungary's government scholarship gives applicants two more weeks: the 2027/28 portal now closes on 1 February 2027 at 2 p.m. Central European Time instead of 15 January. The programme's main website is offline until 4 January.",
+    "meta_title": "Stipendium Hungaricum 2027 deadline extended to 1 February",
+    "meta_description": "Stipendium Hungaricum's 2027/28 deadline moved from 15 January to 1 February 2027, 2 p.m. CET. What changes, what doesn't, and why your partner's date matters.",
+    "why": "You have 17 more days for the online form. Your own country's sending partner may not have moved its date, and without its nomination the form counts for nothing.",
+    "source_title": "Stipendium Hungaricum: application deadline extended to 1 February 2027",
+    "source_url": "https://apply.stipendiumhungaricum.hu/news/new/142-application-deadline-extended-1-february-2027-important-updates-applicants",
+    "images": [
+      {
+        "file": "news-hungarian-parliament-budapest.jpg",
+        "kind": "wide",
+        "focus": 50,
+        "name": "The Hungarian Parliament in Budapest",
+        "credit": "Pierre Blaché",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_2023-9.jpg",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    ],
+    "body": [
+      "If you were racing to finish Hungary's scholarship form over the holidays, you can breathe out. Tempus Public Foundation, which runs Stipendium Hungaricum, moved the deadline on 22 December. The online application for 2027/28 now closes on Monday 1 February 2027 at 2 p.m. Central European Time. It was due to close on 15 January.",
+      "The programme's main website, stipendiumhungaricum.hu, is down from 23 December to 4 January. That's planned. The application portal, apply.stipendiumhungaricum.hu, still works, and it has the calls, the guides and the forms you need, including the medical certificate and the checklist.",
+      "The notice says nothing about sending partners. That's the ministry or agency in your country that has to nominate you, and many want their own form or a paper file by their own date. Kenya's ministry, for one, asked for files by 5 p.m. on 15 January. Until your partner says otherwise, keep to the date it gave you.",
+      "The scholarship pays tuition, a monthly stipend, a dorm place or money towards rent, and medical insurance, for bachelor's, master's and PhD degrees. The stipend for a bachelor's or master's is small, HUF 43,700 a month, so plan for savings or help from home.",
+      "Use the extra time on the papers that take longest: certified translations, the medical certificate and your motivation letter. Put your two programmes in the right order as well, because you can't change them after the deadline.",
+      "What each level pays and the full steps are on our [Stipendium Hungaricum page]({{root}}routes/stipendium-hungaricum/). To see whether your country has an agreement with Hungary, [look it up by nationality]({{root}}for/)."
+    ]
+  },
+  {
+    "id": "turkiye-scholarships-isdb-joint-call-2027",
+    "date": "2026-12-27",
+    "category": "Funding",
+    "art": "scholarship",
+    "title": "Türkiye and the Islamic Development Bank open a joint scholarship on 10 January",
+    "summary": "Citizens of 56 countries can apply from 10 January to 20 February 2027 for funded degrees in Türkiye. The list for bachelor's and master's degrees is short, and the one for PhDs is much longer.",
+    "meta_title": "Türkiye Scholarships and IsDB joint call 2027: who can apply",
+    "meta_description": "Funded degrees in Türkiye through YTB and the Islamic Development Bank. Apply 10 January to 20 February 2027. The countries for each level and what it pays.",
+    "why": "It's the first Türkiye Scholarships window with 2027 dates. If your country is on the list, you don't have to wait for the general call.",
+    "source_title": "Türkiye Scholarships: YTB and Islamic Development Bank joint scholarship programme, 2027",
+    "source_url": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2027-applicaiton-period-128",
+    "images": [
+      {
+        "file": "news-istanbul-university-gate.jpg",
+        "kind": "wide",
+        "focus": 50,
+        "name": "The road to Istanbul University's main gate",
+        "credit": "Adam Jones from Kelowna, BC, Canada",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Entrance_to_Istanbul_University_-_Sultanahmet_District_-_Istanbul_-_Turkey_(5719887758).jpg",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    ],
+    "body": [
+      "Türkiye Scholarships has announced a call it runs together with the Islamic Development Bank. Applications open on 10 January 2027 and close on 20 February. The usual Türkiye Scholarships call for 2027 hasn't been announced yet, so for some students this is the first way in.",
+      "It pays tuition, a monthly stipend, help with accommodation, health insurance, one return flight and a year of Turkish lessons before the degree. If you already have a C1 certificate in Turkish, you skip that year.",
+      "Your country and your level both matter. Bachelor's and associate degrees are for 21 countries, among them Afghanistan, Bangladesh, Senegal, Somalia, Sudan, Uganda and Yemen. Master's degrees are for 20, including Benin, Gambia, Maldives, Mozambique and Palestine. The PhD list is far longer and takes in Nigeria, Egypt, Pakistan, Indonesia, Malaysia, Morocco, Jordan, Cameroon and Uzbekistan.",
+      "The announcement also mentions Muslim communities in countries that aren't members of the bank, without naming the countries. If that could be you, ask Türkiye Scholarships before you spend a week on the form.",
+      "Apply only on turkiyeburslari.gov.tr. In the form, answer Yes under Joint Scholarship Programs, or you won't be in this call. You need your passport or identity card, a photo from the last year, your diploma or proof that you'll graduate, and your transcript. PhD applicants add a research proposal and a writing sample. It's free.",
+      "The country list for each level and the full checklist are on our [Türkiye and IsDB page]({{root}}routes/turkiye-isdb-joint-scholarship/). The bank also has [scholarships of its own]({{root}}routes/isdb-scholarships/), open now, for study at home or in another member country."
+    ]
+  },
+  {
     "id": "daad-cyberattack-application-portal-offline-2026",
     "date": "2026-12-22",
     "category": "Funding",

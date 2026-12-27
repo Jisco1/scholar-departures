@@ -91,7 +91,9 @@
     "United Kingdom": "Anh",
     "United States": "Mỹ",
     "Worldwide": "Toàn cầu",
-    "Commonwealth countries": "Các nước Khối Thịnh vượng chung"
+    "Commonwealth countries": "Các nước Khối Thịnh vượng chung",
+    "Brunei": "Brunei",
+    "Spain and Portugal": "Tây Ban Nha và Bồ Đào Nha"
    }
   },
   "id": {
@@ -184,7 +186,9 @@
     "United Kingdom": "Inggris",
     "United States": "Amerika Serikat",
     "Worldwide": "Seluruh dunia",
-    "Commonwealth countries": "Negara Persemakmuran"
+    "Commonwealth countries": "Negara Persemakmuran",
+    "Brunei": "Brunei",
+    "Spain and Portugal": "Spanyol dan Portugal"
    }
   },
   "es": {
@@ -312,7 +316,9 @@
     "United Kingdom": "Reino Unido",
     "United States": "Estados Unidos",
     "Worldwide": "Todo el mundo",
-    "Commonwealth countries": "Países de la Commonwealth"
+    "Commonwealth countries": "Países de la Commonwealth",
+    "Brunei": "Brunéi",
+    "Spain and Portugal": "España y Portugal"
    }
   },
   "pt": {
@@ -412,7 +418,9 @@
     "United Kingdom": "Reino Unido",
     "United States": "Estados Unidos",
     "Worldwide": "Mundo todo",
-    "Commonwealth countries": "Países da Commonwealth"
+    "Commonwealth countries": "Países da Commonwealth",
+    "Brunei": "Brunei",
+    "Spain and Portugal": "Espanha e Portugal"
    }
   },
   "fr": {
@@ -526,7 +534,9 @@
     "United Kingdom": "Royaume-Uni",
     "United States": "États-Unis",
     "Worldwide": "Monde entier",
-    "Commonwealth countries": "Pays du Commonwealth"
+    "Commonwealth countries": "Pays du Commonwealth",
+    "Brunei": "Brunei",
+    "Spain and Portugal": "Espagne et Portugal"
    }
   },
   "de": {
@@ -619,7 +629,9 @@
     "United Kingdom": "Vereinigtes Königreich",
     "United States": "USA",
     "Worldwide": "Weltweit",
-    "Commonwealth countries": "Commonwealth-Länder"
+    "Commonwealth countries": "Commonwealth-Länder",
+    "Brunei": "Brunei",
+    "Spain and Portugal": "Spanien und Portugal"
    }
   },
   "ja": {
@@ -712,7 +724,9 @@
     "United Kingdom": "イギリス",
     "United States": "アメリカ",
     "Worldwide": "世界各地",
-    "Commonwealth countries": "英連邦諸国"
+    "Commonwealth countries": "英連邦諸国",
+    "Brunei": "ブルネイ",
+    "Spain and Portugal": "スペイン、ポルトガル"
    }
   },
   "ko": {
@@ -805,7 +819,9 @@
     "United Kingdom": "영국",
     "United States": "미국",
     "Worldwide": "전 세계",
-    "Commonwealth countries": "영연방 국가"
+    "Commonwealth countries": "영연방 국가",
+    "Brunei": "브루나이",
+    "Spain and Portugal": "스페인·포르투갈"
    }
   },
   "tr": {
@@ -898,7 +914,9 @@
     "United Kingdom": "Birleşik Krallık",
     "United States": "ABD",
     "Worldwide": "Dünya geneli",
-    "Commonwealth countries": "Commonwealth ülkeleri"
+    "Commonwealth countries": "Commonwealth ülkeleri",
+    "Brunei": "Brunei",
+    "Spain and Portugal": "İspanya ve Portekiz"
    }
   },
   "th": {
@@ -991,7 +1009,9 @@
     "United Kingdom": "สหราชอาณาจักร",
     "United States": "สหรัฐอเมริกา",
     "Worldwide": "ทั่วโลก",
-    "Commonwealth countries": "ประเทศในเครือจักรภพ"
+    "Commonwealth countries": "ประเทศในเครือจักรภพ",
+    "Brunei": "บรูไน",
+    "Spain and Portugal": "สเปนและโปรตุเกส"
    }
   },
   "pl": {
@@ -1084,7 +1104,9 @@
     "United Kingdom": "Wielka Brytania",
     "United States": "Stany Zjednoczone",
     "Worldwide": "Cały świat",
-    "Commonwealth countries": "Kraje Wspólnoty Narodów"
+    "Commonwealth countries": "Kraje Wspólnoty Narodów",
+    "Brunei": "Brunei",
+    "Spain and Portugal": "Hiszpania i Portugalia"
    }
   },
   "it": {
@@ -1177,7 +1199,9 @@
     "United Kingdom": "Regno Unito",
     "United States": "Stati Uniti",
     "Worldwide": "Tutto il mondo",
-    "Commonwealth countries": "Paesi del Commonwealth"
+    "Commonwealth countries": "Paesi del Commonwealth",
+    "Brunei": "Brunei",
+    "Spain and Portugal": "Spagna e Portogallo"
    }
   },
   "uk": {
@@ -1270,7 +1294,9 @@
     "United Kingdom": "Велика Британія",
     "United States": "США",
     "Worldwide": "Увесь світ",
-    "Commonwealth countries": "Країни Співдружності"
+    "Commonwealth countries": "Країни Співдружності",
+    "Brunei": "Бруней",
+    "Spain and Portugal": "Іспанія та Португалія"
    }
   },
   "zh": {
@@ -1363,7 +1389,9 @@
     "United Kingdom": "英国",
     "United States": "美国",
     "Worldwide": "全球",
-    "Commonwealth countries": "英联邦国家"
+    "Commonwealth countries": "英联邦国家",
+    "Brunei": "文莱",
+    "Spain and Portugal": "西班牙和葡萄牙"
    }
   }
  }
