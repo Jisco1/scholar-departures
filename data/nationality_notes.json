@@ -541,14 +541,18 @@
       "off": ["si", "taiwanicdf", "vlir_uos"]
     },
     "Ghana": {
-      "intro": "Hungary's scholarship is open to Ghanaians this year, but it takes an online form and a paper file delivered to the Scholarships Authority in Accra.",
+      "intro": "Hungary's scholarship is open to Ghanaians this year, but you apply twice: online to Hungary, then to the Scholarships Authority in Accra.",
       "sections": [
-        ["Hungary: both applications", "After the online form for [Stipendium Hungaricum](r:stipendium-hungaricum), print it and send it with your certificates, birth certificate and passport copy to the Ghana Scholarships Authority. Hungary's site now closes on 1 February 2027, but the Authority's own date for the paper file can be earlier, so check its notice.", "For a bachelor's you need a WASSCE aggregate of 6 to 15 and must be 23 or under. For a master's the limit is 35 and for a PhD 45, with a second class upper, national service done and two years of work since graduating."],
+        ["Hungary: both applications", "After the online form for [Stipendium Hungaricum](r:stipendium-hungaricum), send the completed form to the Ghana Scholarships Authority with copies of your certificates, results slips, birth certificate and passport. Hungary's partner list says it can go by email, by hand or by post. Hungary's site now closes on 1 February 2027, but the Authority's own notice says 16 January, so work to that date.", "For a bachelor's you need a WASSCE aggregate of 6 to 15 and must be 23 or under. For a master's the limit is 35 and for a PhD 45, with a second class upper, national service done and two years of work since graduating."],
         ["Has the agreement ended?", "The last one ran out on 31 December 2025. On 14 December 2026 the Authority said the scheme isn't cancelled and that a renewal is being signed. It then opened the new call a week later."],
         ["Britain", "Ghana is on the [Commonwealth master's](r:commonwealth-masters-scholarships) list but not the Commonwealth PhD one."]
       ],
       "links": [
         ["Ghana Scholarships Authority: Hungary 2027/28", "https://scholarships.gov.gh/opportunities/offer-of-scholarships-by-the-government-of-hungary-under-the-educational-exchange-programme-tenable-in-hungary-1"],
+        [
+         "Hungary's sending partner list: how to submit (PDF)",
+         "https://apply.stipendiumhungaricum.hu/contents/content/33-sending-partners"
+        ],
         ["Statement on the agreement", "https://scholarships.gov.gh/opportunities/press-release-ghana-hungary-scholarship-agreement-not-cancelled-as-speculated"]
       ],
       "on": ["csc_masters"],
