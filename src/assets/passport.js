@@ -5,7 +5,7 @@
   var box = document.getElementById("spi-data"), D;
   try { D = JSON.parse(box.textContent); } catch (err) { return; }
   var by = {}, rows = D.rows.map(function (r) {
-    return (by[r[0]] = { slug: r[0], name: r[1], flag: r[2], rank: r[3], joint: r[4], n: r[5], lv: [r[6], r[7], r[8]], dem: r[9] });
+    return (by[r[0]] = { slug: r[0], name: r[1], code: r[2], rank: r[3], joint: r[4], n: r[5], lv: [r[6], r[7], r[8]], dem: r[9], colours: r[10].split(" ") });
   });
   var $ = function (id) { return document.getElementById(id); };
   var a = $("spi-a"), b = $("spi-b"), tip = $("spi-tip"), map = $("spi-map");
@@ -14,7 +14,15 @@
   function ordinal(n) { var t = n % 100; return n + (t > 10 && t < 20 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th"); }
   function place(x) { return (x.joint ? "joint " : "") + ordinal(x.rank); }
   function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
-  function bar(n, of) { var o = el("span", "spi-bar"), i = el("i"); i.style.width = (100 * n / of).toFixed(1) + "%"; o.appendChild(i); return o; }
+  function bar(n, of, colour) { var o = el("span", "spi-bar"), i = el("i"); i.style.width = (100 * n / of).toFixed(1) + "%"; i.style.background = colour; o.appendChild(i); return o; }
+  function flag(x) {
+    var ns = "http://www.w3.org/2000/svg", s = document.createElementNS(ns, "svg"), u = document.createElementNS(ns, "use"), c = x.code.toLowerCase();
+    s.setAttribute("class", "flag flag-" + c); s.setAttribute("viewBox", "0 0 30 20"); s.setAttribute("aria-hidden", "true");
+    u.setAttribute("href", D.flags + "#" + c); s.appendChild(u); return s;
+  }
+  function named(tag, x) { var h = el(tag); h.appendChild(flag(x)); h.appendChild(document.createTextNode(x.name)); return h; }
+  // in a message the flag is a character, which phones draw themselves
+  function emoji(x) { return String.fromCodePoint(127397 + x.code.charCodeAt(0), 127397 + x.code.charCodeAt(1)); }
 
   function paint(card, x) {
     card.textContent = "";
@@ -22,12 +30,12 @@
     rank.appendChild(el("b", "", cap(place(x)))); rank.appendChild(document.createTextNode(" of " + D.count));
     total.appendChild(el("b", "", x.n)); total.appendChild(document.createTextNode(" of " + D.total + " scholarships"));
     D.levels.forEach(function (lv, i) {
-      var li = el("li"); li.appendChild(el("span", "", lv[0])); li.appendChild(bar(x.lv[i], lv[1]));
+      var li = el("li"); li.appendChild(el("span", "", lv[0])); li.appendChild(bar(x.lv[i], lv[1], x.colours[i % x.colours.length]));
       li.appendChild(el("span", "", x.lv[i] + " of " + lv[1])); list.appendChild(li);
     });
     var see = el("a", "btn btn-primary", "See all " + x.n + " \u2192"); see.href = "../scholarships/?nat=" + encodeURIComponent(x.name); go.appendChild(see);
     if (x.dem) { var more = el("a", "btn btn-line", "For " + x.dem + " students"); more.href = "../for/" + x.slug + "/"; go.appendChild(more); }
-    [rank, el("h2", "", x.flag + " " + x.name), total, list, go].forEach(function (n) { card.appendChild(n); });
+    [rank, named("h2", x), total, list, go].forEach(function (n) { card.appendChild(n); });
     card.hidden = false;
   }
 
@@ -35,8 +43,8 @@
   function share(x, y) {
     var s = document.querySelector("details[data-share]"); if (!s) return;
     var url = D.url + "?country=" + x.slug + (y ? "&with=" + y.slug : "");
-    var text = y ? x.flag + " " + x.name + " " + x.n + ", " + y.flag + " " + y.name + " " + y.n + ": scholarships each passport opens, out of " + D.total + ". Where is yours?"
-      : x.flag + " " + x.name + " is " + place(x) + " of " + D.count + " in the Scholarship Passport Index, with " + x.n + " of " + D.total + " scholarships open. Where is yours?";
+    var text = y ? emoji(x) + " " + x.name + " " + x.n + ", " + emoji(y) + " " + y.name + " " + y.n + ": scholarships each passport opens, out of " + D.total + ". Where is yours?"
+      : emoji(x) + " " + x.name + " is " + place(x) + " of " + D.count + " in the Scholarship Passport Index, with " + x.n + " of " + D.total + " scholarships open. Where is yours?";
     var q = encodeURIComponent, title = s.getAttribute("data-title");
     s.setAttribute("data-url", url); s.setAttribute("data-text", text);
     var to = ["https://wa.me/?text=" + q(text + "\n" + url), "https://www.facebook.com/sharer/sharer.php?u=" + q(url),
@@ -77,7 +85,7 @@
   function name(t) {
     var x = by[t.getAttribute("data-p")], r = t.getBoundingClientRect();
     tip.textContent = "";
-    tip.appendChild(el("b", "", x.flag + " " + x.name));
+    tip.appendChild(named("b", x));
     tip.appendChild(el("span", "", cap(place(x)) + " \u00b7 " + x.n + " of " + D.total));
     tip.hidden = false;
     var w = tip.offsetWidth, left = Math.max(8, Math.min(r.left + r.width / 2 - w / 2, document.documentElement.clientWidth - w - 8));

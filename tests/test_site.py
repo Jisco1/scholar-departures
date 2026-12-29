@@ -920,8 +920,14 @@ class BuiltSite(unittest.TestCase):
             self.assertEqual(r[4], int(sum(n == r[5] for n in want.values()) > 1), r[1])
         # everything is in the page without the script: one row and one tile each, and the CSV says the same
         self.assertEqual(len(re.findall(r'<tr id="p-', page)), len(want))
-        self.assertEqual(len(re.findall(r'<a class="spi-tile s[1-5]"', page)), len(want))
-        self.assertEqual(len({v[0] for v in passports["passports"].values()}), len(want))
+        codes = {v[0].lower() for v in passports["passports"].values()}
+        self.assertEqual(len(codes), len(want))
+        # the map is every country's own flag, with its number under it (the owner asked for country colours, 29 Dec 2026)
+        tiles = re.findall(r'<a class="spi-tile"[^>]*aria-label="([^"]*), (?:joint )?\d+\w\w, (\d+) of \d+"><svg class="flag flag-([a-z]{2})"[^>]*><use href="\.\./assets/flags\.svg\?v=[^"#]+#([a-z]{2})"/></svg><span>(\d+)</span></a>', page)
+        self.assertEqual({html_mod.unescape(t[0]): (int(t[1]), t[2], t[3], int(t[4])) for t in tiles},
+                         {c: (want[c], v[0].lower(), v[0].lower(), want[c]) for c, v in passports["passports"].items()})
+        flags = (self.site / "assets" / "flags.svg").read_text(encoding="utf-8")
+        self.assertEqual(set(re.findall(r'<symbol id="([a-z]{2})"', flags)), codes)
         csv_text = (self.site / "data" / "scholarship-passport-index.csv").read_text(encoding="utf-8-sig").splitlines()
         self.assertEqual({x.split(",")[1]: int(x.split(",")[4]) for x in csv_text[1:]}, want)
         self.assertIn('"@type": "Dataset"', page)

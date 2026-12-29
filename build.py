@@ -3200,12 +3200,24 @@ def build_nationality_pages(routes, nat_pages):
 
 PASSPORT_PATH = "scholarship-passport-index/"
 PASSPORT_REGIONS = ("Africa", "Asia", "Europe", "North America", "South America", "Oceania")
-PASSPORT_STEPS = ((.95, "95% or more"), (.90, "90 to 94%"), (.85, "85 to 89%"), (.80, "80 to 84%"), (0, "Under 80%"))
 PASSPORT_INDEX = {}  # filled in main(): the ranking and the totals it counts
 
 
 def ordinal(n):
     return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
+
+def flag_drawings():
+    """The flags tools/flags.py draws, by country code: the drawing, and the flag's own colours for its bars (white is
+    left out there, and black becomes the text colour, so a bar shows on every theme)."""
+    svg = (SRC / "assets" / "flags.svg").read_text(encoding="utf-8")
+    return dict(re.findall(r'<symbol id="([a-z]{2})" viewBox="0 0 30 20">(.*?)</symbol>', svg, re.S)), json.loads((DATA / "flag_colours.json").read_text(encoding="utf-8"))
+
+
+def flag_svg(code, root=None):
+    """A country's flag, 3:2. Drawn in place on a page with a few of them; root gives the shared file's address on a page with many."""
+    inside = flag_drawings()[0][code.lower()] if root is None else f'<use href="{asset(root, "flags.svg")}#{code.lower()}"/>'
+    return f'<svg class="flag flag-{code.lower()}" viewBox="0 0 30 20" aria-hidden="true">{inside}</svg>'
 
 
 def load_passport_index(routes):
@@ -3221,6 +3233,10 @@ def load_passport_index(routes):
     for c, v in places.items():
         if not re.fullmatch(r"[A-Z]{2}", v[0]) or v[1] not in PASSPORT_REGIONS:
             fail(f"passports.json: {c} needs a two-letter code and a region")
+    drawn, colours = flag_drawings()
+    for c, v in places.items():
+        if v[0].lower() not in drawn or not colours.get(v[0]):
+            fail(f"{c} has no flag: add {v[0]} to tools/flags.py and run it")
     if ERRORS:
         return {}
     rules = [(r, *who_can_apply(r["slug"])[:2]) for r in routes]
@@ -3229,7 +3245,7 @@ def load_passport_index(routes):
     rows = []
     for c, (code, region, col, row) in places.items():
         mine = [r for r, kind, names in counted if (c in names) == (kind == "only")]
-        rows.append({"country": c, "slug": slugify(c), "code": code, "flag": flag_emoji(code), "region": region, "col": col, "row": row,
+        rows.append({"country": c, "slug": slugify(c), "code": code, "colours": ["var(--text)" if c == "#000000" else c for c in colours[code]], "region": region, "col": col, "row": row,
                      "n": len(mine), "levels": [sum(1 for r in mine if lv in r["levels"]) for lv in LEVELS],
                      "page": page_of.get(c)})
     rows.sort(key=lambda x: (-x["n"], x["country"]))
@@ -3238,7 +3254,6 @@ def load_passport_index(routes):
     for x in rows:
         x["rank"] = scores.index(x["n"]) + 1
         x["joint"] = scores.count(x["n"]) > 1
-        x["step"] = next(5 - i for i, (least, _) in enumerate(PASSPORT_STEPS) if x["n"] >= least * total)
     return {"edition": doc["edition"], "rows": rows, "total": total, "unsettled": len(rules) - total,
             "levels": [sum(1 for r, _, _ in counted if lv in r["levels"]) for lv in LEVELS],
             "africa_only": sum(1 for r, kind, _ in counted if kind == "only" and for_whole_continent(r)),
@@ -3269,7 +3284,7 @@ def passport_home():
     """The home page's way in: the first five, and a box to look up your own."""
     ix = PASSPORT_INDEX
     top = "".join(f'<li><a href="{PASSPORT_PATH}?country={x["slug"]}"><span class="spi-n">{x["rank"]}</span>'
-                  f'<span class="spi-who">{x["flag"]} {e(x["country"])}</span><span><b>{x["n"]}</b> of {ix["total"]}</span></a></li>' for x in ix["rows"][:5])
+                  f'<span class="spi-who">{flag_svg(x["code"])}{e(x["country"])}</span><span><b>{x["n"]}</b> of {ix["total"]}</span></a></li>' for x in ix["rows"][:5])
     return f"""<section class="lp-section wrap">
   <h2 class="lp-h2">Which passport opens the most scholarships?</h2>
   <div class="spi-home">
@@ -3300,38 +3315,37 @@ def build_passport_index():
 
     def card(x):
         bars = "".join(
-            f'<li><span>{e(lv)}</span><span class="spi-bar"><i style="width:{n / of:.1%}"></i></span><span>{n} of {of}</span></li>'
-            for lv, n, of in zip(LEVELS, x["levels"], ix["levels"]))
+            f'<li><span>{e(lv)}</span><span class="spi-bar"><i style="width:{n / of:.1%};background:{x["colours"][i % len(x["colours"])]}"></i></span><span>{n} of {of}</span></li>'
+            for i, (lv, n, of) in enumerate(zip(LEVELS, x["levels"], ix["levels"])))
         more = (f'<a class="btn btn-line" href="{root}for/{x["page"]["slug"]}/">For {e(x["page"]["demonym"])} students</a>' if x["page"] else "")
         where = passport_place(x)
         return (f'<article class="spi-card" id="spi-card-a"><p class="spi-rank"><b>{e(where[0].upper() + where[1:])}</b> of {len(rows)}</p>'
-                f'<h2>{x["flag"]} {e(x["country"])}</h2><p class="spi-total"><b>{x["n"]}</b> of {total} scholarships</p>'
+                f'<h2>{flag_svg(x["code"], root)}{e(x["country"])}</h2><p class="spi-total"><b>{x["n"]}</b> of {total} scholarships</p>'
                 f'<ul class="spi-levels">{bars}</ul><p class="spi-go"><a class="btn btn-primary" href="{root}scholarships/?nat={quote(x["country"])}">'
                 f'See all {x["n"]} \u2192</a>{more}</p></article>')
 
     tiles = "".join(
-        f'<a class="spi-tile s{x["step"]}" style="grid-area:{x["row"]}/{x["col"]}" href="#p-{x["slug"]}" data-p="{x["slug"]}" '
-        f'aria-label="{e(x["country"])}, {passport_place(x)}, {x["n"]} of {total}"><span>{x["code"]}</span></a>' for x in rows)
-    legend = "".join(f'<li><i class="spi-tile s{5 - i}"></i>{e(label)}</li>' for i, (_, label) in enumerate(PASSPORT_STEPS))
+        f'<a class="spi-tile" style="grid-area:{x["row"]}/{x["col"]}" href="#p-{x["slug"]}" data-p="{x["slug"]}" '
+        f'aria-label="{e(x["country"])}, {passport_place(x)}, {x["n"]} of {total}">{flag_svg(x["code"], root)}<span>{x["n"]}</span></a>' for x in rows)
 
     def leader(region):
         mine = [x for x in rows if x["region"] == region]
         top = [x for x in mine if x["n"] == mine[0]["n"]]
-        names = and_list([f'{x["flag"]} {x["country"]}' for x in top] if len(top) <= 3 else
-                         [f'{x["flag"]} {x["country"]}' for x in top[:2]] + [f"{len(top) - 2} more"])
-        return (f'<tr><th scope="row">{e(region)}</th><td>{e(names)}</td><td class="num">{top[0]["n"]}</td>'
+        named = [f'{flag_svg(x["code"], root)}{e(x["country"])}' for x in top]
+        names = and_list(named if len(top) <= 3 else named[:2] + [f"{len(top) - 2} more"])
+        return (f'<tr><th scope="row">{e(region)}</th><td>{names}</td><td class="num">{top[0]["n"]}</td>'
                 f'<td class="num">{passport_place(top[0])}</td></tr>')
 
     def tr(x):
         name = (f'<a href="{root}for/{x["page"]["slug"]}/">{e(x["country"])}</a>' if x["page"]
                 else f'<a href="{root}scholarships/?nat={quote(x["country"])}" rel="nofollow">{e(x["country"])}</a>')
-        return (f'<tr id="p-{x["slug"]}" data-r="{e(x["region"])}"><td class="num">{x["rank"]}</td><td>{x["flag"]} {name}</td>'
-                f'<td class="spi-score"><b>{x["n"]}</b><span class="spi-bar"><i style="width:{x["n"] / total:.1%}"></i></span></td>'
+        return (f'<tr id="p-{x["slug"]}" data-r="{e(x["region"])}"><td class="num">{x["rank"]}</td><td>{flag_svg(x["code"], root)}{name}</td>'
+                f'<td class="spi-score"><b>{x["n"]}</b><span class="spi-bar"><i style="width:{x["n"] / total:.1%};background:{next((c for c in x["colours"] if c[0] == "#"), x["colours"][0])}"></i></span></td>'
                 + "".join(f'<td class="num lv">{n}</td>' for n in x["levels"]) + "</tr>")
 
     data = {"total": total, "count": len(rows), "levels": [[lv, n] for lv, n in zip(LEVELS, ix["levels"])], "url": BASE + PASSPORT_PATH,
-            "rows": [[x["slug"], x["country"], x["flag"], x["rank"], 1 if x["joint"] else 0, x["n"], *x["levels"],
-                      x["page"]["demonym"] if x["page"] else ""] for x in rows]}
+            "flags": asset(root, "flags.svg"), "rows": [[x["slug"], x["country"], x["code"], x["rank"], 1 if x["joint"] else 0, x["n"], *x["levels"],
+                      x["page"]["demonym"] if x["page"] else "", " ".join(x["colours"])] for x in rows]}
     data_json = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     text = (f"\U0001F393 {title}: {lead_names} {'opens' if len(leaders) == 1 else 'open'} {first['n']} of {total} funded scholarships, "
             f"the most of any passport. Where is yours?")
@@ -3352,7 +3366,7 @@ def build_passport_index():
 </section>
 <h2 class="section-title">The map</h2>
 <div class="spi-map-box"><div class="spi-map" id="spi-map" role="group" aria-label="Every passport on a map, one tile each">{tiles}</div></div>
-<div class="spi-legend"><span>Scholarships open</span><ul>{legend}</ul></div>
+<p class="spi-key">The number under a flag is how many of the {total} scholarships its citizens can apply for. Tap a flag to look it up.</p>
 <div class="spi-tip" id="spi-tip" hidden></div>
 <h2 class="section-title">First in each region</h2>
 <div class="table-wrap spi-regions"><table class="data"><thead><tr><th scope="col">Region</th><th scope="col">Passport</th><th scope="col">Open</th><th scope="col">World rank</th></tr></thead>
