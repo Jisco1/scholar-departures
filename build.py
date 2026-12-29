@@ -628,7 +628,8 @@ def menu_html(root, here):
             + link("", "Home") + link("scholarships/", "Scholarship board") + link("routes/", "Funded routes")
             + link("deadlines/", "Deadlines") + link("positions/", "Funded positions") + link("news/", "Research news")
             + link("scholarships/#directory", "Schools directory") + link("subjects/", "Funding by subject")
-            + link("no-application-fee/", "No application fee") + link("app/", "iPhone app")
+            + link("no-application-fee/", "No application fee") + link(PASSPORT_PATH, "Passport index")
+            + link("app/", "iPhone app")
             + drop("Countries", countries) + drop("Guides", guides) + drop("About", about)
             + "</ul></nav></div></details>")
 
@@ -829,7 +830,7 @@ def page(path, title, description, body, *, root, nav=None, body_class="", jsonl
       <li><a href="{root}deadlines/">Deadline calendar</a></li><li><a href="{root}positions/">Funded positions</a></li>
       <li><a href="{root}news/">Research news</a></li>
       <li><a href="{root}updates/">What's new</a></li><li><a href="{root}partners/">Partners</a></li>
-      <li><a href="{root}countries/">Countries</a></li><li><a href="{root}for/">By nationality</a></li><li><a href="{root}guides/">Guides</a></li>
+      <li><a href="{root}countries/">Countries</a></li><li><a href="{root}for/">By nationality</a></li><li><a href="{root}{PASSPORT_PATH}">Passport index</a></li><li><a href="{root}guides/">Guides</a></li>
       <li><a href="{root}app/">iPhone app</a></li></ul></div>
     <div><h2>About</h2><ul>
       <li><a href="{root}about/">About us</a></li><li><a href="{root}editorial-policy/">How we verify</a></li>
@@ -1159,12 +1160,15 @@ def load_updates(route_slugs):
                 fail(f"{where}: '{key}' must be plain text of at most {limit} characters")
         if u.get("slug") and u["slug"] not in route_slugs:
             fail(f"{where}: slug {u['slug']!r} matches no route")
+        if u.get("page") and not re.fullmatch(r"[a-z0-9-]+(/[a-z0-9-]+)*/", u["page"]):
+            fail(f"{where}: page must be one of our own addresses, like deadlines/")
     return sorted(items, key=lambda u: u.get("date", ""), reverse=True)
 
 
 def update_item(u, root):
     d = dt.date.fromisoformat(u["date"])
-    title = (f'<a href="{root}routes/{u["slug"]}/">{e(u["title"])}</a>' if u.get("slug") else e(u["title"]))
+    to = f'routes/{u["slug"]}/' if u.get("slug") else u.get("page")
+    title = f'<a href="{root}{to}">{e(u["title"])}</a>' if to else e(u["title"])
     return (f'<li class="lp-upd"><time datetime="{u["date"]}">{fmt_date(d)}</time>'
             f'<div><h3>{title}</h3><p>{e(u["text"])}</p></div></li>')
 
@@ -1785,6 +1789,8 @@ def build_home(routes, schools, updates, positions, research):
 </div></section>
 
 {ad_bay("between", wide=True)}
+
+{passport_home()}
 
 <section class="lp-section wrap lp-two">
   <div>
@@ -2719,7 +2725,10 @@ def search_pages(no_fee, guides, countries, subjects):
               "d": "Salaried PhD, postdoc and research assistant positions with a deadline ahead.",
               "k": "phd position positions job jobs salary paid postdoc research assistant"},
              {"t": "Deadline calendar", "u": "deadlines/", "d": "Every scholarship deadline in date order, soonest first.",
-              "k": "deadline deadlines closing soon calendar dates"}]
+              "k": "deadline deadlines closing soon calendar dates"},
+             {"t": f"Scholarship Passport Index {PASSPORT_INDEX['edition']}", "u": PASSPORT_PATH,
+              "d": f"{len(PASSPORT_INDEX['rows'])} passports ranked by how many scholarships they open.",
+              "k": "passport ranking index nationality citizenship compare countries rank"}]
     pages += [{"t": g["title"], "u": f"guides/{g['slug']}/", "d": g["description"], "k": g.get("meta_title", "")} for g in guides]
     pages += [{"t": c.get("title") or c["name"], "u": f"countries/{slug}/", "d": c.get("description", ""), "k": c["name"]}
               for slug, c in countries]
@@ -3143,7 +3152,7 @@ def build_nationality_pages(routes, nat_pages):
 <div class="eyebrow-s">{len(open_)} routes open to citizens of {e(the)}</div>
 <h1>Scholarships for {e(dem)} students</h1>
 <p class="lede">{e(note["intro"])}</p>
-<p><a class="btn btn-primary" href="{board}">See all {len(open_)} on the live board →</a></p>{lang_links}</div>
+<p><a class="btn btn-primary" href="{board}">See all {len(open_)} on the live board →</a></p>{passport_line(country, root)}{lang_links}</div>
 <div class="layout">
 <div class="prose">
 {note_sections(note, root)}
@@ -3178,12 +3187,215 @@ def build_nationality_pages(routes, nat_pages):
     body = f"""<div class="wrap"><div class="page-head">{crumbs(root, [("", "By nationality")])}
 <div class="eyebrow-s">{len(nat_pages)} nationalities</div>
 <h1>Scholarships by nationality</h1>
-<p class="lede">What citizens of each country can apply for. Not listed? Pick your country on the <a href="{root}scholarships/" style="color:var(--brass)">live board</a>.</p></div>
+<p class="lede">What citizens of each country can apply for. Not listed? Pick your country on the <a href="{root}scholarships/" style="color:var(--brass)">live board</a>.</p>
+<p><a class="btn btn-line" href="{root}{PASSPORT_PATH}">Scholarship Passport Index {PASSPORT_INDEX["edition"]} →</a></p></div>
 <div class="prose">{cards}</div></div>"""
     LASTMOD["for/"] = DATES.get("routes")
     write("for/", page("for/", "Scholarships by nationality",
                        "Fully funded scholarships and tuition-free universities sorted by the nationality of the applicant.",
                        body, root=root, nav="for/", jsonld=[breadcrumb_ld([("", "Home"), ("for/", "By nationality")])]))
+
+
+# ---------------------------------------------------------------- the Scholarship Passport Index
+
+PASSPORT_PATH = "scholarship-passport-index/"
+PASSPORT_REGIONS = ("Africa", "Asia", "Europe", "North America", "South America", "Oceania")
+PASSPORT_STEPS = ((.95, "95% or more"), (.90, "90 to 94%"), (.85, "85 to 89%"), (.80, "80 to 84%"), (0, "Under 80%"))
+PASSPORT_INDEX = {}  # filled in main(): the ranking and the totals it counts
+
+
+def ordinal(n):
+    return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
+
+def load_passport_index(routes):
+    """Every passport ranked by how many listed programmes its holders may apply for, from eligibility.json's rules.
+    Programmes that set their country list call by call ('check') count for nobody and stay out of the total."""
+    doc = json.loads((DATA / "passports.json").read_text(encoding="utf-8"))
+    places = doc.get("passports") or {}
+    want = {c for c in ELIGIBILITY.get("countries", []) if c not in TERRITORIES}
+    for c in sorted(want ^ set(places)):
+        fail(f"passports.json: {c!r} is {'missing' if c in want else 'not a country in eligibility.json'}")
+    if len({tuple(v[2:]) for v in places.values()}) != len(places):
+        fail("passports.json: two passports share a place on the map")
+    for c, v in places.items():
+        if not re.fullmatch(r"[A-Z]{2}", v[0]) or v[1] not in PASSPORT_REGIONS:
+            fail(f"passports.json: {c} needs a two-letter code and a region")
+    if ERRORS:
+        return {}
+    rules = [(r, *who_can_apply(r["slug"])[:2]) for r in routes]
+    counted = [x for x in rules if x[1] != "check"]
+    page_of = {p["country"]: p for p in NAT_PAGES}
+    rows = []
+    for c, (code, region, col, row) in places.items():
+        mine = [r for r, kind, names in counted if (c in names) == (kind == "only")]
+        rows.append({"country": c, "slug": slugify(c), "code": code, "flag": flag_emoji(code), "region": region, "col": col, "row": row,
+                     "n": len(mine), "levels": [sum(1 for r in mine if lv in r["levels"]) for lv in LEVELS],
+                     "page": page_of.get(c)})
+    rows.sort(key=lambda x: (-x["n"], x["country"]))
+    scores = [x["n"] for x in rows]
+    total = len(counted)
+    for x in rows:
+        x["rank"] = scores.index(x["n"]) + 1
+        x["joint"] = scores.count(x["n"]) > 1
+        x["step"] = next(5 - i for i, (least, _) in enumerate(PASSPORT_STEPS) if x["n"] >= least * total)
+    return {"edition": doc["edition"], "rows": rows, "total": total, "unsettled": len(rules) - total,
+            "levels": [sum(1 for r, _, _ in counted if lv in r["levels"]) for lv in LEVELS],
+            "africa_only": sum(1 for r, kind, _ in counted if kind == "only" and for_whole_continent(r)),
+            "no_eu": sum(1 for r, kind, names in counted if kind == "all" and {"Germany", "France", "Spain"} <= names),
+            "by": {x["country"]: x for x in rows}}
+
+
+def passport_place(x):
+    return ("joint " if x["joint"] else "") + ordinal(x["rank"])
+
+
+def passport_line(country, root):
+    """The country page's own line in the ranking."""
+    x = PASSPORT_INDEX["by"].get(country)
+    if not x:
+        return ""
+    where = passport_place(x)
+    return (f'<p class="spi-line"><a href="{root}{PASSPORT_PATH}?country={x["slug"]}">{e(where[0].upper() + where[1:])} of '
+            f'{len(PASSPORT_INDEX["rows"])}</a> in the Scholarship Passport Index</p>')
+
+
+def passport_options():
+    return "".join(f'<option value="{x["slug"]}">{e(x["country"])}</option>'
+                   for x in sorted(PASSPORT_INDEX["rows"], key=lambda x: slugify(x["country"])))
+
+
+def passport_home():
+    """The home page's way in: the first five, and a box to look up your own."""
+    ix = PASSPORT_INDEX
+    top = "".join(f'<li><a href="{PASSPORT_PATH}?country={x["slug"]}"><span class="spi-n">{x["rank"]}</span>'
+                  f'<span class="spi-who">{x["flag"]} {e(x["country"])}</span><span><b>{x["n"]}</b> of {ix["total"]}</span></a></li>' for x in ix["rows"][:5])
+    return f"""<section class="lp-section wrap">
+  <h2 class="lp-h2">Which passport opens the most scholarships?</h2>
+  <div class="spi-home">
+    <ol class="spi-top">{top}</ol>
+    <form class="spi-ask" action="{PASSPORT_PATH}" method="get">
+      <label for="spi-home-pick">Your passport</label>
+      <select id="spi-home-pick" name="country" required><option value="">Choose a country</option>{passport_options()}</select>
+      <button type="submit" class="btn btn-primary">See where it ranks</button>
+      <a href="{PASSPORT_PATH}">All {len(ix["rows"])} passports \u2192</a>
+    </form>
+  </div>
+</section>"""
+
+
+def build_passport_index():
+    """scholarship-passport-index/: the ranking, a map with one equal tile per country, and a tool to look up and compare
+    passports (passport.js). Everything a reader or a reporter needs is on the page without the script."""
+    ix = PASSPORT_INDEX
+    root = "../"
+    rows, total, year = ix["rows"], ix["total"], ix["edition"]
+    first = rows[0]
+    second = [x for x in rows if x["rank"] == next(y["rank"] for y in rows if y["rank"] > first["rank"])]
+    leaders = [x for x in rows if x["rank"] == first["rank"]]
+    lead_names = and_list(the_country(x["country"]) for x in leaders)
+    lead_names = lead_names[0].upper() + lead_names[1:]
+    next_names = and_list([the_country(x["country"]) for x in second] if len(second) <= 4 else [f"{len(second)} others"])
+    title = f"Scholarship Passport Index {year}"
+
+    def card(x):
+        bars = "".join(
+            f'<li><span>{e(lv)}</span><span class="spi-bar"><i style="width:{n / of:.1%}"></i></span><span>{n} of {of}</span></li>'
+            for lv, n, of in zip(LEVELS, x["levels"], ix["levels"]))
+        more = (f'<a class="btn btn-line" href="{root}for/{x["page"]["slug"]}/">For {e(x["page"]["demonym"])} students</a>' if x["page"] else "")
+        where = passport_place(x)
+        return (f'<article class="spi-card" id="spi-card-a"><p class="spi-rank"><b>{e(where[0].upper() + where[1:])}</b> of {len(rows)}</p>'
+                f'<h2>{x["flag"]} {e(x["country"])}</h2><p class="spi-total"><b>{x["n"]}</b> of {total} scholarships</p>'
+                f'<ul class="spi-levels">{bars}</ul><p class="spi-go"><a class="btn btn-primary" href="{root}scholarships/?nat={quote(x["country"])}">'
+                f'See all {x["n"]} \u2192</a>{more}</p></article>')
+
+    tiles = "".join(
+        f'<a class="spi-tile s{x["step"]}" style="grid-area:{x["row"]}/{x["col"]}" href="#p-{x["slug"]}" data-p="{x["slug"]}" '
+        f'aria-label="{e(x["country"])}, {passport_place(x)}, {x["n"]} of {total}"><span>{x["code"]}</span></a>' for x in rows)
+    legend = "".join(f'<li><i class="spi-tile s{5 - i}"></i>{e(label)}</li>' for i, (_, label) in enumerate(PASSPORT_STEPS))
+
+    def leader(region):
+        mine = [x for x in rows if x["region"] == region]
+        top = [x for x in mine if x["n"] == mine[0]["n"]]
+        names = and_list([f'{x["flag"]} {x["country"]}' for x in top] if len(top) <= 3 else
+                         [f'{x["flag"]} {x["country"]}' for x in top[:2]] + [f"{len(top) - 2} more"])
+        return (f'<tr><th scope="row">{e(region)}</th><td>{e(names)}</td><td class="num">{top[0]["n"]}</td>'
+                f'<td class="num">{passport_place(top[0])}</td></tr>')
+
+    def tr(x):
+        name = (f'<a href="{root}for/{x["page"]["slug"]}/">{e(x["country"])}</a>' if x["page"]
+                else f'<a href="{root}scholarships/?nat={quote(x["country"])}" rel="nofollow">{e(x["country"])}</a>')
+        return (f'<tr id="p-{x["slug"]}" data-r="{e(x["region"])}"><td class="num">{x["rank"]}</td><td>{x["flag"]} {name}</td>'
+                f'<td class="spi-score"><b>{x["n"]}</b><span class="spi-bar"><i style="width:{x["n"] / total:.1%}"></i></span></td>'
+                + "".join(f'<td class="num lv">{n}</td>' for n in x["levels"]) + "</tr>")
+
+    data = {"total": total, "count": len(rows), "levels": [[lv, n] for lv, n in zip(LEVELS, ix["levels"])], "url": BASE + PASSPORT_PATH,
+            "rows": [[x["slug"], x["country"], x["flag"], x["rank"], 1 if x["joint"] else 0, x["n"], *x["levels"],
+                      x["page"]["demonym"] if x["page"] else ""] for x in rows]}
+    data_json = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    text = (f"\U0001F393 {title}: {lead_names} {'opens' if len(leaders) == 1 else 'open'} {first['n']} of {total} funded scholarships, "
+            f"the most of any passport. Where is yours?")
+    regions = "".join(f"<option>{e(r)}</option>" for r in PASSPORT_REGIONS)
+    eu = [x for x in rows if x["country"] in ELIGIBILITY["groups"]["eu"]["countries"]]
+    low, high = min(x["n"] for x in eu), max(x["n"] for x in eu)
+    us, gb = ix["by"]["United States"], ix["by"]["United Kingdom"]
+    body = f"""<div class="wrap"><div class="page-head">{crumbs(root, [("for/", "By nationality"), ("", "Passport index")])}
+<div class="eyebrow-s">{len(rows)} passports \u00b7 {e(LAST_CHECK)}</div>
+<h1 class="spi-h1">{e(title)}</h1>
+<p class="lede">{e(lead_names)} holds the passport that opens the most scholarships: {first["n"]} of {total}. {e(next_names[0].upper() + next_names[1:])} {"follow" if len(second) > 1 else "follows"} with {second[0]["n"]}.</p></div>
+<div class="layout">
+<section class="spi-tool" aria-label="Look up a passport">
+<div class="spi-pick"><label for="spi-a">Your passport<select id="spi-a">{passport_options().replace(f'value="{first["slug"]}"', f'value="{first["slug"]}" selected')}</select></label>
+<label for="spi-b" id="spi-b-box" hidden>Compare with<select id="spi-b"><option value="">Choose a passport</option></select></label>
+{share_box(PASSPORT_PATH, title, text)}</div>
+<div class="spi-cards">{card(first)}<article class="spi-card" id="spi-card-b" hidden></article></div>
+</section>
+<h2 class="section-title">The map</h2>
+<div class="spi-map-box"><div class="spi-map" id="spi-map" role="group" aria-label="Every passport on a map, one tile each">{tiles}</div></div>
+<div class="spi-legend"><span>Scholarships open</span><ul>{legend}</ul></div>
+<div class="spi-tip" id="spi-tip" hidden></div>
+<h2 class="section-title">First in each region</h2>
+<div class="table-wrap spi-regions"><table class="data"><thead><tr><th scope="col">Region</th><th scope="col">Passport</th><th scope="col">Open</th><th scope="col">World rank</th></tr></thead>
+<tbody>{"".join(leader(r) for r in PASSPORT_REGIONS)}</tbody></table></div>
+{ad_bay("between", wide=True)}
+<h2 class="section-title" id="ranking">The full ranking</h2>
+<div class="spi-find" id="spi-find" hidden><label class="sr" for="spi-q">Find a country</label><input type="search" id="spi-q" placeholder="Find a country" autocomplete="off" maxlength="40">
+<label class="sr" for="spi-r">Region</label><select id="spi-r"><option value="">Every region</option>{regions}</select></div>
+<div class="table-wrap spi-full"><table class="data" id="spi-table"><thead><tr><th scope="col">Rank</th><th scope="col">Passport</th><th scope="col">Open, of {total}</th>{"".join(f'<th scope="col" class="lv">{e(lv)}, of {n}</th>' for lv, n in zip(LEVELS, ix["levels"]))}</tr></thead>
+<tbody>{"".join(tr(x) for x in rows)}</tbody></table></div>
+<p class="spi-none" id="spi-none" hidden>No passport matches.</p>
+<button type="button" class="btn btn-line spi-all" id="spi-all" hidden>Show all {len(rows)}</button>
+<div class="prose">
+<h2>Why African passports lead</h2>
+<p>{ix["africa_only"]} of the {total} are kept for African citizens, from the Mastercard Foundation Scholars Program to the Pan African University. Many African countries are also on the country lists of awards such as Chevening, the Commonwealth Scholarships and Belgium's VLIR-UOS.</p>
+<h2>Why European Union passports come last</h2>
+<p>EU citizens can apply for {low} to {high}. {ix["no_eu"]} of the {total} leave them out, and most of those are tuition awards for students charged the higher non-EU fee. An EU citizen pays the local fee at a public university in another EU country, so there is less to waive.</p>
+<h2>Where the United States and the United Kingdom rank</h2>
+<p>The United States is {passport_place(us)} with {us["n"]} and the United Kingdom {passport_place(gb)} with {gb["n"]}. Citizens of both can use the awards open to every nationality, but few of the ones limited to certain countries.</p>
+<h2>What is counted</h2>
+<p>Each passport gets one point for every scholarship and tuition-free university on DegreeStep that its holders may apply for. Another {ix["unsettled"]} set their list of countries with each call and are left out. Grades, age, language and visas are not part of the score. Ranks move as scholarships are added or close.</p>
+<h2>Use the ranking</h2>
+<p>Free to quote and republish with a link to this page. <a href="{root}data/scholarship-passport-index.csv" download>Download the full table (CSV)</a> or write to <a href="mailto:{e(CONFIG["contact_email"])}">{e(CONFIG["contact_email"])}</a>.</p>
+</div>
+</div></div>
+<script type="application/json" id="spi-data">{data_json}</script>"""
+    (OUT / "data").mkdir(parents=True, exist_ok=True)
+    csv_rows = [["rank", "passport", "iso2", "region", "open", "counted", "bachelors", "masters", "phd"]]
+    csv_rows += [[x["rank"], x["country"], x["code"], x["region"], x["n"], total, *x["levels"]] for x in rows]
+    (OUT / "data" / "scholarship-passport-index.csv").write_text(
+        "\ufeff" + "".join(",".join(str(v) for v in row) + "\n" for row in csv_rows), encoding="utf-8", newline="\n")
+    LASTMOD[PASSPORT_PATH] = DATES.get("routes")
+    desc = search_description(None, f"{lead_names} ranks first with {first['n']} of {total} funded scholarships open to its citizens. See where your passport "
+                                    f"ranks among {len(rows)}, and compare two.", PASSPORT_PATH)
+    dataset = {"@context": "https://schema.org", "@type": "Dataset", "name": title, "url": BASE + PASSPORT_PATH,
+               "description": f"{len(rows)} passports ranked by how many of {total} funded scholarships and tuition-free universities their holders "
+                              f"may apply for, with counts for bachelor's, master's and PhD programmes.",
+               "creator": {"@type": "Organization", "name": SITE, "url": BASE}, "isAccessibleForFree": True, "dateModified": LASTMOD[PASSPORT_PATH],
+               "spatialCoverage": "World", "variableMeasured": "Scholarships open to each nationality",
+               "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": BASE + "data/scholarship-passport-index.csv"}]}
+    write(PASSPORT_PATH, page(PASSPORT_PATH, f"{title}: {len(rows)} passports ranked", desc, body, root=root, nav=PASSPORT_PATH,
+                              og_image=share_image("passport-index"), scripts=[asset(root, "passport.js")],
+                              jsonld=[breadcrumb_ld([("", "Home"), ("for/", "By nationality"), (PASSPORT_PATH, title)]), dataset]))
 
 
 # ---------------------------------------------------------------- deadlines widget for other websites
@@ -3918,6 +4130,7 @@ def main():
     for store, got in zip((NAT_NOTES, NAT_NOTES_I18N), load_nationality_notes(NAT_PAGES, ROUTES)):
         store.update(got)
     NAT_RULES.update(load_nationality_rules())
+    PASSPORT_INDEX.update(load_passport_index(ROUTES))
     GUIDE_TRANSLATIONS.update(load_guide_translations(guides))
     link_language_groups(NAT_PAGES)
     subjects = load_html_docs("subjects")
@@ -3970,6 +4183,7 @@ def main():
     build_nationality_pages(ROUTES, NAT_PAGES)
     build_localized_nationality_pages(ROUTES, NAT_PAGES)
     build_language_indexes(NAT_PAGES)
+    build_passport_index()
     build_widget(ROUTES)
     build_static_pages(static_pages)
     build_partners()

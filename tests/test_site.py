@@ -895,6 +895,46 @@ class BuiltSite(unittest.TestCase):
         self.assertIn('href="guides/motivation-letter/"', index)
         self.assertNotIn("https://degreestep.com/vi/<", (self.site / "sitemap.xml").read_text(encoding="utf-8"))
 
+    def test_scholarship_passport_index(self):
+        # 29 Dec 2026: every passport ranked by how many listed programmes its holders may apply for. The numbers are
+        # recounted here from eligibility.json on their own, so the page can never rank a country wrongly
+        elig = json.loads((self.dir / "data" / "eligibility.json").read_text(encoding="utf-8"))
+        passports = json.loads((self.dir / "data" / "passports.json").read_text(encoding="utf-8"))
+        routes = {r["slug"]: r for r in source_routes(self.dir)}
+        page = self.pages[self.site / "scholarship-passport-index" / "index.html"]
+        settled = {s: elig["routes"][s] for s in routes if "check" not in elig["routes"].get(s, {"check": ""})}
+
+        def open_to(rule, country):
+            named = set(rule.get("except", []))
+            for g in rule.get("except_groups", []) + rule.get("groups", []):
+                named |= set(elig["groups"][g]["countries"])
+            if "list" in rule:
+                named |= set(elig["lists"][rule["list"]]["countries"])
+            return (country not in named) if "all" in rule else (country in named)
+        want = {c: sum(open_to(rule, c) for rule in settled.values()) for c in passports["passports"]}
+        data = json.loads(re.search(r'<script type="application/json" id="spi-data">(.*?)</script>', page, re.S).group(1))
+        self.assertEqual({r[1]: r[5] for r in data["rows"]}, want)
+        self.assertEqual(data["total"], len(settled))
+        for r in data["rows"]:
+            self.assertEqual(r[3], 1 + sum(n > r[5] for n in want.values()), r[1])
+            self.assertEqual(r[4], int(sum(n == r[5] for n in want.values()) > 1), r[1])
+        # everything is in the page without the script: one row and one tile each, and the CSV says the same
+        self.assertEqual(len(re.findall(r'<tr id="p-', page)), len(want))
+        self.assertEqual(len(re.findall(r'<a class="spi-tile s[1-5]"', page)), len(want))
+        self.assertEqual(len({v[0] for v in passports["passports"].values()}), len(want))
+        csv_text = (self.site / "data" / "scholarship-passport-index.csv").read_text(encoding="utf-8-sig").splitlines()
+        self.assertEqual({x.split(",")[1]: int(x.split(",")[4]) for x in csv_text[1:]}, want)
+        self.assertIn('"@type": "Dataset"', page)
+        self.assertIn("assets/share-passport-index.jpg", page)
+        self.assertIn("https://degreestep.com/scholarship-passport-index/", (self.site / "sitemap.xml").read_text(encoding="utf-8"))
+        # each country page carries its own place, and the home page has the way in
+        place = {r[1]: ("joint " if r[4] else "") + str(r[3]) for r in data["rows"]}
+        for country, folder in (("Ghana", "ghana"), ("India", "india"), ("United States", "united-states")):
+            line = re.search(r'<p class="spi-line">.*?</p>', self.pages[self.site / "for" / folder / "index.html"]).group(0)
+            self.assertIn(f'scholarship-passport-index/?country={folder}"', line)
+            self.assertIn(place[country], line.lower())
+        self.assertIn('<form class="spi-ask" action="scholarship-passport-index/" method="get">', self.pages[self.site / "index.html"])
+
     def test_deadlines_widget_for_other_websites(self):
         # 9 Nov 2026: a free widget schools, universities and blogs put on their own sites. It stays out of search and
         # carries no ads or trackers; it links back with utm tags; the page that hands out the code is in the footer
@@ -1633,6 +1673,9 @@ class PoisonedData(unittest.TestCase):
                            "has under 100 words of its own")
         self.rejected_json("nationality_notes.json", lambda d: d["countries"]["Kenya"]["sections"][0].append("[X](r:no-such-route)"),
                            "links a route that does not exist: no-such-route")
+
+    def test_passport_index_missing_a_country_rejected(self):
+        self.rejected_json("passports.json", lambda d: d["passports"].pop("Ghana"), "'Ghana' is missing")
 
     def test_news_updated_in_the_future_rejected(self):
         tmp = make_copy()
