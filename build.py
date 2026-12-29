@@ -3254,7 +3254,7 @@ def load_passport_index(routes):
     for x in rows:
         x["rank"] = scores.index(x["n"]) + 1
         x["joint"] = scores.count(x["n"]) > 1
-    return {"edition": doc["edition"], "rows": rows, "total": total, "unsettled": len(rules) - total,
+    return {"edition": doc["edition"], "rows": rows, "total": total,
             "levels": [sum(1 for r, _, _ in counted if lv in r["levels"]) for lv in LEVELS],
             "africa_only": sum(1 for r, kind, _ in counted if kind == "only" and for_whole_continent(r)),
             "no_eu": sum(1 for r, kind, names in counted if kind == "all" and {"Germany", "France", "Spain"} <= names),
@@ -3306,11 +3306,9 @@ def build_passport_index():
     root = "../"
     rows, total, year = ix["rows"], ix["total"], ix["edition"]
     first = rows[0]
-    second = [x for x in rows if x["rank"] == next(y["rank"] for y in rows if y["rank"] > first["rank"])]
     leaders = [x for x in rows if x["rank"] == first["rank"]]
     lead_names = and_list(the_country(x["country"]) for x in leaders)
     lead_names = lead_names[0].upper() + lead_names[1:]
-    next_names = and_list([the_country(x["country"]) for x in second] if len(second) <= 4 else [f"{len(second)} others"])
     title = f"Scholarship Passport Index {year}"
 
     def card(x):
@@ -3355,8 +3353,7 @@ def build_passport_index():
     us, gb = ix["by"]["United States"], ix["by"]["United Kingdom"]
     body = f"""<div class="wrap"><div class="page-head">{crumbs(root, [("for/", "By nationality"), ("", "Passport index")])}
 <div class="eyebrow-s">{len(rows)} passports \u00b7 {e(LAST_CHECK)}</div>
-<h1 class="spi-h1">{e(title)}</h1>
-<p class="lede">{e(lead_names)} holds the passport that opens the most scholarships: {first["n"]} of {total}. {e(next_names[0].upper() + next_names[1:])} {"follow" if len(second) > 1 else "follows"} with {second[0]["n"]}.</p></div>
+<h1 class="spi-h1">{e(title)}</h1></div>
 <div class="layout">
 <section class="spi-tool" aria-label="Look up a passport">
 <div class="spi-pick"><label for="spi-a">Your passport<select id="spi-a">{passport_options().replace(f'value="{first["slug"]}"', f'value="{first["slug"]}" selected')}</select></label>
@@ -3364,9 +3361,8 @@ def build_passport_index():
 {share_box(PASSPORT_PATH, title, text)}</div>
 <div class="spi-cards">{card(first)}<article class="spi-card" id="spi-card-b" hidden></article></div>
 </section>
-<h2 class="section-title">The map</h2>
+<h2 class="section-title">Scholarships open to each passport</h2>
 <div class="spi-map-box"><div class="spi-map" id="spi-map" role="group" aria-label="Every passport on a map, one tile each">{tiles}</div></div>
-<p class="spi-key">The number under a flag is how many of the {total} scholarships its citizens can apply for. Tap a flag to look it up.</p>
 <div class="spi-tip" id="spi-tip" hidden></div>
 <h2 class="section-title">First in each region</h2>
 <div class="table-wrap spi-regions"><table class="data"><thead><tr><th scope="col">Region</th><th scope="col">Passport</th><th scope="col">Open</th><th scope="col">World rank</th></tr></thead>
@@ -3378,7 +3374,8 @@ def build_passport_index():
 <div class="table-wrap spi-full"><table class="data" id="spi-table"><thead><tr><th scope="col">Rank</th><th scope="col">Passport</th><th scope="col">Open, of {total}</th>{"".join(f'<th scope="col" class="lv">{e(lv)}, of {n}</th>' for lv, n in zip(LEVELS, ix["levels"]))}</tr></thead>
 <tbody>{"".join(tr(x) for x in rows)}</tbody></table></div>
 <p class="spi-none" id="spi-none" hidden>No passport matches.</p>
-<button type="button" class="btn btn-line spi-all" id="spi-all" hidden>Show all {len(rows)}</button>
+<div class="spi-more"><button type="button" class="btn btn-line" id="spi-all" hidden>Show all {len(rows)}</button>
+<a class="btn btn-line" href="{root}data/scholarship-passport-index.csv" download>Download the table</a></div>
 <div class="prose">
 <h2>Why African passports lead</h2>
 <p>{ix["africa_only"]} of the {total} are kept for African citizens, from the Mastercard Foundation Scholars Program to the Pan African University. Many African countries are also on the country lists of awards such as Chevening, the Commonwealth Scholarships and Belgium's VLIR-UOS.</p>
@@ -3386,10 +3383,6 @@ def build_passport_index():
 <p>EU citizens can apply for {low} to {high}. {ix["no_eu"]} of the {total} leave them out, and most of those are tuition awards for students charged the higher non-EU fee. An EU citizen pays the local fee at a public university in another EU country, so there is less to waive.</p>
 <h2>Where the United States and the United Kingdom rank</h2>
 <p>The United States is {passport_place(us)} with {us["n"]} and the United Kingdom {passport_place(gb)} with {gb["n"]}. Citizens of both can use the awards open to every nationality, but few of the ones limited to certain countries.</p>
-<h2>What is counted</h2>
-<p>Each passport gets one point for every scholarship and tuition-free university on DegreeStep that its holders may apply for. Another {ix["unsettled"]} set their list of countries with each call and are left out. Grades, age, language and visas are not part of the score. Ranks move as scholarships are added or close.</p>
-<h2>Use the ranking</h2>
-<p>Free to quote and republish with a link to this page. <a href="{root}data/scholarship-passport-index.csv" download>Download the full table (CSV)</a> or write to <a href="mailto:{e(CONFIG["contact_email"])}">{e(CONFIG["contact_email"])}</a>.</p>
 </div>
 </div></div>
 <script type="application/json" id="spi-data">{data_json}</script>"""
