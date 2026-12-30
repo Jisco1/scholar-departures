@@ -3398,6 +3398,7 @@ def build_passport_index():
                "description": f"{len(rows)} passports ranked by how many of {total} funded scholarships and tuition-free universities their holders "
                               f"may apply for, with counts for bachelor's, master's and PhD programmes.",
                "creator": {"@type": "Organization", "name": SITE, "url": BASE}, "isAccessibleForFree": True, "dateModified": LASTMOD[PASSPORT_PATH],
+               "license": {"@type": "CreativeWork", "name": f"{SITE} terms of use", "url": BASE + "terms/"},
                "spatialCoverage": "World", "variableMeasured": "Scholarships open to each nationality",
                "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": BASE + "data/scholarship-passport-index.csv"}]}
     write(PASSPORT_PATH, page(PASSPORT_PATH, f"{title}: {len(rows)} passports ranked", desc, body, root=root, nav=PASSPORT_PATH,

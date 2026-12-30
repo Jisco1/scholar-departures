@@ -930,7 +930,11 @@ class BuiltSite(unittest.TestCase):
         self.assertEqual(set(re.findall(r'<symbol id="([a-z]{2})"', flags)), codes)
         csv_text = (self.site / "data" / "scholarship-passport-index.csv").read_text(encoding="utf-8-sig").splitlines()
         self.assertEqual({x.split(",")[1]: int(x.split(",")[4]) for x in csv_text[1:]}, want)
-        self.assertIn('"@type": "Dataset"', page)
+        dataset = next(d for d in map(json.loads, re.findall(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', page, re.S))
+                       if d["@type"] == "Dataset")
+        # Search Console, 30 Dec 2026: 'Missing field "license"'. It names our own terms page, which must exist
+        self.assertEqual(dataset["license"]["url"], "https://degreestep.com/terms/")
+        self.assertIn(self.site / "terms" / "index.html", self.pages)
         self.assertIn("assets/share-passport-index.jpg", page)
         self.assertIn("https://degreestep.com/scholarship-passport-index/", (self.site / "sitemap.xml").read_text(encoding="utf-8"))
         # each country page carries its own place, and the home page has the way in
