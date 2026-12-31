@@ -20,6 +20,66 @@
     "Upload your passport, a dated Europass CV, a signed motivation letter of 1,150 words, your school leaving certificate, degree certificates and transcripts, proof of two years' employment (signed, stamped and dated), your English test and a recommendation from your current employer.",
     "DAAD applicants add the DAAD form and the EPOS checklist. Documents not in English or German need certified translations."
   ],
+  "sections": [
+    {
+      "h": "You study while you work",
+      "p": [
+        "INEMA is made for people who keep their job. There are six attendance phases, which alternate between Ludwigsburg and Cairo, and the rest happens online, with coaching and a project in your own workplace. It takes four semesters on the fast track or six at a normal pace, and starts every October.",
+        "The degree is a joint Master of Arts from Ludwigsburg University of Education and Helwan University in Cairo. About a third of students come from the Arab region, a third from Western countries and a third from elsewhere."
+      ]
+    },
+    {
+      "h": "Who it is aimed at",
+      "ul": [
+        "Heads and managers of schools and universities.",
+        "Staff of education ministries.",
+        "People at NGOs, international agencies and training companies.",
+        "Development workers whose projects deal with education."
+      ]
+    },
+    {
+      "h": "1,150 words of motivation",
+      "p": [
+        "Build the letter around one problem in your own workplace: a school that loses its teachers, a training centre nobody finishes, a ministry reform that stopped. Say what you have tried, what you could not solve, and what you would do with the degree when you are back at your desk. Mention how your employer will let you attend the phases in Germany and Egypt."
+      ]
+    },
+    {
+      "h": "Papers that take the longest",
+      "table": {
+        "head": [
+          "Document",
+          "Why it is slow"
+        ],
+        "rows": [
+          [
+            "Proof of two years' work",
+            "It must be signed, stamped and dated by each employer"
+          ],
+          [
+            "Recommendation from your employer",
+            "It has to be recent, and from where you work now"
+          ],
+          [
+            "English test",
+            "B2 is needed, and a letter about your language of teaching is not accepted"
+          ],
+          [
+            "Certified translations",
+            "For anything not in English or German"
+          ]
+        ]
+      },
+      "after": [
+        "Start on these now. The window is open from 2 January to 15 March 2027, and the DAAD form and checklist go in with the rest."
+      ]
+    },
+    {
+      "h": "Your chances and your other options",
+      "p": [
+        "There are six DAAD places a year. DAAD lets you name up to three development-related courses in order of preference, so look at the others in [our DAAD page]({{root}}routes/daad-scholarships/) and pick a second one that fits your work."
+      ]
+    }
+  ],
   "watch_out": [
     "Only six DAAD places, so the competition is strong.",
     "Your employer's recommendation must be recent.",
@@ -68,7 +128,11 @@
     {
       "title": "PH Ludwigsburg: International Education Management admissions",
       "url": "https://www.ph-ludwigsburg.de/fakultaet-1/institut-fuer-bildungsmanagement/international-educational-leadership-and-management/masters-program-international-education-management/admissions"
+    },
+    {
+      "title": "DAAD: Development-Related Postgraduate Courses 2026/27, page 135",
+      "url": "https://utp.ac.pa/sites/default/files/daad_programmbroschuere_epos_2026-27.pdf"
     }
   ],
-  "reviewed": "2026-11-07"
+  "reviewed": "2026-12-31"
 }

@@ -19,6 +19,80 @@
     "University deadlines fall in September and October (for 2026: UBC 15 September, Waterloo 22 September, Dalhousie 5 October).",
     "Prepare a research proposal, CV, transcripts and referee assessments as your university instructs."
   ],
+  "sections": [
+    {
+      "h": "What the reviewers score",
+      "table": {
+        "head": [
+          "Criterion",
+          "Weight",
+          "What shows it"
+        ],
+        "rows": [
+          [
+            "Research potential",
+            "50%",
+            "A focused, feasible question, a sound method, why the result matters, and your papers, posters or patents so far"
+          ],
+          [
+            "Relevant experience and achievements",
+            "50%",
+            "Transcripts, awards, teaching, mentoring, running projects, volunteering and community work"
+          ]
+        ]
+      },
+      "after": [
+        "Half the score has nothing to do with your proposal. Give the second part as much care as the first."
+      ]
+    },
+    {
+      "h": "The limits to know before you plan",
+      "ul": [
+        "**Up to 15% of the awards** can go to international applicants, so you compete in a smaller pool.",
+        "**36 months.** You cannot have done more than three years of full-time doctoral study by 31 December of the year you apply.",
+        "**Three tries.** You can apply to this award three times in total, so do not use one on a rushed file.",
+        "**Registered already.** International applicants must be enrolled in the doctorate by the deadline. A letter of admission is not enough."
+      ]
+    },
+    {
+      "h": "How a file travels",
+      "table": {
+        "head": [
+          "When",
+          "What happens"
+        ],
+        "rows": [
+          [
+            "Early September to early October",
+            "Your department collects files and ranks them. Each university sets its own date"
+          ],
+          [
+            "Autumn",
+            "The graduate school picks the ones that fit its quota"
+          ],
+          [
+            "After that",
+            "CIHR, NSERC or SSHRC committees score them against files from across the country"
+          ],
+          [
+            "By 30 April",
+            "You hear the result"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Which agency is yours",
+      "ul": [
+        "**CIHR** for health.",
+        "**NSERC** for natural sciences and engineering.",
+        "**SSHRC** for social sciences and humanities."
+      ],
+      "after": [
+        "The topic of the research decides it, not the name of your department. If your project sits between two, ask the graduate office before you start the form, because each agency has its own portal and page limits."
+      ]
+    }
+  ],
   "watch_out": [
     "Vanier no longer exists; its last competition closed in autumn 2024. Sites still advertising Vanier are out of date.",
     "The value dropped from $50,000 to $40,000 a year under the new programme.",
@@ -49,7 +123,11 @@
     {
       "title": "CIHR: Quotas for the CGRS D program (2026–2027)",
       "url": "https://cihr-irsc.gc.ca/e/54351.html"
+    },
+    {
+      "title": "NSERC: Canada Graduate Research Scholarship, Doctoral program",
+      "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program"
     }
   ],
-  "reviewed": "2026-09-24"
+  "reviewed": "2026-12-31"
 }

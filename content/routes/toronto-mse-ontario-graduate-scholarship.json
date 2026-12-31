@@ -14,6 +14,79 @@
     "Submit by the department's deadline of 1 March 2027 at 11:59 pm Eastern Time.",
     "Results are expected in May 2027."
   ],
+  "sections": [
+    {
+      "h": "How the file is scored",
+      "table": {
+        "head": [
+          "Part",
+          "Weight",
+          "What goes into it"
+        ],
+        "rows": [
+          [
+            "Experience and achievements",
+            "Up to 40%",
+            "Transcripts, publications, presentations, work, teaching, mentoring, volunteering"
+          ],
+          [
+            "Plan of study",
+            "Up to 30%",
+            "One page on what you will do and why it matters, and one page of references"
+          ],
+          [
+            "Two academic letters",
+            "15% each",
+            "Whether you finish work on time, think critically and explain things clearly"
+          ]
+        ]
+      },
+      "after": [
+        "You need an average of at least A- in each of your last two completed years. If you have done two or more years of graduate study, an A- average across it is enough."
+      ]
+    },
+    {
+      "h": "Your real chances",
+      "p": [
+        "Every graduate department at the university may send between one and three international files. The School of Graduate Studies then compares files from all of them. So you compete twice: first with other international students in materials science, then with the best from the whole university.",
+        "The two letters are worth as much as your plan. Give your referees the plan, your CV and the list above at least a month before 1 March."
+      ]
+    },
+    {
+      "h": "Rules on holding it",
+      "ul": [
+        "It cannot be combined with another Ontario scholarship or an NSERC, SSHRC or CIHR award in the same year.",
+        "You may keep a research or teaching job that fits full-time study.",
+        "If you withdraw or go part time before a session ends, you repay the money for that session.",
+        "It does not move with you. An award won for one department or university cannot be used at another."
+      ]
+    },
+    {
+      "h": "The funding you have without it",
+      "p": [
+        "The department guarantees a funding package for the first two years of the MASc and the first four years of the PhD, so this scholarship is not your only support. Ask your supervisor how winning it would change your package."
+      ]
+    },
+    {
+      "h": "Getting into the department",
+      "table": {
+        "head": [
+          "Programme",
+          "What you need"
+        ],
+        "rows": [
+          [
+            "MASc",
+            "A bachelor's in engineering or a related field, with B+ (78%) or better over the final two years"
+          ],
+          [
+            "PhD",
+            "A research master's in engineering or a related field, with B+ (78%) or better overall"
+          ]
+        ]
+      }
+    }
+  ],
   "watch_out": [
     "Only one to three international applications go forward from the department, so the department picks its strongest candidates first.",
     "The award is a partial contribution and does not cover full international fees.",
@@ -57,7 +130,11 @@
     {
       "title": "University of Toronto MSE: Graduate scholarships and awards",
       "url": "https://mse.utoronto.ca/current/graduate/scholarships/"
+    },
+    {
+      "title": "University of Toronto: Ontario Graduate Scholarship",
+      "url": "https://www.sgs.utoronto.ca/awards/ontario-graduate-scholarship/"
     }
   ],
-  "reviewed": "2026-11-07"
+  "reviewed": "2026-12-31"
 }

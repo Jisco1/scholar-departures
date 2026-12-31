@@ -23,6 +23,80 @@
     "Add a one-minute video selfie answering three set questions in English.",
     "Include a critical written essay, a video essay or a data analytics assignment on film history from your home country."
   ],
+  "sections": [
+    {
+      "h": "Two rounds of 40 points",
+      "table": {
+        "head": [
+          "Round",
+          "What is marked",
+          "Points"
+        ],
+        "rows": [
+          [
+            "Application",
+            "Earlier study and experience, the motivation video, and your graduation project idea",
+            "20"
+          ],
+          [
+            "Application",
+            "The essay, video essay or data project",
+            "20"
+          ],
+          [
+            "Interview",
+            "Your assignment, motivation and earlier studies",
+            "15"
+          ],
+          [
+            "Interview",
+            "Knowledge of film history and heritage",
+            "10"
+          ],
+          [
+            "Interview",
+            "Interest in one of the graduation paths",
+            "10"
+          ],
+          [
+            "Interview",
+            "Conversation in English",
+            "5"
+          ]
+        ]
+      },
+      "after": [
+        "The 50 best applications are invited to online interviews from 9 to 12 March 2027."
+      ]
+    },
+    {
+      "h": "The assignment is half your first score",
+      "p": [
+        "Choose the format you are best at. If you write well, take the 500-word essay. If you edit, make the video essay. If you like numbers, do the data project, which needs both graphs and text.",
+        "The subject is film history from your own country, which is an advantage. A film or an archive that nobody in Brussels has heard of, explained clearly, is more interesting than another piece on a famous director."
+      ]
+    },
+    {
+      "h": "Instant disqualification",
+      "ul": [
+        "Text that is not entirely yours. The committee may run plagiarism software.",
+        "A video essay made with someone else's help.",
+        "Clips used without naming every source at the end. You may use copyrighted films, as long as the video is unlisted and all sources are credited."
+      ]
+    },
+    {
+      "h": "The video selfie",
+      "p": [
+        "You have one minute for three set questions, so about 40 words an answer. Say your reasons, not your CV. A portfolio is allowed but the committee may not open it, so anything important belongs in the CV or the video."
+      ]
+    },
+    {
+      "h": "Nationality and the final list",
+      "p": [
+        "No more than 10% of scholarships over the life of the project can go to one nationality. The final list is therefore the ranking plus that rule. Good applicants from countries that rarely apply have a real chance."
+      ]
+    }
+  ],
   "watch_out": [
     "Your passport should ideally be valid until at least 31 August 2027.",
     "Your English is also judged in the interview, beyond the certificate.",
@@ -79,5 +153,5 @@
       "url": "https://filmmemory.eu/academic-info/tuition-fees-scholarships"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

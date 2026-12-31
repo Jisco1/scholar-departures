@@ -19,6 +19,61 @@
     "Upload certified ID, transcripts, a CV and a sworn affidavit witnessed by a commissioner of oaths, and give two referees.",
     "Postgraduate applications for 2027 closed on 31 October 2026."
   ],
+  "sections": [
+    {
+      "h": "What the selectors want to see",
+      "ul": [
+        "**Good academic results.** The programme is for talented students who could not otherwise pay for UCT.",
+        "**Financial need.** The affidavit and the family details in the form are there to prove it.",
+        "**Service.** What you have already done for your community, and what you want to give back with the degree.",
+        "**Ethical leadership.** Times you took responsibility and brought other people with you."
+      ]
+    },
+    {
+      "h": "Planning the essay",
+      "p": [
+        "You write one essay of up to 2,000 words. It should explain where you come from and your circumstances, the community work you have been part of, the qualities you think a leader needs, and examples of when you showed them.",
+        "Give each of those its own part. Use dates, places and numbers: who you helped, what changed, what you would do differently. Your two referees should be able to confirm the same stories."
+      ]
+    },
+    {
+      "h": "What you agree to if you win",
+      "p": [
+        "The award is renewed each year. To keep it you need satisfactory results and good conduct, and you must take part in the programme's own activities: mentoring, leadership training, career and business workshops, and community projects.",
+        "Plan for that time on top of your classes, especially in a one-year honours or diploma programme."
+      ]
+    },
+    {
+      "h": "What to do before the next intake opens",
+      "table": {
+        "head": [
+          "Step",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "First",
+            "Pick an eligible programme and look up its own closing date at the faculty"
+          ],
+          [
+            "Then",
+            "Get certified copies of your ID and transcripts, and have the affidavit sworn"
+          ],
+          [
+            "Then",
+            "Ask your two referees and draft the essay"
+          ],
+          [
+            "When it opens",
+            "Apply to UCT for admission, then fill in the scholarship form"
+          ]
+        ]
+      },
+      "after": [
+        "For 2027 the scholarship closed on 30 September for undergraduates and 31 October for postgraduates. Dates for 2028 are not announced yet. The admission offer has to come before the scholarship can be confirmed, so the admission form is always the first job."
+      ]
+    }
+  ],
   "watch_out": [
     "Undergraduate applications for 2027 closed on 30 September 2026.",
     "Documents sent by email or on paper are not accepted.",
@@ -42,8 +97,12 @@
     {
       "title": "UCT News: The Mastercard Foundation Scholars Program is looking for you",
       "url": "https://www.news.uct.ac.za/article/-2026-08-21-the-mastercard-foundation-scholars-program-is-looking-for-you"
+    },
+    {
+      "title": "UCT: Mastercard Foundation Scholars questions",
+      "url": "https://uct.ac.za/mastercardfdn/frequently-asked-questions"
     }
   ],
-  "reviewed": "2026-11-01",
+  "reviewed": "2026-12-31",
   "meta_title": "Mastercard Foundation Scholars at UCT: how to apply"
 }

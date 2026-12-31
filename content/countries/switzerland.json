@@ -29,7 +29,7 @@
     },
     {
       "h": "For researchers: the Swiss Government Excellence Scholarships",
-      "html": "<p>The <a href=\"{{root}}routes/swiss-government-excellence-scholarships/\">federal scholarships</a> fund doctoral and postdoctoral research at Swiss universities for researchers from about 180 countries, with a monthly stipend of CHF 2,450 plus fees, insurance and housing support. You apply through the Swiss embassy in your country, which sets its own deadline, and you need a Swiss professor to host you.</p>"
+      "html": "<p>The <a href=\"{{root}}routes/swiss-government-excellence-scholarships/\">federal scholarships</a> fund PhDs and research stays at Swiss universities for people from more than 180 countries, with CHF 2,450 a month plus health insurance and flights for scholars from outside the EU and EFTA. Tuition and semester fees are not covered. You apply online, your country has its own deadline, and you need a Swiss professor to host you.</p>"
     },
     {
       "h": "Proof of funds and your residence permit",

@@ -23,6 +23,66 @@
     "Submit by 3 January 2027 (non-European) or 7 February 2027 (European) to be considered for an Erasmus Mundus scholarship.",
     "If your English results are late, you can upload them until 1 February 2027 and still be considered."
   ],
+  "sections": [
+    {
+      "h": "About 450 people for 15 scholarships",
+      "p": [
+        "That is one in thirty in a normal year.",
+        "FloodRisk also asks you to choose it as your only Erasmus Mundus application of the year. You are allowed to send others, but people who do are seen as less motivated and may score lower. Few programmes say this, so decide before you press submit."
+      ]
+    },
+    {
+      "h": "Five answers, counted in characters",
+      "table": {
+        "head": [
+          "Question",
+          "Limit"
+        ],
+        "rows": [
+          [
+            "Why this programme?",
+            "600 characters"
+          ],
+          [
+            "Which flood problems do you want to work on?",
+            "1,000 characters"
+          ],
+          [
+            "How will the programme help you do that?",
+            "1,000 characters"
+          ],
+          [
+            "What makes you a suitable candidate?",
+            "1,000 characters"
+          ],
+          [
+            "Where will you be five years after graduating?",
+            "1,000 characters"
+          ]
+        ]
+      },
+      "after": [
+        "A thousand characters is about 160 words. Name a river, a town or a year when it flooded, and what you did or saw there. Write it yourself: points are taken off for text that looks written by AI."
+      ]
+    },
+    {
+      "h": "Where you study",
+      "ul": [
+        "Dresden: two weeks of statistics and GIS from mid-September, then climate and hydrology.",
+        "Delft: computer models of water, decision tools and AI for water systems.",
+        "Barcelona: coastal floods, flash floods, radar forecasts.",
+        "Ljubljana: spatial planning and the cost of floods to people.",
+        "A thesis with one of the four universities, sometimes with a company."
+      ]
+    },
+    {
+      "h": "If the full scholarship is not for you",
+      "p": [
+        "The reduced-fee scholarship is open until 15 April 2027. You pay €3,000 instead of €18,000, but you must show with bank statements that you, your family or a friend can pay everything else. Insurance is about €47 a month, and the programme reckons on €1,000 to €1,400 a month for living and travel.",
+        "Water is taught in two more Erasmus Mundus programmes on this site: [GroundwatCh]({{root}}routes/groundwatch-erasmus-mundus-groundwater/) and [WAVES]({{root}}routes/waves-erasmus-mundus-water/)."
+      ]
+    }
+  ],
   "watch_out": [
     "The programme asks applicants not to write motivation answers with AI tools and deducts points when it detects them.",
     "After the scholarship deadlines, applications count for admission only; reduced-fee scholarships close on 15 April 2027.",
@@ -77,7 +137,19 @@
     {
       "title": "FloodRisk: How to apply",
       "url": "https://www.floodriskmaster.org/howtoapply"
+    },
+    {
+      "title": "FloodRisk: questions and answers",
+      "url": "https://www.floodriskmaster.org/faq"
+    },
+    {
+      "title": "FloodRisk: courses",
+      "url": "https://www.floodriskmaster.org/courses"
+    },
+    {
+      "title": "FloodRisk: costs",
+      "url": "https://www.floodriskmaster.org/costs"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

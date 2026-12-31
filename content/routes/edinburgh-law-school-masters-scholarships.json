@@ -18,6 +18,63 @@
     "Complete Edinburgh Law School's scholarship application form and email it to pg.law.enquiries@ed.ac.uk by 30 April 2027.",
     "Edinburgh tells applicants the outcome by the end of June 2027."
   ],
+  "sections": [
+    {
+      "h": "Which one fits you",
+      "table": {
+        "head": [
+          "For",
+          "Value",
+          "How many"
+        ],
+        "rows": [
+          [
+            "LLM European and Transnational Law",
+            "Full tuition",
+            "1"
+          ],
+          [
+            "LLM Comparative Private Law",
+            "£10,000",
+            "1"
+          ],
+          [
+            "Any taught LLM or MSc (Tercentenary Awards)",
+            "£5,000",
+            "3"
+          ]
+        ]
+      },
+      "after": [
+        "If either named LLM suits your plans, apply for it, because the competition is only among people on that programme. Everyone else competes for three awards of £5,000."
+      ]
+    },
+    {
+      "h": "Your statement for the form",
+      "p": [
+        "Awards go on academic merit and the statement. Say what legal question you want to work on, which courses in the programme deal with it, and what you have already read or done about it. Priority goes to people without a master's, so mention it if this would be your first."
+      ]
+    },
+    {
+      "h": "The deposit",
+      "p": [
+        "Several on-campus LLMs ask for a £1,500 deposit within 28 days of the offer. It comes off your tuition later. There are cases where it is waived, so read the terms in your offer letter before you pay.",
+        "The scholarship results come only at the end of June. If the deposit is due before that, ask the law school whether your place can be held."
+      ]
+    },
+    {
+      "h": "What the rest will cost",
+      "p": [
+        "£5,000 is a small part of the international fee for a law master's. Before you accept, write down the fee on your programme's page, take off the award, and add a year of rent and food in Edinburgh. If the total does not work, look at awards that pay for everything, such as [Chevening]({{root}}routes/chevening-scholarships/) or [Commonwealth scholarships]({{root}}routes/commonwealth-masters-scholarships/)."
+      ]
+    },
+    {
+      "h": "How you will be assessed",
+      "p": [
+        "Postgraduate law courses at Edinburgh do not use written exams. You will write essays and a dissertation, so good legal writing helps you more than memory. Send a strong essay to a former teacher now and ask what they would improve."
+      ]
+    }
+  ],
   "watch_out": [
     "All three awards pay tuition only; living costs are yours.",
     "You need an offer before the scholarship deadline, so apply for the programme early.",
@@ -61,7 +118,15 @@
     {
       "title": "University of Edinburgh Law School: Scholarships and funding",
       "url": "https://www.law.ed.ac.uk/study/masters-degrees/scholarships-funding"
+    },
+    {
+      "title": "Edinburgh Law School: fees",
+      "url": "https://www.law.ed.ac.uk/study/masters-degrees/fees"
+    },
+    {
+      "title": "Edinburgh Law School: learning and assessment",
+      "url": "https://www.law.ed.ac.uk/study/masters-degrees/learning-assessment"
     }
   ],
-  "reviewed": "2026-11-07"
+  "reviewed": "2026-12-31"
 }

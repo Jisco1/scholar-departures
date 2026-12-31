@@ -18,6 +18,56 @@
     "After the admission results, eligible students get the scholarship form by email. Fill it in by the date in that email.",
     "Scholarship results come by the end of April."
   ],
+  "sections": [
+    {
+      "h": "Before 15 January, the ranking matters most",
+      "p": [
+        "You can list up to four master's programmes on universityadmissions.se. Stockholm gives priority to people who put it first, so decide now. If you also want Uppsala, Lund or Karolinska, remember that they ask for the first place as well. You can only give it to one.",
+        "Choose the university where you fit the programme best, since each of these scholarships goes to the strongest admitted students."
+      ]
+    },
+    {
+      "h": "How the choice is made",
+      "p": [
+        "It is on academic merit. The university looks at the same documents that got you admitted, and the short form that arrives after the April results. Have a clear answer ready for why this programme and what you want to do with it, because the time to reply is short."
+      ]
+    },
+    {
+      "h": "Three other ways to pay for Stockholm",
+      "table": {
+        "head": [
+          "Scholarship",
+          "Who can try"
+        ],
+        "rows": [
+          [
+            "Swedish Institute Scholarships for Global Professionals",
+            "Citizens of listed countries with work and leadership experience. It pays living costs too"
+          ],
+          [
+            "SI Pioneering Women in STEM",
+            "Women on science and technology master's. See SI's site for the countries and programmes"
+          ],
+          [
+            "Stockholm Trio",
+            "Students admitted to a joint master's of Stockholm University, KTH and Karolinska. It pays the full fee, and you apply on KTH's site"
+          ]
+        ]
+      },
+      "after": [
+        "The Swedish Institute has its own form in February. You can apply for it and for Stockholm's award with the same master's application."
+      ]
+    },
+    {
+      "h": "What to have ready for the spring",
+      "ul": [
+        "SEK 900 for the application, paid by 1 February.",
+        "Proof of money for living costs. The tuition scholarship does not remove that part of the residence permit.",
+        "An email address you check every day in April.",
+        "A second plan. Results arrive at the end of April, late for most other European deadlines."
+      ]
+    }
+  ],
   "watch_out": [
     "There's no public form to look for. If a website offers you one, it isn't the university's.",
     "Rank Stockholm second and others go ahead of you.",
@@ -72,5 +122,5 @@
       "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
     }
   ],
-  "reviewed": "2026-12-27"
+  "reviewed": "2026-12-31"
 }

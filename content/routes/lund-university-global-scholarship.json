@@ -17,6 +17,66 @@
     "Then apply through Lund's scholarship portal. Lund posts the link when the period opens, which is usually in early February.",
     "Upload a Scholarship Motivation Letter of up to 600 words. You may apply for one scholarship per round."
   ],
+  "sections": [
+    {
+      "h": "Who Lund puts first",
+      "p": [
+        "The money is limited to about SEK 26 million a year for the whole university. Priority goes to people who:"
+      ],
+      "ul": [
+        "Have strong academic results.",
+        "Fit the programme they applied for.",
+        "Show they really want to study at Lund.",
+        "Ranked a Lund programme first."
+      ],
+      "after": [
+        "Financial need is not considered, so do not spend the letter on it."
+      ]
+    },
+    {
+      "h": "600 words that do the work",
+      "p": [
+        "Lund wants a letter written for the scholarship, not a copy of your statement of purpose. Explain why your results stand out where you studied, what you have done with them, and why Lund is the right place for your next step.",
+        "A useful plan is three parts: 200 words on your achievements, 200 on the programme and how you fit it, and 200 on what you will bring to Lund and do afterwards."
+      ]
+    },
+    {
+      "h": "If you win half",
+      "p": [
+        "Many grants cover part of the fee. The award comes off each semester's invoice, so with 50% you pay half the fee every semester. Work out that number for your programme before you say yes, because living costs come on top and Lund does not pay them."
+      ]
+    },
+    {
+      "h": "What to do and when",
+      "table": {
+        "head": [
+          "When",
+          "Step"
+        ],
+        "rows": [
+          [
+            "By 15 January 2027",
+            "Apply on universityadmissions.se with Lund first"
+          ],
+          [
+            "By 1 February",
+            "Application fee of SEK 900 and documents received"
+          ],
+          [
+            "Around early February",
+            "Lund opens the scholarship form on its own site"
+          ],
+          [
+            "Shortly after the admission results",
+            "Lund messages everyone who applied"
+          ]
+        ]
+      },
+      "after": [
+        "You can apply for one Lund scholarship per round. If you are a citizen of a country on its list, the [Swedish Institute scholarship]({{root}}routes/swedish-institute-scholarships/) can be applied for as well, and it includes living costs."
+      ]
+    }
+  ],
   "watch_out": [
     "Lund has not published the 2027 scholarship dates. The last deadline was 16 February 2026, so watch its page from January.",
     "A grant may cover only part of the fee.",
@@ -66,5 +126,5 @@
       "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
     }
   ],
-  "reviewed": "2026-11-01"
+  "reviewed": "2026-12-31"
 }

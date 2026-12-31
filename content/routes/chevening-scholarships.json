@@ -20,6 +20,88 @@
     "Applications for 2027–28 study ran from 4 August to 6 October 2026 (11:00 UTC). The 2028–29 round has not been announced yet; watch chevening.org for it.",
     "If shortlisted, interview at the British embassy or high commission (March–April), then secure an unconditional course offer by early July."
   ],
+  "sections": [
+    {
+      "h": "What the four essays must prove",
+      "table": {
+        "head": [
+          "Essay",
+          "What the assessor wants to see"
+        ],
+        "rows": [
+          [
+            "Leadership and influence",
+            "One or two real moments when you changed something, with your part made clear"
+          ],
+          [
+            "Networking",
+            "How you build relationships and use them to get something done, not how many people you know"
+          ],
+          [
+            "Studying in the UK",
+            "Why these three courses, and how they connect to your work so far"
+          ],
+          [
+            "Career plan",
+            "Next year, five years, ten years, and how each step follows from the one before"
+          ]
+        ]
+      },
+      "after": [
+        "Write about what you did, not what your team did. A small project you ran yourself is stronger than a big one you were near."
+      ]
+    },
+    {
+      "h": "Do the hours yourself",
+      "p": [
+        "You need 2,800 hours of work after your first degree, spread over at least two years. The form multiplies weeks by hours per week for each job and adds them up. Full-time and part-time jobs, voluntary work and internships, paid or not, all count, and you can enter up to fifteen. So 40 weeks at 35 hours is 1,400 hours, which is half of what you need."
+      ]
+    },
+    {
+      "h": "Why people are turned away",
+      "ul": [
+        "The same course chosen twice, or a course that is not eligible.",
+        "Answers written by AI. Chevening checks for it and disqualifies people.",
+        "Letters of reference uploaded too late. Both must be in at least seven working days before the interview.",
+        "Turning up to the interview with a transcript instead of the degree certificate.",
+        "Holding British citizenship as well as your own."
+      ]
+    },
+    {
+      "h": "The long year",
+      "table": {
+        "head": [
+          "When",
+          "What happens"
+        ],
+        "rows": [
+          [
+            "Mid-October to January",
+            "Reading committees score the applications"
+          ],
+          [
+            "Mid-February",
+            "Shortlists come out"
+          ],
+          [
+            "March and April",
+            "Interviews"
+          ],
+          [
+            "Mid-June",
+            "Results"
+          ],
+          [
+            "Early July",
+            "Last day for an unconditional offer from one of your three universities"
+          ]
+        ]
+      },
+      "after": [
+        "Apply to the universities in the autumn, at the same time as Chevening. People who wait for the shortlist often run out of time for the unconditional offer."
+      ]
+    }
+  ],
   "watch_out": [
     "The 2027–28 deadline was 6 October 2026 at 11:00 UTC, earlier than the early-November dates used in some past cycles.",
     "Essays decide who gets an interview. Specific examples of leadership and a concrete post-study plan beat general statements.",
@@ -43,8 +125,20 @@
     {
       "title": "Chevening: Who can apply",
       "url": "https://www.chevening.org/scholarships/who-can-apply/"
+    },
+    {
+      "title": "Chevening: application criteria",
+      "url": "https://www.chevening.org/resource-hub/guidance/application-criteria/"
+    },
+    {
+      "title": "Chevening: work experience",
+      "url": "https://www.chevening.org/scholarships/who-can-apply/work-experience/"
+    },
+    {
+      "title": "Chevening: common errors",
+      "url": "https://www.chevening.org/resource-hub/guidance/common-errors/"
     }
   ],
-  "reviewed": "2026-10-12",
+  "reviewed": "2026-12-31",
   "meta_title": "Chevening Scholarships 2027–28 and 2028–29: eligibility and deadlines"
 }

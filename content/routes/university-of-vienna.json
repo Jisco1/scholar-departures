@@ -13,9 +13,90 @@
   "how_to_apply": [
     "Check your programme's page for its language of instruction and whether it has an entrance exam or selection procedure.",
     "Apply online through u:space and upload your documents, including certified copies and translations where required.",
-    "Non-EU applicants: for winter semester 2026/27 the application period ran 22 June – 3 August 2026; for summer semester 2027 it runs 16 November 2026 – 7 January 2027.",
-    "Master's programmes with a selection procedure take applications only once a year (2 March to 7 April 2026 for 2026/27) and bachelor's programmes with an entrance exam from 2 March to 4 May 2026.",
+    "Non-EU applicants, for programmes without an entrance exam or selection: 16 November 2026 to 7 January 2027 for the summer semester 2027, and 31 May to 28 June 2027 for the winter semester 2027/28.",
+    "Programmes with a selection take applications once a year, whatever your nationality: 1 March to 6 April 2027 for master's programmes and 1 March to 4 May 2027 for bachelor's programmes with an entrance exam.",
     "After admission, enrol and pay the semester fee before the admission period ends."
+  ],
+  "sections": [
+    {
+      "h": "Application dates if you are not from the EU",
+      "table": {
+        "head": [
+          "Programme",
+          "To start in summer 2027",
+          "To start in winter 2027/28"
+        ],
+        "rows": [
+          [
+            "Bachelor's without an entrance exam",
+            "16 November 2026 to 7 January 2027",
+            "31 May to 28 June 2027"
+          ],
+          [
+            "Master's without a selection procedure",
+            "16 November 2026 to 7 January 2027",
+            "31 May to 28 June 2027"
+          ],
+          [
+            "Bachelor's with an entrance exam",
+            "Only after passing the last exam",
+            "1 March to 4 May 2027"
+          ],
+          [
+            "Master's with a selection procedure",
+            "Only after passing the last selection",
+            "1 March to 6 April 2027"
+          ]
+        ]
+      },
+      "after": [
+        "The university's Master Access Guide tells you which kind your master's is. Check that before anything else, because one group closes in April and the other opens at the end of May."
+      ]
+    },
+    {
+      "h": "A second deadline follows the first",
+      "p": [
+        "Applying does not make you a student. You also have to finish the admission steps and pay: from 11 January to 31 March 2027 for the summer semester, and from 12 July to 31 October 2027 for the winter. If you need a visa, treat the first weeks of that period as your limit."
+      ]
+    },
+    {
+      "h": "What a whole degree costs in fees",
+      "table": {
+        "head": [
+          "Who you are",
+          "Master's, 4 semesters",
+          "Bachelor's, 6 semesters"
+        ],
+        "rows": [
+          [
+            "Citizen of a country on the exemption list",
+            "€104.80",
+            "€157.20"
+          ],
+          [
+            "Other non-EU citizen",
+            "€3,011.68",
+            "€4,517.52"
+          ]
+        ]
+      },
+      "after": [
+        "That is at today's rates, if you finish on time."
+      ]
+    },
+    {
+      "h": "Two ways to pay only the €26.20",
+      "ul": [
+        "Your passport. Citizens of the listed developing countries are exempt for the whole of their studies, wherever they live.",
+        "Your residence permit. If you hold an Austrian permit that is not a student permit, apply for equal status with EU citizens. You then pay only this fee for the normal length of the degree plus two semesters. The request has its own deadline."
+      ]
+    },
+    {
+      "h": "Before you choose Vienna",
+      "p": [
+        "The university pays no living allowance, so the low fee only helps if rent and food are covered. Read [the Austria page]({{root}}countries/austria/) for the proof of funds, and compare it with [TU Wien]({{root}}routes/tu-wien/) if your subject is technical."
+      ]
+    }
   ],
   "watch_out": [
     "Non-EU applicants face earlier deadlines than EU applicants; dates such as 5 September that circulate online are EU deadlines.",
@@ -38,7 +119,7 @@
       "url": "https://studieren.univie.ac.at/en/studying-and-learning/financial-matters/amount-of-the-tuition-fee/students-union-fee"
     }
   ],
-  "reviewed": "2026-10-13",
+  "reviewed": "2026-12-31",
   "costs": [
     [
       "Tuition for non-EU/EEA students: €726.72 per semester, plus the students' union (ÖH) fee of €26.20, €752.92 in total",

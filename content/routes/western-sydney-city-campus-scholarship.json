@@ -16,6 +16,68 @@
     "Awards are made first come, first served until places are filled, so apply early.",
     "The first payment is applied after the census date of your first session."
   ],
+  "sections": [
+    {
+      "h": "What the two amounts add up to",
+      "table": {
+        "head": [
+          "Course",
+          "At A$5,000 a year",
+          "At A$10,000 a year"
+        ],
+        "rows": [
+          [
+            "One-year master's",
+            "A$5,000",
+            "A$10,000"
+          ],
+          [
+            "Two-year master's",
+            "A$10,000",
+            "A$20,000"
+          ],
+          [
+            "Three-year bachelor's",
+            "A$15,000",
+            "A$30,000"
+          ]
+        ]
+      },
+      "after": [
+        "The money goes into your fee account at the university, not to your bank, so it lowers a fee bill and never pays rent."
+      ]
+    },
+    {
+      "h": "When each part is released",
+      "ul": [
+        "The first part arrives after the census date of your first session or quarter.",
+        "The second comes once you have finished 80 credit points.",
+        "For a bachelor's, the third comes at 160 credit points.",
+        "Fail or drop units and the next part waits until you reach the number."
+      ]
+    },
+    {
+      "h": "What decides the higher amount",
+      "p": [
+        "For a bachelor's, Western looks at your completed Year 12 or its equivalent. For a master's, it looks at the last degree you finished. No mark is given for the A$10,000, so send the final transcript with your first application. A record that arrives later may be judged after the places have gone."
+      ]
+    },
+    {
+      "h": "Get these answers in writing before you accept",
+      "ul": [
+        "Which of the two amounts is in my offer letter?",
+        "What will I pay each year once the scholarship is taken off?",
+        "Does credit for my earlier studies shorten the scholarship?",
+        "I have another award that pays part of the tuition. Do I have to choose?"
+      ]
+    },
+    {
+      "h": "If you need more than a discount",
+      "p": [
+        "This award never covers living costs. For a scholarship in Australia that does, look at [Australia Awards]({{root}}routes/australia-awards-scholarships/) if your country is on its list, or at a research degree through the [Research Training Program]({{root}}routes/australian-research-training-program/)."
+      ]
+    }
+  ],
   "watch_out": [
     "It does not cover living costs, accommodation, transport or health cover.",
     "You must keep at least three units each session and a cumulative GPA of 4 or higher.",
@@ -61,5 +123,5 @@
       "url": "https://city.westernsydney.edu.au/essential-information/scholarships/"
     }
   ],
-  "reviewed": "2026-11-07"
+  "reviewed": "2026-12-31"
 }

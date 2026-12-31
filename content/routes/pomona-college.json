@@ -19,6 +19,61 @@
     "Complete the CSS Profile (code 4607), or Pomona's International Financial Aid Application if the CSS fee is a burden.",
     "Regular Decision results come by 1 April 2027."
   ],
+  "sections": [
+    {
+      "h": "What your family pays",
+      "p": [
+        "Pomona works out what your family can pay in a year, and covers the rest. For a sense of scale, the average award to international students is nearly $74,000. About half of the international students admitted each year are offered aid.",
+        "Your need is judged once, when you apply, and stays the same later. Give complete figures the first time, and explain in writing anything that makes your family's situation harder than the numbers look."
+      ]
+    },
+    {
+      "h": "The aid form this winter",
+      "p": [
+        "The CSS Profile went offline after a security incident at the College Board, and [Williams says]({{root}}routes/williams-college/) it returns on 15 January 2027, after Pomona's own deadline of 8 January. International applicants can use Pomona's International Financial Aid Application if the CSS fee is a problem. If you cannot open the CSS Profile, write to the financial aid office now, ask what to send instead, and keep the reply."
+      ]
+    },
+    {
+      "h": "Documents from your school",
+      "ul": [
+        "Transcripts for four years. If your secondary school lasts three, add the year before it.",
+        "Marks as they are. Do not convert them to a US grade average.",
+        "Letters from teachers of core subjects such as maths, science, English or history. Pomona prefers teachers who know you well.",
+        "An English score if your school does not teach mainly in English: 100 on TOEFL, 7 on IELTS or 130 on Duolingo. There are no minimums for the separate parts."
+      ]
+    },
+    {
+      "h": "Interviews and test scores",
+      "p": [
+        "Neither is required. Pomona accepts recorded interviews from companies such as InitialView and Vericant, but they can cost money and the interviewer cannot tell you about the college. If your English score already shows your level, spend the money elsewhere. If you say you will send SAT or ACT scores and change your mind, tell Pomona before its deadline and it will ignore them."
+      ]
+    },
+    {
+      "h": "Pomona next to Williams",
+      "table": {
+        "head": [
+          "College",
+          "Average aid",
+          "Share with aid"
+        ],
+        "rows": [
+          [
+            "Pomona",
+            "Nearly $74,000",
+            "41% of international students"
+          ],
+          [
+            "[Williams]({{root}}routes/williams-college/)",
+            "More than $90,000",
+            "About 70%"
+          ]
+        ]
+      },
+      "after": [
+        "Both consider your need when they decide. Apply to several colleges like these rather than one, since each turns away many excellent people."
+      ]
+    }
+  ],
   "watch_out": [
     "International transfer students can apply for aid only at the time of admission.",
     "Pomona offers no merit or athletic scholarships; all aid is need-based.",
@@ -78,5 +133,5 @@
       "url": "https://www.pomona.edu/admissions/apply/international-applicants/international-applicant-faqs"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

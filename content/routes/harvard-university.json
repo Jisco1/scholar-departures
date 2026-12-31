@@ -18,6 +18,56 @@
     "Submit the financial aid application (the CSS Profile and any documents Harvard requests) by its stated deadline.",
     "Use Harvard's net price calculator first to see what your family would be expected to pay."
   ],
+  "sections": [
+    {
+      "h": "What a family pays, by income",
+      "table": {
+        "head": [
+          "Yearly family income, with typical assets",
+          "What Harvard covers"
+        ],
+        "rows": [
+          [
+            "Up to $100,000",
+            "Everything billed: tuition, fees, housing, food and health cover if you need it, plus travel home"
+          ],
+          [
+            "Up to $200,000",
+            "All tuition, and more depending on your situation"
+          ],
+          [
+            "Above $200,000",
+            "Worked out case by case. Many families still get something"
+          ]
+        ]
+      },
+      "after": [
+        "Students are expected to find about $3,500 a year for personal spending, normally from a few hours of campus work a week. Among families who get aid, the average paid was $15,700 in 2023-24."
+      ]
+    },
+    {
+      "h": "If you apply from outside the United States",
+      "ul": [
+        "**No quota.** Harvard sets no limit on international students, by country or in total, and your chances of admission and aid do not depend on your passport.",
+        "**The same form.** You use the Common Application and the Harvard supplement like everyone else.",
+        "**Travel money** between home and campus is part of the aid award.",
+        "**Interviews** with alumni are offered where possible. If nobody is available near you, it does not count against you."
+      ]
+    },
+    {
+      "h": "The SAT or ACT is required again",
+      "p": [
+        "You need to send one of them. If you cannot reach or afford a test centre, Harvard accepts one of these instead: AP exams, IB results or predictions, GCSE and A-level results or predictions, or national leaving exams that are marked externally.",
+        "That exception is for real obstacles. If you can sit the SAT or ACT, Harvard expects you to."
+      ]
+    },
+    {
+      "h": "Aid deadlines",
+      "p": [
+        "Send the aid application by its own deadline and your aid offer comes with the admission decision. If it is late, you lose no money, but you have to wait longer to know what you would pay. You can ask for a waiver of the application fee inside the Common Application, and asking does not affect your chances."
+      ]
+    }
+  ],
   "watch_out": [
     "Restrictive Early Action limits where else you can apply early; read the rules before choosing it.",
     "Missing aid documents delay your aid offer, even though they never affect the admission decision.",
@@ -45,8 +95,12 @@
     {
       "title": "Harvard College: Application requirements",
       "url": "https://college.harvard.edu/admissions/apply/first-year-applicants/application-requirements"
+    },
+    {
+      "title": "Harvard College: how to apply for aid",
+      "url": "https://college.harvard.edu/financial-aid/apply-financial-aid"
     }
   ],
-  "reviewed": "2026-10-12",
+  "reviewed": "2026-12-31",
   "meta_title": "Harvard University financial aid for international students"
 }

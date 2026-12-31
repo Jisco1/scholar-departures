@@ -23,6 +23,91 @@
     "The best-ranked applicants have a 15-minute online interview in February 2027.",
     "Results come within nine weeks of the deadline, around mid-March."
   ],
+  "sections": [
+    {
+      "h": "Fewer than 1 in 100 get the full scholarship",
+      "p": [
+        "The programme says so itself. Apply by 8 January if you can, because only that round has the Erasmus Mundus money, but have a plan for the other result:"
+      ],
+      "table": {
+        "head": [
+          "If you are admitted without it",
+          "What it is worth"
+        ],
+        "rows": [
+          [
+            "Fee waiver of up to 30%",
+            "The two years cost from €12,600 instead of €18,000, or €9,100 instead of €13,000 for Europeans"
+          ],
+          [
+            "Erasmus+ grant in year two",
+            "About €200 to €300 a month, open to all nationalities, if your first year is in Dublin, Granada or Liège"
+          ],
+          [
+            "Later rounds in March and May",
+            "Admission, with the fee waiver request in the same form"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Your first year decides the English score",
+      "table": {
+        "head": [
+          "First year",
+          "IELTS",
+          "TOEFL iBT"
+        ],
+        "rows": [
+          [
+            "Dublin or Sheffield",
+            "6.5, no part under 6.0",
+            "90, no part under 22"
+          ],
+          [
+            "Liège or Granada, then most specialisations",
+            "6.0, no part under 5.5",
+            "80, no part under 20"
+          ],
+          [
+            "Liège or Granada, then health promotion",
+            "5.5, no part under 5.0",
+            "60, no part under 15"
+          ]
+        ]
+      },
+      "after": [
+        "Liège is taught in French and Granada in Spanish, both at B2. If you grew up with one of them, that path may be open to you with a lower English score."
+      ]
+    },
+    {
+      "h": "Seven ways to specialise",
+      "ul": [
+        "Health services management and digital transformation",
+        "Advanced biostatistics and epidemiology",
+        "Health, environment and climate change",
+        "Public health data science",
+        "Leadership in European public health",
+        "Governance and economics of health systems",
+        "Health promotion and prevention"
+      ]
+    },
+    {
+      "h": "Check these before you choose universities",
+      "ul": [
+        "The two years must be in two different countries, and neither can be the one you live in.",
+        "Citizens of Afghanistan, Cameroon, Myanmar and Sudan are told to choose partners outside the UK, because of its student visa rules.",
+        "Proof of where you live must be less than 12 months old.",
+        "Core subjects include statistics and epidemiology, so show any maths you have done."
+      ]
+    },
+    {
+      "h": "Other public health routes",
+      "p": [
+        "[EMJM PHID]({{root}}routes/emphid-erasmus-mundus-public-health-disasters/) looks at health in disasters, and [IDOH]({{root}}routes/idoh-erasmus-mundus-infectious-diseases-one-health/) at infectious disease in people and animals. IDOH closes on 15 January."
+      ]
+    }
+  ],
   "watch_out": [
     "Only the listed English tests and scores are accepted, with no exceptions.",
     "European applicants going to Sheffield also need a UK visa, and the UK restricts student visas for some nationalities.",
@@ -83,7 +168,11 @@
     {
       "title": "Europubhealth+: Participation costs",
       "url": "https://www.europubhealth.org/funding-opportunities/participation-costs/"
+    },
+    {
+      "title": "Europubhealth+: scholarships and funding",
+      "url": "https://www.europubhealth.org/funding-opportunities/"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

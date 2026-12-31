@@ -2133,7 +2133,7 @@ def build_route_pages(routes, notes, country_pages):
         if not all(isinstance(c, list) and len(c) == 2 and all(isinstance(x, str) and x.strip() for x in c) for c in costs):
             fail(f"{r['slug']}: costs must be [what, who pays] pairs of text")
             costs = []
-        costs_html = ('<h2>What you will still pay</h2><div class="table-wrap"><table><tr><th>Cost</th><th>Who pays</th></tr>'
+        costs_html = ('<h2>What you will still pay</h2><div class="table-wrap fit"><table><tr><th>Cost</th><th>Who pays</th></tr>'
                       + "".join(f"<tr><td>{inline(a, root)}</td><td>{inline(b, root)}</td></tr>" for a, b in costs)
                       + "</table></div>") if costs else ""
         docs = n.get("documents") or []

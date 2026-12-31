@@ -19,14 +19,79 @@
   ],
   "how_to_apply": [
     "Apply through the IDOH portal between 1 December 2026 and 15 January 2027.",
-    "Upload a Europass CV, a motivation letter, at least one recommendation letter, your degree, transcripts and English proof.",
+    "Complete the online knowledge test, then upload a Europass CV, a motivation letter of about 500 words, at least one recommendation letter, your degree, transcripts and English proof.",
     "Top candidates are invited to an online interview with two or three reviewers.",
     "Applications sent outside the portal or after the deadline are not considered."
+  ],
+  "sections": [
+    {
+      "h": "First a test, then the form",
+      "p": [
+        "The application opens with an online multiple-choice test on biology, infectious diseases and reading data. It takes up to an hour, in one sitting, and you cannot save it and return. Do it on a good connection, well before 15 January, since you cannot fill in the form without it."
+      ]
+    },
+    {
+      "h": "What happens to your file",
+      "ul": [
+        "Two people mark it separately. If they differ by more than 10%, a third one reads it.",
+        "About the best 100 are invited to an online interview with two assessors.",
+        "The interview looks at your motivation, your career plan, your science and your English.",
+        "15 to 25 people are admitted, and the best of them get the scholarships."
+      ]
+    },
+    {
+      "h": "Papers people forget",
+      "ul": [
+        "A birth certificate in English.",
+        "The identity page of your passport.",
+        "A head photo without a filter or AI changes.",
+        "A recommendation on headed paper, signed and stamped. Referees are checked.",
+        "A public stamp on every translated document."
+      ]
+    },
+    {
+      "h": "Is your English proof still valid?",
+      "table": {
+        "head": [
+          "Proof",
+          "Must date from"
+        ],
+        "rows": [
+          [
+            "IELTS Academic or TOEFL iBT",
+            "1 September 2025 or later"
+          ],
+          [
+            "Cambridge C1 Advanced or C2 Proficiency",
+            "1 March 2024 or later"
+          ],
+          [
+            "A degree taught in English",
+            "At most five years before the start, and from a country or university on IDOH's lists"
+          ]
+        ]
+      },
+      "after": [
+        "A degree taught in English at a university that is not on the lists is refused, whatever the letter says."
+      ]
+    },
+    {
+      "h": "500 words that answer four questions",
+      "p": [
+        "Why IDOH and not a similar programme? What in your own life ties you to the subject? What work do you want to do afterwards? How do you get on with people from other cultures? A farm outbreak you saw or a lab where you worked is a better start than a sentence about pandemics."
+      ]
+    },
+    {
+      "h": "Rent in the three cities",
+      "p": [
+        "Rooms start at about €290 a month in Tours and Hannover and €350 in Barcelona, and the programme reckons on about €600 for everything else. The €1,400 allowance covers that. Without it you need the €4,500 yearly fee as well. [LIVE]({{root}}routes/live-erasmus-mundus-vaccinology/) and [Europubhealth+]({{root}}routes/europubhealth-erasmus-mundus-public-health/) are close in subject."
+      ]
+    }
   ],
   "watch_out": [
     "Check the English exemption list carefully: many countries where teaching is in English are not on it.",
     "Without a scholarship, a German visa needs a blocked account of €6,944 for seven months.",
-    "Only 24 students are selected for each cohort."
+    "Each intake takes 15 to 25 students, and the scholarships go to the best of them."
   ],
   "costs": [
     [
@@ -81,7 +146,11 @@
     {
       "title": "IDOH: Finances",
       "url": "https://www.infectious-diseases-one-health.eu/programme/finances/"
+    },
+    {
+      "title": "IDOH: application guidelines, December 2026 (PDF)",
+      "url": "https://www.infectious-diseases-one-health.eu/fileadmin/content/IDOH/pdf/IDOHNext_Application-Guideline_FT_December-V2026-005__02.pdf"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

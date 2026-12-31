@@ -17,6 +17,64 @@
     "Pay the application fee and send complete documents by University Admissions' deadline of 1 February 2027.",
     "Submit the scholarship application between 16 January and 1 February 2027, following Uppsala's application guide."
   ],
+  "sections": [
+    {
+      "h": "What Uppsala judges",
+      "p": [
+        "Selection is on academic merit. Uppsala says plainly that it does not consider financial need, so do not build your letter around it. It looks for strong grades and a real interest in taking part in university life.",
+        "The only thing you write is a motivation letter of up to 350 words. You do not upload anything, because Uppsala already has your documents from University Admissions."
+      ]
+    },
+    {
+      "h": "Making 350 words count",
+      "ul": [
+        "Say in the first lines which programme you chose and what question or problem draws you to it.",
+        "Give two facts that prove you are among the best in your class: a rank, a prize, a thesis mark.",
+        "Show one thing you did for other students or your community at university.",
+        "End with what you will do in Africa or beyond with the degree."
+      ]
+    },
+    {
+      "h": "How much you save",
+      "p": [
+        "One semester at Uppsala costs from SEK 49,500 to SEK 90,000, depending on the programme. For a two-year master's that is SEK 198,000 to SEK 360,000 that you do not have to find, and for a three-year bachelor's it is more. The scholarship application is free. The only fee is SEK 900 to University Admissions."
+      ]
+    },
+    {
+      "h": "January and February, step by step",
+      "table": {
+        "head": [
+          "Date",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "By 15 January 2027",
+            "Apply on University Admissions with Uppsala first, and pay the SEK 900"
+          ],
+          [
+            "16 January",
+            "Watch your email, spam folder included, for the link to the scholarship form"
+          ],
+          [
+            "By 1 February 2027",
+            "Send the scholarship form, and have your documents in at University Admissions"
+          ]
+        ]
+      },
+      "after": [
+        "You need your University Admissions number, which has eight digits, to fill in the form. Late applications are not accepted."
+      ]
+    },
+    {
+      "h": "Do not spend time on it if",
+      "ul": [
+        "Uppsala is your second or third choice on University Admissions.",
+        "You do not meet the entry rules of the programme yet.",
+        "You could not pay your own living costs. The Swedish Migration Agency asks for proof of them before it gives you a permit, even when your tuition is paid."
+      ]
+    }
+  ],
   "watch_out": [
     "About 2% of applicants for Uppsala's scholarships receive one, so have another way to fund your studies.",
     "It does not pay living costs, and Sweden asks for proof of money for a residence permit.",
@@ -66,5 +124,5 @@
       "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
     }
   ],
-  "reviewed": "2026-11-01"
+  "reviewed": "2026-12-31"
 }

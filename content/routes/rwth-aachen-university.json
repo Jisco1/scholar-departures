@@ -17,6 +17,93 @@
     "Submit by the non-EU deadline: 1 March for the winter semester or 1 September for the summer semester for open-admission master's programmes. Restricted-admission (NC) programmes use 15 July and 15 January.",
     "Once admitted, book your visa appointment straight away; waiting times at German missions can run to several months."
   ],
+  "sections": [
+    {
+      "h": "Dates for applicants from outside the EU",
+      "table": {
+        "head": [
+          "",
+          "Start in October",
+          "Start in April"
+        ],
+        "rows": [
+          [
+            "Open admission",
+            "1 March (form opens 1 December)",
+            "1 September of the year before"
+          ],
+          [
+            "Restricted admission (NC)",
+            "15 July",
+            "15 January"
+          ]
+        ]
+      },
+      "after": [
+        "Open programmes are judged only on what is uploaded by the closing date. Restricted ones let you add papers until 1 August or 1 February."
+      ]
+    },
+    {
+      "h": "What to upload",
+      "ul": [
+        "Grades for all semesters except the last two. You do not need to have graduated.",
+        "Descriptions of every course you took, or a PDF with the link to them.",
+        "A CV as a list, not as text.",
+        "Certified translations into German or English, together with the originals. A notary is not needed.",
+        "GRE or TestAS results if your programme asks. For the GRE, tell ETS to send them to RWTH."
+      ]
+    },
+    {
+      "h": "The course descriptions decide a lot",
+      "p": [
+        "Aachen compares your bachelor's with its own, subject by subject. A transcript that says \"Engineering Mathematics II\" tells them little. If your university has no handbook in English, write one page per course with topics, hours and textbook, and ask the department to stamp it. Begin with mathematics and the core subjects of the master's."
+      ]
+    },
+    {
+      "h": "A month in Aachen",
+      "table": {
+        "head": [
+          "",
+          "Per month"
+        ],
+        "rows": [
+          [
+            "Room",
+            "€400 to €600"
+          ],
+          [
+            "Food",
+            "€200 to €300"
+          ],
+          [
+            "Health insurance",
+            "€100 to €150"
+          ],
+          [
+            "Books and printing",
+            "€20 to €40"
+          ],
+          [
+            "Phone and internet",
+            "€20 to €50"
+          ],
+          [
+            "Clothes and the rest",
+            "€50 to €200"
+          ]
+        ]
+      },
+      "after": [
+        "RWTH says to plan at least €1,100. The visa asks for €992 a month, so the blocked account alone is a little short."
+      ]
+    },
+    {
+      "h": "Paying for those months",
+      "p": [
+        "RWTH has no fee to waive, so look for living money from [DAAD]({{root}}routes/daad-scholarships/) or the [Heinrich Böll Foundation]({{root}}routes/heinrich-boll-foundation-scholarships/). Two more German universities without tuition are [Hamburg]({{root}}routes/universitat-hamburg/) and [Freie Universität Berlin]({{root}}routes/freie-universitat-berlin/)."
+      ]
+    }
+  ],
   "watch_out": [
     "Non-EU deadlines come months before the EU ones. The widely quoted 15 July date applies only to restricted-admission programmes, so most international master's applicants who aim for July are too late.",
     "The application window for a summer-semester start opens around 1 June of the year before.",
@@ -47,7 +134,7 @@
       "url": "https://www.daad.de/en/studying-in-germany/requirements/overview/"
     }
   ],
-  "reviewed": "2026-10-13",
+  "reviewed": "2026-12-31",
   "costs": [
     [
       "Tuition",

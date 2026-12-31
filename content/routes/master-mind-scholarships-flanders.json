@@ -18,6 +18,69 @@
     "At KU Leuven, upload the KU Leuven Scholarships & Master Mind Candidacy Form with your master's application and register your candidacy online, both by 15 January 2027, 23:59 CET.",
     "For other Flemish institutions, watch the Study in Flanders page for the 2027-28 call."
   ],
+  "sections": [
+    {
+      "h": "How points were given in the last round",
+      "table": {
+        "head": [
+          "What was read",
+          "Points"
+        ],
+        "rows": [
+          [
+            "Your transcript",
+            "30"
+          ],
+          [
+            "The quality of your motivation",
+            "30"
+          ],
+          [
+            "Two recommendation letters",
+            "10 each"
+          ],
+          [
+            "The university's reasons for putting you forward",
+            "10"
+          ],
+          [
+            "Your profile as a top talent",
+            "10"
+          ]
+        ]
+      },
+      "after": [
+        "Your motivation counts as much as your grades. Two experts read every application, and it was marked again when their scores were more than 10% apart. The scheme is under review, so the points can change for 2027-28."
+      ]
+    },
+    {
+      "h": "The 3.5 rule",
+      "p": [
+        "You need a grade average of 3.5 out of 4.0, counted on the last degree you finished, bachelor's or master's. If your country uses another scale, Study in Flanders has a calculator. Try it before you ask a university to put you forward. Below 3.5 the application stops there."
+      ]
+    },
+    {
+      "h": "The university applies for you",
+      "p": [
+        "You cannot send this one in yourself. The Flemish university picks its candidates, completes the file and submits it. In 2026 that had to be done by 27 April, so each university needs your papers well before.",
+        "So the date that matters is your university's own. KU Leuven's is 15 January 2027. For Ghent, Antwerp, Brussels and Hasselt, write to the international office and ask for its internal deadline."
+      ]
+    },
+    {
+      "h": "Places set aside",
+      "p": [
+        "In 2026-27 there were places for Japan (3), Mexico (3), Palestine (2) and the United States (5). When those are not all used, they go to the next best on the general ranking."
+      ]
+    },
+    {
+      "h": "Rules on the money",
+      "ul": [
+        "It is paid in instalments. On a one-year master's the last €1,525 was kept back until you finished on time.",
+        "It is meant to be your main grant, and KU Leuven does not let you add another of its own, Belgian government or European Commission scholarships.",
+        "You still pay a small tuition fee and your health insurance."
+      ]
+    }
+  ],
   "watch_out": [
     "Study in Flanders says the grant, selection process and rules may change for 2027-28 while the scheme is under review.",
     "KU Leuven's 2027-28 terms: €10,750 for the whole programme and tuition at the EEA rate of about €1,200 a year, and Master Mind cannot be combined with any other KU Leuven, Belgian government or European Commission scholarship.",
@@ -43,6 +106,6 @@
       "url": "https://www.kuleuven.be/scholarships/year/2027-2028/master-mind-scholarship"
     }
   ],
-  "reviewed": "2026-12-09",
+  "reviewed": "2026-12-31",
   "meta_title": "Master Mind Scholarships Flanders 2027-28: status and eligibility"
 }

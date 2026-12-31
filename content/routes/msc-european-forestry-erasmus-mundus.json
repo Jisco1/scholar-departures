@@ -23,6 +23,84 @@
     "After submitting, record a three-minute motivation video on the programme's platform by 20 January 2027, 23:59 (UTC+2).",
     "Results are published by 31 May 2027."
   ],
+  "sections": [
+    {
+      "h": "How the 25 students are chosen",
+      "table": {
+        "head": [
+          "What is marked",
+          "Points",
+          "Read from"
+        ],
+        "rows": [
+          [
+            "Academic excellence",
+            "80",
+            "Transcript"
+          ],
+          [
+            "Studies in forestry",
+            "40",
+            "Degree and transcript"
+          ],
+          [
+            "Work and professional skills",
+            "40",
+            "CV"
+          ],
+          [
+            "International experience",
+            "40",
+            "CV"
+          ],
+          [
+            "Motivation",
+            "30",
+            "Video"
+          ]
+        ]
+      },
+      "after": [
+        "That makes 230. The CV is worth 80 of them, as much as your grades. There is no waiting list."
+      ]
+    },
+    {
+      "h": "Getting the points from your CV",
+      "ul": [
+        "Give months and hours for each job in a forest, nursery, sawmill, park or lab.",
+        "Name the machines, software and inventories you worked with.",
+        "Count every stay abroad: exchange, conference, field course, summer school, work.",
+        "List international projects you took part in from home."
+      ]
+    },
+    {
+      "h": "Is your degree close enough?",
+      "p": [
+        "You do not need a degree called forestry, but it must hold some forest courses. A nature conservation degree with a minor in forest management is accepted and gets fewer points. If you have none at all, [SUFONAMA]({{root}}routes/sufonama-erasmus-mundus-forest-nature-management/) in Copenhagen may fit you better."
+      ]
+    },
+    {
+      "h": "Three minutes on video",
+      "p": [
+        "You record it online with your Studyinfo application number, after you have applied. Cover all of this: why this programme, why you, how it fits your work and plans, and, if you already have a master's, why you want another. Practise with a clock. A video without clear sound is not marked."
+      ]
+    },
+    {
+      "h": "Your two years",
+      "ul": [
+        "August to April: Joensuu in Finland, where a room costs about €140 to €350 a month.",
+        "May: a field course through several countries, with travel and beds paid for.",
+        "Summer: a practical period in the country you choose.",
+        "Year two: Austria, France, Germany, Romania, Spain or the Netherlands. You choose in the first winter."
+      ]
+    },
+    {
+      "h": "After you have been picked",
+      "p": [
+        "Send verified documents by 31 May 2027, or by 30 July if you are still finishing your degree. Scholarship holders must accept within 14 days of the message, the others by 13 July."
+      ]
+    }
+  ],
   "watch_out": [
     "You get no separate invitation for the video; without it you cannot be selected.",
     "Language tests must be taken on or after 2 December 2024 and be verifiable online.",
@@ -82,7 +160,19 @@
     {
       "title": "MSc European Forestry: Scholarships and fees",
       "url": "https://sites.uef.fi/europeanforestry/emjmd-scholarships-and-fees/"
+    },
+    {
+      "title": "MSc European Forestry: student selection",
+      "url": "https://sites.uef.fi/europeanforestry/student-selection/"
+    },
+    {
+      "title": "MSc European Forestry: questions and answers",
+      "url": "https://sites.uef.fi/europeanforestry/faqs/"
+    },
+    {
+      "title": "MSc European Forestry: curriculum",
+      "url": "https://sites.uef.fi/europeanforestry/curriculum/"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

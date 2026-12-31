@@ -15,11 +15,83 @@
   "how_to_apply": [
     "Check the programme page for the eligible master's programmes and the current recruitment cycle.",
     "The autumn 2027 cohort has closed; the next recruitment cycle is expected to be announced in spring 2027.",
-    "Apply to your McGill programme and the Scholars Program as the call instructs."
+    "Apply to the Scholars Program first. McGill's own application comes only after you pass the pre-screening."
+  ],
+  "sections": [
+    {
+      "h": "The order matters more than anything",
+      "p": [
+        "People who go to McGill's own application first are not considered. This is the way in:"
+      ],
+      "ul": [
+        "Register for an information session and attend it. The form is only sent to people who came.",
+        "Fill in the Scholars Program form by its deadline. Late forms are not read.",
+        "Wait four to six weeks for the pre-screening, then send the extra papers you are asked for.",
+        "If you pass, you get a fee waiver and instructions for McGill's application.",
+        "A conditional admission comes between February and March, and the scholarship decision in late March or early April."
+      ]
+    },
+    {
+      "h": "35 places in 13 programmes",
+      "table": {
+        "head": [
+          "Area",
+          "Master's you can choose"
+        ],
+        "rows": [
+          [
+            "Farming and animals",
+            "Animal Science, with or without a thesis"
+          ],
+          [
+            "Engineering for food and water",
+            "Bioresource Engineering: environment, food processing, water, or with a thesis"
+          ],
+          [
+            "Food",
+            "Food Science, Food Safety, Human Nutrition"
+          ],
+          [
+            "Health and data",
+            "Public Health, Biostatistics"
+          ],
+          [
+            "Government and science",
+            "Public Policy, Biotechnology"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Who is put first",
+      "p": [
+        "Women, people with disabilities, refugees and displaced people have priority. A First Class degree or its equivalent makes admission more likely. You must be 35 or younger, and your bachelor's has to be close to the programme you choose."
+      ]
+    },
+    {
+      "h": "Do not write to professors",
+      "p": [
+        "This is the opposite of normal advice. For the thesis programmes, McGill asks you not to contact supervisors yourself. If you are picked for the fee waiver, the team tells you how to find one."
+      ]
+    },
+    {
+      "h": "Keep a second plan",
+      "p": [
+        "If the scholarship does not come, the conditional admission is withdrawn too, so you cannot hold the place and look for money. You may apply again the next year. The same foundation also works with [Cape Town]({{root}}routes/mastercard-foundation-scholars-uct/), [Cambridge]({{root}}routes/mastercard-foundation-scholars-cambridge/) and [other universities]({{root}}routes/mastercard-foundation-scholars-program/)."
+      ]
+    },
+    {
+      "h": "While the round is closed",
+      "ul": [
+        "Get a passport, if yours is missing or close to its end.",
+        "Collect proof of what you did for others: dates, numbers, a name who can confirm it.",
+        "Use McGill's tool for foreign degrees to see how yours is counted."
+      ]
+    }
   ],
   "watch_out": [
     "The residence and citizenship rules are strict; check them before you start.",
-    "Recruitment runs in cycles and may not open every year.",
+    "Recruitment runs once a year, and late forms are not considered.",
     "Montreal is French-speaking; many programmes are in English, but daily life is easier with some French."
   ],
   "related": [
@@ -46,7 +118,7 @@
       "url": "https://www.mcgill.ca/mastercardfdn-scholars/apply/faq"
     }
   ],
-  "reviewed": "2026-09-25",
+  "reviewed": "2026-12-31",
   "costs": [
     [
       "Full international tuition",

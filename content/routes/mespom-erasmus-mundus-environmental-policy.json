@@ -23,6 +23,62 @@
     "Choose the Lund or Manchester track; you may submit two applications, one for each.",
     "Formal review results come from 4 February 2027 and final decisions from 4 April 2027."
   ],
+  "sections": [
+    {
+      "h": "What to cover in 350 words",
+      "ul": [
+        "Where your interest in the environment comes from.",
+        "What you hope to gain from MESPOM.",
+        "What you want to do in your career afterwards."
+      ],
+      "after": [
+        "That is about 115 words for each. Start with a place or a problem you know, such as a river, a mine or a city's waste, and one thing you did about it. Leave general sentences about climate change out. Everyone writes them."
+      ]
+    },
+    {
+      "h": "If your degree is in something else",
+      "p": [
+        "You can still be admitted if you show commitment to environmental work. Volunteering, a job or a project counts. Ask one of your two referees to write about that work rather than your marks."
+      ]
+    },
+    {
+      "h": "How the money works",
+      "p": [
+        "Aid is offered as partial tuition waivers and living stipends, for the best applicants who apply by 7 January. It is not a full scholarship for everyone, so read your offer carefully and add up what is missing for two years in Vienna, Lesvos and Sweden or England.",
+        "You can postpone your place by a year, but the financial aid is lost if you do."
+      ]
+    },
+    {
+      "h": "Sweden or the UK for the second year",
+      "table": {
+        "head": [
+          "Track",
+          "What to know"
+        ],
+        "rows": [
+          [
+            "Lund, Sweden",
+            "The normal English scores are enough"
+          ],
+          [
+            "Manchester, UK",
+            "Higher English scores. The UK may ask for a new test, and it does not accept TOEFL Home Edition"
+          ]
+        ]
+      },
+      "after": [
+        "You may send one application for each."
+      ]
+    },
+    {
+      "h": "In the week you submit",
+      "ul": [
+        "Tell your referees the day before. They have seven days from your submission, even if you send it on 7 January.",
+        "If your English result is not out yet, upload proof that you took the test and send the score when it comes.",
+        "Residents of some countries are listed as visa-sensitive. For them 7 January is the only deadline, funded or not."
+      ]
+    }
+  ],
   "watch_out": [
     "Applications must already include your English test scores.",
     "Your two referees have seven days after you submit to upload their letters.",
@@ -83,5 +139,5 @@
       "url": "https://mespom.eu/how-apply"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

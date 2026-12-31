@@ -19,6 +19,67 @@
     "Sit the embassy's written tests and interview, usually over the summer.",
     "If the embassy recommends you, ask Japanese universities for a letter of provisional acceptance for the second screening."
   ],
+  "sections": [
+    {
+      "h": "The two screenings",
+      "table": {
+        "head": [
+          "Stage",
+          "Who runs it",
+          "What happens"
+        ],
+        "rows": [
+          [
+            "First screening",
+            "The Japanese embassy or consulate",
+            "Your documents, then written tests in Japanese and English, then an interview"
+          ],
+          [
+            "Letters of acceptance",
+            "You",
+            "You ask Japanese universities to accept you in principle. In 2026 the requests had to go out by 1 September"
+          ],
+          [
+            "Second screening",
+            "MEXT in Tokyo",
+            "It checks the embassy's results and looks for a university"
+          ],
+          [
+            "Result",
+            "MEXT, through the embassy",
+            "Around January"
+          ]
+        ]
+      },
+      "after": [
+        "Passing at the embassy does not mean you have won. The letters of acceptance weigh heavily in the last step, and you can be refused for having none. Hold no more than two, and begin contacting professors the day you hear."
+      ]
+    },
+    {
+      "h": "What the embassy is testing",
+      "ul": [
+        "**The written tests** check that your Japanese or English is strong enough for research in your field. You sit both papers, though the English one can be waived in countries where English is official.",
+        "**The interview** checks that you know why you want to study in Japan and that you have looked into universities and professors there. Have two or three names ready and say what each one works on.",
+        "**The research plan** has to be detailed and concrete. General interest in a subject is not enough."
+      ]
+    },
+    {
+      "h": "What rules people out",
+      "ul": [
+        "Applying to two MEXT programmes in the same year.",
+        "Having held a MEXT scholarship before, unless more than three years of study or work have passed since.",
+        "Being enrolled at a Japanese university already as a self-funded student, or planning to be before the scholarship begins.",
+        "Holding another scholarship at the same time.",
+        "Serving in the military or as a civilian employee of it when the scholarship starts."
+      ]
+    },
+    {
+      "h": "Research student, then degree student",
+      "p": [
+        "Most people arrive as research students, often with Japanese lessons first, and then sit the entrance exam for a master's or doctorate. To keep the money you must pass that exam and be granted an extension. Apply for the extension each time you move up a level, because it is not automatic."
+      ]
+    }
+  ],
   "watch_out": [
     "The 2027 embassy round closed in May and June 2026; the next round is for entry in 2028.",
     "Some Japanese universities also nominate students directly, with their own deadlines.",
@@ -42,8 +103,12 @@
     {
       "title": "Embassy of Japan in India: research student scholarship",
       "url": "https://www.in.emb-japan.go.jp/Education/Research_Student.html"
+    },
+    {
+      "title": "Study in Japan: examination questions",
+      "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/examination.html"
     }
   ],
-  "reviewed": "2026-10-12",
+  "reviewed": "2026-12-31",
   "meta_title": "MEXT Japanese Government Scholarship: eligibility and how to apply"
 }

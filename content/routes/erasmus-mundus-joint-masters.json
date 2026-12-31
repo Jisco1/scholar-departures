@@ -19,6 +19,92 @@
     "Most programmes take applications between October and January for the following September, and scholarship applications usually close with the programme's first deadline.",
     "Prepare a motivation letter tailored to that programme, references, transcripts and language certificates; some programmes also interview."
   ],
+  "sections": [
+    {
+      "h": "What a scholarship adds up to",
+      "table": {
+        "head": [
+          "Length of the master's",
+          "Total paid to you",
+          "Fees and insurance"
+        ],
+        "rows": [
+          [
+            "12 months",
+            "€16,800",
+            "Covered"
+          ],
+          [
+            "18 months",
+            "€25,200",
+            "Covered"
+          ],
+          [
+            "24 months",
+            "€33,600",
+            "Covered"
+          ]
+        ]
+      },
+      "after": [
+        "There is no extra payment for flights or visas. Students usually spend the most in the first two months and at each move between countries."
+      ]
+    },
+    {
+      "h": "How programmes choose",
+      "p": [
+        "Every programme publishes its own scoring. These are three real ones, so you can see how much they differ:"
+      ],
+      "table": {
+        "head": [
+          "Programme",
+          "Grades",
+          "Other parts"
+        ],
+        "rows": [
+          [
+            "[SpaceMed]({{root}}routes/spacemed-erasmus-mundus-space-medicine/)",
+            "40 of 100",
+            "Fit 15, university 15, video 10, work 9, letters 8, languages 3"
+          ],
+          [
+            "[ILSPSD]({{root}}routes/ilspsd-erasmus-mundus-international-law/)",
+            "50%",
+            "Personal statement and work 40%"
+          ],
+          [
+            "[ECT+ One Health]({{root}}routes/ectplus-erasmus-mundus-environmental-toxicology-one-health/)",
+            "40%",
+            "Motivation and study plan 20%, chances of success 20%, letters 10%, other merits 10%"
+          ]
+        ]
+      },
+      "after": [
+        "Read the scoring before you write. Work experience is worth 9 points at SpaceMed and 20 at [Human Response]({{root}}routes/human-response-erasmus-mundus/), so your CV and letter should not look the same in both."
+      ]
+    },
+    {
+      "h": "Choosing three or four",
+      "ul": [
+        "Start from your own degree. A programme that names your subject in its entry rules will rank you higher than one that only allows it.",
+        "Look for the number of scholarships this year. It can be anything from a handful to more than twenty.",
+        "Look at the countries. You will live in at least two, and each may need its own permit.",
+        "Pick different subjects of the same field, not four versions of the same course, so you do not meet the same competitors each time."
+      ]
+    },
+    {
+      "h": "If you are offered a place without money",
+      "p": [
+        "Ask whether you are on a reserve list. Winners do drop out, often because they won in two programmes and can keep only one, and the next person on the list gets the money. Reply quickly, say you are still interested, and check whether a deposit is refundable before you pay it."
+      ]
+    },
+    {
+      "h": "Where to find them",
+      "p": [
+        "The official list is the [Erasmus Mundus catalogue](https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en). On DegreeStep you can open [every Erasmus Mundus programme we follow]({{root}}scholarships/?q=Erasmus+Mundus) with its deadline."
+      ]
+    }
+  ],
   "watch_out": [
     "Every consortium has its own deadline and document list. Keep a spreadsheet; applicants often apply to three or four programmes.",
     "The scholarship is competitive and ranked; programmes also admit self-funded students, so an offer of admission is not an offer of a scholarship.",
@@ -44,6 +130,6 @@
       "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus-action"
     }
   ],
-  "reviewed": "2026-09-24",
+  "reviewed": "2026-12-31",
   "meta_title": "Erasmus Mundus scholarship: who can apply, what it pays, deadlines"
 }

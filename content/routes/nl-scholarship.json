@@ -19,6 +19,75 @@
     "Apply for the NL Scholarship as that institution's NL Scholarship page describes.",
     "Meet the institution's own deadline for its 2027-28 rounds; Study in NL does not publish one date for all."
   ],
+  "sections": [
+    {
+      "h": "One name, different rules",
+      "table": {
+        "head": [
+          "",
+          "Utrecht",
+          "Groningen"
+        ],
+        "rows": [
+          [
+            "Amount",
+            "€5,000, €10,000 or €15,000",
+            "€5,000"
+          ],
+          [
+            "Deadline",
+            "1 February 2027, 23:59 CET",
+            "1 February 2027, 23:59 CET"
+          ],
+          [
+            "Before you apply",
+            "Submit the master's application",
+            "Have an admission letter, conditional is fine"
+          ],
+          [
+            "What is judged",
+            "Grades, motivation and your plan to pay the rest",
+            "Grades, motivation, research, work and activities"
+          ],
+          [
+            "Results",
+            "By mid-April",
+            "By 15 March"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Groningen needs the longest run-up",
+      "p": [
+        "You must already hold the letter of admission on 1 February. That means a complete master's application weeks earlier. If you have not started, Utrecht or another university is the realistic choice this year."
+      ]
+    },
+    {
+      "h": "Do not wait for the last week in Utrecht",
+      "p": [
+        "Applications sent from 27 January to 1 February cannot be corrected or completed. Before that, the office can still tell you something is missing. The financial plan is scored, so write down real sources: savings, a sponsor's letter, a loan offer, another scholarship. Our page on [Utrecht's NL Scholarship]({{root}}routes/utrecht-nl-scholarship/) has more."
+      ]
+    },
+    {
+      "h": "Design, music, dance and hotels",
+      "p": [
+        "The list is not only big universities. These schools take part for 2027 to 2028 as well:"
+      ],
+      "ul": [
+        "Design Academy Eindhoven and the Gerrit Rietveld Academie",
+        "ArtEZ and the Amsterdam University of the Arts",
+        "Codarts Rotterdam and the University of the Arts, The Hague",
+        "Hotelschool The Hague"
+      ]
+    },
+    {
+      "h": "Plan the second year without it",
+      "p": [
+        "The money comes once, in the first year. If your programme lasts two years or more, make the later budget as if the scholarship had never existed. For larger awards in the same country, see [Leiden]({{root}}routes/leiden-excellence-scholarship/), [Radboud]({{root}}routes/radboud-scholarship-programme/) and [Twente]({{root}}routes/university-of-twente-scholarship/)."
+      ]
+    }
+  ],
   "watch_out": [
     "Deadlines differ from one institution to the next, so check your institution's page as soon as you choose it.",
     "The list of participating institutions changes every year.",
@@ -71,5 +140,5 @@
       "url": "https://www.uu.nl/en/masters/general-information/application-and-admission/scholarships-and-grants/nl-scholarship"
     }
   ],
-  "reviewed": "2026-11-20"
+  "reviewed": "2026-12-31"
 }

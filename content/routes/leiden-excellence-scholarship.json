@@ -18,6 +18,64 @@
     "Submit by 1 December 2026. If you apply to several programmes, make a separate LExS application in each.",
     "Leiden tells applicants by email before the end of March."
   ],
+  "sections": [
+    {
+      "h": "Your chances in numbers",
+      "p": [
+        "Leiden gives about 25 of these a year and says more than a thousand people apply. That is roughly one in forty. Each faculty's committee chooses its own, so your real competitors are the other applicants in your faculty."
+      ]
+    },
+    {
+      "h": "What is left to pay",
+      "p": [
+        "The award comes off the fee and nothing else. Rent, food and insurance are always yours. Leiden says a significant personal contribution is needed, and you still have to show proof of funds for the visa.",
+        "Which of the five amounts you get is final. Writing back to ask for more does not work."
+      ]
+    },
+    {
+      "h": "Writing the 500 words",
+      "ul": [
+        "Say in the first two lines what you want to study at Leiden and why there.",
+        "Give proof of your level. You do not need an official ranking, but if you were third of 80, write it.",
+        "Mention one piece of work you are proud of, with its result.",
+        "End with what you will do after the degree. Leave out praise for the university.",
+        "Save it as a PDF and check the word count, since longer letters break the rule."
+      ]
+    },
+    {
+      "h": "For the next round",
+      "table": {
+        "head": [
+          "When",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "September and October",
+            "Choose programmes, ask for references and order translations"
+          ],
+          [
+            "Mid-November",
+            "Create the application. It can take three working days before you can submit"
+          ],
+          [
+            "1 December",
+            "Admission and scholarship applications both in"
+          ],
+          [
+            "Before the end of March",
+            "Leiden emails every applicant"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Other ways to pay for the Netherlands",
+      "p": [
+        "If you missed 1 December, [Radboud]({{root}}routes/radboud-scholarship-programme/) and [VU Amsterdam]({{root}}routes/vu-amsterdam-fellowship-programme/) are still open into the new year, and [Utrecht]({{root}}routes/utrecht-nl-scholarship/) takes NL Scholarship applications until 1 February."
+      ]
+    }
+  ],
   "watch_out": [
     "Late applications are not considered, and you cannot change your application after submitting.",
     "February-start programmes are excluded.",
@@ -59,5 +117,5 @@
       "url": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs"
     }
   ],
-  "reviewed": "2026-11-01"
+  "reviewed": "2026-12-31"
 }

@@ -23,6 +23,61 @@
     "Admitted students accept their place by paying the first tuition instalment.",
     "Proof of English and remaining documents follow later in the admission timeline."
   ],
+  "sections": [
+    {
+      "h": "One page decides a lot",
+      "p": [
+        "EMLE calls the letter of motivation its most important sign of your interest. It can be one page at most, in one document. It must answer two things: why law and economics, and why this programme.",
+        "The best way to show you understand the subject is to use it. Take a rule you know, such as a rent cap, a speeding fine or a patent, and say in three sentences how it changes what people do. Then say what you want to learn next."
+      ]
+    },
+    {
+      "h": "You need four years of study",
+      "table": {
+        "head": [
+          "What you have",
+          "Enough?"
+        ],
+        "rows": [
+          [
+            "Four-year bachelor's (240 credits)",
+            "Yes"
+          ],
+          [
+            "Three-year bachelor's and a master's or an extra year",
+            "Yes, if it adds up to 240"
+          ],
+          [
+            "Three-year bachelor's only (180 credits)",
+            "No"
+          ],
+          [
+            "Last year of a degree",
+            "Yes, if the diploma arrives by mid-July"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Letters come through the system",
+      "p": [
+        "One is required and two are better. Your referee gets a request by email and fills in EMLE's own form, so a letter you already have will not do. Use their work address and prefer teachers over employers. An application without at least one letter by the deadline is not read."
+      ]
+    },
+    {
+      "h": "What it can cost",
+      "p": [
+        "Fees are €12,000 for students from outside Europe and €7,500 for Europeans, for the whole year. Only the top-scored applicants can hope for a scholarship. You will live in two or three cities within a year, so count moving costs and more than one deposit.",
+        "You may be admitted, put on a waiting list or refused. A place is kept by paying the first part of the fee, so ask about the scholarship before you pay."
+      ]
+    },
+    {
+      "h": "Choosing your side",
+      "p": [
+        "If you hold two passports, one European and one not, you choose one for the application and cannot change it. The European deadline is later, but the fee and the scholarship group change with it."
+      ]
+    }
+  ],
   "watch_out": [
     "Only complete applications that include at least one reference letter are considered.",
     "The motivation letter is the programme's most important indicator, so explain why law and economics.",
@@ -75,5 +130,5 @@
       "url": "https://emle.org/"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

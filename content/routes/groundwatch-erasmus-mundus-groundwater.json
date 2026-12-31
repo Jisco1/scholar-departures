@@ -23,6 +23,92 @@
     "Submit by 3 January 2027 (partner countries) or 7 February 2027 (programme countries).",
     "English results can follow until 1 February 2027 if you applied on time."
   ],
+  "sections": [
+    {
+      "h": "The five questions",
+      "p": [
+        "There is no motivation letter. You answer five questions in the form, and the programme says the answers are an important part of the choice:"
+      ],
+      "table": {
+        "head": [
+          "Question",
+          "Limit"
+        ],
+        "rows": [
+          [
+            "Why this programme?",
+            "600 characters"
+          ],
+          [
+            "Which water problems do you want to work on?",
+            "1,000"
+          ],
+          [
+            "How will the programme help you do it?",
+            "1,000"
+          ],
+          [
+            "Which experience makes you suitable?",
+            "1,000"
+          ],
+          [
+            "Where will you be five years after graduating?",
+            "1,000"
+          ]
+        ]
+      },
+      "after": [
+        "A thousand characters is about 160 words. The team says it cares less about perfect sentences than about getting to know you, and it asks you not to use AI. Write them in a notebook first, about a well, a river or a city you know."
+      ]
+    },
+    {
+      "h": "Grades and subjects",
+      "p": [
+        "You need a grade average of about B or B+ in the American system, or an upper second in the British one. If you have not graduated yet, you can apply once two thirds of the degree (120 of 180 credits) is done, with a letter from your university saying you will finish before 15 August."
+      ]
+    },
+    {
+      "h": "Three sets of money",
+      "table": {
+        "head": [
+          "Kind of place",
+          "Apply by"
+        ],
+        "rows": [
+          [
+            "Erasmus Mundus scholarship, from outside the EU and associated countries",
+            "3 January 2027"
+          ],
+          [
+            "Erasmus Mundus scholarship, from inside them",
+            "7 February 2027"
+          ],
+          [
+            "Reduced-fee scholarship, if places are left",
+            "15 April 2027, with proof of funds"
+          ]
+        ]
+      },
+      "after": [
+        "Places outside the Erasmus Mundus scholarship go to the first suitable people who apply. If you could pay part of the cost, say so early."
+      ]
+    },
+    {
+      "h": "Letters and files",
+      "ul": [
+        "Letters must cover your academic level, your professional skills and you as a person. Send that list to your referees.",
+        "The referee's contact details have to be on the letter.",
+        "Files are PDF, 2 MB each at most.",
+        "Your transcript must explain the grading system, or have the explanation attached."
+      ]
+    },
+    {
+      "h": "When you hear",
+      "p": [
+        "People who ask for the scholarship hear in April 2027 and nothing before that. People who pay for themselves hear within four weeks."
+      ]
+    }
+  ],
   "watch_out": [
     "Recommendation letters must be no older than six months, from two university teachers or one teacher and one employer.",
     "Later applications are considered for admission only; self-payers who need a visa must apply and confirm funding by 30 April 2027.",
@@ -76,5 +162,5 @@
       "url": "https://www.groundwatermaster.eu/admission-criteria"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

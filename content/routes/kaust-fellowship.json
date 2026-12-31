@@ -18,6 +18,64 @@
     "Upload transcripts, references, test scores and a statement of purpose.",
     "Shortlisted applicants are invited to interview; decisions for this round are due on 14 February 2027."
   ],
+  "sections": [
+    {
+      "h": "Are your grades high enough",
+      "p": [
+        "KAUST asks for a grade average of at least 3.0 out of 4. The people who get in are usually well above it:"
+      ],
+      "table": {
+        "head": [
+          "Grade average",
+          "Share of admitted students"
+        ],
+        "rows": [
+          [
+            "Above 3.5",
+            "75%"
+          ],
+          [
+            "Above 3.3",
+            "90%"
+          ],
+          [
+            "Minimum to apply",
+            "3.0"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "How an application moves through",
+      "ul": [
+        "**Checks.** The admissions office makes sure your file is complete.",
+        "**Faculty review.** Professors in your subject rank the applications against each other and pick a shortlist.",
+        "**Interview.** Shortlisted applicants meet faculty online to talk about their studies, interests and plans. Some also sit a short test.",
+        "**Decision.** It comes by email. Offers have a time limit, and KAUST does not reopen refusals or explain them."
+      ]
+    },
+    {
+      "h": "English scores and other tests",
+      "p": [
+        "You can apply before you have an English score, but you need one before you enrol. The only exception is a degree earned in person in the United States, Canada, the United Kingdom, Ireland, Australia or New Zealand. A degree taught in English anywhere else, including Ghana, Nigeria, India or Kenya, still needs a test.",
+        "The GRE is optional. A strong score can help, and leaving it out does not count against you."
+      ]
+    },
+    {
+      "h": "What is left after living costs",
+      "p": [
+        "KAUST puts the whole package at $70,000 to $80,000 a year. Students spend about $1,320 a month on average, or roughly $15,800 a year. A master's stipend of $20,000 leaves around $4,000 to save, and a PhD stipend leaves more. Housing, utilities, health insurance and tuition are already paid."
+      ]
+    },
+    {
+      "h": "Rules that catch people out",
+      "ul": [
+        "One application a year, to one programme.",
+        "Your three referees must use a university or company email. Personal addresses are not accepted. They should be academics, unless you finished your last degree more than three years ago, when employers are fine too.",
+        "A scholarship from a government or employer that pays you a stipend can rule you out of the fellowship."
+      ]
+    }
+  ],
   "watch_out": [
     "Programmes are in science, engineering and computing only.",
     "You cannot hold another full scholarship that pays a stipend alongside the KAUST Fellowship.",
@@ -41,8 +99,16 @@
     {
       "title": "KAUST: applying to KAUST",
       "url": "https://www.kaust.edu.sa/en/study/applying-to-kaust"
+    },
+    {
+      "title": "KAUST: application process",
+      "url": "https://admissions.kaust.edu.sa/how-to-apply/application-process"
+    },
+    {
+      "title": "KAUST: admissions questions",
+      "url": "https://admissions.kaust.edu.sa/info-and-contact/faqs"
     }
   ],
-  "reviewed": "2026-10-11",
+  "reviewed": "2026-12-31",
   "meta_title": "KAUST Fellowship: full funding for master's and PhD, eligibility"
 }

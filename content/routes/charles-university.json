@@ -15,6 +15,85 @@
     "Apply online to the faculty by its deadline and pay the application fee; each faculty publishes its own deadline, so check your faculty's admission page.",
     "Start the recognition of your foreign diploma early; it must be completed by enrolment."
   ],
+  "sections": [
+    {
+      "h": "Czech or English, side by side",
+      "table": {
+        "head": [
+          "",
+          "Taught in Czech",
+          "Taught in English"
+        ],
+        "rows": [
+          [
+            "Tuition",
+            "Free, for any nationality",
+            "Set by each faculty"
+          ],
+          [
+            "Language",
+            "Czech at the level the faculty asks for",
+            "English at the level the faculty asks for"
+          ],
+          [
+            "Time before you start",
+            "Usually a year of Czech first",
+            "None"
+          ],
+          [
+            "Main cost",
+            "The language year and living costs",
+            "Tuition and living costs"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What a month in Prague costs",
+      "p": [
+        "These are the university's own figures for exchange students, and a fair guide for anyone living in halls:"
+      ],
+      "table": {
+        "head": [
+          "Item",
+          "A month"
+        ],
+        "rows": [
+          [
+            "Bed in a double room, shared bathroom",
+            "About CZK 7,000"
+          ],
+          [
+            "Single room, shared bathroom",
+            "About CZK 8,000"
+          ],
+          [
+            "Meals in university canteens",
+            "About CZK 5,000"
+          ]
+        ]
+      },
+      "after": [
+        "Add phone, books and transport. The tuition may be free, but you will need this money every month whatever happens with your studies."
+      ]
+    },
+    {
+      "h": "From choosing to enrolling",
+      "ul": [
+        "**Pick the faculty.** There are 17, and each one runs its own admissions. There is no central office to apply to.",
+        "**Read its entry rules.** Some hold an entrance exam. Others decide from your documents and profile. Some exams can be taken online or with a representative abroad, including for medicine.",
+        "**Pay the fee, then wait.** The faculty reads your file only after the application fee arrives.",
+        "**Plan the visa twice.** If the exam is in Prague and you need a visa, you apply for a short-stay one first, and for the study visa after you get the letter of acceptance.",
+        "**Send your diploma for recognition.** If you are still finishing school, the certificate must reach the faculty by the day you enrol."
+      ]
+    },
+    {
+      "h": "Is a preparatory year worth it",
+      "p": [
+        "It is not compulsory. It helps if you are starting Czech from zero, because it covers the language, the entrance exam and the visa steps together. If you already speak a Slavic language, you may get there faster on your own and save the course fee."
+      ]
+    }
+  ],
   "watch_out": [
     "'Free' applies only to Czech-taught study. Budget a year and course fees for learning Czech first.",
     "Deadlines are set faculty by faculty; there is no single university deadline.",
@@ -36,7 +115,7 @@
       "url": "https://cuni.cz/UKEN-344.html"
     }
   ],
-  "reviewed": "2026-10-13",
+  "reviewed": "2026-12-31",
   "costs": [
     [
       "Tuition",

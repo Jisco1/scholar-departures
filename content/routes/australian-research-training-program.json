@@ -17,8 +17,91 @@
     "Apply through that university: the Department of Education does not take applications.",
     "You may apply for RTP scholarships at more than one university."
   ],
+  "sections": [
+    {
+      "h": "What the same award pays at different universities",
+      "p": [
+        "The government sets a lowest and a highest stipend, and each university picks its own figure in between. These are full-time rates for 2027, tax free:"
+      ],
+      "table": {
+        "head": [
+          "University",
+          "Stipend for 2027",
+          "Next closing date for international applicants"
+        ],
+        "rows": [
+          [
+            "[ANU]({{root}}routes/anu-research-scholarships/)",
+            "AUD 40,475",
+            "15 April 2027"
+          ],
+          [
+            "[Queensland]({{root}}routes/university-of-queensland-research-scholarships/)",
+            "AUD 40,600",
+            "25 January 2027"
+          ],
+          [
+            "[Melbourne]({{root}}routes/university-of-melbourne-graduate-research-scholarships/)",
+            "AUD 41,100",
+            "Set by each faculty"
+          ],
+          [
+            "[Sydney]({{root}}routes/university-of-sydney-research-scholarships/)",
+            "AUD 44,293",
+            "10 September 2027"
+          ]
+        ]
+      },
+      "after": [
+        "The government allows any stipend between AUD 35,550 and AUD 55,537 in 2027, so the university you choose changes what you live on."
+      ]
+    },
+    {
+      "h": "Three awards under one name",
+      "ul": [
+        "**Fee offset:** your tuition is paid. This is worth the most to an international student.",
+        "**Stipend:** money to live on, paid through the year.",
+        "**Allowances:** help with things like moving or thesis costs."
+      ],
+      "after": [
+        "A university can give you one, two or all three. An offer of a fee offset without a stipend still leaves you to pay your own rent and food, so read which of the three your letter names."
+      ]
+    },
+    {
+      "h": "How long the money lasts",
+      "table": {
+        "head": [
+          "Degree",
+          "Full time",
+          "Part time"
+        ],
+        "rows": [
+          [
+            "Research doctorate",
+            "3 to 4 years",
+            "6 to 8 years"
+          ],
+          [
+            "Research master's",
+            "Up to 2 years",
+            "Up to 4 years"
+          ]
+        ]
+      },
+      "after": [
+        "The university chooses the exact length for a doctorate. Approved suspensions and paid parental or extended medical leave are added back at the end. Ordinary holidays are not."
+      ]
+    },
+    {
+      "h": "Giving yourself more than one chance",
+      "p": [
+        "The government lets you apply for this scholarship at as many universities as you like, and each one judges you separately. Selection leans on your marks and on signs that you can do research, so a supervisor who knows your project is a real advantage at every one of them.",
+        "Start with the supervisor, then the closing date. The lowest and highest rates go up every January, and the government announces the new ones by 1 October."
+      ]
+    }
+  ],
   "watch_out": [
-    "Closing dates differ by university: the University of Sydney's next international round closes on 18 December 2026, the University of Queensland's on 19 October 2026, and ANU's on 15 April 2027.",
+    "Closing dates differ by university: the University of Queensland's next round closes on 25 January 2027, ANU's on 15 April 2027, and the University of Sydney's next international round on 10 September 2027.",
     "Some universities pay more than the base stipend: the University of Sydney pays AUD 44,293 a year in 2027."
   ],
   "related": [
@@ -33,6 +116,6 @@
       "url": "https://www.education.gov.au/research-block-grants/research-training-program"
     }
   ],
-  "reviewed": "2026-10-13",
+  "reviewed": "2026-12-31",
   "meta_title": "Research Training Program scholarships: PhD funding in Australia"
 }

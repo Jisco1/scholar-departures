@@ -18,6 +18,36 @@
     "Fill in the scholarship application with the KI CV form between 8 and 24 February 2027.",
     "Results come on 26 April 2027, and winners accept by 30 April."
   ],
+  "sections": [
+    {
+      "h": "How the winner is found",
+      "p": [
+        "Teachers on each programme score the CV form and give you a merit rating. The person with the highest rating in each programme is offered the scholarship. If two people are level, KI draws lots, and if the winner says no it goes to the second.",
+        "So you are not competing with a thousand people. You are competing with those who applied to your programme and were admitted. KI says the number of applications is much higher than the number of admitted students, because the form closes before admission results are known."
+      ]
+    },
+    {
+      "h": "Filling in the KI CV form",
+      "ul": [
+        "Use KI's own form. Another CV, however good, is not scored.",
+        "Every point must be easy to find. Put dates, hours, employers and your role on each line.",
+        "Include publications, lab work, clinical work, teaching, prizes and voluntary work where the form has a place for them.",
+        "Fill it in before the window opens. You have from 8 to 24 February, which is 17 days."
+      ]
+    },
+    {
+      "h": "What it saves you",
+      "p": [
+        "A two-year KI master's costs between SEK 330,000 and SEK 400,000 in fees, depending on the programme. KI puts a student's living costs at SEK 10,520 to 14,020 a month. The scholarship pays the first of these and none of the second."
+      ]
+    },
+    {
+      "h": "Pair it with one that pays living costs",
+      "p": [
+        "Citizens of the countries on its list can also apply for the [Swedish Institute scholarship]({{root}}routes/swedish-institute-scholarships/) in February. It is a separate form and a separate decision, and it covers both tuition and living costs. Your master's application on 15 January serves for both."
+      ]
+    }
+  ],
   "watch_out": [
     "The odds are long: 12 awards for 1,002 applications in 2026, and 10 for 687 in 2025.",
     "If applicants tie on points, KI draws lots.",
@@ -70,7 +100,11 @@
     {
       "title": "University Admissions in Sweden: autumn semester dates",
       "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
+    },
+    {
+      "title": "Karolinska Institutet: tuition fees",
+      "url": "https://education.ki.se/bachelors-masters-studies/tuition-fees"
     }
   ],
-  "reviewed": "2026-12-27"
+  "reviewed": "2026-12-31"
 }

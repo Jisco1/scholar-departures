@@ -5,7 +5,7 @@
   "covers": [
     "A tuition fee waiver.",
     "Living costs of €20,150 for a 13-month (one-year) master's or €38,750 for a 25-month (two-year) master's, paid by the International Services Desk.",
-    "Health and liability insurance, visa application costs and the two-week pre-academic training."
+    "Health and liability insurance, visa application costs and the three-week pre-academic training in August 2027."
   ],
   "eligibility": [
     "Nationals of countries outside the EU, the EEA, Switzerland and Suriname, who have never been enrolled in a degree programme in the Netherlands.",
@@ -17,6 +17,88 @@
     "Submit your full application for a participating master's, meeting every admission requirement, before 10 December 2026.",
     "Apply for the scholarship between 1 October 2026 and 1 February 2027 at 23:59 CET. You cannot add or replace documents after you submit.",
     "A shortlist is interviewed online. Candidates hear their status in April 2027 and a final decision by the beginning of May 2027."
+  ],
+  "sections": [
+    {
+      "h": "What €1,550 a month is meant for",
+      "table": {
+        "head": [
+          "Item",
+          "Per month"
+        ],
+        "rows": [
+          [
+            "Room",
+            "€960"
+          ],
+          [
+            "Food and personal care",
+            "€160"
+          ],
+          [
+            "Clothes, hobbies, going out",
+            "€125"
+          ],
+          [
+            "Travel",
+            "€100"
+          ],
+          [
+            "Books and study materials",
+            "€90"
+          ],
+          [
+            "Phone",
+            "€60"
+          ],
+          [
+            "Other",
+            "€55"
+          ]
+        ]
+      },
+      "after": [
+        "Your flight, a cleaning fee of about €75 and any handling fee for the master's application are yours."
+      ]
+    },
+    {
+      "h": "The room comes with rules",
+      "p": [
+        "You are given a room until 16 July 2028 and have to take it. Partners, children and pets cannot live there. On a two-year master's you find your own place for the second year."
+      ]
+    },
+    {
+      "h": "You write your thesis for a company",
+      "p": [
+        "Every scholar joins the thesis and internship programme and works on a question from a company on the campus. Say in your motivation which kind of company you would like to work with, and why: plastics from plants at Chemelot, for example, or diagnostics at the health campus. It is a stronger reason than the ranking of the university."
+      ]
+    },
+    {
+      "h": "From application to two winners",
+      "ul": [
+        "The faculty ranks the applicants and sends a top five to the committee.",
+        "The committee, with people from the university and the campus, interviews them online.",
+        "Two are chosen. Others can go on a reserve list.",
+        "Everyone knows by the beginning of May 2027.",
+        "Three weeks of preparation start in the first week of August."
+      ]
+    },
+    {
+      "h": "You can send the form only once",
+      "ul": [
+        "CV of at most two pages, with what you did for your community.",
+        "Motivation letter on Maastricht's own template.",
+        "Transcript with an average of at least 7.5 out of 10, or 75% of the top mark, and a page explaining your grading system.",
+        "A statement about your financial situation.",
+        "A reference letter dated February 2026 or later, from a work address. The referee will be contacted."
+      ]
+    },
+    {
+      "h": "Did you miss 10 December?",
+      "p": [
+        "Then this scholarship is closed to you for 2027, since the master's application had to be complete by that day. The campuses that take part change each year, so check which programmes are on the list next autumn. Several Dutch awards are still open, such as the [NL Scholarship]({{root}}routes/nl-scholarship/) and [Twente's]({{root}}routes/university-of-twente-scholarship/)."
+      ]
+    }
   ],
   "watch_out": [
     "Air tickets are not included, and a cleaning fee of about €75 is paid upfront to Maastricht Housing.",
@@ -71,5 +153,5 @@
       "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/um-nl-brightlands-talent"
     }
   ],
-  "reviewed": "2026-11-07"
+  "reviewed": "2026-12-31"
 }

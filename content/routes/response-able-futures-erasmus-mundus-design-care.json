@@ -19,9 +19,71 @@
   ],
   "how_to_apply": [
     "Apply on DreamApply between 20 October 2026 and 20 January 2027.",
-    "Upload a portfolio of up to six pages and three projects, and a one-page poster responding to the set video.",
+    "Upload a portfolio of up to six pages and three projects, a one-page poster responding to the set video, and a written reflection of up to 500 words.",
     "Up to 60 applicants are invited to an interview, which also tests your spoken English.",
     "You will be asked how you plan to fund your studies; you are applying for the programme, not only the scholarship."
+  ],
+  "sections": [
+    {
+      "h": "12 scholarships for this group",
+      "p": [
+        "The class has 21 places, perhaps up to 30. Twelve come with the Erasmus Mundus scholarship. The others pay €10,000 for the two years, so the form asks how you would pay. Answer honestly. You are applying for the programme first, and the scholarship is given to the best of those who get in."
+      ]
+    },
+    {
+      "h": "What you have to make",
+      "table": {
+        "head": [
+          "Piece",
+          "Limit",
+          "What it should show"
+        ],
+        "rows": [
+          [
+            "Reflection on giving or receiving care",
+            "500 words",
+            "One true moment from the last year, and how it changed your view of design in health"
+          ],
+          [
+            "Poster",
+            "1 page, 15 MB",
+            "Your answer to the set video, seen from where you live"
+          ],
+          [
+            "Portfolio",
+            "6 pages, 3 projects, 15 MB",
+            "How you research, test and build, not only the result"
+          ]
+        ]
+      },
+      "after": [
+        "Going over six pages counts against you. For group projects, say which part was yours."
+      ]
+    },
+    {
+      "h": "The poster is a design brief",
+      "p": [
+        "You watch \"Women in medicine: Between historical stigma and excellence\" from Deutsche Welle and answer it with one page. Choose one point from the video and take it to a clinic, a family or a law in your own region. A clear idea with a short text on the poster beats a page full of facts."
+      ]
+    },
+    {
+      "h": "Using AI",
+      "p": [
+        "The care story should be your own, without AI. On the poster, any image made with AI has to be named as such on the poster itself. Work that looks far from your portfolio and says nothing about AI is not considered."
+      ]
+    },
+    {
+      "h": "If your degree is not in design",
+      "p": [
+        "You can still be admitted if your work shows that you can design and make things. A nurse who built a device or an engineer who tests with users has a story to tell. Let the portfolio prove it."
+      ]
+    },
+    {
+      "h": "English and the interview",
+      "p": [
+        "Your test may date from 20 January 2022 or later. A letter about your language of teaching is not enough unless you studied in Australia, Canada, Ireland, New Zealand, the UK or the US. Up to 60 people are invited to a 15 to 20 minute call, where they listen for quick, critical thinking in English."
+      ]
+    }
   ],
   "watch_out": [
     "The portfolio PDF must be screen resolution and 15 MB at most.",
@@ -79,5 +141,5 @@
       "url": "https://www.response-able-futures.eu/programme"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

@@ -1,26 +1,122 @@
 {
-  "summary": "The Swiss Confederation funds early-career researchers from about 180 countries to do doctoral or postdoctoral research at a Swiss university or federal institute of technology. Applications go through the Swiss embassy in your country, and each country sets its own deadline.",
-  "who_pays": "The Swiss government. You apply through the Swiss embassy, with a supervisor in Switzerland already behind you.",
-  "meta_description": "Swiss Government Excellence Scholarships fund PhD and postdoctoral research in Switzerland, with fees and insurance covered. Apply through the Swiss embassy.",
+  "summary": "The Swiss Confederation funds researchers from more than 180 countries for a research stay or a whole PhD at a Swiss university, federal institute of technology or research institute, and artists from some countries for a master's. It pays CHF 2,450 a month and health insurance, but not tuition. Each country has its own deadline.",
+  "who_pays": "The Swiss government, through the Federal Commission for Scholarships (ESKAS). You apply online, with a supervisor in Switzerland already behind you.",
+  "meta_description": "Swiss Government Excellence Scholarships pay CHF 2,450 a month and insurance for PhD and research stays in Switzerland. Who can apply, and what is not paid.",
   "covers": [
-    "A monthly stipend of CHF 2,450 for research scholarships.",
-    "Tuition fees, health insurance and a housing allowance, as set out in the call.",
-    "Research scholarships last up to 12 months for a research stay, or up to three years for a PhD in Switzerland."
+    "CHF 2,450 a month for living costs, for one person.",
+    "Compulsory health insurance and a return flight allowance for scholars from outside the EU and EFTA.",
+    "CHF 600 once towards a rental deposit, and a half-fare travel card.",
+    "Up to 12 months for a research stay, 36 months for a PhD or 21 months for an art master's. Tuition and semester fees are not covered."
   ],
   "eligibility": [
-    "A completed master's degree (or equivalent) and early-career researcher status.",
-    "A maximum age of 35, as set in the call.",
-    "Citizenship of one of the roughly 180 eligible countries; check whether your country's call is open for research scholarships.",
-    "A supervising professor at a Swiss university, ETH Zürich, EPFL or an ETH-domain research centre who confirms they will host you. Taught master's degrees are not funded (art scholarships for master's exist only for selected countries)."
+    "A master's degree finished by 31 July 2027 (30 June for ETH Zürich) for research and PhD scholarships.",
+    "Born after 31 December 1991 for the 2027-28 call.",
+    "Citizenship of an eligible country. The list on the Swiss site shows which types your country can apply for and its deadline.",
+    "A professor or group leader in Switzerland who writes a letter of support. Taught master's degrees are not funded, except in the arts for selected countries."
   ],
   "how_to_apply": [
-    "Contact a potential supervisor in Switzerland with a clear research idea and secure a letter of support.",
-    "Download the call and application forms for your country from the Swiss embassy's page or the federal scholarship site.",
-    "Submit your application to the Swiss representation in your country. The 2027–28 call opened on 20 August 2026; the Swiss embassy in your country sets the deadline.",
-    "Shortlisted candidates may be interviewed; the Federal Commission for Scholarships announces decisions by the end of May."
+    "Contact a potential supervisor in Switzerland with a clear research idea and secure a letter of support and a short CV.",
+    "Look up your country's scholarship types and deadline in the list on the federal scholarship site.",
+    "Register on GO ESKAS and apply online. The 2027-28 call opened on 20 August 2026. Paper and email applications are not accepted.",
+    "Name two professors who will be asked online for a recommendation. Decisions come by the end of May."
+  ],
+  "sections": [
+    {
+      "h": "What it pays, and what it does not",
+      "table": {
+        "head": [
+          "Paid for you",
+          "Paid by you"
+        ],
+        "rows": [
+          [
+            "CHF 2,450 a month",
+            "Tuition or semester fees, often CHF 600 to 2,000 a semester"
+          ],
+          [
+            "Health insurance, if you are from outside the EU and EFTA",
+            "Conferences and fieldwork"
+          ],
+          [
+            "A return flight allowance, if you are from outside the EU and EFTA",
+            "Travel, if you are from the EU or EFTA"
+          ],
+          [
+            "CHF 600 once towards a rental deposit, and a half-fare travel card",
+            "Anything for a partner or children"
+          ]
+        ]
+      },
+      "after": [
+        "Ask the university what it charges scholarship holders before you plan the year."
+      ]
+    },
+    {
+      "h": "Writing to a professor",
+      "p": [
+        "Professors in Switzerland get many of these requests, and most are ignored because they are general. Write only to people who work on your topic, and attach:"
+      ],
+      "ul": [
+        "A short CV.",
+        "A letter of motivation.",
+        "Two or three letters of recommendation.",
+        "A research plan of 2 to 3 pages."
+      ],
+      "after": [
+        "Expect the search to take weeks or months. Neither the scholarship office nor the universities will do it for you. Professors are advised to support only one or two people a year, so an early email matters."
+      ]
+    },
+    {
+      "h": "Which of the three is yours",
+      "table": {
+        "head": [
+          "Scholarship",
+          "Who it is for",
+          "Length"
+        ],
+        "rows": [
+          [
+            "Research",
+            "People already doing a PhD in another country, young medical doctors included",
+            "6 to 12 months"
+          ],
+          [
+            "PhD",
+            "People with a master's who want to do the whole PhD in Switzerland",
+            "12 months, renewed twice, up to 36 months"
+          ],
+          [
+            "Art",
+            "Artists and musicians without a master's yet, from a limited number of countries",
+            "12 months, up to 21"
+          ]
+        ]
+      },
+      "after": [
+        "For the PhD you do not need a letter of admission when you apply, unless you are joining a doctoral school. A PhD often takes longer than three years, so agree with your professor how the last part will be paid."
+      ]
+    },
+    {
+      "h": "How research and PhD applications are judged",
+      "ul": [
+        "Your academic profile, research skills and motivation.",
+        "How original the project is and how sound the method.",
+        "The quality of the supervision, and what the two countries could do together later."
+      ]
+    },
+    {
+      "h": "What rules you out",
+      "ul": [
+        "Being born on or before 31 December 1991, for the 2027-28 call.",
+        "Living in Switzerland since before 1 August 2026.",
+        "A Swiss Government Excellence Scholarship in the past, or three failed applications.",
+        "Applying for two universities, two projects or two types of scholarship at once.",
+        "An application on paper or by email. Everything goes through GO ESKAS online."
+      ]
+    }
   ],
   "watch_out": [
-    "Your deadline is set by the Swiss embassy in your country, not a single global date; check it the day the call opens.",
+    "The deadline depends on your country, and there is no single global date. Check the list the day the call opens.",
     "The research proposal and the host's support letter decide most applications. Start the supervisor conversation months ahead.",
     "The scholarship is for research; it will not fund a taught master's programme."
   ],
@@ -32,10 +128,14 @@
   ],
   "sources": [
     {
-      "title": "State Secretariat for Education, Research and Innovation: Swiss Government Excellence Scholarships",
-      "url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html"
+      "title": "SERI: Swiss Government Excellence Scholarships at a glance",
+      "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance"
+    },
+    {
+      "title": "SERI: FAQ for applicants and supervisors",
+      "url": "https://www.sbfi.admin.ch/en/faq-swiss-government-excellence-scholarships"
     }
   ],
-  "reviewed": "2026-10-12",
+  "reviewed": "2026-12-31",
   "meta_title": "Swiss Government Excellence Scholarships 2027–28: how to apply"
 }

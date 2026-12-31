@@ -21,6 +21,58 @@
     "Your department nominates candidates, and the academic divisions shortlist them in February or March.",
     "Successful candidates are emailed, most by the end of April. If you have heard nothing by mid-June, you have not been awarded one."
   ],
+  "sections": [
+    {
+      "h": "The three things Oxford compares",
+      "table": {
+        "head": [
+          "Criterion",
+          "Where it shows"
+        ],
+        "rows": [
+          [
+            "An excellent academic record",
+            "Transcripts, class rank, prizes. An outstanding master's can make up for a weaker first degree"
+          ],
+          [
+            "Potential in your field",
+            "References, and for research degrees the proposal"
+          ],
+          [
+            "Your motivation",
+            "Your statement, and what your referees say about your commitment"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "How a name reaches the list",
+      "p": [
+        "Your department ranks the people it has decided to admit and nominates the best of them. The academic division then compares the nominations from all its departments. So the people who decide are specialists in your subject, and your course application is all they see.",
+        "That is why there is no point in writing about the scholarship in your statement. Spend the space on your subject, the question you want to work on, and why this course at Oxford is the place for it."
+      ]
+    },
+    {
+      "h": "Your referees decide a lot",
+      "p": [
+        "Two of the three criteria depend partly on them. Choose people who taught or supervised you closely over a famous name who hardly knows you. Send them your statement, your transcript and the deadline, and ask them to compare you with other students they have taught."
+      ]
+    },
+    {
+      "h": "The costs before and after",
+      "ul": [
+        "The application fee is £75 for each course.",
+        "Oxford puts living costs at £1,475 to £2,175 a month for 2027-28. The scholarship pays at least the national doctoral rate for one person.",
+        "Many colleges add their own money. You are considered for those awards too, so a partial college scholarship can arrive instead."
+      ]
+    },
+    {
+      "h": "If you do not win",
+      "p": [
+        "Only one application goes in, but it can win several scholarships. Look at [Rhodes]({{root}}routes/rhodes-scholarship/) and [Weidenfeld-Hoffmann]({{root}}routes/oxford-weidenfeld-hoffmann-scholarships/), which ask for more than the course application, and at your own country's awards for study in the UK."
+      ]
+    }
+  ],
   "watch_out": [
     "It is highly competitive: Oxford says most scholars have at least a first-class degree or equivalent, such as a GPA of 3.7 out of 4.",
     "A course's final January deadline counts, but applying by an earlier deadline can bring an earlier decision on your place.",
@@ -46,5 +98,5 @@
       "url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-social-data-science"
     }
   ],
-  "reviewed": "2026-10-19"
+  "reviewed": "2026-12-31"
 }

@@ -16,6 +16,81 @@
     "Submit the scholarship application form by the same deadline: 18 December 2026 for research periods 3 and 4 of 2027.",
     "Outcomes start from 26 February 2027; applicants outside Australia hear by 18 May 2027."
   ],
+  "sections": [
+    {
+      "h": "How Sydney ranks you",
+      "p": [
+        "Applicants are placed in order using marks and research experience. People starting their first PhD are considered before everyone else."
+      ],
+      "ul": [
+        "**Undergraduate average.** The mean of all your units, weighted by credit. Some faculties give third-year units more weight than second-year ones.",
+        "**First-class honours, or an equal.** For a degree from outside Australia that counts as equivalent, Sydney averages your second and third-year marks.",
+        "**A master's by research,** entered at 85 unless your transcript shows a higher thesis mark.",
+        "**A coursework master's** can stand in for honours if you averaged at least 80 and wrote a dissertation worth a quarter of a year or more.",
+        "**The world ranking** of the university that gave you the degree."
+      ]
+    },
+    {
+      "h": "Send marks, not only grades",
+      "p": [
+        "If your transcript shows letters or classes only, Sydney fills in a fixed mark for each one, and for the better grades it sits near the bottom of the range. Ask your university for a statement of numerical marks, and include the page that explains its grading scale."
+      ],
+      "table": {
+        "head": [
+          "Grade on your transcript",
+          "Mark Sydney enters"
+        ],
+        "rows": [
+          [
+            "High distinction level",
+            "85"
+          ],
+          [
+            "Distinction level",
+            "78.33"
+          ],
+          [
+            "Credit level",
+            "69.5"
+          ],
+          [
+            "Pass level",
+            "57"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Research that counts, and research that does not",
+      "table": {
+        "head": [
+          "Counts",
+          "Does not count"
+        ],
+        "rows": [
+          [
+            "A journal article in Scopus, Web of Science or the Australian ERA list",
+            "A paper that is submitted or under review"
+          ],
+          [
+            "A conference paper from a listed, refereed conference",
+            "Newspaper and magazine articles"
+          ],
+          [
+            "A book or book chapter with original work",
+            "Literature reviews, case studies and prizes"
+          ],
+          [
+            "A granted patent",
+            "Anything more than five years old"
+          ]
+        ]
+      },
+      "after": [
+        "An accepted paper counts if you attach the publisher's confirmation. Research jobs count only when they are on the scholarship form with a letter from the employer."
+      ]
+    }
+  ],
   "watch_out": [
     "The round for research periods 1 and 2 of 2027 closed on 11 September 2026; the round for periods 1 and 2 of 2028 closes on 10 September 2027.",
     "Admission and scholarship deadlines differ for domestic and international students."
@@ -30,8 +105,12 @@
     {
       "title": "University of Sydney: RTP scholarships for international students",
       "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"
+    },
+    {
+      "title": "University of Sydney: HDR scholarship selection process (PDF)",
+      "url": "https://www.sydney.edu.au/content/dam/corporate/documents/scholarships/rtp-scholarships-/hdr-selection-process.pdf"
     }
   ],
-  "reviewed": "2026-10-13",
+  "reviewed": "2026-12-31",
   "meta_title": "University of Sydney PhD scholarships 2027: stipend and deadlines"
 }

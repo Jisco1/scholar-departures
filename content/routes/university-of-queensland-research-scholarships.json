@@ -1,8 +1,8 @@
 {
   "summary": "The University of Queensland's Graduate Research School Scholarships, which include the Research Training Program, pay a living stipend and tuition for PhD, MPhil and research professional doctorate students, international and domestic.",
-  "meta_description": "University of Queensland Graduate Research School Scholarships: AUD 39,220 a year (2026), tuition and health cover. International round closes 19 October 2026.",
+  "meta_description": "University of Queensland Graduate Research School Scholarships: AUD 40,600 a year (2027), tuition and health cover. Next round closes 25 January 2027.",
   "covers": [
-    "A tax-free living stipend of AUD 39,220 a year (2026 rate), indexed each year.",
+    "A tax-free living stipend of AUD 40,600 a year (2027 rate), indexed each year.",
     "Tuition fees.",
     "Single Overseas Student Health Cover.",
     "Three and a half years of support, with the possibility of one extension."
@@ -14,10 +14,92 @@
   "how_to_apply": [
     "Find a supervisor whose expertise fits your proposed project.",
     "Submit an expression of interest for your program and complete its scholarship section; there is no separate scholarship application.",
-    "If your supervisor supports it, submit the full application by the round's closing date. The last international round closed on 19 October 2026."
+    "If your supervisor supports it, submit the full application by the round's closing date. In 2027 the rounds close on 25 January, 31 May and 4 October."
+  ],
+  "sections": [
+    {
+      "h": "The three rounds of 2027",
+      "table": {
+        "head": [
+          "Round closes",
+          "Results from",
+          "When you could start"
+        ],
+        "rows": [
+          [
+            "25 January 2027",
+            "6 April 2027",
+            "Research quarters 3 and 4 of 2027, or quarter 1 of 2028"
+          ],
+          [
+            "31 May 2027",
+            "10 August 2027",
+            "Research quarter 4 of 2027, or quarters 1 and 2 of 2028"
+          ],
+          [
+            "4 October 2027",
+            "14 December 2027",
+            "Research quarters 1, 2 and 3 of 2028"
+          ]
+        ]
+      },
+      "after": [
+        "All three are open to international and domestic applicants. If you live outside Australia, UQ may give you a later quarter so your visa has time to come through."
+      ]
+    },
+    {
+      "h": "How UQ marks an application",
+      "p": [
+        "Each part gets a mark out of five. This is how the parts you control are marked:"
+      ],
+      "table": {
+        "head": [
+          "Mark",
+          "Grade average on UQ's 7-point scale",
+          "Research or professional experience"
+        ],
+        "rows": [
+          [
+            "5",
+            "Above 6.4",
+            "More than 4 years"
+          ],
+          [
+            "4",
+            "Above 6.2",
+            "3 to 4 years"
+          ],
+          [
+            "3",
+            "Above 6.0",
+            "2 to 3 years"
+          ],
+          [
+            "2",
+            "Above 5.8",
+            "1 to 2 years"
+          ],
+          [
+            "1",
+            "Below 5.8",
+            "Up to 1 year"
+          ]
+        ]
+      },
+      "after": [
+        "Experience, publications and awards are optional extras. Two or more publications with you as lead author earn full marks for research output. The panel also marks the university that gave your degree, your referees' reports, the project itself, and the advisers and equipment behind it."
+      ]
+    },
+    {
+      "h": "What pushes you into the next round",
+      "p": [
+        "Your expression of interest and your full application must both be in by the closing date, with every document, your principal advisor's support and the school's endorsement. If one of those is missing, UQ moves you to the next round.",
+        "Aim to send the full application at least two weeks early, because the advisor and the school both need time to approve it. If your final results are still pending, apply with the transcript you have and add the complete one later."
+      ]
+    }
   ],
   "watch_out": [
-    "This round is for a start in research quarter 4 of 2027 or early 2028; outcomes are sent from 22 February 2027 and acceptances are due by 31 March 2027.",
+    "The January round is for a start in research quarter 3 or 4 of 2027, or quarter 1 of 2028, with results from 6 April 2027. Results of the May round come from 10 August, and of the October round from 14 December.",
     "Expressions of interest are accepted all year, but scholarships are only assessed within the round dates."
   ],
   "related": [
@@ -30,8 +112,12 @@
     {
       "title": "University of Queensland: Graduate Research School Scholarships",
       "url": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp"
+    },
+    {
+      "title": "UQ: HDR scholarship selection rubric (PDF)",
+      "url": "https://scholarships.uq.edu.au/sites/default/files/2025-09/HDR-Scholarship-Selection-Rubric.pdf"
     }
   ],
-  "reviewed": "2026-10-27",
+  "reviewed": "2026-12-31",
   "meta_title": "University of Queensland PhD scholarships: stipend and deadlines"
 }

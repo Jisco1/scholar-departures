@@ -1,7 +1,7 @@
 {
-  "summary": "Europa-Universität Flensburg's Sustainable Energy and Development master's (SEDev) is one of DAAD's development-related courses for engineers from developing countries. DAAD scholarship applications go straight to Flensburg. The scholarship round for the batch that starts in 2027 closed on 31 August 2026; self-funded applications close on 30 November 2026.",
+  "summary": "Europa-Universität Flensburg's Sustainable Energy and Development master's (SEDev) is one of DAAD's development-related courses for engineers from developing countries. DAAD scholarship applications go straight to Flensburg. The round for 2027 has closed, and applications for the 2028 intake open in May 2027.",
   "meta_title": "Flensburg SEDev: DAAD EPOS master's in sustainable energy",
-  "meta_description": "Flensburg's Sustainable Energy and Development master's takes DAAD EPOS scholars: engineers with two years' work experience. The 2027 DAAD round has closed.",
+  "meta_description": "Flensburg's Sustainable Energy and Development master's takes DAAD scholars: engineers with two years' work experience. The next applications open in May 2027.",
   "covers": [
     "A DAAD scholarship, subject to DAAD approving the funds. Our DAAD page explains what DAAD development scholarships pay."
   ],
@@ -20,8 +20,74 @@
     "Send one PDF with a Europass CV, your bachelor's certificate with translation, transcripts, a motivation letter of about 1,000 words, proof of two years' work, two signed recommendations (professional and academic) and your English test.",
     "DAAD applicants are interviewed between December and January, and Flensburg decides with DAAD."
   ],
+  "sections": [
+    {
+      "h": "The year, from form to answer",
+      "table": {
+        "head": [
+          "Step",
+          "DAAD scholarship",
+          "Paying yourself"
+        ],
+        "rows": [
+          [
+            "Form opens",
+            "May 2027",
+            "May 2027"
+          ],
+          [
+            "Last round's deadline",
+            "31 August 2026",
+            "30 November 2026"
+          ],
+          [
+            "Online interview",
+            "December to January",
+            "End of February to early March"
+          ],
+          [
+            "Answer",
+            "End of January or early February",
+            "End of March or early April"
+          ]
+        ]
+      },
+      "after": [
+        "The round that opens in May 2027 is for the group that starts in 2028. Its closing dates will be on Flensburg's deadlines page."
+      ]
+    },
+    {
+      "h": "Small things that get an application refused",
+      "ul": [
+        "A digital signature on the DAAD form. It has to be signed by hand.",
+        "Papers in the wrong order, or in more than one PDF. The limit is 10 MB.",
+        "A work letter without letterhead, stamp, date and original signature.",
+        "Internships counted as work experience.",
+        "The wrong file name. It is built from your nationality, date of birth and initials."
+      ]
+    },
+    {
+      "h": "Use January to April",
+      "p": [
+        "Two papers take longest: the letters from employers and the certified copies. Ask former employers now, since a company that has closed or changed its name cannot be hurried in August.",
+        "Then book the English test. You need 80 in TOEFL iBT, or 6 in every part of IELTS, so one weak part can mean taking it again."
+      ]
+    },
+    {
+      "h": "A letter of 1,000 words about your job",
+      "p": [
+        "Flensburg wants the letter tied to what you do now. Describe one energy problem from your work: a mini-grid that fails, a factory with a high bill, a village the line does not reach. Say what you could not solve with the training you have. Then name the parts of the course that would help."
+      ]
+    },
+    {
+      "h": "Two years in Germany",
+      "p": [
+        "The course starts with a pre-semester in September, where engineers catch up on economics. The main part follows in March, and the degree ends in August of the second year after you arrive. Other DAAD courses for working professionals are on [our DAAD page]({{root}}routes/daad-scholarships/)."
+      ]
+    }
+  ],
   "watch_out": [
-    "The DAAD deadline for the 2027–2029 batch (pre-semester from 1 September 2027, course from 1 March 2028) was 31 August 2026. Watch the page for the next round.",
+    "The DAAD deadline for the last round was 31 August 2026 and the one for self-funded applicants 30 November 2026. The dates for the 2028 intake are not published yet.",
     "A four-year engineering degree meets the 3.5-year rule. A three-year one doesn't.",
     "Book IELTS or TOEFL early: Flensburg does not accept medium-of-instruction letters."
   ],
@@ -47,7 +113,7 @@
   "faq": [
     {
       "q": "Is the Flensburg SEDev DAAD round open?",
-      "a": "No. The round for the 2027–2029 batch closed on 31 August 2026, and the next round has not been announced."
+      "a": "No. The last round closed on 31 August 2026. Applications for the 2028 intake open in May 2027."
     },
     {
       "q": "Who can apply to SEDev with DAAD funding?",
@@ -74,5 +140,5 @@
       "url": "https://www.uni-flensburg.de/sedev/admission/deadlines"
     }
   ],
-  "reviewed": "2026-11-07"
+  "reviewed": "2026-12-31"
 }

@@ -20,6 +20,67 @@
     "Apply online on the Study in Korea site during the application window (12–25 February in 2026).",
     "Pass the first screening, then university admission; you are selected only if a university admits you."
   ],
+  "sections": [
+    {
+      "h": "How the two tracks differ",
+      "table": {
+        "head": [
+          "",
+          "Embassy track",
+          "University track"
+        ],
+        "rows": [
+          [
+            "Where you apply",
+            "The Korean embassy in your country",
+            "One of the universities NIIED has chosen"
+          ],
+          [
+            "How many universities",
+            "Up to three, at least one of them regional",
+            "One"
+          ],
+          [
+            "First round",
+            "The embassy picks its candidates",
+            "The university picks its candidates"
+          ],
+          [
+            "Second round",
+            "NIIED reviews them",
+            "NIIED reviews them"
+          ],
+          [
+            "Third round",
+            "Your universities decide on admission",
+            "Not needed, as the university has already chosen you"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Which one to choose",
+      "p": [
+        "Take the embassy track if you want more than one university to look at you, or if your country has a good number of places. Take the university track if one department is clearly right for you, above all if a professor there already knows your work.",
+        "On the embassy track you can pass two rounds and still lose if no university admits you, so choose three you would really get into."
+      ]
+    },
+    {
+      "h": "Who is not eligible",
+      "ul": [
+        "Anyone who finished high school in Korea, or has already taken a bachelor's, master's or doctorate there.",
+        "Anyone aged 40 or over on 1 September of the year they start. University professors from countries that receive development aid can apply until 45.",
+        "Anyone whose average is below 80% in the last degree."
+      ]
+    },
+    {
+      "h": "The Korean language year",
+      "p": [
+        "Most scholars spend the first year learning Korean, on top of the length of the degree, and must reach the level their university sets. Korean ability is measured with TOPIK, so a TOPIK certificate you already hold strengthens the file.",
+        "Tell your family and employer now that a master's means about three years in Korea and a doctorate about four."
+      ]
+    }
+  ],
   "watch_out": [
     "You can apply on one track only; applying on both disqualifies you.",
     "Each country has its own quota, so the number of places differs from country to country.",
@@ -45,6 +106,6 @@
       "url": "https://www.studyinkorea.go.kr/in/plan/scholarship.do"
     }
   ],
-  "reviewed": "2026-10-11",
+  "reviewed": "2026-12-31",
   "meta_title": "Global Korea Scholarship (GKS) for graduates: eligibility and dates"
 }

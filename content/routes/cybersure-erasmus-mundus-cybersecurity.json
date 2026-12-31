@@ -23,6 +23,53 @@
     "Make sure your English test results reach the admissions office by 18 January 2027.",
     "Consortium universities evaluate the applications, and results come in March 2027."
   ],
+  "sections": [
+    {
+      "h": "You pass two gates before anyone reads your letter",
+      "p": [
+        "CYBERSURE first checks how relevant your degree is and how good your marks are. Only applications that pass both are looked at further. After that come:"
+      ],
+      "ul": [
+        "Your motivation letter and video.",
+        "Two academic or professional letters.",
+        "Internships, projects and work in IT or security. They are not required, but they strengthen the file."
+      ],
+      "after": [
+        "If your degree is in a neighbouring field such as electronics or mathematics, make the computing courses easy to see. List their names, credits and content in the course descriptions."
+      ]
+    },
+    {
+      "h": "The minute and the 500 words",
+      "p": [
+        "The video lasts one minute at most. The letter stops at 500 words, and anything beyond is not read. Both should answer the same two questions: what you want to do in security, and which second-year specialisation you want and why.",
+        "Put the video link in its own PDF, as instructed, and test it in a private browser window."
+      ]
+    },
+    {
+      "h": "Rank all six specialisations",
+      "p": [
+        "You are asked to put the six second-year universities in order. The programme advises ranking every one of them, because it cannot promise your first choice. Read what each one teaches in the second year before you order them."
+      ]
+    },
+    {
+      "h": "English results by 18 January",
+      "p": [
+        "All parts of the score must come from one test on one day. Combined scores such as TOEFL MyBest are refused, and there are no exceptions to the minimums. If your test is after New Year, book the earliest date you can and choose one that sends results fast."
+      ]
+    },
+    {
+      "h": "Check your country first",
+      "p": [
+        "Some countries need extra documents, and these can take weeks. Look at the country list on the admission page before you do anything else. After results, selected students post certified paper copies by 15 August 2027, and the offer is withdrawn if they do not arrive or do not match."
+      ]
+    },
+    {
+      "h": "If the answer is no",
+      "p": [
+        "You have 21 days to ask for a correction if you think a mistake was made. You cannot add documents, and scholarship decisions cannot be appealed."
+      ]
+    }
+  ],
   "watch_out": [
     "The motivation video is one minute and 100 MB at most, with its link in a separate PDF.",
     "The motivation letter is capped at 500 words; anything beyond is not read.",
@@ -83,7 +130,11 @@
     {
       "title": "CYBERSURE: Scholarships and fees",
       "url": "https://www.cybersure-master.eu/scholarships-and-fees"
+    },
+    {
+      "title": "CYBERSURE: questions and answers",
+      "url": "https://www.cybersure-master.eu/faq"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

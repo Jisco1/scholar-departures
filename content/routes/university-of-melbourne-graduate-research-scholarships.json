@@ -17,6 +17,65 @@
     "You are considered automatically: no separate scholarship application is needed.",
     "You will be told within ten business days that a scholarship application has been added to your record; offers come around the same time as course offers."
   ],
+  "sections": [
+    {
+      "h": "What the award is worth",
+      "table": {
+        "head": [
+          "",
+          "Master's by research",
+          "Doctorate"
+        ],
+        "rows": [
+          [
+            "Living allowance a year",
+            "AUD 41,100",
+            "AUD 41,100"
+          ],
+          [
+            "How long it is paid",
+            "Up to 2 years",
+            "Up to 3.5 years"
+          ],
+          [
+            "Total at the 2027 rate",
+            "AUD 82,200",
+            "AUD 143,850"
+          ],
+          [
+            "Tuition covered",
+            "Up to 2 years",
+            "Up to 4 years"
+          ]
+        ]
+      },
+      "after": [
+        "In a doctorate, tuition is covered for six months longer than the living allowance. Plan to finish in three and a half years, or save for the last stretch."
+      ]
+    },
+    {
+      "h": "How the panels choose",
+      "p": [
+        "Panels in your field rank applicants on two things: your results in earlier degrees, and your potential as a researcher. The scholarships go down that list from the top.",
+        "Research potential is the part you can still improve. A thesis with a high mark, a paper, a research job or a clear and realistic proposal all show it. So does a supervisor at Melbourne who has read your plan and wants to take you on."
+      ]
+    },
+    {
+      "h": "Dates to pin down",
+      "ul": [
+        "Each faculty sets its own closing date, and you must have a complete course application in by then. That application is also your scholarship application.",
+        "If you need a visa, send it early. Leave at least two months for the assessment and the visa.",
+        "Offers of a place and of a scholarship are sent separately but arrive around the same time. An offer without a scholarship letter means you would pay fees, so wait for both."
+      ]
+    },
+    {
+      "h": "If you are already enrolled, or want to defer",
+      "p": [
+        "You can be considered again if you are enrolled without a scholarship, but the way to ask differs from faculty to faculty. Write to the graduate research office of yours.",
+        "Scholarships normally cannot be carried into the next year. If you may need to delay your start, ask before you accept."
+      ]
+    }
+  ],
   "watch_out": [
     "Closing dates are set by each faculty, so check the date for your course before you plan around it.",
     "The University of Melbourne charges no application fee for graduate research courses (coursework applicants pay AUD 154)."
@@ -37,6 +96,6 @@
       "url": "https://study.unimelb.edu.au/how-to-apply/fees/application-fee"
     }
   ],
-  "reviewed": "2026-10-13",
+  "reviewed": "2026-12-31",
   "meta_title": "University of Melbourne PhD scholarships: stipend and how to apply"
 }

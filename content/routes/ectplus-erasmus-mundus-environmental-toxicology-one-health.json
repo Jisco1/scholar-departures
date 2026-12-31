@@ -23,6 +23,104 @@
     "Some candidates are interviewed online; final scholarship decisions come on 9 April 2027.",
     "Self-funded applications (Steps 2B and 2C) close on 15 May 2027."
   ],
+  "sections": [
+    {
+      "h": "How the board scores you",
+      "table": {
+        "head": [
+          "Criterion",
+          "Weight"
+        ],
+        "rows": [
+          [
+            "Studies and academic merit: degree, transcript, CV, experience",
+            "40%"
+          ],
+          [
+            "Motivation and a study plan that fits together",
+            "20%"
+          ],
+          [
+            "Chances of success, including a PhD or research job afterwards",
+            "20%"
+          ],
+          [
+            "Recommendation letters",
+            "10%"
+          ],
+          [
+            "Other merits such as volunteering and extra training",
+            "10%"
+          ]
+        ]
+      },
+      "after": [
+        "The study plan is worth as much as a quarter of your grades and more. Name the semesters and universities you want and the research topic they lead to, and make sure the topic matches what you studied before."
+      ]
+    },
+    {
+      "h": "What a good letter looks like here",
+      "p": [
+        "The board asks for letters that are individual, informative, short and written for this master's. A general letter that says you are hard-working earns little of the 10%. Referees are invited online and only letters that arrive before the board meets count, so name people who answer email quickly."
+      ]
+    },
+    {
+      "h": "Fees if you are not funded",
+      "table": {
+        "head": [
+          "Student",
+          "Fee a year"
+        ],
+        "rows": [
+          [
+            "From outside the EU, Iceland, Liechtenstein and Norway",
+            "€9,000"
+          ],
+          [
+            "From those countries",
+            "€4,500"
+          ]
+        ]
+      },
+      "after": [
+        "It covers tuition, insurance, excursions and fieldwork at the universities on your path. Partial waivers exist for students in financial difficulty who do not have the Erasmus Mundus scholarship."
+      ]
+    },
+    {
+      "h": "Dates to hold",
+      "table": {
+        "head": [
+          "Date",
+          "Step"
+        ],
+        "rows": [
+          [
+            "15 January 2027",
+            "Eligibility documents in"
+          ],
+          [
+            "1 February",
+            "You learn if you are eligible"
+          ],
+          [
+            "1 March",
+            "Scholarship application in"
+          ],
+          [
+            "9 April",
+            "Final scholarship decisions"
+          ],
+          [
+            "15 May",
+            "Self-funded applications close"
+          ]
+        ]
+      },
+      "after": [
+        "Missing the January step closes the scholarship route, even though the scholarship form itself is due in March."
+      ]
+    }
+  ],
   "watch_out": [
     "Only references received before the selection board meets count towards your score.",
     "State your nationality with a passport copy, especially if you hold more than one.",
@@ -81,7 +179,15 @@
     {
       "title": "ECT+ One Health: Application",
       "url": "https://www.ectplus.eu/application-enrolment/application/"
+    },
+    {
+      "title": "ECT+: selection criteria",
+      "url": "https://www.ectplus.eu/application-enrolment/selection/"
+    },
+    {
+      "title": "ECT+: fees",
+      "url": "https://www.ectplus.eu/application-enrolment/fees/"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

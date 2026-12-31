@@ -10,7 +10,7 @@
   ],
   "eligibility": [
     "A national of one of the 52 countries on TaiwanICDF's 2027 list, across Africa, Asia and the Pacific, Latin America, the Caribbean and Europe.",
-    "Bachelor's programmes are open to fewer countries than master's and PhD programmes.",
+    "Bachelor's programmes are only for citizens of the eleven countries on the list that have diplomatic relations with Taiwan.",
     "You must meet the chosen university's own admission rules, including its English requirement; there is no single test and no general age limit.",
     "Students finishing a degree can apply but must show the completed degree by 31 July 2027."
   ],
@@ -19,6 +19,93 @@
     "Submit the TaiwanICDF online scholarship application between 1 December 2026 and 15 March 2027.",
     "Apply separately to the university by its own deadline (between 28 January and 31 March 2027, Taiwan time).",
     "Follow the Taiwan embassy or representative office's instructions for documents; the scholarship is confirmed only by TaiwanICDF's acceptance letter."
+  ],
+  "sections": [
+    {
+      "h": "The 52 countries",
+      "table": {
+        "head": [
+          "Region",
+          "Countries"
+        ],
+        "rows": [
+          [
+            "Africa",
+            "Côte d'Ivoire, Djibouti, Eswatini*, Ethiopia, Kenya, Senegal, Somaliland, South Africa, Tanzania, Uganda"
+          ],
+          [
+            "Asia and the Pacific",
+            "Fiji, India, Indonesia, Laos, Malaysia, Marshall Islands*, Myanmar, Palau*, Philippines, Sri Lanka, Thailand, Timor-Leste, Tuvalu*, Vietnam"
+          ],
+          [
+            "Latin America and the Caribbean",
+            "Argentina, Belize*, Bolivia, Brazil, Colombia, Ecuador, Guatemala*, Haiti*, Mexico, Paraguay*, Peru, Saint Kitts and Nevis*, Saint Lucia*, Saint Vincent and the Grenadines*, Uruguay"
+          ],
+          [
+            "Europe",
+            "Albania, Bosnia and Herzegovina, Hungary, Kosovo, Latvia, Montenegro, North Macedonia, Poland, Serbia"
+          ],
+          [
+            "Other",
+            "Jordan, Mongolia, Russia, Türkiye"
+          ]
+        ]
+      },
+      "after": [
+        "* Bachelor's degrees are only for these eleven countries, which have diplomatic relations with Taiwan. Everyone else can choose a master's or a PhD."
+      ]
+    },
+    {
+      "h": "Two applications for one place",
+      "table": {
+        "head": [
+          "",
+          "TaiwanICDF",
+          "The university"
+        ],
+        "rows": [
+          [
+            "Closes",
+            "15 March 2027",
+            "Its own date, from 28 January to 31 March 2027"
+          ],
+          [
+            "Decides on",
+            "The scholarship",
+            "Admission"
+          ],
+          [
+            "May also ask for",
+            "Papers or an interview at Taiwan's office for your country",
+            "English test, references, portfolio, interview"
+          ]
+        ]
+      },
+      "after": [
+        "Some universities close six weeks before the scholarship does. Look up yours first."
+      ]
+    },
+    {
+      "h": "What to put in the statement",
+      "ul": [
+        "One problem you met in your work or studies, and your part in it.",
+        "What you could not do about it with what you know now.",
+        "The courses in this programme that would teach you.",
+        "The kind of employer you would go back to, and the first thing you would do there."
+      ]
+    },
+    {
+      "h": "Money to bring",
+      "p": [
+        "Set aside money for documents, translations and the visa, and for your first weeks, because the first allowance comes after you arrive. Ask the university whether it wants a dormitory deposit. Nothing is paid for a husband, wife or children."
+      ]
+    },
+    {
+      "h": "If your country is not listed",
+      "p": [
+        "Look at scholarships in the region that take many nationalities, such as [KAIST]({{root}}routes/kaist-scholarship/) and the [Global Korea Scholarship]({{root}}routes/global-korea-scholarship-graduate/) in South Korea, or [MEXT]({{root}}routes/mext-japanese-government-scholarship/) in Japan."
+      ]
+    }
   ],
   "watch_out": [
     "University admission does not guarantee the scholarship, and the two applications are judged separately.",
@@ -74,7 +161,11 @@
     {
       "title": "TaiwanICDF: Apply now",
       "url": "https://www.icdf.org.tw/wSite/ct?xItem=69338&ctNode=31566&mp=2"
+    },
+    {
+      "title": "TaiwanICDF: 2027 scholarship guidebook (PDF)",
+      "url": "https://www.icdf.org.tw/wSite/DownloadFile?type=attach&file=f1798450101672.pdf&realname=2027+TaiwanICDF+Scholarship+Application+Guidebook_v3.pdf"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

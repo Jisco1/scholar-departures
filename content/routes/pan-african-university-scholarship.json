@@ -16,6 +16,97 @@
     "Apply online with certified transcripts, a passport or national ID, a CV and lecturers' recommendation letters.",
     "Shortlisted candidates may sit a written or oral examination."
   ],
+  "sections": [
+    {
+      "h": "Where you would study, and what",
+      "p": [
+        "These were the programmes in the 2026 call:"
+      ],
+      "table": {
+        "head": [
+          "Institute",
+          "Country",
+          "Programmes"
+        ],
+        "rows": [
+          [
+            "Life and Earth Sciences, University of Ibadan",
+            "Nigeria",
+            "Geosciences, reproductive health, plant breeding, environmental management, medicinal plants, sports management, avian medicine, veterinary vaccines"
+          ],
+          [
+            "Governance, Humanities and Social Sciences, Yaoundé II and Buea",
+            "Cameroon",
+            "Governance and regional integration, conference interpreting, translation, transborder languages"
+          ],
+          [
+            "Water and Energy Sciences, University of Tlemcen",
+            "Algeria",
+            "Water, energy and climate change, each in engineering or policy, plus a PhD"
+          ],
+          [
+            "Basic Sciences, Technology and Innovation, Jomo Kenyatta University",
+            "Kenya",
+            "Took no new students in 2026"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What to upload",
+      "table": {
+        "head": [
+          "Document",
+          "Master's",
+          "PhD"
+        ],
+        "rows": [
+          [
+            "Letters",
+            "One, from a university lecturer",
+            "Two, from professors"
+          ],
+          [
+            "Referees",
+            "Names of three lecturers",
+            "Names of three lecturers"
+          ],
+          [
+            "Research plan",
+            "Not asked for",
+            "A concept note of 3 to 4 pages"
+          ],
+          [
+            "Transcripts",
+            "University and high school, certified",
+            "Certified certificates and transcripts"
+          ],
+          [
+            "Also",
+            "ID page, passport photo, detailed CV",
+            "ID page, passport photo, detailed CV"
+          ]
+        ]
+      },
+      "after": [
+        "Each of the three referees needs an email address and a WhatsApp number. The call marks this as mandatory, so ask your lecturers before you start."
+      ]
+    },
+    {
+      "h": "Writing the PhD concept note",
+      "p": [
+        "Give it a working title, your research questions, your objectives and why the work matters. Three to four pages is the limit. Tie it to a problem the African Union cares about, such as water, food, health, energy or how countries trade and govern together."
+      ]
+    },
+    {
+      "h": "Questions people ask late",
+      "ul": [
+        "**Can the diaspora apply?** Yes, the call invites Africans on the continent and in the diaspora.",
+        "**Do I need two languages?** Only for conference interpreting and translation, which ask for excellent command of at least two African Union languages: Arabic, English, French, Portuguese, Kiswahili or Spanish.",
+        "**Is there an exam?** There can be. Shortlisted candidates may be called for a written or oral one."
+      ]
+    }
+  ],
   "watch_out": [
     "Applications after the deadline are not considered.",
     "Not every institute admits every year; in 2026 one institute took no new students.",
@@ -37,6 +128,6 @@
       "url": "https://pau-au.africa/fileadmin/Calls_for_Scholarships/2026_call_eng.pdf"
     }
   ],
-  "reviewed": "2026-10-11",
+  "reviewed": "2026-12-31",
   "meta_title": "Pan African University scholarship: eligibility, age limits, call"
 }

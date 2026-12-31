@@ -23,6 +23,71 @@
     "Selection weighs your record, your motivation as shown in the video, and your letters.",
     "Results are announced by early April 2027."
   ],
+  "sections": [
+    {
+      "h": "Where the 100 points go",
+      "table": {
+        "head": [
+          "Criterion",
+          "Points"
+        ],
+        "rows": [
+          [
+            "Academic excellence",
+            "40"
+          ],
+          [
+            "How well your background fits",
+            "15"
+          ],
+          [
+            "Quality of the university that gave your degree",
+            "15"
+          ],
+          [
+            "Motivation, judged from your video",
+            "10"
+          ],
+          [
+            "Relevant work experience",
+            "9"
+          ],
+          [
+            "Letters of recommendation",
+            "8"
+          ],
+          [
+            "Extra languages, or English above the minimum",
+            "3"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Your minute on camera",
+      "p": [
+        "The video must be shorter than one minute, in English, as an MP4 file. In that time say who you are, why the human body in space or extreme places interests you, and one skill or experience that proves it.",
+        "Write about 130 words and practise until you can say them without reading. Good light and clear sound matter more than an expensive camera. It is worth 10 points, more than the letters."
+      ]
+    },
+    {
+      "h": "Paperwork that causes refusals",
+      "ul": [
+        "English certificates more than three years old. A certificate from your university saying you were taught in English is accepted instead.",
+        "Proof of residence that is not dated in the last 12 months, or without your name and postal address. A utility bill or a letter from your employer or university works.",
+        "Documents in another language without a certified translation and a copy of the original.",
+        "Two letters from the same side. One must be academic, and the other can come from an employer or internship supervisor.",
+        "An incomplete file. SpaceMed rejects it."
+      ]
+    },
+    {
+      "h": "Money if you win, and if you do not",
+      "p": [
+        "Winners pay no fees and get €1,400 a month for two years. Flights, visas and rent in Caen, Berlin and Ljubljana come out of that.",
+        "Without the scholarship, fees for the 2026 intake were €5,000 a year. They include health, liability, accident and assistance insurance, and they can change from year to year."
+      ]
+    }
+  ],
   "watch_out": [
     "Admission and the scholarship are separate; you may be offered a self-funded place.",
     "SpaceMed adds no money beyond the scholarship for living costs.",
@@ -81,7 +146,11 @@
     {
       "title": "SpaceMed: Scholarships",
       "url": "https://space-med.eu/apply-to-spacemed/scholarships"
+    },
+    {
+      "title": "SpaceMed: tuition fees",
+      "url": "https://space-med.eu/apply-to-spacemed/tuition-fees"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

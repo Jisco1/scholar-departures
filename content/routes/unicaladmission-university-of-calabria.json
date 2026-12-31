@@ -15,6 +15,80 @@
     "Wait for the 2027/28 call, which the university expects to publish on its UnicalAdmission page in January 2027.",
     "Register on the university's ESSE3 portal and follow the call's steps. Questions go to unicaladmission@unical.it."
   ],
+  "sections": [
+    {
+      "h": "Two steps, then two lists",
+      "ul": [
+        "**CV and documents.** A committee in the department reads your degree, marks and CV, and invites at least twice as many people as there are places.",
+        "**Online interview.** It is held in the language of the course and covers your subject and your English or Italian. You cannot be admitted without it.",
+        "**Ranking.** Each course has one list for places with a scholarship and one for places without. In a tie, the younger candidate wins."
+      ]
+    },
+    {
+      "h": "The income rule",
+      "p": [
+        "For a scholarship place, your household had to be under these yearly limits in the last call. People above them could apply only for places without a scholarship."
+      ],
+      "table": {
+        "head": [
+          "Household",
+          "Income below"
+        ],
+        "rows": [
+          [
+            "You, living independently",
+            "€26,500"
+          ],
+          [
+            "Two people",
+            "€41,500"
+          ],
+          [
+            "Three people or more",
+            "€54,000"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Where the scholarships are",
+      "p": [
+        "Most were on courses taught in English, usually nine on each: finance and insurance, health biotechnology, physics, civil and environmental engineering, telecommunications, and others. Courses taught in Italian mostly had one. Applying to an English-taught course gives you better odds, unless your Italian is good and few people compete for that single place."
+      ]
+    },
+    {
+      "h": "What you pay",
+      "table": {
+        "head": [
+          "When",
+          "Cost"
+        ],
+        "rows": [
+          [
+            "To apply",
+            "€10"
+          ],
+          [
+            "To enrol with a scholarship",
+            "€18.75"
+          ],
+          [
+            "To enrol without one",
+            "€1,000 a year in tuition"
+          ]
+        ]
+      },
+      "after": [
+        "Even without the scholarship, €1,000 a year is among the lower fees in Europe."
+      ]
+    },
+    {
+      "h": "Keeping the scholarship",
+      "p": [
+        "You need at least 30 credits by 10 August of your first year, and you must apply again that summer for the second. The allowance is paid after you arrive and finish enrolling in person, so bring money for the first weeks. The last call closed on 30 March 2026."
+      ]
+    }
+  ],
   "watch_out": [
     "The 2027/28 call is not out yet, so dates, the number of scholarships and the amounts could change.",
     "Only courses with places reserved for international students take part, so check your course is on the call's list."
@@ -57,7 +131,11 @@
     {
       "title": "University of Calabria: UnicalAdmission",
       "url": "https://unical.it/internazionale/intenational-students/unical-admission/"
+    },
+    {
+      "title": "University of Calabria: UnicalAdmission call for master's 2026-27 (PDF)",
+      "url": "https://www.unical.it/media/medias/2026/Bando_Unicaladmission_Lauree_Magistrali_aa_26-27_ING.pdf"
     }
   ],
-  "reviewed": "2026-11-01"
+  "reviewed": "2026-12-31"
 }

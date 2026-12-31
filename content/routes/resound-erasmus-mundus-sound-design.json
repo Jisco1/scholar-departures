@@ -23,6 +23,60 @@
     "The best-scoring applicants are invited to an online interview.",
     "Selection weighs your academic record, motivation, portfolio and English."
   ],
+  "sections": [
+    {
+      "h": "Choosing three pieces",
+      "p": [
+        "The team listens to 10 to 15 minutes for each applicant. Put your strongest work first and pick pieces that differ from each other, for example a scene you scored, a field recording and something interactive.",
+        "Under each one, write what your role was, what you wanted to achieve and what you would improve now. If three people made a film and you did the dialogue edit, say exactly that."
+      ]
+    },
+    {
+      "h": "No sound degree?",
+      "p": [
+        "You do not have to have studied sound. A bachelor's in music, film or media is the usual base, and other degrees are considered with experience. There is no age limit, and it does not matter how long ago you graduated. If you do not have a portfolio, you can make one for this application."
+      ]
+    },
+    {
+      "h": "1,000 characters",
+      "p": [
+        "That is about 160 words for the motivation letter. One idea is enough: the kind of sound work you want to do, and why you need these three schools to get there."
+      ]
+    },
+    {
+      "h": "Dates and what follows",
+      "table": {
+        "head": [
+          "When",
+          "What"
+        ],
+        "rows": [
+          [
+            "12 January 2027",
+            "Applications close"
+          ],
+          [
+            "March",
+            "Online interviews, with at least a week's notice"
+          ],
+          [
+            "By the end of April",
+            "Offers"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Practical things that catch people",
+      "ul": [
+        "Your passport must run until 31 August 2029 or later. You can apply with the old one and send the new one.",
+        "Copies need a stamp, a signature and the date of certification.",
+        "If your town does not issue residence certificates, a signed and stamped letter from your employer or school is accepted.",
+        "You pay your own way to Dublin. The scholarship starts once you are there and registered.",
+        "Portugal needs its own visa, and Lithuania may too."
+      ]
+    }
+  ],
   "watch_out": [
     "The motivation letter is short: 1,000 characters at most.",
     "The portfolio holds no more than three examples, each with a paragraph explaining your role.",
@@ -78,7 +132,11 @@
     {
       "title": "ReSound: Home",
       "url": "https://resound-ma.eu/"
+    },
+    {
+      "title": "ReSound: questions and answers",
+      "url": "https://resound-ma.eu/faq/"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

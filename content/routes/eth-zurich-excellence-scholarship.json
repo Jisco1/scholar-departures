@@ -22,6 +22,68 @@
     "Name two professors as referees if your programme does not already require recommendation letters; they submit letters directly.",
     "Submit between 1 and 30 November 2026 (11:59 pm Swiss time) for a start in autumn 2027. Decisions are communicated by the end of March."
   ],
+  "sections": [
+    {
+      "h": "The pre-proposal",
+      "p": [
+        "This is a plan for a possible master's thesis, in no more than 500 words without the references. ETH uses it to see whether you can think through a research problem on your own. You are not tied to the topic later. It suggests this order:"
+      ],
+      "table": {
+        "head": [
+          "Part",
+          "What to write"
+        ],
+        "rows": [
+          [
+            "Title and introduction",
+            "The subject, its context and why it matters"
+          ],
+          [
+            "Objectives",
+            "The main research question"
+          ],
+          [
+            "Methods",
+            "Lab work, models, fieldwork, data and software you would use"
+          ],
+          [
+            "Background",
+            "Key work by others, and anything you have done yourself"
+          ],
+          [
+            "Timetable",
+            "Milestones that fit in 4 to 6 months"
+          ],
+          [
+            "References",
+            "Papers you cite, in a proper citation style"
+          ]
+        ]
+      },
+      "after": [
+        "Write it yourself and reference everything you borrow. Plagiarism disqualifies the whole application."
+      ]
+    },
+    {
+      "h": "Referees and interview",
+      "p": [
+        "Two professors have to send letters on signed, headed paper within the time ETH gives them, which is short. If a letter does not arrive, the application is rejected, so ask in October and tell them when you will submit.",
+        "ETH may then call you for an interview by phone or video with one of its professors or scientists. Expect questions about your pre-proposal: why this method, what could go wrong, what you would do with half the time."
+      ]
+    },
+    {
+      "h": "Who makes the decision",
+      "p": [
+        "The admissions committee of the master's programme you chose evaluates your application, and the Rector of ETH makes the final decision. Show that you know what that programme teaches and why your thesis idea belongs there. The number of awards depends on the money available each year."
+      ]
+    },
+    {
+      "h": "Living on the scholarship",
+      "p": [
+        "From autumn 2027 it pays CHF 13,500 a semester, which is CHF 2,250 a month, with tuition waived. Students from abroad may also work up to 15 hours a week during the semester, and as much as they like in the breaks, once they have a work permit. Teaching assistant jobs at ETH are one way to do that."
+      ]
+    }
+  ],
   "watch_out": [
     "The ESOP window closes on 30 November, two weeks before ETH's regular master's deadline of mid-December. Apply in November to be considered for the scholarship.",
     "Being in the top 10% is necessary but not sufficient; the thesis pre-proposal and references carry real weight.",
@@ -37,7 +99,11 @@
     {
       "title": "ETH Zürich: Excellence Scholarship & Opportunity Programme",
       "url": "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html"
+    },
+    {
+      "title": "ETH Zurich: pre-proposal guidelines (PDF)",
+      "url": "https://ethz.ch/content/dam/ethz/main/education/finanzielles/files-en/guidelines_preproposal.pdf"
     }
   ],
-  "reviewed": "2026-09-24"
+  "reviewed": "2026-12-31"
 }

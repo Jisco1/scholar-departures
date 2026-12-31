@@ -4,7 +4,7 @@
   "meta_description": "Rhodes Scholarships pay Oxford fees, a living stipend, flights and visa costs for postgraduate study. Eligibility by constituency and how to apply.",
   "covers": [
     "University of Oxford course fees, and the Oxford application fee.",
-    "A stipend of £20,400 a year (£1,700 a month) at the 2025–26 rate.",
+    "A stipend of £21,060 a year (£1,755 a month) at the 2026-27 rate.",
     "Student visa and Immigration Health Surcharge fees, and two economy flights: one to the UK at the start and one home at the end.",
     "A settling-in allowance on arrival. Funding runs for the length of your course, up to three years for a DPhil."
   ],
@@ -18,6 +18,62 @@
     "Choose an Oxford postgraduate course and apply through the Rhodes online system with a personal statement, academic statement, CV, transcripts and references.",
     "Shortlisted candidates are interviewed by the constituency's selection committee, usually in the autumn.",
     "Rhodes Scholars then apply to Oxford for their chosen course; the scholarship starts in October of the following year."
+  ],
+  "sections": [
+    {
+      "h": "What the selectors look for",
+      "table": {
+        "head": [
+          "Criterion",
+          "What it looks like in a person"
+        ],
+        "rows": [
+          [
+            "Academic excellence",
+            "Near the top of your class, on demanding courses, with curiosity beyond them"
+          ],
+          [
+            "Energy to use your talents",
+            "Real mastery of something outside class, such as sport, music, debate or theatre, above all in a team"
+          ],
+          [
+            "Character",
+            "Honesty, courage, and care for people with less power than you"
+          ],
+          [
+            "Leadership",
+            "Taking responsibility and wanting to change something that is wrong"
+          ]
+        ]
+      },
+      "after": [
+        "No one type of person wins. The selectors compare people on all four, so a perfect transcript with nothing beside it is a weak application."
+      ]
+    },
+    {
+      "h": "Grades and age",
+      "p": [
+        "You must meet the entry rules of the Oxford course you choose. Rhodes says a first-class degree, or a grade average of 3.70 out of 4.0 or higher, gives you a better chance of the place. Some constituencies set their own minimum.",
+        "The age limit also comes from your constituency, and it is applied strictly. A few constituencies can make an exception for someone who narrowly misses the limit because of a conflict."
+      ]
+    },
+    {
+      "h": "Your statements must be yours",
+      "p": [
+        "Write the personal and academic statements in your own voice. Rhodes does not allow AI to write the content or do the thinking for you. Read it aloud before you send it. If a friend would not recognise you in it, start again."
+      ]
+    },
+    {
+      "h": "Which degrees it pays for",
+      "ul": [
+        "A full-time master's, for its normal length.",
+        "A DPhil, for up to three years, after a separate approval once you are selected.",
+        "In rare cases a one-year master's followed by a DPhil, for up to four years in all."
+      ],
+      "after": [
+        "The scholarship cannot be deferred. If you win in one autumn, you start at Oxford the next October. The stipend is meant for one person and does not stretch to a partner or children."
+      ]
+    }
   ],
   "watch_out": [
     "Applications for the 2027 Rhodes Scholarship (starting October 2027) have closed. The round for 2028 entry opens in 2027, with dates set by each constituency.",
@@ -34,8 +90,16 @@
     {
       "title": "Rhodes House: The Rhodes Scholarship",
       "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/"
+    },
+    {
+      "title": "Rhodes House: selection criteria",
+      "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/selection-criteria/"
+    },
+    {
+      "title": "Rhodes House: questions and answers",
+      "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/faqs/"
     }
   ],
-  "reviewed": "2026-10-12",
+  "reviewed": "2026-12-31",
   "meta_title": "Rhodes Scholarship 2028: who can apply, what it pays and dates"
 }

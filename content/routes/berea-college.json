@@ -17,6 +17,64 @@
     "If admitted, pay the $2,200 enrolment deposit; Berea can adjust aid if this is a genuine hardship.",
     "Apply for your US student visa (F-1) with the I-20 Berea issues."
   ],
+  "sections": [
+    {
+      "h": "Your chances",
+      "p": [
+        "Berea admits about 40 new international students a year, sometimes fewer. Around 120 are on campus at any time, close to 10% of all students, and they come from more than 70 countries.",
+        "You can try more than once. Berea says many people do, and that a better English score can improve your chance the next year. You need a new application with all the documents each time."
+      ]
+    },
+    {
+      "h": "Test scores, in one place",
+      "table": {
+        "head": [
+          "Test",
+          "Lowest score accepted"
+        ],
+        "rows": [
+          [
+            "TOEFL iBT",
+            "68 (83 for nursing, with 26 in speaking)"
+          ],
+          [
+            "IELTS",
+            "6.0 overall, 5 in each part"
+          ],
+          [
+            "Duolingo",
+            "95"
+          ],
+          [
+            "SAT",
+            "980"
+          ],
+          [
+            "ACT",
+            "19"
+          ]
+        ]
+      },
+      "after": [
+        "Everyone needs one of these. Berea makes no exception for people who grew up speaking English or went to school in it."
+      ]
+    },
+    {
+      "h": "The one bill before you arrive",
+      "p": [
+        "If you are admitted, you pay a deposit of $2,200 before Berea issues the I-20 you need for your visa. For many families this is the hardest part. Berea has some aid towards it, depending on your circumstances, so ask as soon as you are admitted.",
+        "After that, tuition, housing, food and fees are covered, and wages from your campus job are for personal costs."
+      ]
+    },
+    {
+      "h": "Who cannot apply",
+      "ul": [
+        "Anyone who already has a bachelor's degree. Berea teaches only at that level.",
+        "People who want to start in spring. New international students arrive in the fall.",
+        "Students who have started university elsewhere can apply, but places usually go to people who have not had that chance yet."
+      ]
+    }
+  ],
   "watch_out": [
     "The international deadline (30 November) is earlier than many US regular deadlines.",
     "The Work Program is compulsory and part of the education; plan for 10–20 hours of work each week.",
@@ -36,8 +94,12 @@
     {
       "title": "Berea College: How to apply",
       "url": "https://www.berea.edu/admissions/admission-information/apply"
+    },
+    {
+      "title": "Berea College: financial eligibility",
+      "url": "https://www.berea.edu/admissions/admission-information/financial-eligibility"
     }
   ],
-  "reviewed": "2026-09-24",
+  "reviewed": "2026-12-31",
   "meta_title": "Berea College financial aid for international students and deadlines"
 }

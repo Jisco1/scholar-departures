@@ -23,6 +23,62 @@
     "Shortlisted applicants have interviews in February 2027.",
     "The admission jury meets in March, and results are published in April 2027."
   ],
+  "sections": [
+    {
+      "h": "What the committee weighs",
+      "ul": [
+        "Whether your studies form a clear path, and how good they are.",
+        "Your motivation for MITRA in particular.",
+        "How relevant and careful your draft project is, whether research or an internship.",
+        "Your French and your English, each between B2 and C2."
+      ]
+    },
+    {
+      "h": "The draft project",
+      "p": [
+        "This is where people with similar grades separate. Choose one group of people, one place and one question. \"Migration in Africa\" is a topic. \"How Senegalese women in Brussels send money home without banks\" is a project.",
+        "Say how you would find out, who you would speak to, and which of the partner universities would help you do it. One or two books or articles you have read are enough to show you know the field."
+      ]
+    },
+    {
+      "h": "Proving two languages",
+      "table": {
+        "head": [
+          "Your situation",
+          "What to upload"
+        ],
+        "rows": [
+          [
+            "Mother tongue is English or French",
+            "No test for that language"
+          ],
+          [
+            "Degree taught in one of them",
+            "A letter from your university naming the language of teaching"
+          ],
+          [
+            "Neither",
+            "A certificate at B2 or higher, no more than five years old"
+          ]
+        ]
+      },
+      "after": [
+        "DELF and TCF are accepted for French, and TOEIC, TOEFL, IELTS, Cambridge and Duolingo for English. Without a certificate or letter for both, the file is not read. Expect to switch languages in the interview."
+      ]
+    },
+    {
+      "h": "Proof of address",
+      "p": [
+        "Use a utility bill or a letter from the person or place you live with. It needs your name, your address and a date. A passport, ID card, driving licence or birth certificate is refused."
+      ]
+    },
+    {
+      "h": "If you get in without the scholarship",
+      "p": [
+        "One form covers both the place and the scholarship. The University of Lille also has mobility money of its own, including Moblilex for master's students who hold no other mobility grant, with calls in September and in March and April. Francophone students can look at the AUF's master's grants."
+      ]
+    }
+  ],
   "watch_out": [
     "Both French and English are assessed throughout, including in the interview.",
     "You need proof of where you live, such as a residence or workplace certificate.",
@@ -79,7 +135,11 @@
     {
       "title": "MITRA: Scholarships",
       "url": "https://www.master-mitra.eu/en/candidature-et-admission/translate-to-english-bourses-detudes"
+    },
+    {
+      "title": "MITRA: questions and answers",
+      "url": "https://www.master-mitra.eu/en/candidature-et-admission/translate-to-english-questions-frequentes"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

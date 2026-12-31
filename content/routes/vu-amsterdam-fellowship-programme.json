@@ -16,6 +16,59 @@
     "Once conditionally admitted, submit the fellowship application in the VU dashboard between 1 November 2026 and 1 February 2027 at 23:59 CET. You may choose one programme and submit once.",
     "Results come in mid-March 2027 and must be accepted by the end of March."
   ],
+  "sections": [
+    {
+      "h": "Is your GPA an 8?",
+      "p": [
+        "In the Netherlands an 8 out of 10 is a high mark that few students get. VU converts your average by looking at how marks are spread in your country, so an average that sounds modest at home can still equal an 8, and a high-looking one may not.",
+        "Your class rank helps you judge. Someone close to the top of a large class is in a better position than the bare number suggests."
+      ]
+    },
+    {
+      "h": "Grades open the door, the rest decides",
+      "p": [
+        "Once you have the 8, motivation, ambitions and activities outside class weigh heavily. VU says only a very small share of applicants win. Use the letter to show one thing you started or improved, and what you would add to VU as a student."
+      ]
+    },
+    {
+      "h": "What the first year costs you",
+      "table": {
+        "head": [
+          "Cost",
+          "With the fellowship"
+        ],
+        "rows": [
+          [
+            "Tuition",
+            "Waived"
+          ],
+          [
+            "Rent, food, transport, insurance",
+            "You"
+          ],
+          [
+            "Living costs if you also get the NL Scholarship",
+            "€5,000 towards them, once"
+          ]
+        ]
+      },
+      "after": [
+        "The NL Scholarship is chosen separately, so it can go to someone who does not get the fellowship. The immigration rules still ask for proof of living money for the year."
+      ]
+    },
+    {
+      "h": "Keeping it",
+      "p": [
+        "On a two-year master's the second year is waived only if you pass every first-year course. Talk to the study adviser early if a course goes badly."
+      ]
+    },
+    {
+      "h": "If you had not applied by December",
+      "p": [
+        "VU advises applying for the master's by 1 December so that your conditional admission arrives before 1 February. Programmes with an interview need longer. If you are waiting for admission in January, write to the international office and ask whether a decision will come in time."
+      ]
+    }
+  ],
   "watch_out": [
     "Incomplete applications are not evaluated.",
     "Fellows act as VU ambassadors during their master's.",
@@ -61,5 +114,5 @@
       "url": "https://vu.nl/en/education/more-about/incoming-master-scholarships"
     }
   ],
-  "reviewed": "2026-11-07"
+  "reviewed": "2026-12-31"
 }

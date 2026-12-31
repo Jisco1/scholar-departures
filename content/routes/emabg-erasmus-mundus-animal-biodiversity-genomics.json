@@ -23,6 +23,66 @@
     "Record a one- to two-minute motivation video (MP4, up to 50 MB) titled only with your application number.",
     "The selection committee decides about a month after the deadline; there are no interviews."
   ],
+  "sections": [
+    {
+      "h": "What each part is worth",
+      "table": {
+        "head": [
+          "Part",
+          "Weight"
+        ],
+        "rows": [
+          [
+            "Relevant courses in your bachelor's",
+            "30%"
+          ],
+          [
+            "Grades",
+            "20%"
+          ],
+          [
+            "Motivation video",
+            "20%"
+          ],
+          [
+            "CV",
+            "20%"
+          ],
+          [
+            "Recommendation letters",
+            "10%"
+          ]
+        ]
+      },
+      "after": [
+        "The courses you took count for more than the marks you got. Genetics and genomics, statistics, bioinformatics, maths, biodiversity and breeding are the ones the committee looks for. If their names on your transcript are unclear, explain them in the letter."
+      ]
+    },
+    {
+      "h": "The video is worth twice the letters",
+      "p": [
+        "It is marked on personal motivation. The committee says it does not want information copied from its website or written by AI. Speak about animals you have worked with, a farm or a lab you know, and the breed or problem you care about. Keep it between one and two minutes, under 50 MB, and give the file only your application number as a title."
+      ]
+    },
+    {
+      "h": "Two people per country",
+      "p": [
+        "In most cases EMABG takes no more than two candidates from one country, and it has around 15 scholarships for each intake. If two people have the same score, the one with the better grades goes first."
+      ]
+    },
+    {
+      "h": "What the CV should show",
+      "p": [
+        "Nobody expects a long career after a bachelor's. Internships, field work, a summer on a farm, a student project or a job in a lab all count, as long as they show interest in the subject. Applicants who already have a master's are expected to have more."
+      ]
+    },
+    {
+      "h": "After the decision",
+      "p": [
+        "There are no interviews. The committee meets about a month after 15 January. If you think your application was treated unfairly, you have 10 days from the result to send the signed appeal form, and you get an answer within 14 days."
+      ]
+    }
+  ],
   "watch_out": [
     "Scholars receive no allowance while in their country of residence and must pay their own first trip, as payments start after arrival.",
     "IELTS online and IELTS One Skill Retake are not accepted, and TOEFL paper-based or ITP tests are refused.",
@@ -83,7 +143,11 @@
     {
       "title": "EMABG: Erasmus Mundus scholarships",
       "url": "https://www.emabg.eu/general-information/emjm/"
+    },
+    {
+      "title": "EMABG: selection and appeal",
+      "url": "https://www.emabg.eu/application/selection-appeal/"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

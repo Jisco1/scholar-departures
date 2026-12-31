@@ -17,6 +17,55 @@
     "Apply for the scholarship in that same application, including a scholarship letter if your programme asks for one.",
     "You hear about the scholarship together with your admission result."
   ],
+  "sections": [
+    {
+      "h": "Nine awards, and what that means",
+      "p": [
+        "In the 2026 admission the whole university gave nine of these scholarships, bachelor's and master's together. Not every programme gives one. Apply for it, since it costs nothing extra, but build your budget as if you will not get it."
+      ]
+    },
+    {
+      "h": "The numbers for a two-year master's",
+      "table": {
+        "head": [
+          "Case",
+          "Tuition you pay over two years"
+        ],
+        "rows": [
+          [
+            "Full fee",
+            "€24,000"
+          ],
+          [
+            "With the early bird offer",
+            "€22,000"
+          ],
+          [
+            "With the 50% scholarship",
+            "€12,000"
+          ]
+        ]
+      },
+      "after": [
+        "You cannot add the two together, because the early bird offer is for students without the scholarship. It is the easy one: accept and pay within 21 days and €2,000 comes off."
+      ]
+    },
+    {
+      "h": "Making the application count",
+      "ul": [
+        "You can choose two master's programmes at most, and their order is binding. If you qualify for the first, you are not offered the second.",
+        "Meet both sets of rules: the university's general ones and the programme's own. Tampere will not check your eligibility before you apply.",
+        "Programmes compare your grades and how well your degree fits. If the form asks for a scholarship letter, use it to show your best result and the work you want to do in that programme.",
+        "The same form is used for admission and the scholarship, so a missing document hurts both."
+      ]
+    },
+    {
+      "h": "After 7 January",
+      "p": [
+        "Results for master's programmes are out by 23 March 2027 by email. If you get a place without the scholarship, compare it with [Aalto]({{root}}routes/aalto-excellence-scholarship/), where the waiver covers the full fee."
+      ]
+    }
+  ],
   "watch_out": [
     "It covers half the fee, and awards are very few: nine in the 2026 admission.",
     "Bachelor's applicants should check Tampere's own bachelor's dates, and scholarships are not available on open university routes or transfers."
@@ -61,5 +110,5 @@
       "url": "https://www.tuni.fi/en/tau/masters-programmes/application-process"
     }
   ],
-  "reviewed": "2026-11-01"
+  "reviewed": "2026-12-31"
 }

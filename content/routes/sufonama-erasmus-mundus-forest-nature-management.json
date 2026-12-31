@@ -23,6 +23,69 @@
     "Academic excellence, relevant work experience and motivation are each graded 1 to 5.",
     "You have five days to accept an offer through the portal."
   ],
+  "sections": [
+    {
+      "h": "How the scholarship is decided",
+      "table": {
+        "head": [
+          "What is marked",
+          "Weight",
+          "What stops you"
+        ],
+        "rows": [
+          [
+            "Academic excellence: bachelor's average, publications, research",
+            "70%",
+            "A mark below 4 out of 5"
+          ],
+          [
+            "Motivation",
+            "10%",
+            "A mark below 3"
+          ],
+          [
+            "Relevant work and volunteering",
+            "10%",
+            "A mark below 3"
+          ],
+          [
+            "Recommendations",
+            "10%",
+            "A mark below 3"
+          ]
+        ]
+      },
+      "after": [
+        "Grades are read first. If they get less than 4, the letters and the CV are never opened for the scholarship. You can still be admitted as a paying student."
+      ]
+    },
+    {
+      "h": "What this means for your file",
+      "ul": [
+        "Only the bachelor's counts. A master's degree does not lift the mark, so put any publication or thesis prize where it is seen.",
+        "Motivation has to explain your second-year track. Fieldwork or a summer job in a forest is the kind of proof they look for.",
+        "A letter that could be about anybody scores low. Your referee should say how long you worked together and on what."
+      ]
+    },
+    {
+      "h": "Your second-year university is a binding choice",
+      "p": [
+        "You choose the track in the application and cannot change it. For the scholarship you must finish 30 ECTS in two countries that are not the one you live in. If you live in a partner country, pick another one for year two."
+      ]
+    },
+    {
+      "h": "English proof has no way round",
+      "p": [
+        "A letter saying you studied in English is not accepted, not even with a degree from an English-speaking country. The test has to be taken by the deadline. If only the certificate is missing, upload the document with your test report number and Copenhagen will look it up."
+      ]
+    },
+    {
+      "h": "If you get a place without the money",
+      "p": [
+        "Non-EU students are told between late March and May, and have five days to accept. The first part of the €33,600 fee is due on 15 April. Decide with your family now whether you could pay it, because five days is too short to find out. Forestry has a second Erasmus Mundus, [European Forestry]({{root}}routes/msc-european-forestry-erasmus-mundus/), which closes on 13 January."
+      ]
+    }
+  ],
   "watch_out": [
     "Late applications are not accepted.",
     "Copenhagen limits how many of its Erasmus Mundus programmes you can apply to at once.",
@@ -77,7 +140,11 @@
     {
       "title": "SUFONAMA: FAQ",
       "url": "https://sufonama-em.eu/faq/"
+    },
+    {
+      "title": "SUFONAMA: tuition fees and scholarships",
+      "url": "https://sufonama-em.eu/application/tuition-fees-and-scholarships/"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

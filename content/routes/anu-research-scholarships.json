@@ -5,7 +5,7 @@
     "A tax-free stipend of AUD 40,475 a year (2027 full-time base rate), paid fortnightly for three and a half years.",
     "Relocation and thesis allowances, and a dependent child allowance for international candidates.",
     "Paid medical leave, carer's leave and, after one year, parental leave.",
-    "Tuition only if you are also awarded a tuition fee scholarship: research tuition costs AUD 44,670 to 59,750 a year (2025 rates)."
+    "Tuition: ANU's central stipend scholarships come with a tuition fee scholarship."
   ],
   "eligibility": [
     "Domestic and international applicants for a PhD, professional doctorate by research or research master's at ANU.",
@@ -17,9 +17,81 @@
     "You are included in the central scholarship round automatically.",
     "Accept any offer within two weeks, or by the date in your letter."
   ],
+  "sections": [
+    {
+      "h": "Which round fits your start date",
+      "table": {
+        "head": [
+          "Round",
+          "Closes",
+          "Start by"
+        ],
+        "rows": [
+          [
+            "Round 1, international",
+            "31 August",
+            "31 March the next year"
+          ],
+          [
+            "Round 1, domestic",
+            "Late October",
+            "31 March the next year"
+          ],
+          [
+            "Round 2, everyone",
+            "15 April",
+            "31 August the same year"
+          ]
+        ]
+      },
+      "after": [
+        "International applicants often need longer for the visa, so if you have a choice, the August round leaves you more time before you travel."
+      ]
+    },
+    {
+      "h": "How ANU decides",
+      "p": [
+        "Everyone in the round is ranked, and the scholarships go to the names at the top. Marks come first: first-class honours, or a coursework master's at the same level, puts you in the running. Publications and professional experience can make up for a weaker degree.",
+        "A high rank is not enough on its own. ANU also has to confirm that a qualified supervisor, the space and the equipment are there, and that your topic fits its research strategy. Agreeing the project with a supervisor before you apply settles most of that."
+      ]
+    },
+    {
+      "h": "The referee trap",
+      "p": [
+        "ANU writes to your referees only after you press submit, and it needs at least two reports before it can assess you. If you submit on the last day, your referees have no time.",
+        "Send the application two or three weeks before the round closes, tell your referees the email is coming, and check that both have answered."
+      ]
+    },
+    {
+      "h": "The value of the full award",
+      "table": {
+        "head": [
+          "",
+          "A year"
+        ],
+        "rows": [
+          [
+            "Stipend, tax free",
+            "AUD 40,475"
+          ],
+          [
+            "Tuition you do not pay",
+            "AUD 44,670 to 59,750, by field"
+          ],
+          [
+            "Application fee you do pay, once",
+            "AUD 150"
+          ]
+        ]
+      },
+      "after": [
+        "Relocation, thesis and dependent child allowances come on top of the stipend."
+      ]
+    }
+  ],
   "watch_out": [
     "Round 2, for international and domestic applicants, closes on 15 April each year for a start by 31 August; round 1 for international applicants closes on 31 August for a start the following year.",
-    "The stipend does not include tuition: ask your college about a tuition fee scholarship."
+    "If you are offered a place without a central scholarship, tuition is yours to pay unless your college finds a tuition fee scholarship for you."
   ],
   "related": [
     "australian-research-training-program",
@@ -35,8 +107,12 @@
     {
       "title": "ANU: PhD Scholarship",
       "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-phd-scholarship"
+    },
+    {
+      "title": "ANU: Research Training Program stipend",
+      "url": "https://study.anu.edu.au/scholarships/find-scholarship/australian-government-research-training-program-rtp-stipend"
     }
   ],
-  "reviewed": "2026-10-13",
+  "reviewed": "2026-12-31",
   "meta_title": "ANU PhD scholarships: stipend, rounds and how to apply"
 }

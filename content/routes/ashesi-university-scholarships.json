@@ -17,6 +17,53 @@
     "Ashesi places you in a need category and decides which award you receive; you do not choose the award.",
     "Apply early: within each category, funds go to the strongest applications until they run out for that round."
   ],
+  "sections": [
+    {
+      "h": "Grades and tests Ashesi accepts",
+      "table": {
+        "head": [
+          "Your school system",
+          "What you need"
+        ],
+        "rows": [
+          [
+            "WASSCE",
+            "C6 or better in each of six subjects"
+          ],
+          [
+            "IGCSE with A levels",
+            "Six IGCSE passes and three A levels, graded A to D"
+          ],
+          [
+            "Still waiting for results",
+            "Apply now. Ashesi reads the rest of your application first and adds the results when they come out"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "How the two decisions are made",
+      "p": [
+        "The admissions committee reads every application and invites the ones it shortlists to an interview. Your written application and that interview decide whether you get in.",
+        "The scholarship committee then looks only at people who qualified for a place and asked for aid. It works out your financial need from your form and may come back with questions when something is unclear. Answer them quickly, because the money for each round is limited."
+      ]
+    },
+    {
+      "h": "Writing the essays",
+      "p": [
+        "Write them yourself. Ashesi tells applicants not to use AI tools for the essays and checks for it. Use your own story: what you have built, organised or fixed, and what you want to do with the degree.",
+        "Keep the financial form just as honest. State what your family can really pay, even if it is little, because the award is built around the gap that is left."
+      ]
+    },
+    {
+      "h": "What the different awards pay",
+      "ul": [
+        "**Part of the tuition,** when your family can cover the rest.",
+        "**The whole cost,** when it cannot. The largest awards also pay for housing, meals on campus, learning materials and basic living costs.",
+        "**Mastercard Foundation awards,** for African citizens, cover all fees, room, board and learning resources, with extra support to settle in and to move into work afterwards."
+      ]
+    }
+  ],
   "watch_out": [
     "You cannot apply for a scholarship after you have been admitted, so apply for aid with your admission application.",
     "Admission decisions are made separately from scholarship decisions.",
@@ -42,6 +89,6 @@
       "url": "https://ashesi.edu.gh/the-mastercard-foundation-scholars-programme/"
     }
   ],
-  "reviewed": "2026-10-11",
+  "reviewed": "2026-12-31",
   "meta_title": "Ashesi University scholarships: need-based and Mastercard awards"
 }

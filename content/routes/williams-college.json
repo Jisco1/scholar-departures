@@ -19,6 +19,47 @@
     "Do not send financial aid documents with the application; if admitted, Student Financial Services sends instructions.",
     "Your aid award comes within seven days of a complete financial aid application."
   ],
+  "sections": [
+    {
+      "h": "This year the aid forms are late",
+      "p": [
+        "The College Board, which runs the CSS Profile, had a security incident, and the form is offline. Williams says it will be available from 15 January 2027. It has moved the financial aid deadline for Regular Decision to 25 January. The admission deadline has not moved: it is still 4 January.",
+        "The service for sending tax documents, IDOC, is not available at all this year. Documents go through Williams' own uploader."
+      ]
+    },
+    {
+      "h": "If you live outside the US",
+      "p": [
+        "Do not send aid documents with your application. Say on the form that you will need aid, and Student Financial Services tells you what to send. To be ready, collect:"
+      ],
+      "ul": [
+        "Proof of your parents' income for the last year, from an employer or tax office.",
+        "Bank statements.",
+        "A short note on anything unusual, such as a business, a farm, a divorce or people your parents support.",
+        "English translations of all of it."
+      ]
+    },
+    {
+      "h": "What the average award tells you",
+      "p": [
+        "About 70% of international students receive aid, and the average is more than $90,000 a year. So asking for a lot of help is normal there. Do not hide that you need it."
+      ]
+    },
+    {
+      "h": "Need-aware, in plain words",
+      "p": [
+        "Asking for aid can count against you at the edge of the decision. Not asking and needing it later is worse, because aid for international students has to be requested when you apply. If your family cannot pay the full cost for four years, say yes."
+      ]
+    },
+    {
+      "h": "Getting in",
+      "ul": [
+        "Tests are optional. If you send SAT or ACT, send all sections, and they must match the official report later.",
+        "Williams does not hold interviews, so your essays and teachers' letters carry your voice.",
+        "International students are 10% of the college. Say what you would do in a small place where teachers know your name."
+      ]
+    }
+  ],
   "watch_out": [
     "If you might need aid at any point at Williams, you must say so on your admission application.",
     "Early Decision (15 November) is binding and has passed for this cycle.",
@@ -74,5 +115,5 @@
       "url": "https://www.williams.edu/admission-aid/tuition-aid/requirements-and-deadlines/"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

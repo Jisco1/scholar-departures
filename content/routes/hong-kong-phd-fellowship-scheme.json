@@ -18,6 +18,79 @@
     "Apply for PhD admission to your chosen university, quoting the reference number, by that university's deadline.",
     "Universities nominate candidates and the council makes the final selection."
   ],
+  "sections": [
+    {
+      "h": "What the panels look for",
+      "p": [
+        "Your university nominates you first. The Research Grants Council then sends shortlisted applications to one of two panels: one for science, medicine, engineering and technology, the other for humanities, social sciences and business."
+      ],
+      "table": {
+        "head": [
+          "Criterion",
+          "What you can show"
+        ],
+        "rows": [
+          [
+            "Academic excellence, the main one",
+            "Transcripts, class rank, awards"
+          ],
+          [
+            "Research ability and potential",
+            "Your proposal, thesis, papers and referees"
+          ],
+          [
+            "Communication and people skills",
+            "Talks, teaching, team projects and a statement anyone can follow"
+          ],
+          [
+            "Leadership",
+            "Responsibility you have held in a team, lab, club or community"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Two applications, one number",
+      "p": [
+        "The first form goes to the Research Grants Council and gives you a reference number. The second is a full PhD application to the university, with that number typed in. If you send only the first one, nobody can nominate you.",
+        "Some universities close on or before the council's own date, so contact a supervisor in the summer and have both forms ready early in the autumn."
+      ]
+    },
+    {
+      "h": "What it adds up to",
+      "table": {
+        "head": [
+          "",
+          "One year",
+          "Three years"
+        ],
+        "rows": [
+          [
+            "Stipend",
+            "HK$344,400",
+            "HK$1,033,200"
+          ],
+          [
+            "Conference and research travel",
+            "HK$14,400",
+            "HK$43,200"
+          ]
+        ]
+      },
+      "after": [
+        "That is about US$3,700 a month at the council's own exchange rate. A PhD often takes longer than three years, so ask the university how it pays you in year four.",
+        "Some universities add money of their own, and it can help you choose between them. PolyU automatically gives everyone it nominates a PhD place with its presidential fellowship: HK$40,000 in the first year and HK$20,000 in each later year of normal study, win or lose with the council. Ask any university you are considering what its nominees get."
+      ]
+    },
+    {
+      "h": "Before you press submit",
+      "ul": [
+        "Check the hour. The council closes at noon in Hong Kong, which is early morning in Africa and Europe and the evening before in the Americas.",
+        "Pick the university by supervisor first and ranking second. The nomination comes from a department that wants your project.",
+        "Give your referees the four criteria above and ask each one to cover a different part."
+      ]
+    }
+  ],
   "watch_out": [
     "Late initial applications are not considered, and the cutoff is noon, not midnight.",
     "Some universities set their own deadline on or before 1 December; check each one.",
@@ -39,6 +112,6 @@
       "url": "https://www.polyu.edu.hk/ls/news-and-events/news/2026/20260904_hkpfs-202728/"
     }
   ],
-  "reviewed": "2026-10-11",
+  "reviewed": "2026-12-31",
   "meta_title": "Hong Kong PhD Fellowship Scheme: HK$344,400 a year, eligibility"
 }

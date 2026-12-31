@@ -15,6 +15,56 @@
     "In OSIRIS Online Application, open 'NL Scholarship' on your dashboard, click View/Edit, complete the form and submit it before 1 February at 23:59 CET.",
     "Utrecht aims to publish the results by mid-April."
   ],
+  "sections": [
+    {
+      "h": "The three things Utrecht compares",
+      "table": {
+        "head": [
+          "What",
+          "How to do well"
+        ],
+        "rows": [
+          [
+            "Academic quality and fit",
+            "Transcripts, background, work so far, and a motivation letter about this exact programme"
+          ],
+          [
+            "Your financial plan",
+            "The Statement of Financial Resources, showing where the rest of the money comes from"
+          ],
+          [
+            "Your own situation",
+            "Education so far, social and economic background, and financial need"
+          ]
+        ]
+      },
+      "after": [
+        "A missing or careless form counts against you too, since the quality of the whole application is judged."
+      ]
+    },
+    {
+      "h": "Building the financial plan",
+      "p": [
+        "This scholarship pays part of the cost, so Utrecht wants to see that you can manage the rest for the whole programme, not only the first year. List savings, family support, loans you have been offered, and other scholarships, with amounts and proof.",
+        "Be realistic. A plan that leans on a job you do not have yet will look weak. A smaller gap, honestly explained, is better than a large one hidden in vague words."
+      ]
+    },
+    {
+      "h": "How much to ask from other sources",
+      "p": [
+        "The award is €5,000, €10,000 or €15,000, once. On a two-year master's the second year is entirely yours to fund. Use the programme page for the exact tuition, then add rent, food and insurance for each month you will live in Utrecht."
+      ]
+    },
+    {
+      "h": "Before 1 February",
+      "ul": [
+        "Check the programme's page under tuition fees and financial support. If the NL Scholarship is not named there, the programme does not take part.",
+        "Pay the €100 application fee. Your application is not read without it.",
+        "Finish by 26 January. From the 27th you can still submit, but mistakes can no longer be fixed.",
+        "If your subject is law, economics or governance, look at Utrecht's own LEGITS scholarship too. Its form opened on 1 November 2026."
+      ]
+    }
+  ],
   "watch_out": [
     "You are assessed on your academic background, motivation and a financial plan (the Statement of Financial Resources) covering the whole programme.",
     "Applications submitted from 27 January onwards cannot be corrected, so submit earlier.",
@@ -61,5 +111,5 @@
       "url": "https://www.uu.nl/en/masters/general-information/application-and-admission/scholarships-and-grants/nl-scholarship"
     }
   ],
-  "reviewed": "2026-11-07"
+  "reviewed": "2026-12-31"
 }

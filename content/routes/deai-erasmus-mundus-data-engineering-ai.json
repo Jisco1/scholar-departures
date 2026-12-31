@@ -1,7 +1,7 @@
 {
-  "summary": "DEAI is a two-year Erasmus Mundus master's in data engineering and artificial intelligence. Students spend the first semester at Université Libre de Bruxelles and the second at Universitat Politècnica de Catalunya, then specialise at TU Wien, Université Claude Bernard Lyon 1 or the University of Padova. Scholarship applications for the 2027-2029 cohort close on 11 January 2027 at 11:00 UTC.",
+  "summary": "DEAI is a two-year Erasmus Mundus master's in data engineering and artificial intelligence. Students spend the first semester at Université Libre de Bruxelles and the second at Universitat Politècnica de Catalunya, then specialise at TU Wien, Université Claude Bernard Lyon 1 or the University of Padova. Scholarship applications for the 2027-2029 cohort close on 18 January 2027 at 11:00 UTC.",
   "meta_title": "DEAI 2027: Erasmus Mundus data engineering and AI scholarship",
-  "meta_description": "DEAI Erasmus Mundus master in data engineering and AI: full scholarships with €1,400 a month. Apply by 11 January 2027, 11:00 UTC.",
+  "meta_description": "DEAI Erasmus Mundus master in data engineering and AI: full scholarships with €1,400 a month. Apply by 18 January 2027, 11:00 UTC.",
   "covers": [
     "Full scholarship: all participation costs, including insurance, plus €1,400 a month for up to 24 months.",
     "Partial scholarship: all participation costs, with no monthly allowance.",
@@ -18,13 +18,104 @@
     "B2 test"
   ],
   "how_to_apply": [
-    "Apply in the grant period, 20 October 2026 to 11 January 2027 at 11:00 UTC.",
-    "Your referees upload their letters by 18 January 2027.",
+    "Apply in the grant period, 20 October 2026 to 18 January 2027 at 11:00 UTC.",
+    "Your referees upload their letters by 25 January 2027.",
     "Final-year bachelor's students may apply before receiving the diploma.",
     "Selected applicants who miss a scholarship are offered self-funded places; a second period from 1 March 2027 is for self-funded and partial grant applicants."
   ],
+  "sections": [
+    {
+      "h": "The dates",
+      "table": {
+        "head": [
+          "Round",
+          "Closes",
+          "Letters by"
+        ],
+        "rows": [
+          [
+            "Full scholarship",
+            "18 January 2027, 11:00 UTC",
+            "25 January 2027"
+          ],
+          [
+            "Partial grant or own money, non-EU",
+            "15 May 2027 (opens 1 March)",
+            "20 May 2027"
+          ],
+          [
+            "Partial grant or own money, EU",
+            "30 May 2027 (opens 1 March)",
+            "2 June 2027"
+          ]
+        ]
+      },
+      "after": [
+        "11:00 UTC is noon in Brussels and half past four in the afternoon in India. Submit the day before."
+      ]
+    },
+    {
+      "h": "What earns points",
+      "ul": [
+        "How much of your degree is computer science. The share of credits is counted.",
+        "Your grades, averaged by the weight of each course.",
+        "Extra degrees or courses in computer science.",
+        "Each year of work in IT or business intelligence.",
+        "The cover letter: order, content, accuracy and originality.",
+        "Reference letters."
+      ]
+    },
+    {
+      "h": "How your grades are converted",
+      "p": [
+        "The scale runs from your university's pass mark to its top mark, cut into four equal parts. With a pass mark of 10 and a maximum of 20, it looks like this:"
+      ],
+      "table": {
+        "head": [
+          "Your mark",
+          "Counts as"
+        ],
+        "rows": [
+          [
+            "10 to 12.5",
+            "1"
+          ],
+          [
+            "12.5 to 15",
+            "2"
+          ],
+          [
+            "15 to 17.5",
+            "3"
+          ],
+          [
+            "17.5 to 20",
+            "4"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Without a computer science degree",
+      "p": [
+        "Mathematics, physics, statistics, telecommunications and some engineering degrees are accepted, but a computer science major ranks higher. Show that you know databases and SQL, algorithms and data structures, and calculus with several variables. Enter the credits of each course with care, since they are what is counted."
+      ]
+    },
+    {
+      "h": "Letters are optional, and worth having",
+      "p": [
+        "You can name up to three referees or none. Each gets an email with four or five questions and uploads a letter. Only letters that arrive are counted, so warn your referees and check their address twice. Professors are preferred, but a manager is fine."
+      ]
+    },
+    {
+      "h": "A partial grant in real money",
+      "p": [
+        "It takes away €9,000 a year for students from outside the EU and associated countries, but pays nothing to live on. You would also need a guarantor for the Belgian visa. If that is out of reach, look at [other computing scholarships]({{root}}subjects/computer-science/)."
+      ]
+    }
+  ],
   "watch_out": [
-    "The 11 January deadline is strict.",
+    "The 18 January deadline is strict.",
     "Reference letters are scored partly on the referees' standing, so choose academics who know your work.",
     "Students without a scholarship who need a Belgian visa need a financial guarantor."
   ],
@@ -52,7 +143,7 @@
   "faq": [
     {
       "q": "When is the DEAI scholarship deadline?",
-      "a": "11 January 2027 at 11:00 UTC, strictly. Reference letters are due by 18 January 2027."
+      "a": "18 January 2027 at 11:00 UTC, strictly. Reference letters are due by 25 January 2027."
     },
     {
       "q": "What is a DEAI partial scholarship?",
@@ -77,7 +168,15 @@
     {
       "title": "DEAI: Tuition fees and scholarships",
       "url": "https://deai.ulb.be/home/students/tuition-fees-scholarships/"
+    },
+    {
+      "title": "DEAI: application manual (PDF)",
+      "url": "https://deai.ulb.be/files/application_manual_deai.pdf"
+    },
+    {
+      "title": "DEAI: expected profiles and prerequisites",
+      "url": "https://deai.ulb.be/home/students/deai-expected-profiles-pre-requisites/"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

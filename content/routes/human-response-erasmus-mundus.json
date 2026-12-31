@@ -23,6 +23,76 @@
     "Submit before the scholarship round ends on 7 January 2027.",
     "Applications are scored on academic level (30%), relevance of your degree (15%), research (5%), professional experience (20%), statement of purpose (20%) and fit with the programme (10%)."
   ],
+  "sections": [
+    {
+      "h": "Where the points are",
+      "table": {
+        "head": [
+          "Criterion",
+          "Weight"
+        ],
+        "rows": [
+          [
+            "Level of your degree and grades",
+            "30%"
+          ],
+          [
+            "Professional experience",
+            "20%"
+          ],
+          [
+            "Statement of purpose",
+            "20%"
+          ],
+          [
+            "How relevant your degree is",
+            "15%"
+          ],
+          [
+            "Fit with the programme and the group",
+            "10%"
+          ],
+          [
+            "Research experience",
+            "5%"
+          ]
+        ]
+      },
+      "after": [
+        "Work and the statement together are worth more than your grades. A nurse, a logistician or an aid worker with average marks can score above someone with top marks and no experience."
+      ]
+    },
+    {
+      "h": "Turning your experience into points",
+      "ul": [
+        "Write the job, the organisation, the place and the dates on each line of the CV.",
+        "Give numbers: people registered, clinics run, tonnes delivered.",
+        "Include volunteering with a local group, a church or a camp committee if you had a real task.",
+        "Ask one referee to describe how you worked under pressure."
+      ]
+    },
+    {
+      "h": "The statement",
+      "p": [
+        "Connect three things: what you have seen, what you could not do because you lacked the training, and which part of the programme teaches it. Health, displacement and coordination are its themes. The third semester at Makerere in Uganda is unusual for a European master's, so say what you would use it for."
+      ]
+    },
+    {
+      "h": "Reasons a file is refused",
+      "ul": [
+        "A missing document. All of them are compulsory.",
+        "An English score below the minimum in one part.",
+        "A test taken more than two years and five months before you apply, or already expired.",
+        "Reference letters without a signature or a date."
+      ]
+    },
+    {
+      "h": "Money at the start",
+      "p": [
+        "The first payment comes three weeks to a month after you reach Lisbon. Flight, visa, deposit and the first rent come before it. Try to have about two months of living costs saved or borrowed, and ask the programme for a letter to show your bank or sponsor."
+      ]
+    }
+  ],
   "watch_out": [
     "Only 15 scholarships per edition.",
     "The allowance starts three weeks to a month after you arrive in Lisbon, so bring enough to live on until then.",
@@ -90,5 +160,5 @@
       "url": "https://humanresponse.eu/about/"
     }
   ],
-  "reviewed": "2026-11-07"
+  "reviewed": "2026-12-31"
 }

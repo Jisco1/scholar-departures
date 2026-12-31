@@ -19,6 +19,71 @@
     "Make sure at least one referee comments on your fit with the Gates criteria.",
     "Deadlines for 2027 entry: 14 October 2026 for US citizens resident in the US; 8 December 2026 or 6 January 2027 for everyone else, depending on the course."
   ],
+  "sections": [
+    {
+      "h": "The four questions you answer",
+      "table": {
+        "head": [
+          "Question",
+          "Length"
+        ],
+        "rows": [
+          [
+            "How your education and experience show academic excellence",
+            "About 200 words"
+          ],
+          [
+            "Why this course at Cambridge, and how it serves your plans",
+            "About 200 words"
+          ],
+          [
+            "When you showed leadership, and what it will let you do later",
+            "About 300 words"
+          ],
+          [
+            "When you improved other people's lives, and why it matters to you",
+            "About 300 words"
+          ]
+        ]
+      },
+      "after": [
+        "The leadership and service answers are longer for a reason. By the time a panel reads your file, everyone in the pile has top grades."
+      ]
+    },
+    {
+      "h": "How the choice is made",
+      "ul": [
+        "**Your department goes first.** It nominates a small number of applicants who are excellent academically and show signs of the other three criteria.",
+        "**Then an interview.** Everyone nominated gets one, for 25 to 30 minutes, online or in person, with academics and often a former scholar.",
+        "**Then the decision.** You hear by early March whether you have an interview. In the United States round it is early December."
+      ],
+      "after": [
+        "Money plays no part. Gates Cambridge does not look at what you or your family can afford."
+      ]
+    },
+    {
+      "h": "The third reference",
+      "p": [
+        "You need two academic references for Cambridge and one more for Gates. That third person writes about you, not your grades: an employer, a community leader, a volunteer coordinator or a tutor who knows your character. Send them the four criteria and remind them of two or three things you did together."
+      ]
+    },
+    {
+      "h": "What the panel asks",
+      "ul": [
+        "Why does your subject matter, in words a person from another field can follow?",
+        "Why Cambridge, and why this course and not a similar one?",
+        "Where does the degree take you afterwards?",
+        "What responsibility comes with a scholarship like this?",
+        "One hard question with no right answer, to see how you think."
+      ]
+    },
+    {
+      "h": "Good to know",
+      "p": [
+        "There is no minimum grade average. You can enter for more than one course, but you are interviewed once, for one of them. PhD applicants need a research proposal even if their course does not ask for one. You do not need a confirmed supervisor, though it helps to know who could be. Nobody who is refused gets feedback."
+      ]
+    }
+  ],
   "watch_out": [
     "Your Gates deadline is your course's funding deadline; check the course directory to see whether it is 8 December or 6 January.",
     "Being admitted to Cambridge is a separate decision from winning Gates; many admitted students are unfunded.",
@@ -38,8 +103,16 @@
     {
       "title": "Gates Cambridge",
       "url": "https://www.gatescambridge.org/"
+    },
+    {
+      "title": "Gates Cambridge: criteria",
+      "url": "https://www.gatescambridge.org/apply/criteria/"
+    },
+    {
+      "title": "Gates Cambridge: how we select",
+      "url": "https://www.gatescambridge.org/apply/how-we-select/"
     }
   ],
-  "reviewed": "2026-09-24",
+  "reviewed": "2026-12-31",
   "meta_title": "Gates Cambridge Scholarship 2027: deadlines, eligibility, funding"
 }

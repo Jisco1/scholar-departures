@@ -18,6 +18,81 @@
     "Ask your department about its UMGF process and deadline; the university does not publish one central date.",
     "Your department recommends its chosen students to the Faculty of Graduate and Postdoctoral Studies, which writes to recipients by email."
   ],
+  "sections": [
+    {
+      "h": "Every month you wait costs money",
+      "table": {
+        "head": [
+          "Time already spent in the programme",
+          "Master's",
+          "PhD"
+        ],
+        "rows": [
+          [
+            "None, you are starting",
+            "24 months",
+            "48 months"
+          ],
+          [
+            "1 to 12 months",
+            "12 months",
+            "36 months"
+          ],
+          [
+            "13 to 24 months",
+            "Not eligible",
+            "24 months"
+          ],
+          [
+            "25 to 36 months",
+            "Not eligible",
+            "12 months"
+          ],
+          [
+            "37 months or more",
+            "Not eligible",
+            "Not eligible"
+          ]
+        ]
+      },
+      "after": [
+        "For a master's, the difference between asking at the start and asking a year later is C$20,000."
+      ]
+    },
+    {
+      "h": "What to ask the department",
+      "p": [
+        "There is no central form. Write to the graduate office of the department before you apply for admission and ask:"
+      ],
+      "ul": [
+        "When is your internal date for the UMGF, and do you consider people who have not arrived yet?",
+        "Is this programme eligible for Tri-Agency funding? Without that you cannot hold it.",
+        "What grade average did the students you recommended have?",
+        "Can I hold it with a teaching or research assistantship in your department?"
+      ]
+    },
+    {
+      "h": "Speak to a supervisor early",
+      "p": [
+        "The fellowship is for students who show promise as researchers, and the department chooses whom to put forward. A professor who wants you in the group is the best voice you can have there. Send a short message with your topic, your grades and one question about their work, and mention the UMGF only once they have answered."
+      ]
+    },
+    {
+      "h": "What ends it",
+      "ul": [
+        "A grade average below 3.0, or any grade under C+.",
+        "Moving to another programme, route or department.",
+        "Going part time.",
+        "Accepting a single award worth as much or more each year."
+      ]
+    },
+    {
+      "h": "C$20,000 is paid before tuition",
+      "p": [
+        "Tuition is still yours, so take the fee for international students in your programme away from the C$20,000 first. What is left is your real help with rent and food. For federal money in Canada, see the [Canada Graduate Research Scholarships for master's]({{root}}routes/canada-graduate-research-scholarships-masters/) and [for PhDs]({{root}}routes/canada-graduate-research-scholarships-doctoral/)."
+      ]
+    }
+  ],
   "watch_out": [
     "For a master's, the full 24 months are only available from the start of your programme; after 1 to 12 months you can receive 12, and after 13 months none.",
     "You cannot hold it alongside a single award of equal or greater value.",
@@ -64,5 +139,5 @@
       "url": "https://www.umanitoba.ca/graduate-studies/funding-awards/university-manitoba-graduate-fellowship-umgf"
     }
   ],
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-12-31"
 }

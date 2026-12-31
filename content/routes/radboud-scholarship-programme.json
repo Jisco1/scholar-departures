@@ -19,6 +19,75 @@
     "Submit the application by 31 January 2027 at 23:59 CET and complete it by 14 February 2027 at 23:59 CET. Incomplete files are not considered.",
     "Radboud tells applicants before mid-April 2027."
   ],
+  "sections": [
+    {
+      "h": "Where the 26 places are",
+      "table": {
+        "head": [
+          "Faculty",
+          "Places"
+        ],
+        "rows": [
+          [
+            "Science",
+            "9"
+          ],
+          [
+            "Social Sciences",
+            "7"
+          ],
+          [
+            "Management",
+            "5"
+          ],
+          [
+            "Arts",
+            "2"
+          ],
+          [
+            "Law",
+            "2"
+          ],
+          [
+            "Philosophy, Theology and Religious Studies",
+            "1"
+          ]
+        ]
+      },
+      "after": [
+        "If your background would let you apply to more than one faculty, this table is worth a look before you choose."
+      ]
+    },
+    {
+      "h": "What you save and what you still need",
+      "p": [
+        "Paying €2,771 instead of about €19,000 saves roughly €16,000 a year, and the visa, permit and insurance are paid on top of that.",
+        "Rent, food, books and transport are yours, and you must show the immigration service that you have the money before you arrive. If you also win the NL Scholarship, its €5,000 goes towards this."
+      ]
+    },
+    {
+      "h": "What the committee sees",
+      "p": [
+        "It decides on your academic results, your ambition, and what your two referees say. Grades are fixed by now, so the letters are where you can still gain. Ask one person who supervised your thesis and one who saw you do something difficult, and tell them it is for a scholarship."
+      ]
+    },
+    {
+      "h": "Easy ways to be left out",
+      "ul": [
+        "Forgetting to tick the scholarship box in OSIRIS.",
+        "One reference letter instead of two, or no CV.",
+        "A file still incomplete on 14 February 2027.",
+        "Earlier study in the Netherlands for a degree. An exchange semester is fine.",
+        "Choosing an Erasmus Mundus or joint programme."
+      ]
+    },
+    {
+      "h": "Waiting for the answer",
+      "p": [
+        "You need full admission for 1 September 2027, so clear any condition in your letter as soon as you can. Radboud writes to people before mid-April. If the answer is no, your place on the master's stays, and you can decide with the full fee in mind."
+      ]
+    }
+  ],
   "watch_out": [
     "Living costs are not covered, so you need your own funds for the Dutch visa.",
     "For the second year you must pass all first-year courses.",
@@ -70,5 +139,5 @@
       "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme"
     }
   ],
-  "reviewed": "2026-11-07"
+  "reviewed": "2026-12-31"
 }

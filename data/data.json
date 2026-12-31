@@ -149,9 +149,9 @@
       "PhD"
     ],
     "funding": "Non-EU students pay €726.72 a semester at Austria's largest university, and citizens of the least developed countries pay no tuition at all.",
-    "deadline": "Non-EU, summer semester 2027: Nov 16, 2026 – Jan 7, 2027 (winter 2027/28 dates not yet published)",
+    "deadline": "Non-EU: Jan 7, 2027 for summer 2027 · May 31 to Jun 28, 2027 for winter 2027/28",
     "link": "https://www.univie.ac.at/en/",
-    "last_verified": "2026-11-01",
+    "last_verified": "2026-12-31",
     "content_hash": "73428df8397c1ed3350e9b04aec4121bf88af853cc30480528bab652cf2caf28",
     "needs_review": false,
     "kind": "school",
@@ -167,7 +167,14 @@
       {
         "y": 2027,
         "m": 1,
-        "d": 7
+        "d": 7,
+        "for": "non-EU, summer semester 2027"
+      },
+      {
+        "y": 2027,
+        "m": 6,
+        "d": 28,
+        "for": "non-EU, winter semester 2027/28"
       }
     ],
     "opens": {
@@ -533,10 +540,10 @@
     "levels": [
       "PhD"
     ],
-    "funding": "Federal research scholarships for PhD and postdoctoral researchers: CHF 2,450 a month plus fees, insurance and a housing allowance (taught master's not covered).",
-    "deadline": "Call open since Aug 20, 2026; the deadline is set by the Swiss embassy in your country",
-    "link": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
-    "last_verified": "2026-10-12",
+    "funding": "CHF 2,450 a month, health insurance and travel for a research stay or a PhD in Switzerland. Tuition fees and taught master's are not covered.",
+    "deadline": "Call open since Aug 20, 2026; each country has its own deadline, listed on the Swiss scholarship site",
+    "link": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance",
+    "last_verified": "2026-12-31",
     "content_hash": "f72f304f66d00013a62cbede324ad0b3eb995685b15bdad3d9daf6a28ac592d2",
     "needs_review": false,
     "kind": "program",
@@ -661,10 +668,10 @@
       "Master's",
       "PhD"
     ],
-    "funding": "All Oxford fees plus a £20,400-a-year stipend, flights and visa costs; constituencies cover most of the world, with a Global scholarship for the rest.",
+    "funding": "All Oxford fees plus a £21,060-a-year stipend, flights and visa costs; constituencies cover most of the world, with a Global scholarship for the rest.",
     "deadline": "2027 entry has closed; applications reopen in 2027 for 2028 entry, with dates set by constituency",
     "link": "https://www.rhodeshouse.ox.ac.uk/",
-    "last_verified": "2026-10-12",
+    "last_verified": "2026-12-31",
     "content_hash": "e16c6e47f4bbb35b9416739752cc95a31fa7c28960348d20ce3a37dd3ff3d50d",
     "needs_review": false,
     "kind": "program",
@@ -2178,10 +2185,10 @@
       "Master's",
       "PhD"
     ],
-    "funding": "A tax-free living stipend of AUD 39,220 a year (2026 rate, indexed), tuition fees and health cover for PhD and MPhil students.",
-    "deadline": "International round closed Oct 19, 2026 (outcomes from Feb 22, 2027); the next round is not yet announced",
+    "funding": "A tax-free living stipend of AUD 40,600 a year (2027 rate, indexed), tuition fees and health cover for PhD and MPhil students.",
+    "deadline": "Jan 25, 2027 (results from Apr 6) · then May 31 and Oct 4, 2027",
     "link": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
-    "last_verified": "2026-10-27",
+    "last_verified": "2026-12-31",
     "content_hash": "1f8c47b2074abe72e70e13e00aeb703ecef9e1b4fc4e2196b1bd5e64326bb3df",
     "needs_review": false,
     "kind": "school",
@@ -2200,12 +2207,26 @@
     "approx": false,
     "deadlines": [
       {
-        "y": 2026,
+        "y": 2027,
+        "m": 1,
+        "d": 25,
+        "for": "round 1, for a start from research quarter 3 of 2027"
+      },
+      {
+        "y": 2027,
+        "m": 5,
+        "d": 31,
+        "for": "round 2"
+      },
+      {
+        "y": 2027,
         "m": 10,
-        "d": 19
+        "d": 4,
+        "for": "round 3"
       }
     ],
-    "last_checked": "2026-11-01"
+    "last_checked": "2026-11-01",
+    "depends": "when you want to start"
   },
   {
     "name": "Australian National University: research scholarships",
@@ -2219,10 +2240,10 @@
       "Master's",
       "PhD"
     ],
-    "funding": "A tax-free stipend of AUD 40,475 a year (2027 base rate) for three and a half years, with allowances; tuition is covered only if you also win a tuition fee scholarship.",
+    "funding": "A tax-free stipend of AUD 40,475 a year (2027 base rate) for three and a half years, with a tuition fee scholarship and allowances.",
     "deadline": "Apr 15, 2027 (round 2, for a start by Aug 31, 2027) · round 1 for international applicants closes Aug 31 each year",
     "link": "https://research.anu.edu.au/postgraduate-research-candidates/research-degree-scholarships",
-    "last_verified": "2026-10-13",
+    "last_verified": "2026-12-31",
     "content_hash": "0a91b398bbb239783cf7e4934b3c41aba83e5c8a465f33947c75e962bfdea60a",
     "needs_review": false,
     "kind": "school",
@@ -2556,7 +2577,7 @@
     "last_checked": "2026-11-01"
   },
   {
-    "last_verified": "2026-10-12",
+    "last_verified": "2026-12-31",
     "content_hash": null,
     "needs_review": false,
     "slug": "aims-masters-mathematical-sciences",
@@ -2578,12 +2599,23 @@
       "Master's"
     ],
     "funding": "A one-year master's at an African Institute for Mathematical Sciences centre, with full scholarships for selected students covering tuition, accommodation and meals.",
-    "deadline": "2027–28 intake dates not yet published",
-    "link": "https://nexteinstein.org/application/aims-masters-degree/",
-    "tbc": true,
+    "deadline": "Mar 31, 2027: applications for the 2027–28 intake",
+    "link": "https://aims.ac.rw/application/masters-in-mathematical-sciences-application/",
     "approx": false,
     "last_checked": "2026-11-01",
-    "fetch_error": "HTTPSConnectionPool(host='nexteinstein.org', port=443): Max retries exceeded with url: /application/aims-masters-degree/ (Caused by SSLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecogni"
+    "deadlines": [
+      {
+        "y": 2027,
+        "m": 3,
+        "d": 31,
+        "for": "applications for the 2027–28 intake"
+      }
+    ],
+    "opens": {
+      "y": 2026,
+      "m": 12,
+      "d": 1
+    }
   },
   {
     "last_verified": "2026-10-12",
@@ -2965,7 +2997,7 @@
     "approx": false
   },
   {
-    "last_verified": "2026-11-01",
+    "last_verified": "2026-12-31",
     "content_hash": null,
     "needs_review": false,
     "slug": "bocconi-tuition-waivers",
@@ -2988,7 +3020,7 @@
       "Bachelor's"
     ],
     "funding": "100%, 80% or 60% waivers of tuition and fees for international first-year students on Bocconi's Bachelor's and Law programmes, based on family finances.",
-    "deadline": "2027/28: Early Session Nov 12 to 30, 2026; Winter Session Mar 15 to Apr 5, 2027, after you have enrolled",
+    "deadline": "2027/28: Early Session closed Nov 30, 2026 · Winter Session: from your admission result to Apr 5, 2027, after you have enrolled",
     "link": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/funding/100-full-tuition-waivers-ay-2027-28",
     "deadlines": [
       {
@@ -4681,7 +4713,7 @@
     "approx": false
   },
   {
-    "last_verified": "2026-11-07",
+    "last_verified": "2026-12-31",
     "content_hash": null,
     "needs_review": false,
     "slug": "flensburg-sustainable-energy-development",
@@ -4701,7 +4733,7 @@
       "Full Scholarship"
     ],
     "funding": "A DAAD development scholarship for engineers with two years' work experience, on Flensburg's master's in sustainable energy and development.",
-    "deadline": "DAAD round for the 2027–2029 batch closed Aug 31, 2026; next round not yet announced. Self-funded applications: Nov 30, 2026",
+    "deadline": "The 2027 round has closed. Applications for the 2028 intake open in May 2027",
     "link": "https://www.uni-flensburg.de/sedev/admission/online-application",
     "approx": false,
     "tbc": true
@@ -6366,7 +6398,7 @@
     "approx": false
   },
   {
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-31",
     "content_hash": null,
     "needs_review": false,
     "flag": "🇪🇺",
@@ -6388,19 +6420,19 @@
       "Tuition Waiver"
     ],
     "funding": "Full scholarships (participation costs plus €1,400 a month for 24 months) and partial scholarships covering all participation costs, at ULB, UPC, TU Wien, Lyon 1 and Padova.",
-    "deadline": "Jan 11, 2027, 11:00 UTC: scholarship applications for 2027-2029 (strict); reference letters by Jan 18",
+    "deadline": "Jan 18, 2027, 11:00 UTC: scholarship applications for 2027-2029 (strict); reference letters by Jan 25",
     "link": "https://deai.ulb.be/home/students/admission/",
     "deadlines": [
       {
         "y": 2027,
         "m": 1,
-        "d": 11,
+        "d": 18,
         "for": "scholarship applications (strict)"
       },
       {
         "y": 2027,
         "m": 1,
-        "d": 18,
+        "d": 25,
         "for": "reference letters"
       },
       {
@@ -6697,7 +6729,7 @@
     "approx": false
   },
   {
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-31",
     "content_hash": null,
     "needs_review": false,
     "flag": "🇪🇺",
@@ -6717,7 +6749,7 @@
     "types": [
       "Full Scholarship"
     ],
-    "funding": "Erasmus Mundus scholarships for top candidates among the 24 students: the €4,500 a year tuition covered plus €1,400 a month, in Tours, Barcelona and Hannover.",
+    "funding": "Erasmus Mundus scholarships for the top candidates in a class of 15 to 25: the €4,500 a year tuition covered plus €1,400 a month, in Tours, Barcelona and Hannover.",
     "deadline": "Jan 15, 2027: applications for the 2027-2029 cohort",
     "link": "https://www.infectious-diseases-one-health.eu/how-to-apply-1/",
     "deadlines": [
@@ -6985,7 +7017,7 @@
     "approx": false
   },
   {
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-31",
     "content_hash": null,
     "needs_review": false,
     "flag": "🇪🇺",
@@ -7005,7 +7037,7 @@
     "types": [
       "Full Scholarship"
     ],
-    "funding": "Erasmus Mundus scholarships cover the €10,000 tuition plus the standard €1,400 a month, for a two-year design and care master's across Belgium, Portugal and the UK.",
+    "funding": "12 Erasmus Mundus scholarships for 2027: the €10,000 tuition plus the standard €1,400 a month, for a two-year design and care master's across Belgium, Portugal and the UK.",
     "deadline": "Jan 20, 2027: applications for the September 2027 intake",
     "link": "https://www.response-able-futures.eu/application",
     "deadlines": [

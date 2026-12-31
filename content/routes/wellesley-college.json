@@ -19,6 +19,67 @@
     "After submitting, fill in the Financial Aid Intent Form in the Applicant Portal; if a CSS Profile is needed, Wellesley explains how to get a fee waiver.",
     "Regular Decision results come in late March."
   ],
+  "sections": [
+    {
+      "h": "Which date to choose",
+      "table": {
+        "head": [
+          "Plan",
+          "Apply by",
+          "What it means"
+        ],
+        "rows": [
+          [
+            "Early Decision II",
+            "5 January 2027",
+            "You promise to go if admitted"
+          ],
+          [
+            "Regular Decision",
+            "8 January 2027",
+            "You are free to compare offers"
+          ]
+        ]
+      },
+      "after": [
+        "If money decides where you can go, Regular Decision is usually safer. You see what each college gives before you answer. Choose Early Decision only if Wellesley is clearly your first choice and full need would make it possible."
+      ]
+    },
+    {
+      "h": "Asking for aid is a decision you make once",
+      "p": [
+        "Wellesley meets the full need of the international students it admits with aid. It is also aware of that need when it chooses, and the money is limited. So the question on the form is a serious one.",
+        "Work out the family budget first. If your parents could pay for all four years without risk, say no. If they could manage one year and hope for the rest, say yes, since aid cannot be added later."
+      ]
+    },
+    {
+      "h": "What to collect at home",
+      "ul": [
+        "Your parents' income for the last year, with something official to show it.",
+        "Bank statements, and papers for land, a house or a business.",
+        "The number of people your parents support, and school fees they pay.",
+        "A page explaining anything the figures hide, such as an illness, a lost job or a falling currency."
+      ]
+    },
+    {
+      "h": "The CSS Profile this winter",
+      "p": [
+        "The CSS Profile went offline after a security incident at the College Board. [Williams College]({{root}}routes/williams-college/) tells applicants it will be available from 15 January 2027, a week after Wellesley's deadline. If the Applicant Portal asks you for it, write to Wellesley's financial aid office, say you cannot open the form, and ask what to send. Keep the answer."
+      ]
+    },
+    {
+      "h": "Writing for a women's college",
+      "p": [
+        "You do not need to have dreamed of a women's college. It does help to say what you would do in one. Think of a time you led, argued or built something, and where being heard made the difference. Then name a course, a lab or a society at Wellesley where you would do it again."
+      ]
+    },
+    {
+      "h": "Flights are on you",
+      "p": [
+        "Travel is not counted in an international student's budget at Wellesley. Put two flights a year next to your family's share before you compare it with a college that pays for one, such as Williams."
+      ]
+    }
+  ],
   "watch_out": [
     "Aid for international students is limited, so apply for it only if your family cannot meet the costs.",
     "Travel is not part of the cost of attendance for international students.",
@@ -80,7 +141,11 @@
     {
       "title": "Wellesley College: Gender policy",
       "url": "https://www.wellesley.edu/about-us/policies-procedures/gender-policy"
+    },
+    {
+      "title": "Williams College: financial aid deadlines and the CSS Profile",
+      "url": "https://www.williams.edu/admission-aid/tuition-aid/requirements-and-deadlines/"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

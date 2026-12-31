@@ -22,6 +22,66 @@
     "Choose your preferred specialisation tracks; if you qualify for only one, select it twice.",
     "Shortlisted candidates are interviewed; self-funded applicants can apply until 31 March 2027."
   ],
+  "sections": [
+    {
+      "h": "How applications are marked",
+      "table": {
+        "head": [
+          "Part",
+          "Weight for a scholarship"
+        ],
+        "rows": [
+          [
+            "Academic merit",
+            "50%"
+          ],
+          [
+            "Personal statement, with relevant work and practice",
+            "40%"
+          ],
+          [
+            "Quality of the academic references",
+            "10%"
+          ]
+        ]
+      },
+      "after": [
+        "Almost half the mark is a text you control. Keep it under about 1,000 words and cover four things: why this programme, why you, what you want to research or practise, and which track you want in the third semester and why."
+      ]
+    },
+    {
+      "h": "How many scholarships there are",
+      "p": [
+        "The programme has 70 scholarships to share over four intakes, so about 17 or 18 each year. They are split by where you come from:"
+      ],
+      "ul": [
+        "30 for the EU and associated countries: Norway, Iceland, Liechtenstein, North Macedonia, Türkiye and Serbia.",
+        "20 for all other countries.",
+        "18 more for regions the EU targets with separate money.",
+        "2 for Albania, Bosnia and Herzegovina, Kosovo and Montenegro."
+      ],
+      "after": [
+        "No more than about 10% go to one nationality, outside the targeted regions. If your country sends many strong lawyers, that rule makes the competition inside it harder."
+      ]
+    },
+    {
+      "h": "Documents people get wrong",
+      "ul": [
+        "At least one of the two reference letters must be academic.",
+        "The statement, letters and CV must be in English.",
+        "A degree taught in English proves your English only if it was taken in a country on the programme's own list.",
+        "The Brussels track also needs French at B2.",
+        "If you have not graduated, your university must confirm in writing that you will finish this year."
+      ]
+    },
+    {
+      "h": "If you get a place without a scholarship",
+      "p": [
+        "Fees are €24,000 for two years, paid in parts, with a €500 deposit by 31 May that is not refunded. Some students are given a half fee waiver instead of a full scholarship. If you are refused, you have 14 days to appeal by email.",
+        "Scholarship winners who withdraw are replaced from a reserve list, so stay reachable after April. The €1,400 a month is enough for one person, and the programme warns that it will not carry a family in Germany."
+      ]
+    }
+  ],
   "watch_out": [
     "Self-funded students pay a €500 deposit after admission.",
     "Semester 3 partners sometimes set different entry requirements, so read them before choosing a track."
@@ -74,7 +134,15 @@
     {
       "title": "ILSPSD: Home",
       "url": "https://master-international-law-erasmusmundus.eu/"
+    },
+    {
+      "title": "ILSPSD: selection criteria",
+      "url": "https://master-international-law-erasmusmundus.eu/selection-criteria/"
+    },
+    {
+      "title": "ILSPSD: scholarships",
+      "url": "https://master-international-law-erasmusmundus.eu/erasmus-mundus-scholarships/"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

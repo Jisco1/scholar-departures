@@ -17,6 +17,78 @@
     "Submit by 31 March 2027, 23:59 UK time.",
     "Shortlisted applicants are invited to interview by 7 May 2027."
   ],
+  "sections": [
+    {
+      "h": "What the other 25% costs",
+      "p": [
+        "On an Arts and Humanities master's the award is worth £20,542.50. That puts the full fee at £27,390 and leaves you £6,847.50 to pay. Science, engineering and business fees are often different, so take the fee on your programme's page and divide it by four."
+      ]
+    },
+    {
+      "h": "Dates",
+      "table": {
+        "head": [
+          "When",
+          "What"
+        ],
+        "rows": [
+          [
+            "5 January 2027",
+            "The scholarship form is back online after the winter break"
+          ],
+          [
+            "By February",
+            "A sensible time to have your master's application in, so you hold an offer in spring"
+          ],
+          [
+            "31 March 2027, 23:59 UK time",
+            "The award form closes"
+          ],
+          [
+            "7 May 2027",
+            "Shortlisted people have been contacted"
+          ],
+          [
+            "September 2027",
+            "The master's starts"
+          ]
+        ]
+      },
+      "after": [
+        "You can apply for the award without an offer. You cannot be interviewed without one."
+      ]
+    },
+    {
+      "h": "Is your degree a First?",
+      "p": [
+        "If your certificate names a class, First Class is what they want to see. If it shows a grade average, add your university's grading scale and a line on what share of students reach it. A final transcript that is still missing is a reason to write to the university now."
+      ]
+    },
+    {
+      "h": "The career plan is where you differ",
+      "p": [
+        "Up to 16 people win, and everyone who qualifies has top grades. The form asks for a clear career or development plan, so be exact:"
+      ],
+      "ul": [
+        "The job or project you want in the first year after Glasgow, with the name of a real employer or place.",
+        "The skill you lack for it today.",
+        "The courses at Glasgow that teach it.",
+        "Who at home gains from it, and how you would know that it worked."
+      ]
+    },
+    {
+      "h": "Two longer programmes also count",
+      "p": [
+        "The award is for one-year master's degrees. Book and Paper Conservation and Textile Conservation are the exceptions. They are accepted, but the award pays for one year only."
+      ]
+    },
+    {
+      "h": "Add up the visa money",
+      "p": [
+        "You have to show living costs for the UK visa on top of your quarter of the fee. If that is too much, look for awards that pay for living as well: [Chevening]({{root}}routes/chevening-scholarships/), [Commonwealth Shared Scholarships]({{root}}routes/commonwealth-shared-scholarships/) and [Manchester's awards for Africa]({{root}}routes/manchester-global-futures-scholarships-africa/)."
+      ]
+    }
+  ],
   "watch_out": [
     "The award covers tuition only. You still need the living costs the UK visa rules require.",
     "Glasgow scholarships and discounts cannot be combined with each other or with outside sponsorship, except the Alumni Discount. If you are offered two, the smaller one is removed.",
@@ -62,7 +134,7 @@
       "url": "https://www.gla.ac.uk/scholarships/universityofglasgowafricanexcellenceaward/"
     }
   ],
-  "reviewed": "2026-11-07",
+  "reviewed": "2026-12-31",
   "documents": [
     "An application for an eligible one-year taught master's for September 2027",
     "The award application, including your career and development plan",

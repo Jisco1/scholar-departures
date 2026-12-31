@@ -17,6 +17,44 @@
     "Submit by 16 April 2027 for the international round.",
     "Read UNSW's scholarship guidelines and terms before you apply."
   ],
+  "sections": [
+    {
+      "h": "How UNSW ranks people",
+      "p": [
+        "Your school and faculty give their view, and one central committee ranks everyone in the round. It is decided on merit: grades, research training, publications and relevant work. People who do not yet hold a research degree at the level they are applying for go ahead of those who do.",
+        "One application covers the government scholarship and UNSW's own. If you are successful you are offered one of them, and UNSW picks which."
+      ]
+    },
+    {
+      "h": "After the round closes",
+      "ul": [
+        "First offers come within about two weeks of the date UNSW advertises. More go out over the next two months as people decline.",
+        "You have two weeks to answer an offer.",
+        "UNSW does not give feedback on individual applications."
+      ]
+    },
+    {
+      "h": "If you are still studying",
+      "p": [
+        "You can apply with predicted marks. An offer then depends on your final result, so ask your university for a letter that states the marks you have and when the rest will be ready."
+      ]
+    },
+    {
+      "h": "Trying again",
+      "p": [
+        "If you miss out, UNSW will look at you again after six months, but only if something important has changed. A year of research work with a refereed paper counts. So can a new topic with a new supervisor. Sending the same file again does not help."
+      ]
+    },
+    {
+      "h": "Before 16 April 2027",
+      "ul": [
+        "Get a supervisor to say yes in writing. Send them a one-page idea, your CV and your transcript.",
+        "Ask them whether the school can support you if the central scholarship does not. Tuition Fee Scholarships work that way, with the faculty or supervisor paying the living money.",
+        "You can hold only one research application at UNSW at a time, so settle on the school first.",
+        "Compare the result dates with [Sydney]({{root}}routes/university-of-sydney-research-scholarships/), [Melbourne]({{root}}routes/university-of-melbourne-graduate-research-scholarships/) and [Queensland]({{root}}routes/university-of-queensland-research-scholarships/), which run rounds at other times of the year."
+      ]
+    }
+  ],
   "watch_out": [
     "Research master's and PhD only; coursework master's are not covered.",
     "Funding is competitive and usually needs a strong research record or publications.",
@@ -72,7 +110,11 @@
     {
       "title": "UNSW Sydney: HDR scholarship guidelines",
       "url": "https://www.unsw.edu.au/content/dam/pdfs/research/higher-degree-research/hdr-scholarship-guidelines.pdf"
+    },
+    {
+      "title": "UNSW: main funding schemes",
+      "url": "https://www.unsw.edu.au/research/hdr/scholarships/main-funding-schemes"
     }
   ],
-  "reviewed": "2026-11-07"
+  "reviewed": "2026-12-31"
 }

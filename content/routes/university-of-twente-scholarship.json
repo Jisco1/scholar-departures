@@ -17,6 +17,68 @@
     "Fill in the scholarship form with your student number. It opened on 15 October 2026 at 09:00 CET and closes on 1 April 2027 at 16:00 CET.",
     "Results are announced in the first week of May 2027."
   ],
+  "sections": [
+    {
+      "h": "Work back from 1 April",
+      "table": {
+        "head": [
+          "When",
+          "What has to be done"
+        ],
+        "rows": [
+          [
+            "End of January 2027",
+            "Your master's application is complete. Twente can take eight weeks to decide, and you need the decision first"
+          ],
+          [
+            "1 April 2027, 16:00 CET",
+            "The scholarship form closes"
+          ],
+          [
+            "First week of May 2027",
+            "Results"
+          ],
+          [
+            "September 2027",
+            "The master's starts"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Showing that you are in the top 5 to 10%",
+      "p": [
+        "Ask your registrar for a letter with your position in the class and the number of graduates. \"4th of 86\" says more than any adjective.",
+        "If your university does not rank students, ask for a short note with the average grade of your year and the share of students who got yours. Put that sentence in the motivation text too, so nobody has to look for it."
+      ]
+    },
+    {
+      "h": "€3,000 and €22,000 are very different years",
+      "p": [
+        "You learn the amount in May, a few months before the start. Make two budgets, one for the smallest award and one for a middle one. Twente itself says that people who could not pay the rest should not apply."
+      ]
+    },
+    {
+      "h": "Keeping it for the second year",
+      "p": [
+        "The check comes at the end of the third quartile of year one. You need an average of 7 out of 10 and at least half of the year's credits by then. There is little time to repair a bad first quartile, so take the hardest course when you are settled, if the programme lets you choose."
+      ]
+    },
+    {
+      "h": "People it does not reach",
+      "ul": [
+        "Students on an ITC master's or a pre-master's.",
+        "Anyone who already studies at Twente or graduated there.",
+        "Non-EU students whose Dutch residence permit gives them the lower statutory fee. If you get such a permit later, the scholarship stops."
+      ]
+    },
+    {
+      "h": "One extra line can bring a second scholarship",
+      "p": [
+        "The Kipaji Scholarship is only for people who applied for this one. Read its conditions first. If you fit, say in your motivation that you want to be considered for it as well."
+      ]
+    }
+  ],
   "watch_out": [
     "It is not a full scholarship or a tuition waiver: make sure you can pay the rest.",
     "For the second-year payment you need an average of 7 out of 10 and at least 50% of first-year credits by the end of the third quartile.",
@@ -63,5 +125,5 @@
       "url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/"
     }
   ],
-  "reviewed": "2026-11-07"
+  "reviewed": "2026-12-31"
 }

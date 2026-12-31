@@ -23,6 +23,50 @@
     "Add a motivation letter and proof of English.",
     "Shortlisted applicants have a five-minute Zoom or Teams interview on 14 or 15 February 2027; results come by 23 February 2027."
   ],
+  "sections": [
+    {
+      "h": "You will study dance, not train in it",
+      "p": [
+        "Choreomundus is about what movement means and how it is passed on: fieldwork, anthropology, notation, motion capture, archives. There are no technique classes. If you want to become a better dancer, choose a conservatoire. If you want to understand why people dance as they do, you are in the right place."
+      ]
+    },
+    {
+      "h": "What the video can show",
+      "p": [
+        "Any form counts: hip-hop, ballet, a ritual, capoeira, a martial art, theatre, coaching a team or teaching children. It does not have to come from your own culture. Three minutes is the limit."
+      ],
+      "ul": [
+        "Show yourself moving or teaching, not a poster or a trailer.",
+        "Use one clear piece rather than ten short cuts.",
+        "Open the link in a private window to check that others can see it.",
+        "Then use the two-page essay to explain who dances this, where, for whom, and what you learnt by doing it."
+      ]
+    },
+    {
+      "h": "How the score is made",
+      "p": [
+        "The portfolio and the motivation letter are each worth 30%. In the letter, propose a dance or practice you would like to study in the field, and say how you know the people who do it. That shows more than a love of dance."
+      ]
+    },
+    {
+      "h": "Papers that need an apostille",
+      "p": [
+        "Diplomas from countries in the Hague Convention must be certified by a notary and carry an apostille. The EU, the UK, the USA, Canada, Ukraine and Moldova are excepted. Papers in other languages also need an official English translation. Ask how long this takes where you live, today."
+      ]
+    },
+    {
+      "h": "English, and London",
+      "p": [
+        "An official letter that you studied in English is enough for admission. It is not enough for a final semester in London, where Roehampton wants a test such as IELTS 6.5."
+      ]
+    },
+    {
+      "h": "If you get the place but not the scholarship",
+      "p": [
+        "Nobody pays tuition, but only 17 people receive €1,400 a month. The others pay for rent and food in Lithuania, Greece and France themselves, and visas can take two to three months. For heritage without the dance, see [TERRA]({{root}}routes/terra-erasmus-mundus-earthen-architecture/), [RELIC]({{root}}routes/relic-erasmus-mundus-cultural-heritage/) and [ARURCOHE]({{root}}routes/arurcohe-erasmus-mundus-contemporary-heritage/)."
+      ]
+    }
+  ],
   "watch_out": [
     "There are no self-funded places, so this call is the only way in.",
     "Put the video link in a Word or PDF document and check that it works.",
@@ -83,7 +127,15 @@
     {
       "title": "Choreomundus: Funding",
       "url": "https://choreomundus.org/for-applicants/funding/"
+    },
+    {
+      "title": "Choreomundus: questions and answers",
+      "url": "https://choreomundus.org/faq/"
+    },
+    {
+      "title": "Choreomundus: programme content",
+      "url": "https://choreomundus.org/programme-content/"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

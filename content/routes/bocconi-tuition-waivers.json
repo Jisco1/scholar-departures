@@ -1,7 +1,7 @@
 {
   "summary": "Bocconi University in Milan offers international first-year students on its Bachelor's and Law programmes waivers of 100%, 80% or 60% of tuition and fees for 2027-28. The waivers come through one application, Bocconi4Access to Education, and depend on your family's finances.",
   "meta_title": "Bocconi tuition waivers 2027-28: 100%, 80% and 60% off",
-  "meta_description": "Bocconi4Access gives international first-years 100%, 80% or 60% off tuition and fees in 2027-28. Windows: 12 to 30 November 2026 and 15 March to 5 April 2027.",
+  "meta_description": "Bocconi4Access gives international first-years 100%, 80% or 60% off tuition and fees in 2027-28. The Winter Session form closes on 5 April 2027.",
   "covers": [
     "A waiver of 100%, 80% or 60% of Bocconi's ordinary academic tuition and fees.",
     "Renewal each year for the regular length of the course, if you meet the merit requirements.",
@@ -14,8 +14,71 @@
   ],
   "how_to_apply": [
     "Apply to Bocconi and complete your enrolment. You can only submit the funding application afterwards, and the portal opens about two hours after enrolment.",
-    "Submit the single Bocconi4Access to Education 2027-28 application in your session: Early Session, 12 to 30 November 2026, or Winter Session, 15 March to 5 April 2027.",
+    "Submit the single Bocconi4Access to Education 2027-28 application in your session. The Early Session closed on 30 November 2026. The Winter Session runs from your admission result to 5 April 2027.",
     "Results come by 25 February 2027 for the Early Session and by 27 May 2027 for the Winter Session."
+  ],
+  "sections": [
+    {
+      "h": "The rounds",
+      "table": {
+        "head": [
+          "Admission round",
+          "Send the funding form",
+          "Result by"
+        ],
+        "rows": [
+          [
+            "Early Session and HEC first round",
+            "Closed on 30 November 2026",
+            "25 February 2027"
+          ],
+          [
+            "Winter Session and HEC second round",
+            "From your admission result to 5 April 2027",
+            "27 May 2027"
+          ],
+          [
+            "HEC third round",
+            "From your admission result to 4 June 2027",
+            "8 July 2027"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "You pay before you know",
+      "p": [
+        "To reach the funding form you first enrol and pay an advance on the first instalment. The answer comes about ten weeks after the deadline.",
+        "If you are offered no benefit at all and decide not to come, you can ask for the advance back, but only within two working days of the result. If you are offered something, even less than you hoped for, it is not refunded. Early Session students have their own refund deadline. Put these dates in your phone."
+      ]
+    },
+    {
+      "h": "What the office looks at",
+      "p": [
+        "It weighs your family's income and what it owns, and families in the hardest situation come first. No single number decides. Start collecting papers now, because translations take time:"
+      ],
+      "ul": [
+        "Proof of what each parent earned",
+        "Bank balances of the household",
+        "Papers for houses, land or a business",
+        "Proof of who lives in the household"
+      ]
+    },
+    {
+      "h": "Details that cost people the waiver",
+      "ul": [
+        "Signatures must be by hand and match the identity document you upload.",
+        "An incomplete form gets nothing, and so does one that does not match its papers.",
+        "If you win, you must accept in time, as the result letter says. Silence counts as no.",
+        "Each year you pay the advance again and get it back by the end of December, as long as you keep the merit conditions."
+      ]
+    },
+    {
+      "h": "Living in Milan",
+      "p": [
+        "A 100% waiver still leaves rent and food. Bocconi lists the ISU Bocconi Scholarship for the same year, which is a separate application. For a master's in Milan, see [Politecnico di Milano]({{root}}routes/politecnico-di-milano-merit-scholarships/). For lower fees and grants elsewhere in Italy, see [Bologna]({{root}}routes/university-of-bologna/) and [Padua]({{root}}routes/padua-international-excellence-scholarship/)."
+      ]
+    }
   ],
   "watch_out": [
     "You must enrol first, and each year you pay a first-instalment advance, which Bocconi reimburses if you qualify.",
@@ -47,7 +110,7 @@
     },
     {
       "q": "When do I apply for Bocconi4Access?",
-      "a": "After you enrol: 12 to 30 November 2026 in the Early Session, or 15 March to 5 April 2027 in the Winter Session."
+      "a": "After you enrol. The Early Session closed on 30 November 2026, and the Winter Session runs from your admission result to 5 April 2027."
     }
   ],
   "related": [
@@ -70,5 +133,5 @@
       "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/funding/deadlines-and-procedure-ay-2027-28"
     }
   ],
-  "reviewed": "2026-11-01"
+  "reviewed": "2026-12-31"
 }

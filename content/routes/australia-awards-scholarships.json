@@ -20,6 +20,53 @@
     "Apply online during your country's window. For study starting in 2027, most countries' window ran from 1 February to 30 April 2026.",
     "If selected, choose a participating institution and course with the Australia Awards office before the award starts."
   ],
+  "sections": [
+    {
+      "h": "Your country sets half the rules",
+      "p": [
+        "The award is one programme, but each country has its own profile. Read yours before anything else, because it decides:"
+      ],
+      "ul": [
+        "Which subjects are priorities. Your course must fit one of them.",
+        "Which institutions and courses you can choose.",
+        "How your documents must be certified.",
+        "Local rules on who can apply, English included."
+      ],
+      "after": [
+        "Indonesia and the Philippines use their own application sites. Everyone else applies on DFAT's OASIS system."
+      ]
+    },
+    {
+      "h": "What you cannot study or do",
+      "ul": [
+        "Flying aircraft, nuclear technology and military training are excluded.",
+        "Permanent residents of Australia and people who plan to migrate there cannot apply.",
+        "After the course you leave Australia for two years. If you do not, you owe the full cost of the award."
+      ]
+    },
+    {
+      "h": "Applying early gives no advantage",
+      "p": [
+        "Nothing is read until the round closes, so use the whole window to improve your answers. Until the closing date you can take back a submitted form, change it and send it again. After it, nothing can be changed.",
+        "AI may help you with spelling, grammar and organising ideas. Using it to write the answers can get you disqualified."
+      ]
+    },
+    {
+      "h": "Practical points about OASIS",
+      "ul": [
+        "Each file can be 2 MB at most, so scan at a low size and check that it is readable.",
+        "You need the seven-digit CRICOS code of the course, not the code of the university.",
+        "Every login needs a one-time password sent to your email.",
+        "Do not write to universities for a place. If you are chosen, the Australia Awards team arranges it with them."
+      ]
+    },
+    {
+      "h": "After you submit",
+      "p": [
+        "Only shortlisted people hear back, for example to come to an interview or send more documents. If your country is not on the list, the universities' own awards are the way in. Start with the [Australian government's research scholarships]({{root}}routes/australian-research-training-program/) if you want a PhD or research master's."
+      ]
+    }
+  ],
   "watch_out": [
     "Scholars must leave Australia for at least two years after the scholarship ends; staying on creates a debt for the whole cost of the award.",
     "The round for 2028 study has not been announced; DFAT publishes the dates on its opening and closing dates page.",
@@ -39,8 +86,12 @@
     {
       "title": "DFAT: Australia Awards opening and closing dates",
       "url": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships-opening-and-closing-dates"
+    },
+    {
+      "title": "DFAT: Australia Awards frequently asked questions",
+      "url": "https://www.dfat.gov.au/people-to-people/australia-awards/frequently-asked-questions"
     }
   ],
-  "reviewed": "2026-10-13",
+  "reviewed": "2026-12-31",
   "meta_title": "Australia Awards Scholarships 2028: who can apply and round dates"
 }

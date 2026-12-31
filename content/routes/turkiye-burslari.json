@@ -20,6 +20,72 @@
     "Submit during the single annual window: for 2026 it ran from 10 January to 20 February. The general 2027 call isn't out yet.",
     "Shortlisted candidates are interviewed, usually in the spring; placements are announced in the summer."
   ],
+  "sections": [
+    {
+      "h": "What the committee reads",
+      "p": [
+        "Experts read your form in two ways: how strong you are on paper, and whether your choices make sense together. They look at:"
+      ],
+      "ul": [
+        "Your academic record and qualifications.",
+        "Your career goals and your letter of intent.",
+        "Whether your preferences fit each other and fit what you studied before.",
+        "Social and cultural activities outside class."
+      ],
+      "after": [
+        "Choosing medicine, history and computer science in one form tells them you want any scholarship in any subject. Pick programmes from one field and explain the link in your letter."
+      ]
+    },
+    {
+      "h": "The interview",
+      "p": [
+        "Shortlisted people are interviewed in more than 100 countries, usually for 15 to 30 minutes. It goes in this order:"
+      ],
+      "table": {
+        "head": [
+          "Part",
+          "What happens"
+        ],
+        "rows": [
+          [
+            "Your documents",
+            "You show the originals of everything you uploaded"
+          ],
+          [
+            "Your reasons",
+            "Why Türkiye, and why this subject"
+          ],
+          [
+            "Your knowledge",
+            "Questions from your field and about your plans after the degree"
+          ],
+          [
+            "Your turn",
+            "You ask what you want to know"
+          ]
+        ]
+      },
+      "after": [
+        "Bachelor's candidates also sit a 60-minute test on the same day: 30 questions on maths, geometry and logic."
+      ]
+    },
+    {
+      "h": "The language year is serious",
+      "p": [
+        "Everyone who does not already hold a C1 certificate in Turkish spends the first year learning it. You must reach C1 even if your degree will be taught in English. Start with the alphabet and basic phrases before you travel, because the first months go fast."
+      ]
+    },
+    {
+      "h": "Get ready before the call opens",
+      "ul": [
+        "Passport or national ID that will still be valid in the autumn.",
+        "Diploma and transcript, or a letter showing when you will finish.",
+        "Any national or international exam result you want counted.",
+        "For a doctorate, a research proposal and a sample of written work.",
+        "Your age on 1 January of the year you apply."
+      ]
+    }
+  ],
   "watch_out": [
     "A separate joint call with the Islamic Development Bank runs from 10 January to 20 February 2027, for citizens of listed countries. It has its own page here.",
     "The stipend is set in Turkish lira, so its value in other currencies moves with the exchange rate.",
@@ -44,8 +110,12 @@
     {
       "title": "Türkiye Scholarships: Application calendar",
       "url": "https://www.turkiyeburslari.gov.tr/calendar"
+    },
+    {
+      "title": "Türkiye Scholarships: evaluation and selection",
+      "url": "https://www.turkiyeburslari.gov.tr/evaluationandselectionprocess"
     }
   ],
-  "reviewed": "2026-12-27",
+  "reviewed": "2026-12-31",
   "meta_title": "Türkiye Bursları 2027: eligibility, stipend and application dates"
 }

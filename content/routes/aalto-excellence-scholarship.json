@@ -19,6 +19,59 @@
     "Upload all application documents by 12 January 2027, 15:00 (UTC+2).",
     "Results come on 30 March 2027 at the earliest; bachelor's applicants should check Aalto's own bachelor's admission dates."
   ],
+  "sections": [
+    {
+      "h": "How the winners are picked",
+      "p": [
+        "You ask for the scholarship on the admission form, and each programme ranks its applicants with its admission criteria and gives the waivers to the people at the top. So the work is in making the application itself as strong as you can.",
+        "Read the evaluation criteria on your programme's page. If it scores grades, fit and motivation, make sure each one has something concrete in your file."
+      ]
+    },
+    {
+      "h": "What it is worth",
+      "p": [
+        "A two-year master's at €15,000 to €20,000 a year costs €30,000 to €40,000 in fees, and the scholarship removes all of it. Aalto has no university scholarship for living costs, and it tells students to plan for at least €800 a month."
+      ]
+    },
+    {
+      "h": "Situations people ask about",
+      "table": {
+        "head": [
+          "Situation",
+          "What happens"
+        ],
+        "rows": [
+          [
+            "You forgot to choose the scholarship",
+            "It cannot be added later"
+          ],
+          [
+            "You are admitted from the waiting list",
+            "No scholarship"
+          ],
+          [
+            "You go on exchange",
+            "The waiver continues"
+          ],
+          [
+            "You are refused the scholarship",
+            "The decision cannot be appealed"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Other money at Aalto",
+      "ul": [
+        "The Pekka Mattila Excellence Scholarship, for people applying to the master's in Marketing or International Management.",
+        "The Fulbright and Aalto award, for US citizens. It includes living money.",
+        "FUNED, for Mexican students, with up to four extra 25% discounts from Aalto."
+      ],
+      "after": [
+        "Some joint international degrees have their own fees and scholarships, so check those programme pages separately."
+      ]
+    }
+  ],
   "watch_out": [
     "It is not automatic: forget the option on the form and you cannot get it.",
     "Missing documents after 12 January 2027 mean your application is rejected as incomplete.",
@@ -62,7 +115,11 @@
     {
       "title": "Aalto University: Apply to master's programmes",
       "url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes"
+    },
+    {
+      "title": "Aalto University: master's admission questions",
+      "url": "https://www.aalto.fi/en/admission-services/masters-admissions-frequently-asked-questions"
     }
   ],
-  "reviewed": "2026-11-01"
+  "reviewed": "2026-12-31"
 }

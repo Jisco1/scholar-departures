@@ -17,6 +17,64 @@
     "Pay the application fee and send complete documents by University Admissions' deadline of 1 February 2027.",
     "Submit the scholarship application between 16 January and 1 February 2027, following Uppsala's application guide."
   ],
+  "sections": [
+    {
+      "h": "How the 2% are chosen",
+      "p": [
+        "Uppsala ranks applicants on academic merit, at the same time as it decides on places in the programme. Financial need is not considered, and the university says so directly. It also looks for people who will take an active part in student life.",
+        "You upload nothing. The committee uses the documents you sent to University Admissions, plus one motivation letter of up to 350 words. That letter is the only new thing it learns about you."
+      ]
+    },
+    {
+      "h": "What to put in the letter",
+      "ul": [
+        "Why this programme, naming a course, a research group or a problem it deals with.",
+        "Proof that you are strong: your rank, your best project, a prize, a thesis result.",
+        "Something you did beyond classes that helped other people learn.",
+        "What you will do after graduation, in one or two sentences."
+      ]
+    },
+    {
+      "h": "What it is worth",
+      "p": [
+        "Tuition at Uppsala is between SEK 49,500 and SEK 90,000 a semester, so for a two-year master's the scholarship saves you SEK 198,000 to SEK 360,000. You still pay SEK 900 to University Admissions, and all your living costs."
+      ]
+    },
+    {
+      "h": "The two dates that matter",
+      "table": {
+        "head": [
+          "Date",
+          "What must be done"
+        ],
+        "rows": [
+          [
+            "15 January 2027",
+            "Master's application in, with Uppsala first"
+          ],
+          [
+            "16 January",
+            "Uppsala emails eligible people a link to the scholarship form"
+          ],
+          [
+            "1 February 2027",
+            "Scholarship form, documents and the SEK 900 fee all received"
+          ]
+        ]
+      },
+      "after": [
+        "Both are hard deadlines. If your application for the programme is late, you are out of the scholarship too. African citizens can also look at [Anders Wall's Scholarship]({{root}}routes/anders-wall-scholarship-uppsala/), which Uppsala runs on the same dates."
+      ]
+    },
+    {
+      "h": "When another scholarship suits you better",
+      "ul": [
+        "Uppsala would only be second on your list. The first place is a condition here.",
+        "You need help with rent and food. This pays tuition alone, and the residence permit still asks for proof of living money.",
+        "Your programme is one Uppsala leaves out, such as NABiS, MEME or PANGEA. Look at that programme's own page for funding."
+      ]
+    }
+  ],
   "watch_out": [
     "About 2% of applicants receive one, so have another way to fund your studies.",
     "It does not pay living costs.",
@@ -66,5 +124,5 @@
       "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
     }
   ],
-  "reviewed": "2026-11-01"
+  "reviewed": "2026-12-31"
 }

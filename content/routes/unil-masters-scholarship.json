@@ -17,6 +17,78 @@
     "If your diplomas come from a state that has not ratified the Lisbon Convention, post certified true copies by 1 November.",
     "The scholarship application is also your master's application; decisions come in early April."
   ],
+  "sections": [
+    {
+      "h": "How far CHF 1,600 goes in Lausanne",
+      "p": [
+        "Swiss authorities reckon on about CHF 2,000 a month for a student in Lausanne. That leaves some CHF 400 a month to find, or close to CHF 5,000 a year.",
+        "One thing makes it easier. Unil guarantees its scholarship holders a room with the student housing foundation. You pay the rent, which Unil calls reasonable next to the private market."
+      ]
+    },
+    {
+      "h": "The next round",
+      "table": {
+        "head": [
+          "When",
+          "What happens"
+        ],
+        "rows": [
+          [
+            "September 2027",
+            "The online form opens for 2028 to 2029"
+          ],
+          [
+            "1 November 2027",
+            "Form, letters and posted copies are all due"
+          ],
+          [
+            "November to January",
+            "Your papers and admission are checked"
+          ],
+          [
+            "January to March",
+            "The faculty reads your file"
+          ],
+          [
+            "Early April 2028",
+            "You hear the result"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "One PDF, in this order",
+      "ul": [
+        "CV with a photo",
+        "Cover letter of one or two pages",
+        "Diplomas and all transcripts, translated if they are not in French, German, English or Italian",
+        "The list of courses for your last semester, if you have not graduated",
+        "Language certificate at C1",
+        "School leaving certificate",
+        "Passport",
+        "Proof that you paid the CHF 200"
+      ]
+    },
+    {
+      "h": "Where good files go wrong",
+      "p": [
+        "Letters of recommendation only count if they are sent after you have registered online, and only from a work address. Tell your referees the day you register, not before.",
+        "If your degree comes from a country outside the Lisbon Convention, your university must certify and seal the copies itself. A notary's stamp or an apostille is not accepted."
+      ]
+    },
+    {
+      "h": "Degrees you cannot choose",
+      "p": [
+        "Medicine, Health Sciences, Sciences and Practices of Education, Physical Education, Sustainable Management and Technology, and Human Taphonomy are out, and so are all continuing education degrees. In Law, only three specialisms take part: International and Comparative Law, Legal Theory, and International Tax Law and Policy."
+      ]
+    },
+    {
+      "h": "If this is your second postgraduate degree",
+      "p": [
+        "You may apply, but people with only a bachelor's come first. There is no age limit. If you need a visa, ask the Swiss embassy how a first master's or a higher age is seen."
+      ]
+    }
+  ],
   "watch_out": [
     "Unil says CHF 1,600 a month does not cover the full cost of living in Switzerland, so it is not full funding.",
     "Incomplete applications and applications sent by email are not considered.",
@@ -72,5 +144,5 @@
       "url": "https://www.unil.ch/unil/en/home/menuinst/etudier/mobilite-et-echange/etudiantes-et-etudiants-internationaux/etudiantes-internationaux-reguliers/bourse-de-master.html"
     }
   ],
-  "reviewed": "2026-11-09"
+  "reviewed": "2026-12-31"
 }

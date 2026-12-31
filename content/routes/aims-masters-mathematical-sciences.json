@@ -16,13 +16,80 @@
     "Taught in English"
   ],
   "how_to_apply": [
-    "Apply online through the AIMS application portal when the 2027–28 call opens; its dates are not published yet.",
+    "Apply on the AIMS application site between 1 December and 31 March. The same dates apply every year.",
     "Choose the centre or centres you want to attend.",
-    "Submit transcripts, recommendation letters and essays by the deadline the call gives.",
+    "Submit transcripts, recommendation letters and essays by 31 March 2027.",
     "Shortlisted applicants may be interviewed before offers are made."
   ],
+  "sections": [
+    {
+      "h": "The yearly calendar",
+      "table": {
+        "head": [
+          "When",
+          "What happens"
+        ],
+        "rows": [
+          [
+            "1 December",
+            "Applications open for every AIMS centre"
+          ],
+          [
+            "31 March",
+            "Applications close"
+          ],
+          [
+            "June to end of July",
+            "The centre you put first sends its decision"
+          ]
+        ]
+      },
+      "after": [
+        "Apply early in the window: AIMS says it improves your chances. The separate January intake is only for citizens of South Africa and the other Southern African Development Community countries."
+      ]
+    },
+    {
+      "h": "One year or eighteen months",
+      "table": {
+        "head": [
+          "Programme",
+          "Length",
+          "What is different"
+        ],
+        "rows": [
+          [
+            "Master's in mathematical sciences",
+            "1 year",
+            "Full-time study, living at the centre"
+          ],
+          [
+            "Co-operative master's",
+            "18 months",
+            "Ten months of courses, then a work placement of about six months, with your research project begun during the placement"
+          ]
+        ]
+      },
+      "after": [
+        "Both are open to citizens of any African country. AIMS Rwanda also runs a climate science stream, for people who want to work on climate change problems. It leads to the same degree and has its own application link."
+      ]
+    },
+    {
+      "h": "What it costs you",
+      "ul": [
+        "The application is free, and so is registration if you are chosen.",
+        "There is no tuition to pay. Everyone accepted gets a full or partial scholarship towards accommodation, meals and travel, so read your offer to see which one you have.",
+        "No GRE or TOEFL is asked for. You may take English or French classes after you arrive."
+      ]
+    },
+    {
+      "h": "If you applied before",
+      "p": [
+        "Old applications are not carried over. Start a new one each year, with new recommendation letters and an updated transcript. At least 30% of the students are women, and engineers, physicists and computer scientists can apply if their degree had a lot of mathematics in it."
+      ]
+    }
+  ],
   "watch_out": [
-    "Each centre runs its own call, so dates and terms can differ; AIMS South Africa has a separate intake with an earlier deadline.",
+    "The separate January intake at AIMS South Africa is only for citizens of Southern African Development Community countries.",
     "Check whether airfare is covered at your centre before you accept.",
     "The course is intensive and residential, so plan to live on site for the year."
   ],
@@ -34,18 +101,14 @@
   ],
   "sources": [
     {
-      "title": "Next Einstein Initiative: AIMS master's degree application",
-      "url": "https://nexteinstein.org/application/aims-masters-degree/"
-    },
-    {
-      "title": "Next Einstein Initiative: frequently asked questions",
-      "url": "https://nexteinstein.org/faqs/"
-    },
-    {
       "title": "AIMS Rwanda: Master's in mathematical sciences application",
       "url": "https://aims.ac.rw/application/masters-in-mathematical-sciences-application/"
+    },
+    {
+      "title": "AIMS Rwanda: questions and answers",
+      "url": "https://aims.ac.rw/faqs/"
     }
   ],
-  "reviewed": "2026-10-12",
+  "reviewed": "2026-12-31",
   "meta_title": "AIMS master's scholarship in mathematical sciences: how to apply"
 }
