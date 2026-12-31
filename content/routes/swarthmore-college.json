@@ -19,6 +19,65 @@
     "Pay the $60 fee or use a fee waiver.",
     "If admitted, complete the financial aid application; every admitted international student gets a CSS Profile fee waiver."
   ],
+  "sections": [
+    {
+      "h": "The odds, in Swarthmore's own numbers",
+      "table": {
+        "head": [
+          "Swarthmore's 2025-26 data",
+          "Number"
+        ],
+        "rows": [
+          [
+            "First-year applicants for autumn 2025, all countries",
+            "12,995"
+          ],
+          [
+            "Admitted",
+            "977, or about 7.5%"
+          ],
+          [
+            "International students in the first year",
+            "57"
+          ],
+          [
+            "International undergraduates in all years",
+            "220"
+          ],
+          [
+            "International undergraduates given college aid",
+            "75"
+          ],
+          [
+            "Their average aid",
+            "$87,434 a year"
+          ]
+        ]
+      },
+      "after": [
+        "For the class that entered in 2026, Swarthmore puts the average award for admitted international students above $93,000."
+      ]
+    },
+    {
+      "h": "Should you ask for aid?",
+      "p": [
+        "Asking can count against you, because Swarthmore is need-aware for international applicants: how much you need is part of the decision. But if you are admitted, it covers all the need it works out, without loans.",
+        "So ask for what your family truly needs. Say yes even if the need may only come later, for example when a brother or sister starts university. Swarthmore wants to know now, not when it happens."
+      ]
+    },
+    {
+      "h": "Papers to have ready before the decision",
+      "p": [
+        "After an offer you have seven days to finish the aid file. That is too short to start collecting it, so prepare these early:"
+      ],
+      "ul": [
+        "The CSS Profile, free for admitted international students through a fee waiver.",
+        "Your parents' tax return from your own country.",
+        "An income statement from each parent's employer.",
+        "Swarthmore's own aid form for international first-year students."
+      ]
+    }
+  ],
   "watch_out": [
     "Only your best single sitting of an English test counts; scores are not combined.",
     "Duolingo results must be official and sent through Duolingo.",
@@ -72,7 +131,11 @@
     {
       "title": "Swarthmore College: Application materials and deadlines",
       "url": "https://www.swarthmore.edu/admissions-aid/application-materials-deadlines"
+    },
+    {
+      "title": "Swarthmore: Common Data Set 2025-26",
+      "url": "https://www.swarthmore.edu/sites/default/files/assets/documents/institutional-effectiveness-research-assessment/Swarthmore-CDS-2025-26.pdf"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

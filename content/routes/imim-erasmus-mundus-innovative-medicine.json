@@ -13,11 +13,89 @@
     "English through IELTS Academic, TOEFL iBT (the only home test accepted) or Cambridge English, unless exempt.",
     "Final-year students may apply with current transcripts and proof of expected graduation."
   ],
+  "fit": [
+    "Biochemistry, biomedical sciences, pharmacy, genetics, biotechnology, medicine or dentistry",
+    "IELTS Academic, TOEFL iBT or Cambridge"
+  ],
   "how_to_apply": [
     "Apply online by 4 January 2027.",
     "Upload your diploma and transcript (with English translations), proof of English, a CV and two free-format reference letters.",
     "If you have not graduated, add a statement of enrolment and a list of courses still to complete.",
     "About 25 top-ranked students are selected and about 20 offered a scholarship."
+  ],
+  "sections": [
+    {
+      "h": "How IMIM scores you",
+      "table": {
+        "head": [
+          "First round, on paper",
+          "Weight"
+        ],
+        "rows": [
+          [
+            "Grades in relevant subjects",
+            "40%"
+          ],
+          [
+            "Research, including degree projects, and related jobs",
+            "25%"
+          ],
+          [
+            "Entrepreneurial attitude: initiative, independence, activities outside class",
+            "25%"
+          ],
+          [
+            "Motivation",
+            "10%"
+          ]
+        ]
+      },
+      "after": [
+        "Your letter is worth a tenth. What you have done outside class counts two and a half times as much, so show projects you started and led."
+      ]
+    },
+    {
+      "h": "The interview",
+      "table": {
+        "head": [
+          "What is judged",
+          "Weight"
+        ],
+        "rows": [
+          [
+            "Quality of the interview",
+            "35%"
+          ],
+          [
+            "Your presentation of an earlier research project",
+            "35%"
+          ],
+          [
+            "Your presentation of an assignment sent with the invitation",
+            "15%"
+          ],
+          [
+            "Communication and presentation skills",
+            "10%"
+          ],
+          [
+            "Following the assignment's instructions",
+            "5%"
+          ]
+        ]
+      },
+      "after": [
+        "A third of the score is one talk about research you have already done. Prepare it before the invitation comes."
+      ]
+    },
+    {
+      "h": "The odds",
+      "p": [
+        "IMIM expects more than 1,300 applications for about 25 places and about 20 scholarships. There is no minimum grade, but at those numbers a good degree alone is not enough.",
+        "If someone withdraws, the place goes to the next person who was due to start at the same university, so a high place on the reserve list still depends on where you asked to begin.",
+        "Incomplete files are not processed and nobody writes to remind you."
+      ]
+    }
   ],
   "watch_out": [
     "Competition is intense: the scholarship success rate last year was below 1.5%.",
@@ -72,7 +150,11 @@
     {
       "title": "IMIM: Admission requirements",
       "url": "https://www.innovativemedicine.eu/admission-requirements"
+    },
+    {
+      "title": "IMIM: Selection procedure",
+      "url": "https://www.innovativemedicine.eu/selection-procedure"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

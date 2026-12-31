@@ -433,6 +433,9 @@ def settle_writeup(n, r, today=TODAY):
             n[key] = [fix(x) for x in n[key] if not (closed and x.startswith("The deadline") and not without_stale(x, today))]
     if n.get("costs"):
         n["costs"] = [[fix(a), fix(b)] for a, b in n["costs"]]
+    n["sections"] = [{k: fix(v) if isinstance(v, str) else [fix(x) for x in v] if isinstance(v, list)
+                      else {"head": v["head"], "rows": [[fix(c) for c in row] for row in v["rows"]]}
+                      for k, v in s.items()} for s in n.get("sections") or []]
     when = long_date(closed) if closed else ""
     faq = []
     for x in n.get("faq") or []:
@@ -583,6 +586,37 @@ def nationality_html(slug):
 
 
 LINK_MD = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
+
+
+def write_section(s, root):
+    """One of a write-up's own sections: a heading, then any of paragraphs, a table, a list and closing paragraphs.
+    **Bold** marks the word a list item is about."""
+    say = lambda x: re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", inline(x, root))
+    paras = lambda key: "".join(f"<p>{say(x)}</p>" for x in s.get(key) or [])
+    out = f'<h2>{e(s["h"])}</h2>' + paras("p")
+    if s.get("table"):
+        wide = "" if len(s["table"]["head"]) > 3 else " fit"
+        out += (f'<div class="table-wrap{wide}"><table><tr>' + "".join(f"<th>{e(x)}</th>" for x in s["table"]["head"]) + "</tr>"
+                + "".join("<tr>" + "".join(f"<td>{say(c)}</td>" for c in row) + "</tr>" for row in s["table"]["rows"]) + "</table></div>")
+    if s.get("ul"):
+        out += "<ul>" + "".join(f"<li>{say(x)}</li>" for x in s["ul"]) + "</ul>"
+    return out + paras("after")
+
+
+def section_problem(s):
+    """What is wrong with a section in a write-up, or None."""
+    if not isinstance(s, dict) or not isinstance(s.get("h"), str) or not s["h"].strip():
+        return "needs a heading 'h'"
+    if set(s) - {"h", "p", "table", "ul", "after"} or not set(s) & {"p", "table", "ul"}:
+        return "takes 'p', 'table', 'ul' and 'after' under its heading"
+    for key in ("p", "ul", "after"):
+        if key in s and not (isinstance(s[key], list) and s[key] and all(isinstance(x, str) and x.strip() for x in s[key])):
+            return f"'{key}' must be a list of text"
+    if "table" in s:
+        head, rows = s["table"].get("head"), s["table"].get("rows")
+        if not head or not rows or any(len(row) != len(head) or not all(isinstance(c, str) and c.strip() for c in row) for row in rows):
+            return "every table row needs one cell of text for each heading"
+    return None
 
 
 def inline(text, root):
@@ -2108,6 +2142,12 @@ def build_route_pages(routes, notes, country_pages):
             docs = []
         docs_html = ('<h2>Documents you will need</h2><ul class="checklist">'
                      + "".join(f"<li>{inline(x, root)}</li>" for x in docs) + "</ul>") if docs else ""
+        problems = [x for x in map(section_problem, n.get("sections") or []) if x]
+        if problems:
+            fail(f"content/routes/{r['slug']}.json: a section {problems[0]}")
+        own_html = "" if problems else "".join(write_section(s, root) for s in n.get("sections") or [])
+        if "fit" in n and not (isinstance(n["fit"], list) and len(n["fit"]) == 2 and all(isinstance(x, str) and x.strip() for x in n["fit"])):
+            fail(f"content/routes/{r['slug']}.json: 'fit' must be [the degree it takes, the English it asks for]")
         faq = n.get("faq") or []
         if not all(isinstance(x, dict) and isinstance(x.get("q"), str) and isinstance(x.get("a"), str) and x["q"].strip() and x["a"].strip() for x in faq):
             fail(f"{r['slug']}: faq entries need a question (q) and an answer (a)")
@@ -2166,6 +2206,7 @@ def build_route_pages(routes, notes, country_pages):
 {ad_bay("article")}
 {docs_html}
 {section("How to apply", n.get("how_to_apply"), ordered=True)}
+{own_html}
 {section("Before you apply: things to know", n.get("watch_out"))}
 {faq_html}
 {plan_html}
@@ -2296,7 +2337,7 @@ def build_countries(routes, countries):
                              body, root=root, nav="countries/", jsonld=[breadcrumb_ld([("", "Home"), ("countries/", "Countries")])]))
 
 
-def build_subjects(subjects, routes, positions):
+def build_subjects(subjects, routes, positions, notes):
     """One page per study field: written guidance, the routes that suit the field best and why, its open PhD and
     postdoc posts, then every other route that funds it. The board's field filter links here and back."""
     by_slug = {r["slug"]: r for r in routes}
@@ -2311,7 +2352,7 @@ def build_subjects(subjects, routes, positions):
         if field in seen:
             fail(f"{where}: another subject page already covers {field}")
         seen.add(field)
-        for k in ("noun", "lede", "updated"):
+        for k in ("noun", "lede", "updated", "fits"):
             if not isinstance(s.get(k), str) or not s[k].strip():
                 fail(f"{where}: front matter needs '{k}'")
         picks = []
@@ -2348,6 +2389,15 @@ def build_subjects(subjects, routes, positions):
                 f'<div class="row-side"><span class="chip approaching" data-closes="{p["deadline"]}">{closes_text(dt.date.fromisoformat(p["deadline"]))}</span>'
                 f'<span class="row-arrow">Details →</span></div></a>' for p in s["posts"])
             posts_html = f'<h2 class="group-title">Funded PhD and postdoc positions</h2><div class="rows">{rows}</div>'
+        # a write-up's 'fit' is [the degree it takes, the English it asks for]; the soonest deadline comes first
+        fits = sorted(((r, notes[r["slug"]]["fit"]) for r in routes if field in r["fields"] and (notes.get(r["slug"]) or {}).get("fit")),
+                      key=lambda x: (next_deadline(x[0])[0] or dt.date.max, x[0]["name"].lower()))
+        fits_html = ""
+        if fits:
+            rows = "".join(f'<tr><td><a href="{root}routes/{r["slug"]}/">{e(r["name"])}</a></td><td>{e(degree)}</td><td>{e(english)}</td>'
+                           f'<td>{status_chip(r)}</td></tr>' for r, (degree, english) in fits)
+            fits_html = (f'<h2 class="group-title" id="requirements">{e(s["fits"])}</h2><div class="table-wrap"><table class="data fits">'
+                         f'<tr><th>Programme</th><th>Your degree</th><th>English</th><th>Deadline</th></tr>{rows}</table></div>')
         others_html = ""
         if s["others"]:
             names = ", ".join(f'<a href="{root}routes/{r["slug"]}/">{e(r["name"])}</a>' for r in s["others"])
@@ -2367,6 +2417,7 @@ def build_subjects(subjects, routes, positions):
 <div class="layout has-rail"><div>
 <article class="prose">{s["body"].replace("{{root}}", root)}</article>
 <h2 class="group-title">The best fits for {e(noun)}</h2><div class="rows picks">{picks_html}</div>
+{fits_html}
 {posts_html}
 {ad_bay("article")}
 <article class="prose" style="margin-top:12px">{others_html}{faq_html}</article>
@@ -4456,7 +4507,7 @@ def main():
     build_routes_index(ROUTES, dict(countries))
     build_retired_routes(ROUTES)
     build_countries(ROUTES, countries)
-    build_subjects(subjects, ROUTES, positions)
+    build_subjects(subjects, ROUTES, positions, notes)
     build_guides(guides, ROUTES)
     build_guide_translations(guides)
     build_deadlines(ROUTES)

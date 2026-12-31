@@ -20,6 +20,57 @@
     "Choose your preferred programmes and universities in the form.",
     "Results are published around mid-July; successful candidates then arrange their visa and start the preparatory year in the autumn."
   ],
+  "sections": [
+    {
+      "h": "How long it really takes",
+      "table": {
+        "head": [
+          "You want",
+          "Language year",
+          "Then",
+          "Taught in"
+        ],
+        "rows": [
+          [
+            "Bachelor's",
+            "1 year",
+            "3 to 6 years, depending on the subject",
+            "Romanian"
+          ],
+          [
+            "Master's",
+            "1 year",
+            "1 to 2 years",
+            "Romanian"
+          ],
+          [
+            "PhD",
+            "None, if the doctoral school teaches in English or another language",
+            "4 years",
+            "Romanian or the doctoral school's language"
+          ]
+        ]
+      },
+      "after": [
+        "You skip the language year if you hold a B1 certificate in Romanian, pass the language test, or studied in Romanian for at least three years in a row in a Romanian school."
+      ]
+    },
+    {
+      "h": "Why applications fail",
+      "ul": [
+        "**Sent the wrong way.** Files emailed to the ministry or handed to an embassy are not considered. Only the online platform counts.",
+        "**No PhD supervisor.** Doctoral applicants need the written agreement of a supervisor at the doctoral school before they apply, and must pass its admission interview too.",
+        "**Translations.** Diplomas, transcripts and the birth certificate need an authorised translation into English, French, Spanish or Romanian if they are in another language.",
+        "**Waiting a year.** The award cannot be moved to the next academic year, so apply only when you are ready to leave."
+      ]
+    },
+    {
+      "h": "The last round, as a guide to the next",
+      "p": [
+        "In 2026 applications opened on 16 February, closed on 31 March, and results came around 15 July. If the next round keeps to that pattern, your translations need to be ready by February."
+      ]
+    }
+  ],
   "watch_out": [
     "Plan for five years for a bachelor's degree (one preparatory year plus four years of study) unless you can prove Romanian at B1 or previous study in Romanian.",
     "Programmes are taught in Romanian, so commit fully to the language year; you will study your degree in it.",
@@ -46,7 +97,7 @@
       "url": "https://studyinromania.gov.ro/"
     }
   ],
-  "reviewed": "2026-10-27",
+  "reviewed": "2026-12-31",
   "costs": [
     [
       "Tuition, registration and other study fees, for the standard length of the programme",

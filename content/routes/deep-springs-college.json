@@ -18,6 +18,50 @@
     "Decisions come on 1 April and the new class arrives in early July.",
     "SAT and ACT scores are optional, and there is no GPA cutoff."
   ],
+  "sections": [
+    {
+      "h": "Your chances, step by step",
+      "table": {
+        "head": [
+          "Stage",
+          "People left"
+        ],
+        "rows": [
+          [
+            "First-round applications",
+            "About 300"
+          ],
+          [
+            "Invited to the second round",
+            "About 50"
+          ],
+          [
+            "Offered a place",
+            "12 to 15"
+          ]
+        ]
+      },
+      "after": [
+        "About one in 20 gets in, and getting past the first essays is the hardest step: once you are among the 50, the odds are about one in four."
+      ]
+    },
+    {
+      "h": "Who reads your application",
+      "p": [
+        "Mostly students. At least three people read every first-round application, and a committee of about a dozen, led by a student, holds the interviews and makes the final decision.",
+        "They ask unusual questions on purpose, and they want you to stop and think for an hour or two before you write. An essay written for another college will not fit."
+      ]
+    },
+    {
+      "h": "What the two years are like",
+      "ul": [
+        "Between 24 and 30 students run a cattle ranch and an alfalfa farm in the California desert, next to their classes.",
+        "You do not need farm experience. Most students arrive without any.",
+        "Study goes on all year, from early July to late June, with short breaks and one seven-week term off.",
+        "Second-round applicants are expected to visit. The college helps with travel inside the US and makes other arrangements for international applicants who cannot afford to come."
+      ]
+    }
+  ],
   "watch_out": [
     "The 2027 round's first deadline has passed, and the next round's dates are not announced yet.",
     "Deep Springs does not award bachelor's degrees; most students transfer to finish a four-year degree, which needs its own funding.",
@@ -85,5 +129,5 @@
       "url": "https://www.bu.edu/isso/2026/05/19/visa-integrity-fee/"
     }
   ],
-  "reviewed": "2026-11-09"
+  "reviewed": "2026-12-31"
 }

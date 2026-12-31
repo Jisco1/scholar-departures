@@ -541,8 +541,29 @@ class BuiltSite(unittest.TestCase):
             self.assertGreaterEqual(text.count('<p class="pick-why">'), 5, f"{name}: too few best fits")
             self.assertIn('"@type": "FAQPage"', text, name)
             self.assertIn('href="../../scholarships/?field=', text, f"{name}: no link to the board's field filter")
+            self.assertGreaterEqual(prose.count("<h2>"), 2, f"{name}: no sections of its own")
+            self.assertEqual(prose.count("<table"), prose.count('<div class="table-wrap'), f"{name}: a table outside its box is wider than a phone")
+            fits = re.search(r'<table class="data fits">(.*?)</table>', text, re.S).group(1)
+            self.assertGreaterEqual(fits.count("<tr><td>"), 8, f"{name}: too few programmes compared")
+            self.assertNotIn("<td></td>", fits, name)
         self.assertIn('id="fieldGuide"', self.pages[self.site / "scholarships" / "index.html"])
         self.assertIn('href="subjects/">Funding by subject</a>', self.pages[self.site / "index.html"])
+
+    def test_writeup_sections_are_shown_in_full(self):
+        # 31 Dec 2026: AdSense called the site low value, so the most visited routes say how applicants are scored
+        shown = 0
+        for path in sorted((ROOT / "content" / "routes").glob("*.json")):
+            sections = json.loads(path.read_text(encoding="utf-8")).get("sections")
+            page = self.site / "routes" / path.stem / "index.html"
+            if not sections or not page.exists():
+                continue
+            shown += 1
+            text = page.read_text(encoding="utf-8")
+            for s in sections:
+                self.assertIn(f"<h2>{html_mod.escape(s['h'], quote=False)}</h2>", text.replace("&#x27;", "'").replace("&quot;", '"'), path.stem)
+            self.assertNotIn("**", re.search(r'<article class="prose">(.*?)</article>', text, re.S).group(1), path.stem)
+            self.assertLess(text.index("How to apply</h2>"), text.index(html_mod.escape(sections[0]["h"], quote=False).split("'")[0]), path.stem)
+        self.assertGreaterEqual(shown, 15)
 
     def test_board_knows_which_nationalities_can_apply(self):
         # the owner asked for a "who can apply" filter (10 Oct 2026); the lists copy each scheme's official page
@@ -1832,6 +1853,19 @@ class PoisonedData(unittest.TestCase):
             shutil.rmtree(tmp, ignore_errors=True)
         self.assertNotEqual(result.returncode, 0, "markup in a country glance was accepted")
         self.assertIn("plain text", result.stderr)
+
+    def test_crooked_section_table_rejected(self):
+        tmp = make_copy()
+        try:
+            path = tmp / "content" / "routes" / "curtis-institute-of-music.json"
+            d = json.loads(path.read_text(encoding="utf-8"))
+            d["sections"][1]["table"]["rows"][0].append("one cell too many")
+            path.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+            result = build(tmp)
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+        self.assertNotEqual(result.returncode, 0, "a table with uneven rows was accepted")
+        self.assertIn("one cell of text for each heading", result.stderr)
 
     def test_subject_pick_outside_its_field_rejected(self):
         tmp = make_copy()

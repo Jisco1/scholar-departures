@@ -18,6 +18,53 @@
     "Name three referees; their letters are due by 12 January 2027, 11:59 PM CET.",
     "Admitted students start on 15 September."
   ],
+  "sections": [
+    {
+      "h": "How good do your grades need to be?",
+      "p": [
+        "ISTA has no fixed minimum, but most successful applicants are in the top quarter of their class.",
+        "The bar is higher for Pakistan, India, Iran, Nigeria, Ghana and Ethiopia, because so many people apply from there: ISTA expects a top 15% result or better. If your university can give you a ranking letter, include it.",
+        "A Higher National Diploma does not count as a bachelor's. Doctors who want to join a life science group need real laboratory research experience, because clinical work is not accepted in its place."
+      ]
+    },
+    {
+      "h": "What happens after the deadline",
+      "table": {
+        "head": [
+          "When",
+          "What"
+        ],
+        "rows": [
+          [
+            "Late February",
+            "The committee finishes its first review"
+          ],
+          [
+            "Late February to mid-March",
+            "Interviews, mostly online, with at least two professors for 20 to 40 minutes each"
+          ],
+          [
+            "Early March",
+            "Everyone hears where they stand"
+          ],
+          [
+            "15 September",
+            "The programme starts"
+          ]
+        ]
+      },
+      "after": [
+        "ISTA pays travel and a hotel, up to a limit, if you are invited to interview on campus."
+      ]
+    },
+    {
+      "h": "You apply to the institute, not to a professor",
+      "p": [
+        "In the first year you spend about two months in each of three research groups, and you choose your supervisor after that. You still need to name groups you want to work with. If no group matches your interests, the application fails however strong it is.",
+        "You can apply again after a refusal, but only with something new, such as another degree or a research job. The same application gets the same answer."
+      ]
+    }
+  ],
   "watch_out": [
     "ISTA accepts applications and documents only through its portal.",
     "Transcripts must list every course and grade, including your current studies.",
@@ -72,7 +119,11 @@
     {
       "title": "ISTA Graduate School: At a glance",
       "url": "https://phd.pages.ista.ac.at/at-a-glance/"
+    },
+    {
+      "title": "ISTA: PhD programme questions",
+      "url": "https://phd.pages.ista.ac.at/phd-program-faq/"
     }
   ],
-  "reviewed": "2026-11-09"
+  "reviewed": "2026-12-31"
 }

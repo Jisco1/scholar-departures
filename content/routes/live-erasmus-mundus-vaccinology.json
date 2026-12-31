@@ -13,11 +13,65 @@
     "European and non-European applicants; LIVE has given scholarships to most of its admitted students since 2016.",
     "Earlier EMJM scholars cannot get another scholarship."
   ],
+  "fit": [
+    "A life or health science, 180 ECTS",
+    "IELTS 6.5. Six months of study in English counts"
+  ],
   "how_to_apply": [
     "Apply on the MyLIVE platform by 20 January 2027.",
     "Choose the one-year (2027-28) or two-year (2027-29) programme.",
     "Upload your degrees, transcripts and English evidence.",
     "Send TOEFL scores directly to Université Claude Bernard Lyon 1 (code 0463)."
+  ],
+  "sections": [
+    {
+      "h": "How LIVE scores applicants",
+      "table": {
+        "head": [
+          "Part",
+          "Weight"
+        ],
+        "rows": [
+          [
+            "Qualifications and experience",
+            "3"
+          ],
+          [
+            "Personal essay",
+            "2"
+          ],
+          [
+            "Online biology quiz",
+            "2"
+          ],
+          [
+            "Referees",
+            "2"
+          ],
+          [
+            "Interview, for those shortlisted",
+            "9"
+          ]
+        ]
+      },
+      "after": [
+        "The interview weighs as much as everything on paper put together. It lasts 15 minutes, with three members of the board."
+      ]
+    },
+    {
+      "h": "Study for the quiz",
+      "p": [
+        "The application form includes a quiz. It tests bachelor-level cell biology, molecular biology, biochemistry, immunology, microbiology and virology, and physiology.",
+        "It is marked on how many answers are right and on how long you take, so revise all six subjects first and do it in one quiet sitting."
+      ]
+    },
+    {
+      "h": "How many get in and get paid",
+      "p": [
+        "About 30 people are admitted a year. Up to three times as many are shortlisted for interview, so once you are there the chance is about one in three.",
+        "For 2024 to 2030 the EU is paying for 120 LIVE students: 80 with everything covered and 40 with only the fees covered. With a fees-only award, the programme says you need about €32,000 of your own for the two years."
+      ]
+    }
   ],
   "watch_out": [
     "TOEFL section scores are read closely, not just the total.",
@@ -78,5 +132,5 @@
       "url": "https://masterlive-vaccinology.eu/scholarships-loans/"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

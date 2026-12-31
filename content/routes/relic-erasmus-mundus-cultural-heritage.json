@@ -13,10 +13,69 @@
     "The Spanish track (Guanajuato and Barcelona) also needs Spanish at C1.",
     "Final-year students can apply only as self-funded students, and must graduate before the programme starts."
   ],
+  "fit": [
+    "Religion, heritage, anthropology, history, art or law, 2:1 or 75%",
+    "IELTS 7 or TOEFL iBT 100, some countries exempt"
+  ],
   "how_to_apply": [
     "Open RELIC's admissions page on 15 January 2027, when the application link goes live, and apply by 28 February 2027.",
     "Choose a track: Groningen, Kalady and Kraków, or Groningen, Guanajuato and Barcelona, with a heritage immersion in Cyprus in the fourth semester.",
     "Upload your documents as PDFs in English or with certified English translations."
+  ],
+  "sections": [
+    {
+      "h": "How RELIC scores you",
+      "table": {
+        "head": [
+          "Criterion",
+          "Weight"
+        ],
+        "rows": [
+          [
+            "Academic background",
+            "60%"
+          ],
+          [
+            "Motivation letter",
+            "20%"
+          ],
+          [
+            "References",
+            "10%"
+          ],
+          [
+            "Extra experience",
+            "10%"
+          ],
+          [
+            "Proof of social or economic hardship, if you send it",
+            "Up to 10 points on top"
+          ]
+        ]
+      },
+      "after": [
+        "Your academic record decides most of it. The hardship points are optional and easy to miss: a document that shows low family income, minority status or a disability can add as much as a perfect set of references."
+      ]
+    },
+    {
+      "h": "What goes in the letter",
+      "p": [
+        "You have 750 words. RELIC wants to read five things in them:"
+      ],
+      "ul": [
+        "Your academic or professional background.",
+        "Why this programme fits what you want to do.",
+        "How you will use it afterwards, in work or research.",
+        "Which track you choose, English or Spanish.",
+        "Any extra experience, such as work with a museum, a community or a religious site."
+      ]
+    },
+    {
+      "h": "Referees",
+      "p": [
+        "You give two names, and only shortlisted applicants' referees are asked to write. One must be your bachelor's thesis supervisor. Without both letters you cannot be interviewed, so tell both early that a request may come."
+      ]
+    }
   ],
   "watch_out": [
     "If you have not yet finished your bachelor's, you cannot get the Erasmus Mundus scholarship, only a fee-free self-funded place.",
@@ -79,5 +138,5 @@
       "url": "https://www.relic-ma.eu/programme"
     }
   ],
-  "reviewed": "2026-12-14"
+  "reviewed": "2026-12-31"
 }

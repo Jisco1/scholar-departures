@@ -13,11 +13,56 @@
     "IELTS Academic 6.5 with 6.0 in writing, or TOEFL iBT at the required level.",
     "All nationalities and countries of residence; no more than 10% of Erasmus Mundus scholarships go to one nationality, and earlier EMJM scholars cannot get another."
   ],
+  "fit": [
+    "Communications engineering, computer science, electrical or software engineering, 180 ECTS",
+    "IELTS 6.5 with 6.0 in writing"
+  ],
   "how_to_apply": [
     "Fill in the online form between 1 December 2026 and 5 January 2027, 15:00 (GMT+2). It cannot be saved as a draft.",
     "Upload all documents and send your language test results by 12 January 2027, 15:00 (GMT+2).",
     "Rank the five universities for your first and second year; your preference does not affect admission or the scholarship.",
     "Applicants who apply for scholarships are considered for them automatically; decisions are expected at the end of March 2027."
+  ],
+  "sections": [
+    {
+      "h": "What is read first",
+      "p": [
+        "Two things decide whether the rest of your file is read at all: how relevant your degree is, and how well you did in it. Only applicants who pass both are judged on their university, their suitability and their other skills.",
+        "The degree must be in communications engineering, computer science, electrical engineering with a communications major, or software engineering. It should cover most of these: linear algebra, calculus, probability, statistics, discrete mathematics, algorithms, programming, operating systems, computer networks, communications and mobile systems."
+      ]
+    },
+    {
+      "h": "Rank the universities you qualify for",
+      "table": {
+        "head": [
+          "University",
+          "What it needs from your bachelor's"
+        ],
+        "rows": [
+          [
+            "TU Braunschweig",
+            "60 ECTS across 8 of 10 computer science subjects, plus 15 ECTS in linear algebra, analysis and discrete mathematics"
+          ],
+          [
+            "UPC Barcelona",
+            "5 ECTS in wireless communications and 5 ECTS in computer networks"
+          ],
+          [
+            "Grenoble INP",
+            "A strong background in computer engineering"
+          ]
+        ]
+      },
+      "after": [
+        "Your order of preference does not affect admission, but you cannot be placed where you miss the requirements. Compare your transcript with this table before you rank them."
+      ]
+    },
+    {
+      "h": "The one-minute video",
+      "p": [
+        "It is a compulsory document. Keep it under 60 seconds and 100 MB, leave the link working until the end of March, and put the password in the form if there is one. A longer video is not watched."
+      ]
+    }
   ],
   "watch_out": [
     "The motivation video is compulsory: one minute and 100 MB at most, shared as a visible link. Applications without it are rejected.",
@@ -77,5 +122,5 @@
       "url": "https://www.unite-codas-master.eu/scholarship.html"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

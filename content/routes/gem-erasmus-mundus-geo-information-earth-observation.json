@@ -13,11 +13,65 @@
     "English: IELTS Academic 6.5 with 6.0 in each part, TOEFL iBT 100 with 25 in each section (or 5 on the new scale), or Cambridge C1 Advanced 176.",
     "Earlier EMJM scholars cannot receive another scholarship."
   ],
+  "fit": [
+    "A 2:1 in earth science, ecology, agriculture, planning, engineering or computing",
+    "IELTS 6.5 or TOEFL iBT 100"
+  ],
   "how_to_apply": [
     "Choose one study track; you cannot change it after admission.",
     "Apply online by 15 January 2027, 23:59 CET. There is no application fee.",
     "The top 25 or so applicants in each track are invited to a recorded online interview in February or March; only they stay in the running for a scholarship.",
     "Offers are ranked on the academic evaluation and the interview."
+  ],
+  "sections": [
+    {
+      "h": "Rules that end an application at once",
+      "p": [
+        "GEM tightened its requirements for this intake and applies them strictly. No amount of experience, publications or references makes up for missing one."
+      ],
+      "ul": [
+        "A second class lower (2:2) degree. GEM needs a first or an upper second (2:1).",
+        "A GPA below the minimum set for your country. The list is on the admissions page.",
+        "A degree from a university outside the top 10,000 in the Webometrics ranking on the day you apply. Look yours up before anything else.",
+        "An English test more than two years old, or one part below the minimum."
+      ]
+    },
+    {
+      "h": "From application to scholarship",
+      "table": {
+        "head": [
+          "Step",
+          "Who is left"
+        ],
+        "rows": [
+          [
+            "Eligibility check",
+            "Everyone who meets every rule"
+          ],
+          [
+            "Academic review by the partner universities",
+            "Ranked within each of the four tracks"
+          ],
+          [
+            "Recorded online interview",
+            "About the top 25 in each track, so around 100 people"
+          ],
+          [
+            "Scholarship offers",
+            "About 17 to 18"
+          ]
+        ]
+      },
+      "after": [
+        "The ranking happens inside each track, and you may enter only one. Choose the track your past courses support best, not the one that sounds most exciting: the developer and modeller tracks look for at least 15 EC of GIS or remote sensing."
+      ]
+    },
+    {
+      "h": "If you are admitted without the scholarship",
+      "p": [
+        "You can be put on the reserve list and offered a self-funded place at the same time. The time between that offer and the first payment is short, so ask any other sponsor early whether its award can wait a year."
+      ]
+    }
   ],
   "watch_out": [
     "Your CV must use the GEM template and fit on two pages, or the application may be inadmissible.",
@@ -80,5 +134,5 @@
       "url": "https://www.gem-msc.eu/apply-to-gem/finances/"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

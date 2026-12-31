@@ -12,10 +12,58 @@
     "A bachelor's (EQF level 6) related to animation or film production. Graduates in other subjects qualify with relevant professional animation experience.",
     "English at B2: IELTS 6.0, TOEFL iBT 79 or Duolingo 110. An English-taught degree exempts you only if it is from Australia, Canada (outside Quebec), the Caribbean, Ireland, New Zealand, South Africa, the UK or the US."
   ],
+  "fit": [
+    "Animation or film, or another subject with animation work",
+    "IELTS 6.0, TOEFL iBT 79 or Duolingo 110"
+  ],
   "how_to_apply": [
     "Apply online through Universidade Lusófona's form by 27 January 2027 at 23:59 Western European Time.",
     "Upload your passport, a recent head shot, your diplomas (with certified English translations), a CV of your animation experience, a motivation letter of up to 1,500 characters and your English certificate.",
     "Add a portfolio PDF of up to 12 pages, a showreel of up to two minutes with English subtitles (an unlisted link with no password), and a project concept of up to 400 words with no more than two images."
+  ],
+  "sections": [
+    {
+      "h": "How the jury decides",
+      "p": [
+        "Three things are judged: your results at university, your motivation together with the portfolio, showreel and film idea, and your English. The highest scores get an online interview, where your English is judged again.",
+        "There are at most 21 places, and 15 to 18 of them carry a scholarship. Getting in usually means getting funded, so this is mostly a contest of portfolios."
+      ]
+    },
+    {
+      "h": "Living on €1,400 in three countries",
+      "table": {
+        "head": [
+          "Semester",
+          "City",
+          "Worth knowing"
+        ],
+        "rows": [
+          [
+            "1",
+            "Genk, Belgium",
+            "Inside Schengen"
+          ],
+          [
+            "2",
+            "Dublin, Ireland",
+            "Ireland is outside Schengen, so many nationalities need a separate visa"
+          ],
+          [
+            "3",
+            "Lisbon, Portugal",
+            "Inside Schengen again"
+          ],
+          [
+            "4",
+            "One of the three schools",
+            "Your final project"
+          ]
+        ]
+      },
+      "after": [
+        "The programme expects students to need €600 to €1,000 a month to live. That leaves €400 to €800 of the allowance for flights, visas and deposits. Put some aside from the first month, because every move brings a flight and usually a deposit."
+      ]
+    }
   ],
   "watch_out": [
     "The portfolio and showreel decide most of the outcome, so start them now.",
@@ -85,7 +133,11 @@
     {
       "title": "RE:Anima: Institutions",
       "url": "https://www.reanima.eu/institutions"
+    },
+    {
+      "title": "RE:ANIMA: Selection criteria",
+      "url": "https://www.reanima.eu/application/selection-criteria"
     }
   ],
-  "reviewed": "2026-11-07"
+  "reviewed": "2026-12-31"
 }

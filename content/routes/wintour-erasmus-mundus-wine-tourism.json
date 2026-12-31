@@ -13,11 +13,67 @@
     "Students finishing a bachelor's outside the EU must already have graduated when they apply.",
     "Applicants of every nationality; no more than 10% of the scholarships go to one nationality, and earlier EMJM scholars cannot apply again."
   ],
+  "fit": [
+    "Social sciences, agronomy, food, languages or a related field, 180 ECTS",
+    "B2 certificate from the last two years"
+  ],
   "how_to_apply": [
     "Apply online in the first call, 10 November to 17 December 2026 (23:59 CET).",
     "Upload your diploma, a full transcript with your average grade, a CV of up to six pages with two referees' emails, and an English certificate.",
-    "The Academic Committee scores your academic record, work experience in the field, international mobility and motivation, then interviews shortlisted candidates.",
+    "The Academic Committee ranks applications on your academic record, languages, work in the field, time abroad and motivation, then asks shortlisted candidates for a two-minute video.",
     "Scholarships go to the top of the ranking; a reserve list covers withdrawals. A second call afterwards is for self-funded students."
+  ],
+  "sections": [
+    {
+      "h": "How WINTOUR ranks applicants",
+      "table": {
+        "head": [
+          "What is scored",
+          "What helps"
+        ],
+        "rows": [
+          [
+            "Academic background and average grade",
+            "A degree close to tourism, business, wine, agronomy, food or languages"
+          ],
+          [
+            "English",
+            "A B2 certificate or higher, issued in the last two years"
+          ],
+          [
+            "Spanish, French or Portuguese",
+            "Not required, but a certificate can lift your ranking"
+          ],
+          [
+            "Work in the field and time abroad",
+            "Jobs linked to wine or tourism, and earlier study or work in another country"
+          ],
+          [
+            "Motivation letter and professional project",
+            "What you will do with the degree. It should not repeat your CV"
+          ]
+        ]
+      },
+      "after": [
+        "Shortlisted applicants record a two-minute video about themselves and their plans. The scores then go into one ranked list, and the scholarships go down it from the top."
+      ]
+    },
+    {
+      "h": "Small things that get an application refused",
+      "ul": [
+        "An English certificate more than two years old on the day you apply.",
+        "A motivation letter longer than two pages, or a CV that is not in English.",
+        "A bachelor's from outside the EU and its associated countries that is not finished by the deadline. Final-year students there wait for a later call.",
+        "Any file sent after the deadline. The form and the documents go in together."
+      ]
+    },
+    {
+      "h": "If you missed the scholarship call",
+      "p": [
+        "Self-funded students can still apply from 1 February to 1 April 2027, and from 1 to 31 May 2027 if places are left. The May call is only for people who hold an EU passport or already have the visa.",
+        "If you were refused, write to the WINTOUR office and ask what would make your application stronger. It invites that question, and suggests it instead of an appeal."
+      ]
+    }
   ],
   "watch_out": [
     "No documents are accepted after the deadline, so prepare translations early: diplomas not in English, French, Portuguese, Italian or Spanish need a sworn translation.",
@@ -77,7 +133,11 @@
     {
       "title": "WINTOUR: Participation fees",
       "url": "https://www.wintour-master.eu/en/apply/participation-fees/"
+    },
+    {
+      "title": "WINTOUR: Questions about eligibility",
+      "url": "https://www.wintour-master.eu/en/faq/eligibility/"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

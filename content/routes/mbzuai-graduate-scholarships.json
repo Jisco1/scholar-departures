@@ -14,6 +14,10 @@
     "A CGPA of at least 3.0 or 3.5 out of 4.0, depending on the programme.",
     "Final-year students can apply with a transcript and show the full degree after admission."
   ],
+  "fit": [
+    "Computer science, electrical or computer engineering, mathematics or physics, CGPA 3.0 or more",
+    "As the programme asks"
+  ],
   "how_to_apply": [
     "Choose one programme: only one application per admission cycle is processed.",
     "Apply through the MBZUAI portal. Computational Biology and Human-Computer Interaction are the funded programmes still open.",

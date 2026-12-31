@@ -1,10 +1,10 @@
 {
-  "summary": "Curtis Institute of Music in Philadelphia gives every student a full-tuition scholarship, whatever their nationality or finances: $55,995 a year for undergraduates and $69,527 for graduate students in 2026–27. Need-based aid can cover living costs for students who qualify. Admission is by application and audition, and about 4 percent of applicants get in. Applications closed on 10 December, and live auditions run in Philadelphia in February and March 2027.",
+  "summary": "Curtis Institute of Music in Philadelphia gives every student a full-tuition scholarship, whatever their nationality or finances: $57,563 a year for undergraduates and $71,473 for graduate students in 2027-28. Need-based aid can cover living costs for students who qualify. Admission is by application and audition, and about 4 percent of applicants get in. Applications closed on 10 December, and live auditions run in Philadelphia in February and March 2027.",
   "only_fields": true,
   "meta_title": "Curtis Institute of Music: free tuition, application fee and auditions",
   "meta_description": "Every Curtis student studies tuition-free, whatever their nationality. The application fee is $250, plus $50 to audition. Dates, living costs and how to apply.",
   "covers": [
-    "A full-tuition scholarship for every admitted student: $55,995 a year for undergraduates and $69,527 for graduate students in 2026–27.",
+    "A full-tuition scholarship for every admitted student: $57,563 a year for undergraduates and $71,473 for graduate students in 2027-28.",
     "Need-based financial assistance that can cover all living expenses for students who qualify; Curtis says 85% of its students qualify for aid."
   ],
   "eligibility": [
@@ -12,11 +12,60 @@
     "Programmes: Diploma, Bachelor of Music, Master of Music, Post-Baccalaureate Diploma and an opera Professional Studies Certificate.",
     "Admission depends on your application and audition; the overall acceptance rate is about 4 percent."
   ],
+  "fit": [
+    "By audition",
+    "Tested after admission"
+  ],
   "how_to_apply": [
     "Apply online by 10 December with prescreening recordings (every instrument except oboe) and an unofficial transcript.",
     "If invited, audition in person in Philadelphia. For fall 2027, auditions run from 21 February to 22 March 2027, with conducting on 9 April.",
     "For help with living costs, submit the CSS Profile with your parents' information.",
     "Send recommendations and unofficial transcripts by 31 December; official transcripts and test scores are due by 15 July."
+  ],
+  "sections": [
+    {
+      "h": "What decides a place at Curtis",
+      "p": [
+        "Your playing does. English scores, school grades and age all come second."
+      ],
+      "ul": [
+        "**Age:** there is no minimum or maximum for most programmes. Students younger than college age join the Diploma and finish school alongside it.",
+        "**English:** a test score is not needed for admission. If your score is low, you start in the Diploma programme with English classes and can ask to move to the bachelor's once you reach the required level.",
+        "**Teachers:** one of your two recommendations must come from your current private teacher. The other comes from a musician or mentor who can judge your playing, and relatives do not count.",
+        "**Trial lessons:** a lesson with a Curtis teacher has no effect on your chances, so nobody needs to pay for one or travel for one."
+      ]
+    },
+    {
+      "h": "From prescreening to a decision",
+      "table": {
+        "head": [
+          "When",
+          "What happens"
+        ],
+        "rows": [
+          [
+            "3 December",
+            "Last day to ask for a waiver of the $250 application fee. Any nationality can ask"
+          ],
+          [
+            "10 December",
+            "Application, prescreening recordings and unofficial transcript"
+          ],
+          [
+            "January and February",
+            "Invitations to audition go out on a rolling basis"
+          ],
+          [
+            "Late February to early April",
+            "Live auditions in Philadelphia, by instrument"
+          ],
+          [
+            "After an offer",
+            "English scores, official transcripts and, for help with rent and food, the CSS Profile"
+          ]
+        ]
+      }
+    }
   ],
   "watch_out": [
     "The scholarship covers tuition only; housing, food and fees need your own money or need-based aid.",
@@ -26,7 +75,7 @@
   ],
   "costs": [
     [
-      "Tuition ($55,995 undergraduate, $69,527 graduate in 2026–27)",
+      "Tuition ($57,563 undergraduate, $71,473 graduate in 2027-28)",
       "Curtis, for every student"
     ],
     [
@@ -110,5 +159,5 @@
       "url": "https://www.bu.edu/isso/2026/05/19/visa-integrity-fee/"
     }
   ],
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-31"
 }

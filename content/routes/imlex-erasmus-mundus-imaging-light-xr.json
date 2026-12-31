@@ -13,11 +13,70 @@
     "All nationalities can apply for the full scholarships.",
     "No application fee is charged."
   ],
+  "fit": [
+    "IT, computer science, physics, mathematics, electrical engineering or photonics",
+    "IELTS 6.5 or TOEFL iBT 92. Some degrees taught in English count"
+  ],
   "how_to_apply": [
     "Apply through the University of Eastern Finland's online system between 2 December 2026 and 13 January 2027, 23:59 (UTC+2).",
     "Attach scanned PDFs of your degree, transcript, English certificate, two recommendation letters, motivation letter, CV and passport.",
     "Add a motivation video of up to two minutes answering the set questions.",
     "Results come by email in April 2027 at the latest; studies begin in Joensuu in early September 2027."
+  ],
+  "sections": [
+    {
+      "h": "Where the 100 points come from",
+      "table": {
+        "head": [
+          "Criterion",
+          "Points"
+        ],
+        "rows": [
+          [
+            "Grades and class rank",
+            "30"
+          ],
+          [
+            "Motivation letter",
+            "20"
+          ],
+          [
+            "Relevant courses, experience and time abroad",
+            "20"
+          ],
+          [
+            "Your university and degree",
+            "10"
+          ],
+          [
+            "Recommendation letters",
+            "10"
+          ],
+          [
+            "Video, only for the shortlist",
+            "10"
+          ]
+        ]
+      },
+      "after": [
+        "Fewer than 10 of the 30 points for grades ends the application there, so a C average is the least you need. Nobody is put on a waiting list: 25 people get in and the rest are refused."
+      ]
+    },
+    {
+      "h": "How to use the space you have",
+      "ul": [
+        "The letter is one A4 page. It has to connect your background to the course, name the IMLEX courses you want most, give one idea for applied research, and say where you want your career to go.",
+        "You may use AI tools to write the letter here, which many programmes forbid.",
+        "Points for courses go to mathematics, physics, algorithms, programming, imaging, computer graphics, electronics and lighting. If your transcript uses other names for them, explain in the CV.",
+        "Explain any gap of more than 12 months in the last five years on your CV."
+      ]
+    },
+    {
+      "h": "When you do not need an English test",
+      "p": [
+        "A degree taught in English in the EU or EEA is enough, and so is one from Ghana, Nigeria, the UK, Ireland, the US, Canada, Australia or New Zealand. For some other countries, including India, Kenya, Ethiopia, the Philippines, South Africa, Uganda, Zambia and Zimbabwe, it is accepted if your documents state that teaching was in English."
+      ]
+    }
   ],
   "watch_out": [
     "All enclosures, including the video, are compulsory; UEF does not process documents that arrive late.",
@@ -79,7 +138,11 @@
     {
       "title": "IMLEX: Fees and scholarships",
       "url": "https://www.imlex.org/fees-and-scholarships/"
+    },
+    {
+      "title": "IMLEX: Student selection",
+      "url": "https://imlex.org/how-to-apply/student-selection/"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

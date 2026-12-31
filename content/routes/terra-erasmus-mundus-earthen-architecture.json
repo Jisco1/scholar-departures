@@ -13,11 +13,60 @@
     "Final-year students can apply if they graduate before 31 July 2027.",
     "English for applicants from non-English-speaking countries: IELTS Academic 6.5, TOEFL iBT 72 or paper 525, or another recognised certificate."
   ],
+  "fit": [
+    "Civil engineering or architecture, 240 ECTS (300 for Florence)",
+    "IELTS 6.5 or TOEFL iBT 72"
+  ],
   "how_to_apply": [
     "Apply in the first call, which closes on 15 January 2027. Only the first call awards Erasmus Mundus scholarships.",
     "Upload a motivation letter of 1,500 to 3,500 characters, a Europass CV, diplomas, transcripts with syllabi, English certificates, any work certificates, two recommendation letters (through the portal) and proof of residence issued within the last 12 months.",
     "The top 60 are told by 15 February 2027, interviewed from 22 to 26 February, and receive admission decisions by 5 March 2027.",
     "Later calls close on 15 April and 15 June 2027 for consortium scholarships and self-funded places."
+  ],
+  "sections": [
+    {
+      "h": "How TERRA chooses its scholars",
+      "p": [
+        "The committee first reads your previous studies, how well they fit and where you did them, your work experience, two recommendation letters, the motivation letter, and extras such as publications or awards. The top 60 are then interviewed by video.",
+        "No more than five to seven people from any one country are invited to interview. If many people apply from your country, you are competing with them first, so a short, specific letter about earth building beats a general one about architecture.",
+        "When two applicants are level, gender balance decides: TERRA wants at least 35% women across its five editions. It also keeps 5% of its grants for students with special educational needs."
+      ]
+    },
+    {
+      "h": "How many scholarships there are",
+      "table": {
+        "head": [
+          "Award each year",
+          "Number",
+          "Worth"
+        ],
+        "rows": [
+          [
+            "Erasmus Mundus, partner countries",
+            "Up to 7",
+            "€9,000 fee plus €1,400 a month"
+          ],
+          [
+            "Erasmus Mundus, programme countries",
+            "Up to 3",
+            "€9,000 fee plus €1,400 a month"
+          ],
+          [
+            "Consortium, full fee",
+            "Up to 2",
+            "€9,000"
+          ],
+          [
+            "Consortium, part of the fee",
+            "Up to 10",
+            "Four of €6,000 and six of €3,000"
+          ]
+        ]
+      },
+      "after": [
+        "The monthly €1,400 stops for any period you study in your own country of residence. Choose your track with that in mind."
+      ]
+    }
   ],
   "watch_out": [
     "A four-year engineering or architecture bachelor's normally gives the 240 ECTS needed; Florence tracks need 300.",
@@ -80,5 +129,5 @@
       "url": "https://msc-terra.org/"
     }
   ],
-  "reviewed": "2026-11-07"
+  "reviewed": "2026-12-31"
 }

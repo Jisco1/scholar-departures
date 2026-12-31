@@ -13,11 +13,54 @@
     "Native speakers who studied in English in the UK, Ireland, USA, Australia, New Zealand or Canada are exempt.",
     "Earlier Erasmus Mundus master's scholars cannot receive a second scholarship."
   ],
+  "fit": [
+    "Health, management, law, social or technical sciences, 180 ECTS",
+    "IELTS 6.5 or TOEFL iBT 79"
+  ],
   "how_to_apply": [
     "Apply online by 31 December 2026; the single procedure covers admission and scholarships.",
     "Upload certified diplomas and transcripts with your average mark converted to a 0-100 scale.",
     "Applications are scored on academic record, relevant research and work experience, and an interview for the best-ranked candidates.",
     "The consortium proposes scholarship holders and reserve lists to the European Commission for approval."
+  ],
+  "sections": [
+    {
+      "h": "How PHID gives points",
+      "table": {
+        "head": [
+          "Part",
+          "Weight",
+          "How it is counted"
+        ],
+        "rows": [
+          [
+            "Academic record",
+            "30%",
+            "Your average on a 0 to 100 scale. A degree from a top 500 university, a four-year degree or a second relevant degree adds a little more"
+          ],
+          [
+            "Work and research",
+            "30%",
+            "0.2 points for each month of related work, up to 3 points. 1 point for each article in an indexed journal and 0.5 for a conference paper or other article, up to 4 points. Other languages add up to 2"
+          ],
+          [
+            "Interview",
+            "40%",
+            "Motivation, how well your plans fit the course, and what you already know. Only the best-ranked are invited"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What that means for your application",
+      "ul": [
+        "Related work stops counting after 15 months. If you have more, spend your time on the interview or a publication instead of collecting extra certificates.",
+        "Work that is not directly related to the course earns nothing, so describe each job by what it had to do with health in disasters.",
+        "The committee counts only what your documents prove. A job on your CV without a letter from the employer is worth zero.",
+        "Convert your own average to the 0 to 100 scale and upload the calculation. The form asks you to do it.",
+        "The interview carries the most weight. Prepare a clear answer to where you want to work after the degree."
+      ]
+    }
   ],
   "watch_out": [
     "The motivation letter has a 250-word limit.",
@@ -76,5 +119,5 @@
       "url": "https://masterpublichealthdisasters.eu/tuition-fees-and-scholarships/"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }

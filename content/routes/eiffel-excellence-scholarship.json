@@ -21,6 +21,55 @@
     "The institution selects its candidates and submits their files to Campus France, which must receive them by 6 January 2027. The 2027 call opened in October 2026.",
     "Results are published from 12 April 2027. Funded studies must start between 1 September and 30 November 2027, and the start cannot be postponed."
   ],
+  "sections": [
+    {
+      "h": "What the jury weighs",
+      "p": [
+        "Seven panels of experts, one for each field, look at three things: your record, the reputation and international policy of the institution that nominates you, and how your country fits France's cooperation priorities. Only the first is yours to change, so choose an institution that already sends Eiffel candidates each year."
+      ],
+      "ul": [
+        "Master's applicants who are already studying in France are not eligible.",
+        "Dual nationals with a French passport are not eligible.",
+        "Apprenticeship programmes and French degrees taught outside France do not count.",
+        "PhD applicants living abroad come before those already in France."
+      ]
+    },
+    {
+      "h": "Things that stop the money later",
+      "table": {
+        "head": [
+          "If you",
+          "The scholarship"
+        ],
+        "rows": [
+          [
+            "Repeat a year",
+            "Is suspended. In exceptional cases a 24-month award restarts after you repeat the year at your own cost and pass"
+          ],
+          [
+            "Take an internship the degree does not require",
+            "Is suspended while it lasts"
+          ],
+          [
+            "Do an internship in your home country",
+            "Ends, even if the internship is compulsory"
+          ],
+          [
+            "Sign an apprenticeship or work-study contract",
+            "Ends, and you leave Campus France housing the same day"
+          ],
+          [
+            "Take a gap year",
+            "Pauses. Ask at least two months before, and announce your return by 31 July"
+          ],
+          [
+            "Change your programme",
+            "Continues only in the same field at the same institution"
+          ]
+        ]
+      }
+    }
+  ],
   "watch_out": [
     "Your real deadline is your university's internal one, often two months before the Campus France date.",
     "The institution decides whom to nominate, so a strong admission file and early contact with the programme matter most.",
@@ -50,9 +99,13 @@
     {
       "title": "Université Paris-Saclay: France Excellence Eiffel scholarship",
       "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/france-excellence-eiffel-scholarship"
+    },
+    {
+      "title": "Campus France: Eiffel programme leaflet for institutions",
+      "url": "https://ressources.campusfrance.org/pratique/programmes/en/plaquette_eiffel_1_en.pdf"
     }
   ],
-  "reviewed": "2026-10-27",
+  "reviewed": "2026-12-31",
   "meta_title": "Eiffel Excellence Scholarship 2027–28: eligibility and deadlines",
   "documents": [
     "A copy of your passport or national ID card.",

@@ -244,11 +244,15 @@ img, svg { max-width: 100%; }
 .prose code { font-family: var(--mono); font-size: .88em; background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; }
 .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
 /* On a phone a wide table scrolls sideways inside its box rather than crushing its columns. */
-@media (max-width: 640px) { .table-wrap > table { min-width: 600px; } }
+@media (max-width: 640px) { .table-wrap > table { min-width: 600px; } .table-wrap.fit > table { min-width: 0; } }
 .prose table, table.data { border-collapse: collapse; width: 100%; font-size: 14.5px; line-height: 1.5; }
 .prose th, .prose td, table.data th, table.data td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--rule); }
 .prose th, table.data th { font-family: var(--mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--faint); font-weight: 400; white-space: nowrap; background: var(--tint); }
 .prose tr:last-child td, table.data tr:last-child td { border-bottom: none; }
+.prose .fit th { white-space: normal; }
+table.fits td:first-child { min-width: 170px; }
+table.fits td:last-child { white-space: nowrap; }
+table.fits td a { color: var(--brass); text-underline-offset: 3px; }
 .callout { border: 1px solid var(--line); border-left: 3px solid var(--brass); background: var(--card); border-radius: 10px; padding: 14px 18px; font-size: 15.5px; line-height: 1.65; color: var(--dim); }
 .callout.warn { border-left-color: var(--warn); }
 .callout.good { border-left-color: var(--rolling); }

@@ -18,6 +18,64 @@
     "Apply online with a cover letter, CV, transcripts, degree certificates, references and often a project outline.",
     "Shortlisted candidates are interviewed, usually by video."
   ],
+  "sections": [
+    {
+      "h": "What four real adverts asked for",
+      "p": [
+        "Norwegian universities write their own rules into each advert. These four, all published in 2026, show how much they differ."
+      ],
+      "table": {
+        "head": [
+          "Post",
+          "Length and pay",
+          "Grades",
+          "What to send"
+        ],
+        "rows": [
+          [
+            "[Physics, University of Oslo](https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/300847)",
+            "4 years with 25% other work, NOK 550,800 to 595,000",
+            "C average in the bachelor's, B in the master's and in the thesis",
+            "CV, transcripts, diplomas, list of publications"
+          ],
+          [
+            "[Government, University of Bergen](https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/300220)",
+            "4 years with 25% other work, NOK 568,700 rising 3% a year",
+            "B or better in the master's and in the thesis",
+            "Two-page letter and a project proposal of up to 3,000 words"
+          ],
+          [
+            "[Philosophy, NTNU](https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/301900)",
+            "3 years, NOK 550,800",
+            "B average in the master's",
+            "Writing sample of up to 25 pages, transcripts, diplomas"
+          ],
+          [
+            "[Green energy, South-Eastern Norway](https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/307999)",
+            "3 years, NOK 550,800",
+            "B or higher in the master's and in the thesis",
+            "Project proposal of 2 to 4 pages and your master's thesis"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What stops good applicants",
+      "ul": [
+        "**The B rule.** Most posts want a B average in the master's and a B for the thesis. Check how your grades convert before you spend a week on a proposal.",
+        "**The shape of your degree.** The usual requirement is a five-year path: a bachelor's plus a two-year master's (120 ECTS) with a thesis of at least 30 ECTS. A one-year master's can fall short.",
+        "**No proposal.** Where an advert asks for one, an application without it is not read.",
+        "**Export control.** In technical fields every candidate is checked against Norway's export and sanctions rules, and some are excluded for that reason alone.",
+        "**Privacy.** Your name can appear on a public list of applicants. You can ask to be left off, but you have to give a reason, and the university may refuse."
+      ]
+    },
+    {
+      "h": "Three years or four?",
+      "p": [
+        "Take the four-year post if you have the choice. The research time is the same three years, and the extra year is paid teaching or department work, so you finish with a year more salary and teaching experience on your CV."
+      ]
+    }
+  ],
   "watch_out": [
     "There is no single PhD programme to apply to; you apply project by project.",
     "Positions are competitive and attract applicants worldwide; tailor each letter to the project.",
@@ -41,9 +99,25 @@
     {
       "title": "UDI: Skilled workers",
       "url": "https://www.udi.no/en/want-to-apply/work-immigration/skilled-workers/"
+    },
+    {
+      "title": "Jobbnorge: PhD in physics, University of Oslo (2026)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/300847"
+    },
+    {
+      "title": "Jobbnorge: PhD in government, University of Bergen (2026)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/300220"
+    },
+    {
+      "title": "Jobbnorge: PhD in philosophy, NTNU (2026)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/301900"
+    },
+    {
+      "title": "Jobbnorge: PhD in green energy, University of South-Eastern Norway (2026)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/307999"
     }
   ],
-  "reviewed": "2026-10-11",
+  "reviewed": "2026-12-31",
   "costs": [
     [
       "Tuition",

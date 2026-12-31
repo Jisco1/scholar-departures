@@ -13,11 +13,55 @@
     "Final-year students can apply if they graduate before 31 July 2027.",
     "English for applicants from non-English-speaking countries: IELTS Academic 6.5, TOEFL iBT 72 or paper 525, less than three years old. Without one you may submit a declaration, which can lower your score."
   ],
+  "fit": [
+    "Civil, mechanical, industrial, materials or aeronautical engineering, 240 ECTS (300 for Naples)",
+    "IELTS 6.5 or TOEFL iBT 72"
+  ],
   "how_to_apply": [
     "Apply in the first call by 31 January 2027 at 23:59 UTC. Its form was marked as opening soon on 7 November 2026.",
     "Upload a motivation letter of 1,500 to 3,500 characters, a Europass CV, diplomas, transcripts with grades and syllabi, English certificates, work certificates if any, two recommendation letters (through the portal) and proof of residence issued in the last 12 months.",
     "Preselection results come by 12 March 2027, video interviews run from 15 to 26 March, and admission decisions arrive by 31 March 2027.",
     "Second and third calls close on 11 June and 15 July 2027, without Erasmus Mundus scholarships."
+  ],
+  "sections": [
+    {
+      "h": "How FRP++ picks its scholars",
+      "p": [
+        "The committee scores your previous degree, how closely it fits and the quality of your university, your work experience, two recommendation letters, the motivation letter, and extras such as papers or awards. The best-ranked are then interviewed by video.",
+        "An official English certificate is worth having even if you studied in English. You can apply with a declaration instead, but it can lower your score.",
+        "Gender balance settles ties, and 5% of the grants are kept for women and another 5% for students with special educational needs."
+      ]
+    },
+    {
+      "h": "What each city costs",
+      "table": {
+        "head": [
+          "City",
+          "Monthly costs without rent"
+        ],
+        "rows": [
+          [
+            "Guimarães, Portugal",
+            "€600"
+          ],
+          [
+            "Girona, Spain",
+            "€700"
+          ],
+          [
+            "Naples, Italy",
+            "€750"
+          ],
+          [
+            "Toulouse, France",
+            "€850"
+          ]
+        ]
+      },
+      "after": [
+        "These are the programme's own estimates, and it puts rent at about €300 to €400 more. On €1,400 a month, Guimarães leaves you some €400 to €500 and Toulouse €150 to €250. The courses are in one city and the dissertation in another, so you will move once."
+      ]
+    }
   ],
   "watch_out": [
     "A four-year engineering bachelor's normally gives the 240 ECTS needed; Naples tracks need 300.",
@@ -80,5 +124,5 @@
       "url": "https://msc-frp.org/"
     }
   ],
-  "reviewed": "2026-11-07"
+  "reviewed": "2026-12-31"
 }

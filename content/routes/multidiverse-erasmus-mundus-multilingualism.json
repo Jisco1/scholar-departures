@@ -13,11 +13,71 @@
     "English at C1, or a medium of instruction letter from an English-taught degree.",
     "Open to every country; no more than 10% of scholarships go to one nationality, and earlier EMJM scholars are not eligible."
   ],
+  "fit": [
+    "Linguistics, psychology, education, sociology or speech therapy",
+    "C1. A letter that the degree was taught in English counts"
+  ],
   "how_to_apply": [
     "Apply through the University of Konstanz portal ZEuS between 23 November 2026 and 15 January 2027.",
     "Choose the application option that includes the scholarship; to be considered as a self-payer too, submit both applications.",
     "Upload your degree, English proof, a Europass CV, a one-page application letter, ID and up to three proofs of relevant experience.",
     "Two referees submit their references directly. Offers come by mid-April 2027."
+  ],
+  "sections": [
+    {
+      "h": "Where the 100 points come from",
+      "table": {
+        "head": [
+          "Criterion",
+          "Points",
+          "How to earn them"
+        ],
+        "rows": [
+          [
+            "Match between your past courses and the programme",
+            "30",
+            "List modules in linguistics, psychology, education, sociology or speech therapy clearly on your transcript"
+          ],
+          [
+            "Grade of your degree",
+            "20",
+            "At least the German 3.0; better grades earn more"
+          ],
+          [
+            "Internships, work or research",
+            "20",
+            "Up to three proofs, each with a certificate or signed letter"
+          ],
+          [
+            "Motivation letter",
+            "20",
+            "One page in your own words, with the university you want for your thesis and why"
+          ],
+          [
+            "References",
+            "10",
+            "Sent by your referees straight to the programme"
+          ]
+        ]
+      },
+      "after": [
+        "The largest share goes to the courses you have already taken, not to your grades. If your degree is only partly in these subjects, a transcript or module list that shows it can be worth more than another certificate."
+      ]
+    },
+    {
+      "h": "What earns nothing",
+      "ul": [
+        "Going to a conference without presenting. A presentation with proof counts, attendance does not.",
+        "More than three proofs of experience. Pick the three closest to multilingualism.",
+        "Work without a letter that states your role, dates and duties and is signed by the organisation."
+      ]
+    },
+    {
+      "h": "The waiting list",
+      "p": [
+        "A place on it depends on more than your score. A scholarship that comes free goes to the next person who chose the same thesis university and whose country has not reached the 10% limit. If you would come without the scholarship too, send a second application for a self-paying place; any fees you pay are returned if the scholarship reaches you."
+      ]
+    }
   ],
   "watch_out": [
     "The application letter must be written without AI assistance.",
@@ -75,7 +135,11 @@
     {
       "title": "MultiDiverse: Scholarships and fees",
       "url": "https://www.multidiverse.eu/scholarships"
+    },
+    {
+      "title": "MultiDiverse: Questions and answers",
+      "url": "https://www.multidiverse.eu/faq"
     }
   ],
-  "reviewed": "2026-12-06"
+  "reviewed": "2026-12-31"
 }
