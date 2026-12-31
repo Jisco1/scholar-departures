@@ -16,6 +16,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from urllib.parse import urljoin
 
 ROOT = Path(__file__).resolve().parent.parent
 COPY = ["build.py", "site.json", "src", "content", "data", "updater"]
@@ -61,6 +62,8 @@ class BuiltSite(unittest.TestCase):
         cls.result = build(cls.dir)
         cls.site = cls.dir / "_site"
         cls.pages = {p: p.read_text(encoding="utf-8") for p in cls.site.rglob("*.html")}
+        # addresses that have moved hold a line that sends readers on, not a page
+        cls.moved = {p: cls.pages.pop(p) for p in list(cls.pages) if 'http-equiv="refresh"' in cls.pages[p]}
 
     @classmethod
     def tearDownClass(cls):
@@ -662,7 +665,9 @@ class BuiltSite(unittest.TestCase):
         for p, text in self.pages.items():
             if '<header class="topbar">' in text:
                 self.assertRegex(text, r'</details><a class="adv-btn" href="(https://degreestep\.com/|(\.\./)*)advertise/">Advertise</a></div>', p)
-        self.assertIn("advertise/</loc>", (self.site / "sitemap.xml").read_text(encoding="utf-8"))
+        # 31 Dec 2026: a page of 64 words for advertisers is not one to offer in search
+        self.assertNotIn("advertise/</loc>", (self.site / "sitemap.xml").read_text(encoding="utf-8"))
+        self.assertIn('<meta name="robots" content="noindex">', page)
         if not json.loads((ROOT / "data" / "sponsored.json").read_text(encoding="utf-8"))["entries"]:
             for p, text in self.pages.items():
                 if p.parent.name != "advertise":
@@ -695,69 +700,108 @@ class BuiltSite(unittest.TestCase):
         self.assertIn('"@type": "FAQPage"', page)
         self.assertIn("pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=", page)
 
+    def country_part(self, country, lang=""):
+        """A country's own part of the page it shares with its neighbours."""
+        doc = json.loads((self.dir / "data" / "nationality_pages.json").read_text(encoding="utf-8"))
+        p = next(x for x in doc["pages"] if x["country"] == country)
+        slug = re.sub(r"[^a-z]+", "-", country.lower().replace("ü", "u"))
+        page = self.pages[self.site / lang / "for" / "index.html" if lang else self.site / "for" / p["group"] / "index.html"]
+        return page.split(f'<section class="nat-part" id="{slug}">', 1)[1].split("</section>", 1)[0], page, slug, p
+
     def test_nationality_pages_answer_who_can_apply(self):
-        # 9 Nov 2026: one page per nationality, for students in Asia, Europe and the Americas searching from their own
-        # country. Every yes and no comes from eligibility.json's official lists, so a page never offers a scholarship
-        # its readers cannot get
+        # every yes and no comes from eligibility.json's official lists, so a page never offers a scholarship its
+        # readers cannot get
         elig = json.loads((self.dir / "data" / "eligibility.json").read_text(encoding="utf-8"))
-        india = self.pages[self.site / "for" / "india" / "index.html"]
-        us = self.pages[self.site / "for" / "united-states" / "index.html"]
-        self.assertIn("<h1>Scholarships for Indian students</h1>", india)
-        self.assertIn("<title>Fully funded scholarships for Indian students · DegreeStep</title>", india)
-        # what a page lists is exactly what the official lists say its readers can win
-        by_list = {s: elig["lists"][r["list"]]["countries"] for s, r in elig["routes"].items() if "list" in r}
+        doc = json.loads((self.dir / "data" / "nationality_pages.json").read_text(encoding="utf-8"))
+        by_list = {s: elig["lists"][x["list"]]["countries"] for s, x in elig["routes"].items() if "list" in x}
         live = {p.parent.name for p in self.site.glob("routes/*/index.html")}
-        slugs = {p["country"]: p for p in json.loads((self.dir / "data" / "nationality_pages.json").read_text(encoding="utf-8"))["pages"]}
-        for country, folder in (("India", "india"), ("United States", "united-states"), ("Peru", "peru"), ("South Africa", "south-africa")):
-            self.assertIn(country, slugs)
-            page = self.pages[self.site / "for" / folder / "index.html"]
-            rows = page.split("Limited to some countries, open to", 1)[1].split("</div></a></div>")[0] if "Limited to some countries, open to" in page else ""
-            for slug, names in by_list.items():
-                if slug in live:
-                    self.assertEqual(f'routes/{slug}/"' in rows, country in names, (country, slug))
-        self.assertIn('href="../../scholarships/?nat=India"', india)
-        self.assertIn('href="../../scholarships/?nat=United%20States"', us)
-        # a college whose aid excludes US citizens is listed as not open on the American page only
-        self.assertIn("<h2>Not open to American citizens</h2>", us)
-        self.assertIn('routes/bowdoin-college/', us.split("Not open to American citizens")[1])
-        self.assertNotIn("Not open to Indian citizens", india)
-        self.assertIn("pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=", india)
-        index = self.pages[self.site / "for" / "index.html"]
-        for slug in ("india", "vietnam", "indonesia", "united-states", "united-kingdom", "germany", "brazil", "ghana"):
-            self.assertIn(f'href="{slug}/"', index)
-        self.assertIn('<a href="../for/">By nationality</a>', self.pages[self.site / "guides" / "index.html"])
         sitemap = (self.site / "sitemap.xml").read_text(encoding="utf-8")
-        self.assertIn("https://degreestep.com/for/vietnam/", sitemap)
+        index = self.pages[self.site / "for" / "index.html"]
+        self.assertEqual(len(doc["groups"]), 7)
+        for g in doc["groups"]:
+            page = self.pages[self.site / "for" / g["slug"] / "index.html"]
+            here = [p["country"] for p in doc["pages"] if p["group"] == g["slug"]]
+            self.assertGreaterEqual(len(here), 3, g["slug"])
+            self.assertIn(f"https://degreestep.com/for/{g['slug']}/</loc>", sitemap)
+            self.assertIn(f'<h2><a href="{g["slug"]}/">', index)
+            self.assertIn("pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=", page)
+            listed = page.split("Limited to some countries</h2>", 1)[1].split('<h2 class="section-title">')[0].split('<div class="prose">')[0]
+            for slug, names in by_list.items():
+                can = [c for c in here if c in names]
+                if slug not in live:
+                    continue
+                row = re.search(rf'<a class="row" href="[./]*routes/{slug}/">.*?</a>', listed, re.S)
+                self.assertEqual(bool(row), bool(can), (g["slug"], slug))
+                if row:
+                    who = html_mod.unescape(re.search(r'<div class="row-meta row-who">(.*?)</div>', row.group(0)).group(1))
+                    if len(can) == len(here):
+                        self.assertEqual(who, "Every country on this page", slug)
+                    else:
+                        for c in here:
+                            self.assertEqual(bool(re.search(rf"\b{re.escape(c)}\b", who)), c in can, (slug, c))
+        india, page, _, _ = self.country_part("India")
+        self.assertIn("<h2>Indian students</h2>", india)
+        self.assertIn('href="../../scholarships/?nat=India"', india)
+        self.assertIn('<a href="#india">India</a>', page)
+        us = self.country_part("United States")[1]
+        # a college whose aid excludes US citizens is named with the citizens it leaves out
+        self.assertRegex(us, r'routes/bowdoin-college/">[^<]*</a>: not for citizens of the United States')
+        self.assertIn('<a href="../for/">By nationality</a>', self.pages[self.site / "guides" / "index.html"])
+
+    def test_old_country_addresses_lead_to_the_countrys_part(self):
+        # 31 Dec 2026: 53 pages that were mostly the same lists became seven. AdSense had turned the site down for low
+        # value content a third time, and its help says to put pages that repeat each other into one
+        doc = json.loads((self.dir / "data" / "nationality_pages.json").read_text(encoding="utf-8"))
+        langs = json.loads((self.dir / "data" / "nationality_i18n.json").read_text(encoding="utf-8"))["languages"]
+        sitemap = (self.site / "sitemap.xml").read_text(encoding="utf-8")
+        want = {}
+        for p in doc["pages"]:
+            part, page, slug, _ = self.country_part(p["country"])
+            want[self.site / "for" / slug / "index.html"] = f"https://degreestep.com/for/{p['group']}/#{slug}"
+            for lang, x in langs.items():
+                if p["country"] in x["countries"] and len(x["countries"]) > 1:
+                    self.country_part(p["country"], lang)
+                    want[self.site / lang / "for" / slug / "index.html"] = f"https://degreestep.com/{lang}/for/#{slug}"
+        self.assertEqual(set(self.moved), set(want))
+        self.assertEqual(len(want), 53 + 12)
+        for p, url in want.items():
+            self.assertIn(f'<meta http-equiv="refresh" content="0; url={url}">', self.moved[p])
+            self.assertIn(f'<link rel="canonical" href="{url.split("#")[0]}">', self.moved[p])
+            self.assertNotIn("noindex", self.moved[p])  # Google has to read the page to follow it
+            self.assertNotIn(f"https://degreestep.com/{p.parent.relative_to(self.site).as_posix()}/</loc>", sitemap)
+        # and nothing on the site still points at an old address
+        old = {p.parent.relative_to(self.site).as_posix() + "/" for p in want}
+        for p, page in self.pages.items():
+            here = "https://degreestep.com/" + p.relative_to(self.site).as_posix()
+            for href in set(re.findall(r'href="([^"#?]*)["#?]', page)):
+                self.assertNotIn(urljoin(here, href).replace("https://degreestep.com/", ""), old, p)
 
     def test_nationality_pages_in_the_readers_language(self):
-        # 9 Nov 2026: Vietnamese, Indonesian, Spanish, Portuguese, French, German, Japanese, Korean and Turkish readers
-        # search in their own language. Each translation says what the English page says, in the same yes/no, and the
-        # two point at each other with hreflang
+        # each translation says what the English page says, in the same yes and no. A language read in one country has
+        # a page for that country; one read in several has one page for them all
         vi = self.pages[self.site / "vi" / "for" / "vietnam" / "index.html"]
-        en = self.pages[self.site / "for" / "vietnam" / "index.html"]
+        en, page, _, _ = self.country_part("Vietnam")
         self.assertIn('<html lang="vi"', vi)
         self.assertIn("<h1>Học bổng toàn phần cho sinh viên Việt Nam</h1>", vi)
-        for page in (vi, en):
-            self.assertIn('<link rel="alternate" hreflang="vi" href="https://degreestep.com/vi/for/vietnam/">', page)
-            self.assertIn('<link rel="alternate" hreflang="en" href="https://degreestep.com/for/vietnam/">', page)
         self.assertIn('href="../../vi/for/vietnam/" hreflang="vi" lang="vi">Tiếng Việt</a>', en)
-        rows = lambda page: re.findall(r'<a class="row" href="[./]*routes/([^/]+)/"', page)
-        yes_en, yes_vi = rows(en), rows(vi)
-        self.assertTrue(yes_en)
-        self.assertEqual(yes_en, yes_vi)
+        self.assertIn('href="../../../for/east-southeast-asia/#vietnam" hreflang="en" lang="en">English</a>', vi)
         self.assertNotIn("Next call not yet announced", vi)
-        for path in ("id/for/indonesia", "es/for/mexico", "pt/for/brazil", "fr/for/senegal", "de/for/germany",
-                     "ja/for/japan", "ko/for/south-korea", "tr/for/turkiye"):
-            page = self.pages[self.site / path / "index.html"]
-            self.assertIn(f'<html lang="{path[:2]}"', page)
-            self.assertIn("pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=", page)
-        self.assertNotIn('<link rel="alternate" hreflang', self.pages[self.site / "for" / "india" / "index.html"])
+        for lang, first in (("es", "mexico"), ("fr", "senegal"), ("pt", "brazil")):
+            both = self.pages[self.site / lang / "for" / "index.html"]
+            self.assertIn(f'<html lang="{lang}"', both)
+            self.assertIn(f'<section class="nat-part" id="{first}">', both)
+            self.assertNotIn("Next call not yet announced", both)
+            self.assertIn("pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=", both)
+        for path in ("id/for/indonesia", "de/for/germany", "ja/for/japan", "ko/for/south-korea", "tr/for/turkiye"):
+            one = self.pages[self.site / path / "index.html"]
+            self.assertIn(f'<html lang="{path[:2]}"', one)
+            self.assertIn("pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=", one)
         sitemap = (self.site / "sitemap.xml").read_text(encoding="utf-8")
         self.assertIn("https://degreestep.com/ja/for/japan/", sitemap)
+        self.assertIn("https://degreestep.com/es/for/</loc>", sitemap)
 
     def test_nationality_pages_say_something_of_their_own(self):
-        # 22 Dec 2026: 53 pages built from one template shared about 82% of their wording, the kind of page AdSense
-        # calls low value. Each one now opens with facts true of that country only, and no two tell the same story
+        # 22 Dec 2026: every country's part holds facts true of that country only, and no two tell the same story
         notes = json.loads((self.dir / "data" / "nationality_notes.json").read_text(encoding="utf-8"))["countries"]
         pages = json.loads((self.dir / "data" / "nationality_pages.json").read_text(encoding="utf-8"))["pages"]
         phrases, seen = {}, {}
@@ -773,17 +817,64 @@ class BuiltSite(unittest.TestCase):
         for i, a in enumerate(names):
             for b in names[i + 1:]:
                 self.assertLess(len(phrases[a] & phrases[b]) / min(len(phrases[a]), len(phrases[b])), .05, (a, b))
-        page = self.pages[self.site / "for" / "thailand" / "index.html"]
-        self.assertIn(html_mod.escape(notes["Thailand"]["intro"], quote=True), page)
+        thailand, page, _, _ = self.country_part("Thailand")
+        self.assertIn(html_mod.escape(notes["Thailand"]["intro"], quote=True), thailand)
         self.assertNotIn("](r:", page)
-        # the paperwork table answers for the country, from data/nationality_rules.json
-        self.assertIn("Embassy legalisation for now; apostille from Feb 28, 2027" if dt.date.today() < dt.date(2027, 2, 28)
-                      else "Apostille since 2027", page)
-        japan = self.pages[self.site / "for" / "japan" / "index.html"]
-        self.assertIn("Not needed: apply for the residence permit once you&#x27;re there", japan)
-        self.assertNotIn("TB test for a UK student visa", self.pages[self.site / "for" / "ireland" / "index.html"])
-        self.assertIn("APS certificate</a></td>", self.pages[self.site / "for" / "india" / "index.html"])
-        self.assertNotIn("APS certificate</a></td>", self.pages[self.site / "for" / "nepal" / "index.html"])
+
+        def answer(country, rule):
+            """What the paperwork table says for a country, from data/nationality_rules.json."""
+            table = self.country_part(country)[1].split("<h2>Visas and paperwork</h2>", 1)[1].split("</table>", 1)[0]
+            block = next((x for x in table.split('<tr><th scope="rowgroup"')[1:] if rule in x), "")
+            for who, text in re.findall(r"<td>([^<]*)</td><td>([^<]*)</td>", block):
+                if who == "All of them" or re.search(rf"\b{re.escape(country)}\b", html_mod.unescape(who)):
+                    return html_mod.unescape(text)
+            return None
+        self.assertEqual(answer("Thailand", "Stamping documents"), "Embassy legalisation for now; apostille from Feb 28, 2027"
+                         if dt.date.today() < dt.date(2027, 2, 28) else "Apostille")
+        self.assertEqual(answer("Japan", "Germany: student visa"), "Not needed: apply for the residence permit once you're there")
+        self.assertIsNone(answer("Ireland", "TB test for a UK student visa"))
+        self.assertIn("Needed with", answer("India", "Germany: APS certificate"))
+        self.assertIsNone(answer("Nepal", "Germany: APS certificate"))
+
+    def test_nobody_is_sent_to_a_deadline_that_has_passed(self):
+        # 31 Dec 2026: 31 rounds had closed since their pages were written, and the pages still said "apply by". The
+        # build now brings the wording up to date each day, on the site and in the app
+        sys.path.insert(0, str(ROOT))
+        import build as rules
+        checked = 0
+        for path, page in self.pages.items():
+            if page[:300].count('<html lang="en"') != 1 or "routes" not in path.parts:
+                continue
+            main = re.search(r"<main.*?</main>", page, re.S).group(0)
+            for bit in re.split(r"<[^>]+>", re.sub(r"<(script|style|svg)\b.*?</\1>", " ", main, flags=re.S)):
+                self.assertEqual(rules.stale_sentences(html_mod.unescape(bit)), [], path)
+            checked += 1
+        self.assertGreater(checked, 200)
+        feed = json.loads((self.site / "app" / "feed-v2.json").read_text(encoding="utf-8"))
+        self.assertGreater(len(feed["routes"]), 200)
+        for x in feed["routes"]:
+            for bit in [x["summary"], x["deadline"], *x["how_to_apply"], *x["eligibility"], *x["watch_out"]]:
+                self.assertEqual(rules.stale_sentences(bit), [], x["slug"])
+
+    def test_the_wording_of_a_closed_round(self):
+        sys.path.insert(0, str(ROOT))
+        import build as rules
+        day = dt.date(2027, 3, 1)
+        self.assertEqual(rules.settle_text("Submit it by 1 December 2026, 23:59 CET.", day), "Submit it by the deadline.")
+        self.assertEqual(rules.settle_text("Submit it by 1 April 2027.", day), "Submit it by 1 April 2027.")
+        self.assertEqual(rules.mark_closed("Apply by 8 January 2027, 13:00 CET, for a place.", day),
+                         "Apply by 8 January 2027, 13:00 CET (now closed), for a place.")
+        for fine in ("Tests must be dated on or after 1 December 2024.", "Decisions for this round are due on 14 February 2027.",
+                     "Vietnam joined on 11 September 2026, for every application.", "Apply by 1 February 2027 or 1 April 2027."):
+            self.assertEqual(rules.mark_closed(fine, day), fine)
+        route = {"slug": "x", "funding": "Pays the fees.", "deadline": "Dec 1, 2026", "deadlines": [{"y": 2026, "m": 12, "d": 1}]}
+        rules.settle_deadlines(route, today=day)
+        self.assertEqual((route["deadline"], route["closed_on"], route["tbc"]), ("Last round closed Dec 1, 2026", dt.date(2026, 12, 1), True))
+        n = rules.settle_writeup({"summary": "It pays the fees. Apply by 1 December 2026.", "how_to_apply": ["Apply by 1 December 2026."],
+                                  "faq": [{"q": "When?", "a": "The deadline is 1 December 2026."}]}, route, day)
+        self.assertEqual(n["summary"], "It pays the fees. The last round closed on 1 December 2026.")
+        self.assertEqual(n["how_to_apply"], ["Apply by the deadline."])
+        self.assertEqual(n["faq"][0]["a"], "The last round closed on 1 December 2026, and the next has not been announced.")
 
     def test_facts_box_is_true_for_each_programme(self):
         # until 22 Dec 2026 every programme said "you win the scholarship and take it to a university that admits you", which
@@ -883,11 +974,12 @@ class BuiltSite(unittest.TestCase):
             self.assertEqual(html.count('<details class="lang-menu">'), 1, path)
             panel = html[html.index('<details class="lang-menu">'):html.index('</details>', html.index('<details class="lang-menu">'))]
             self.assertEqual(panel.count("<li>"), len(langs) + 1, path)
-        en = self.pages[self.site / "for" / "vietnam" / "index.html"]
+        en = self.pages[self.site / "for" / "east-southeast-asia" / "index.html"]
         self.assertIn('<a href="../../vi/for/vietnam/" hreflang="vi" lang="vi">Tiếng Việt</a>', en)
-        self.assertIn('<a href="../../id/" hreflang="id" lang="id">Bahasa Indonesia</a>', en)
+        self.assertIn('<a href="../../id/" hreflang="id" lang="id">Bahasa Indonesia</a>',
+                      self.pages[self.site / "for" / "south-asia" / "index.html"])
         vi = self.pages[self.site / "vi" / "for" / "vietnam" / "index.html"]
-        self.assertIn('<a href="../../../for/vietnam/" hreflang="en" lang="en">English</a>', vi)
+        self.assertIn('<a href="../../../for/east-southeast-asia/#vietnam" hreflang="en" lang="en">English</a>', vi)
         self.assertIn('lang="vi" aria-current="true">Tiếng Việt</a>', vi)
         index = self.pages[self.site / "vi" / "index.html"]
         self.assertIn('<meta name="robots" content="noindex">', index)
@@ -940,7 +1032,7 @@ class BuiltSite(unittest.TestCase):
         # each country page carries its own place, and the home page has the way in
         place = {r[1]: ("joint " if r[4] else "") + str(r[3]) for r in data["rows"]}
         for country, folder in (("Ghana", "ghana"), ("India", "india"), ("United States", "united-states")):
-            line = re.search(r'<p class="spi-line">.*?</p>', self.pages[self.site / "for" / folder / "index.html"]).group(0)
+            line = re.search(r'<p class="spi-line">.*?</p>', self.country_part(country)[0]).group(0)
             self.assertIn(f'scholarship-passport-index/?country={folder}"', line)
             self.assertIn(place[country], line.lower())
         self.assertIn('<form class="spi-ask" action="scholarship-passport-index/" method="get">', self.pages[self.site / "index.html"])
@@ -1256,7 +1348,8 @@ class BuiltSite(unittest.TestCase):
         for f in (self.dir / "content" / "guides").glob("*.html"):
             self.assertEqual(sm[f"guides/{f.stem}/"], front(f)["updated"], f.stem)
         for f in (self.dir / "content" / "pages").glob("*.html"):
-            self.assertEqual(sm[f"{f.stem}/"], front(f)["updated"], f.stem)
+            if not front(f).get("noindex"):
+                self.assertEqual(sm[f"{f.stem}/"], front(f)["updated"], f.stem)
         for f in (self.dir / "content" / "countries").glob("*.json"):
             self.assertEqual(sm[f"countries/{f.stem}/"], json.loads(f.read_text(encoding="utf-8"))["reviewed"], f.stem)
         for n in json.loads((self.dir / "content" / "news.json").read_text(encoding="utf-8")):
@@ -1649,8 +1742,9 @@ class PoisonedData(unittest.TestCase):
     def test_nationality_page_for_an_unknown_country_rejected(self):
         tmp = make_copy()
         try:
-            (tmp / "data" / "nationality_pages.json").write_text(json.dumps({"pages": [
-                {"region": "Asia", "country": "Atlantis", "demonym": "Atlantean"}]}), encoding="utf-8")
+            (tmp / "data" / "nationality_pages.json").write_text(json.dumps({"groups": [
+                {"slug": "asia", "name": "Asian students", "description": "Scholarships for students from Asia, by country."}], "pages": [
+                {"group": "asia", "country": "Atlantis", "demonym": "Atlantean"}]}), encoding="utf-8")
             result = build(tmp)
         finally:
             shutil.rmtree(tmp, ignore_errors=True)

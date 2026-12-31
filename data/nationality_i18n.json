@@ -1,5 +1,5 @@
 {
- "_help": "Native-language versions of the /for/<country>/ pages, at /<lang>/for/<country>/. Each language lists the countries that get a page in it (names as in eligibility.json) with their own words: 'country' (the name), 'subj' (the name as the subject of a sentence, with its article), 'people' (students from there), 'citizens' (its citizens) and 'from' (applicants from there). 'dest' translates the destination names routes use, 'levels' the study levels. Placeholders: {n} {country} {subj} {people} {citizens} {from} {date}. Scholarship names stay as their official names.",
+ "_help": "The nationality pages in other languages: /<lang>/for/<country>/ when one country reads the language, and one page at /<lang>/for/ when several do, which then needs a 'group' with its people, list heading and description. Each language lists the countries that get a page in it (names as in eligibility.json) with their own words: 'country' (the name), 'subj' (the name as the subject of a sentence, with its article), 'people' (students from there), 'citizens' (its citizens) and 'from' (applicants from there). 'dest' translates the destination names routes use, 'levels' the study levels. Placeholders: {n} {country} {subj} {people} {citizens} {from} {date}. Scholarship names stay as their official names.",
  "languages": {
   "vi": {
    "name": "Tiếng Việt",
@@ -193,6 +193,12 @@
   },
   "es": {
    "name": "Español",
+   "group": {
+    "title": "Becas completas para estudiantes de América Latina y España",
+    "people": "estudiantes de México, Colombia, Perú, Argentina, Chile y España",
+    "only_head": "Solo para algunos países",
+    "description": "Becas completas para estudiantes de México, Colombia, Perú, Argentina, Chile y España: cuáles puede pedir cada país, cuándo cierran y cómo se solicitan."
+   },
    "months": [
     "enero",
     "febrero",
@@ -323,6 +329,11 @@
   },
   "pt": {
    "name": "Português",
+   "group": {
+    "people": "estudantes do Brasil e de Portugal",
+    "only_head": "Só para alguns países",
+    "description": "Bolsas integrais para estudantes do Brasil e de Portugal: quais cada país pode pedir, quando fecham e como se candidatar."
+   },
    "months": [
     "janeiro",
     "fevereiro",
@@ -425,6 +436,12 @@
   },
   "fr": {
    "name": "Français",
+   "group": {
+    "title": "Bourses complètes : France, Maroc, Sénégal et Cameroun",
+    "people": "étudiants de France, du Maroc, du Sénégal et du Cameroun",
+    "only_head": "Réservées à certains pays",
+    "description": "Bourses complètes pour les étudiants de France, du Maroc, du Sénégal et du Cameroun : lesquelles sont ouvertes à chaque pays et comment candidater."
+   },
    "months": [
     "janvier",
     "février",

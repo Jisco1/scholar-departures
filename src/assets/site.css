@@ -708,3 +708,9 @@ a.spi-tile:hover .flag { transform: scale(1.35); }
   .spi-regions thead th { font-size: 9px !important; letter-spacing: .08em !important; }
   .spi-levels li { grid-template-columns: 78px 1fr 76px; gap: 10px; }
 }
+.nat-jump { margin: 18px 0 0; }
+.row-who { color: var(--text); }
+.nat-part { scroll-margin-top: 16px; padding-top: 8px; }
+.nat-part + .nat-part { border-top: 1px solid var(--line); margin-top: 2.4em; }
+.nat-part + .nat-part h2 { margin-top: 1.2em; }
+.prose table th[scope="rowgroup"] { font-family: inherit; font-size: inherit; letter-spacing: 0; text-transform: none; color: var(--text); font-weight: 600; white-space: normal; background: none; min-width: 170px; }

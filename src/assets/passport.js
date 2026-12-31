@@ -5,7 +5,7 @@
   var box = document.getElementById("spi-data"), D;
   try { D = JSON.parse(box.textContent); } catch (err) { return; }
   var by = {}, rows = D.rows.map(function (r) {
-    return (by[r[0]] = { slug: r[0], name: r[1], code: r[2], rank: r[3], joint: r[4], n: r[5], lv: [r[6], r[7], r[8]], dem: r[9], colours: r[10].split(" ") });
+    return (by[r[0]] = { slug: r[0], name: r[1], code: r[2], rank: r[3], joint: r[4], n: r[5], lv: [r[6], r[7], r[8]], dem: r[9], colours: r[10].split(" "), at: r[11] });
   });
   var $ = function (id) { return document.getElementById(id); };
   var a = $("spi-a"), b = $("spi-b"), tip = $("spi-tip"), map = $("spi-map");
@@ -34,7 +34,7 @@
       li.appendChild(el("span", "", x.lv[i] + " of " + lv[1])); list.appendChild(li);
     });
     var see = el("a", "btn btn-primary", "See all " + x.n + " \u2192"); see.href = "../scholarships/?nat=" + encodeURIComponent(x.name); go.appendChild(see);
-    if (x.dem) { var more = el("a", "btn btn-line", "For " + x.dem + " students"); more.href = "../for/" + x.slug + "/"; go.appendChild(more); }
+    if (x.dem) { var more = el("a", "btn btn-line", "For " + x.dem + " students"); more.href = "../" + x.at; go.appendChild(more); }
     [rank, named("h2", x), total, list, go].forEach(function (n) { card.appendChild(n); });
     card.hidden = false;
   }

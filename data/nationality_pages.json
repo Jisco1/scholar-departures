@@ -1,270 +1,67 @@
 {
- "_help": "One page per nationality at /for/<country>/: what citizens of that country can apply for, built from eligibility.json. 'country' must be a name in eligibility.json's countries; 'demonym' is the adjective (Indian, American); 'region' groups the index page at /for/.",
- "pages": [
-  {
-   "region": "Asia",
-   "country": "India",
-   "demonym": "Indian"
-  },
-  {
-   "region": "Asia",
-   "country": "Pakistan",
-   "demonym": "Pakistani"
-  },
-  {
-   "region": "Asia",
-   "country": "Bangladesh",
-   "demonym": "Bangladeshi"
-  },
-  {
-   "region": "Asia",
-   "country": "Nepal",
-   "demonym": "Nepali"
-  },
-  {
-   "region": "Asia",
-   "country": "Sri Lanka",
-   "demonym": "Sri Lankan"
-  },
-  {
-   "region": "Asia",
-   "country": "Indonesia",
-   "demonym": "Indonesian"
-  },
-  {
-   "region": "Asia",
-   "country": "Vietnam",
-   "demonym": "Vietnamese"
-  },
-  {
-   "region": "Asia",
-   "country": "Philippines",
-   "demonym": "Filipino"
-  },
-  {
-   "region": "Asia",
-   "country": "Malaysia",
-   "demonym": "Malaysian"
-  },
-  {
-   "region": "Asia",
-   "country": "Thailand",
-   "demonym": "Thai"
-  },
-  {
-   "region": "Asia",
-   "country": "China",
-   "demonym": "Chinese"
-  },
-  {
-   "region": "Asia",
-   "country": "Cambodia",
-   "demonym": "Cambodian"
-  },
-  {
-   "region": "Asia",
-   "country": "Mongolia",
-   "demonym": "Mongolian"
-  },
-  {
-   "region": "Asia",
-   "country": "Uzbekistan",
-   "demonym": "Uzbek"
-  },
-  {
-   "region": "Asia",
-   "country": "Kazakhstan",
-   "demonym": "Kazakh"
-  },
-  {
-   "region": "Asia",
-   "country": "Japan",
-   "demonym": "Japanese"
-  },
-  {
-   "region": "Asia",
-   "country": "South Korea",
-   "demonym": "South Korean"
-  },
-  {
-   "region": "Asia",
-   "country": "Iran",
-   "demonym": "Iranian"
-  },
-  {
-   "region": "Asia",
-   "country": "Türkiye",
-   "demonym": "Turkish"
-  },
-  {
-   "region": "Asia",
-   "country": "Jordan",
-   "demonym": "Jordanian"
-  },
-  {
-   "region": "North America",
-   "country": "United States",
-   "demonym": "American"
-  },
-  {
-   "region": "North America",
-   "country": "Canada",
-   "demonym": "Canadian"
-  },
-  {
-   "region": "North America",
-   "country": "Mexico",
-   "demonym": "Mexican"
-  },
-  {
-   "region": "Europe",
-   "country": "United Kingdom",
-   "demonym": "British"
-  },
-  {
-   "region": "Europe",
-   "country": "Ireland",
-   "demonym": "Irish"
-  },
-  {
-   "region": "Europe",
-   "country": "Germany",
-   "demonym": "German"
-  },
-  {
-   "region": "Europe",
-   "country": "France",
-   "demonym": "French"
-  },
-  {
-   "region": "Europe",
-   "country": "Italy",
-   "demonym": "Italian"
-  },
-  {
-   "region": "Europe",
-   "country": "Spain",
-   "demonym": "Spanish"
-  },
-  {
-   "region": "Europe",
-   "country": "Portugal",
-   "demonym": "Portuguese"
-  },
-  {
-   "region": "Europe",
-   "country": "Netherlands",
-   "demonym": "Dutch"
-  },
-  {
-   "region": "Europe",
-   "country": "Poland",
-   "demonym": "Polish"
-  },
-  {
-   "region": "Europe",
-   "country": "Ukraine",
-   "demonym": "Ukrainian"
-  },
-  {
-   "region": "Oceania",
-   "country": "Australia",
-   "demonym": "Australian"
-  },
-  {
-   "region": "South America",
-   "country": "Brazil",
-   "demonym": "Brazilian"
-  },
-  {
-   "region": "South America",
-   "country": "Colombia",
-   "demonym": "Colombian"
-  },
-  {
-   "region": "South America",
-   "country": "Peru",
-   "demonym": "Peruvian"
-  },
-  {
-   "region": "South America",
-   "country": "Argentina",
-   "demonym": "Argentine"
-  },
-  {
-   "region": "South America",
-   "country": "Chile",
-   "demonym": "Chilean"
-  },
-  {
-   "region": "Africa",
-   "country": "Ghana",
-   "demonym": "Ghanaian"
-  },
-  {
-   "region": "Africa",
-   "country": "Nigeria",
-   "demonym": "Nigerian"
-  },
-  {
-   "region": "Africa",
-   "country": "Kenya",
-   "demonym": "Kenyan"
-  },
-  {
-   "region": "Africa",
-   "country": "Ethiopia",
-   "demonym": "Ethiopian"
-  },
-  {
-   "region": "Africa",
-   "country": "Egypt",
-   "demonym": "Egyptian"
-  },
-  {
-   "region": "Africa",
-   "country": "South Africa",
-   "demonym": "South African"
-  },
-  {
-   "region": "Africa",
-   "country": "Uganda",
-   "demonym": "Ugandan"
-  },
-  {
-   "region": "Africa",
-   "country": "Tanzania",
-   "demonym": "Tanzanian"
-  },
-  {
-   "region": "Africa",
-   "country": "Cameroon",
-   "demonym": "Cameroonian"
-  },
-  {
-   "region": "Africa",
-   "country": "Zimbabwe",
-   "demonym": "Zimbabwean"
-  },
-  {
-   "region": "Africa",
-   "country": "Rwanda",
-   "demonym": "Rwandan"
-  },
-  {
-   "region": "Africa",
-   "country": "Zambia",
-   "demonym": "Zambian"
-  },
-  {
-   "region": "Africa",
-   "country": "Morocco",
-   "demonym": "Moroccan"
-  },
-  {
-   "region": "Africa",
-   "country": "Senegal",
-   "demonym": "Senegalese"
-  }
- ]
+  "_help": "The pages at /for/<group>/: scholarships for students from one part of the world, each country with a part of its own, built from eligibility.json. 'country' must be a name in eligibility.json's countries; 'demonym' is the adjective (Indian, American); 'group' is the page the country is on. The old address /for/<country>/ sends readers to that part.",
+  "groups": [
+    {"slug": "africa", "name": "African students", "description": "Scholarships that Ghana, Nigeria, Kenya, Ethiopia, Egypt and nine other African countries can win, and how each country applies."},
+    {"slug": "south-asia", "name": "South Asian students", "title": "Scholarships for Indian, Pakistani, Bangladeshi and Nepali students", "description": "Scholarships open to India, Pakistan, Bangladesh, Nepal and Sri Lanka, who can win each one, and how each country applies."},
+    {"slug": "east-southeast-asia", "name": "East and Southeast Asian students", "description": "Scholarships open to Indonesia, Vietnam, the Philippines, China, Japan, South Korea and others, who can win each one, and how each country applies."},
+    {"slug": "middle-east-central-asia", "name": "students from the Middle East and Central Asia", "title": "Scholarships for Iran, Türkiye, Jordan, Kazakhstan and Uzbekistan", "description": "Scholarships open to Iran, Türkiye, Jordan, Kazakhstan and Uzbekistan, who can win each one, and how each country applies."},
+    {"slug": "latin-america", "name": "Latin American students", "description": "Scholarships open to Mexico, Brazil, Colombia, Peru, Argentina and Chile, who can win each one, and how each country applies."},
+    {"slug": "europe", "name": "European students", "description": "Scholarships open to the United Kingdom, Germany, France, Italy, Spain, Poland, Ukraine and others, who can win each one, and how each country applies."},
+    {"slug": "us-canada-australia", "name": "American, Canadian and Australian students", "title": "Scholarships for American, Canadian and Australian students", "description": "Scholarships open to citizens of the United States, Canada and Australia, who can win each one, and the money that comes from home."}
+  ],
+  "pages": [
+    {"group": "south-asia", "country": "India", "demonym": "Indian"},
+    {"group": "south-asia", "country": "Pakistan", "demonym": "Pakistani"},
+    {"group": "south-asia", "country": "Bangladesh", "demonym": "Bangladeshi"},
+    {"group": "south-asia", "country": "Nepal", "demonym": "Nepali"},
+    {"group": "south-asia", "country": "Sri Lanka", "demonym": "Sri Lankan"},
+    {"group": "east-southeast-asia", "country": "Indonesia", "demonym": "Indonesian"},
+    {"group": "east-southeast-asia", "country": "Vietnam", "demonym": "Vietnamese"},
+    {"group": "east-southeast-asia", "country": "Philippines", "demonym": "Filipino"},
+    {"group": "east-southeast-asia", "country": "Malaysia", "demonym": "Malaysian"},
+    {"group": "east-southeast-asia", "country": "Thailand", "demonym": "Thai"},
+    {"group": "east-southeast-asia", "country": "China", "demonym": "Chinese"},
+    {"group": "east-southeast-asia", "country": "Cambodia", "demonym": "Cambodian"},
+    {"group": "east-southeast-asia", "country": "Mongolia", "demonym": "Mongolian"},
+    {"group": "middle-east-central-asia", "country": "Uzbekistan", "demonym": "Uzbek"},
+    {"group": "middle-east-central-asia", "country": "Kazakhstan", "demonym": "Kazakh"},
+    {"group": "east-southeast-asia", "country": "Japan", "demonym": "Japanese"},
+    {"group": "east-southeast-asia", "country": "South Korea", "demonym": "South Korean"},
+    {"group": "middle-east-central-asia", "country": "Iran", "demonym": "Iranian"},
+    {"group": "middle-east-central-asia", "country": "Türkiye", "demonym": "Turkish"},
+    {"group": "middle-east-central-asia", "country": "Jordan", "demonym": "Jordanian"},
+    {"group": "us-canada-australia", "country": "United States", "demonym": "American"},
+    {"group": "us-canada-australia", "country": "Canada", "demonym": "Canadian"},
+    {"group": "latin-america", "country": "Mexico", "demonym": "Mexican"},
+    {"group": "europe", "country": "United Kingdom", "demonym": "British"},
+    {"group": "europe", "country": "Ireland", "demonym": "Irish"},
+    {"group": "europe", "country": "Germany", "demonym": "German"},
+    {"group": "europe", "country": "France", "demonym": "French"},
+    {"group": "europe", "country": "Italy", "demonym": "Italian"},
+    {"group": "europe", "country": "Spain", "demonym": "Spanish"},
+    {"group": "europe", "country": "Portugal", "demonym": "Portuguese"},
+    {"group": "europe", "country": "Netherlands", "demonym": "Dutch"},
+    {"group": "europe", "country": "Poland", "demonym": "Polish"},
+    {"group": "europe", "country": "Ukraine", "demonym": "Ukrainian"},
+    {"group": "us-canada-australia", "country": "Australia", "demonym": "Australian"},
+    {"group": "latin-america", "country": "Brazil", "demonym": "Brazilian"},
+    {"group": "latin-america", "country": "Colombia", "demonym": "Colombian"},
+    {"group": "latin-america", "country": "Peru", "demonym": "Peruvian"},
+    {"group": "latin-america", "country": "Argentina", "demonym": "Argentine"},
+    {"group": "latin-america", "country": "Chile", "demonym": "Chilean"},
+    {"group": "africa", "country": "Ghana", "demonym": "Ghanaian"},
+    {"group": "africa", "country": "Nigeria", "demonym": "Nigerian"},
+    {"group": "africa", "country": "Kenya", "demonym": "Kenyan"},
+    {"group": "africa", "country": "Ethiopia", "demonym": "Ethiopian"},
+    {"group": "africa", "country": "Egypt", "demonym": "Egyptian"},
+    {"group": "africa", "country": "South Africa", "demonym": "South African"},
+    {"group": "africa", "country": "Uganda", "demonym": "Ugandan"},
+    {"group": "africa", "country": "Tanzania", "demonym": "Tanzanian"},
+    {"group": "africa", "country": "Cameroon", "demonym": "Cameroonian"},
+    {"group": "africa", "country": "Zimbabwe", "demonym": "Zimbabwean"},
+    {"group": "africa", "country": "Rwanda", "demonym": "Rwandan"},
+    {"group": "africa", "country": "Zambia", "demonym": "Zambian"},
+    {"group": "africa", "country": "Morocco", "demonym": "Moroccan"},
+    {"group": "africa", "country": "Senegal", "demonym": "Senegalese"}
+  ]
 }

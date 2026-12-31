@@ -197,11 +197,16 @@ def settle_deadlines(route, where="", today=TODAY):
     """Only dates the official page confirmed for the coming round count, so every deadline carries its year.
     A date without one is never projected forward, and once every confirmed date has passed the route says
     its next call is not yet announced until someone checks the official page again."""
+    def closed_parts():
+        if route.get("deadline"):
+            route["deadline"] = " · ".join(mark_closed(part, today) for part in route["deadline"].split(" · "))
+
     if route.get("rolling") or route.get("tbc") or route.get("varies"):
         route["deadlines"], route["rounds"] = [], []
         route.pop("opens", None)
+        closed_parts()
         return
-    ahead = []
+    ahead, gone = [], []
     for dl in route.get("deadlines") or []:
         if "y" not in dl:
             print(f"  ! {where}: deadline {dl!r} has no year, so it is not shown as a date", file=sys.stderr)
@@ -217,10 +222,14 @@ def settle_deadlines(route, where="", today=TODAY):
             if dl.get("restricted"):
                 item["restricted"] = True  # only some applicants can use it, so it is listed but never the countdown
             ahead.append(item)
+        elif not re.search(r"reference|document|interview|fee-waiver", dl.get("for") or "", re.I):
+            gone.append(when)
     ahead.sort(key=lambda x: (x["y"], x["m"], x["d"]))
     route["rounds"] = ahead
     ahead = [x for x in ahead if not x.get("restricted")]
     route["deadlines"] = ahead
+    if ahead:
+        closed_parts()
     try:
         opens = opens_date(route)
     except (KeyError, TypeError, ValueError):
@@ -229,6 +238,10 @@ def settle_deadlines(route, where="", today=TODAY):
     if not ahead:
         route["tbc"] = True
         route.pop("opens", None)
+        if gone:
+            route["closed_on"] = max(gone)
+            if not re.search(r"\bclosed\b", route.get("deadline") or ""):
+                route["deadline"] = f"Last round closed {fmt_date(max(gone))}"
     elif opens and opens <= today:
         route.pop("opens")
 
@@ -307,6 +320,140 @@ def status_chip(route):
     if route.get("approx"):
         attrs += ' data-approx="1"'
     return f'<span class="chip {status}"{attrs}>{e(text)}</span>'
+
+
+# ---------------------------------------------------------------- dates that have passed
+
+_MONTH = {m: i % 12 + 1 for i, m in enumerate(
+    "January February March April May June July August September October November December "
+    "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split())}
+_MONTH["Sept"] = 9
+_M = "(?:" + "|".join(sorted(_MONTH, key=len, reverse=True)) + r")\.?"
+_DAY = "(?:(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day,? )?"
+_DATE = rf"{_DAY}(?:\d{{1,2}} {_M},? 20\d\d|{_M} \d{{1,2}},? 20\d\d)"
+_CLOCK = (r"(?:(?:\d{1,2}[:.]\d\d(?::\d\d)?|\d{1,2})(?: ?(?:[ap]\.?m\.?|[AP]M))?(?: noon)?"
+          r"(?: \(?(?:GMT|UTC|CET|CEST|EET|ET|BST|HKT)(?:[+-]\d+)?\)?| (?:UK|Hong Kong|Beijing|Japan|Italian|Paris|Swiss|Eastern|Pacific|Kigali|Korean|Helsinki|Belgian|Florence|Central European)(?: [Tt]ime)?)?)")
+_AFTER = rf"(?:,? \(?(?:at )?{_CLOCK}\)?)?"
+_ONE_DATE = re.compile(rf"(\d{{1,2}}) ({_M}),? (20\d\d)|({_M}) (\d{{1,2}}),? (20\d\d)")
+_SPAN = re.compile(rf"(?<!ran )(?<!were open )\b(?:between|from) [^.;]{{1,45}}? (?:and|to|until) (?:{_CLOCK},? (?:on )?)?({_DATE}){_AFTER}")
+_RANGE = re.compile(rf",? \d{{1,2}} {_M}(?: 20\d\d)? (?:to|–) ({_DATE})(?: \([^)]*\))?")
+_NAMED = re.compile(rf"\b(deadline)(?:: ({_DATE})[^.;]*| \(({_DATE})[^)]*\))")
+_BY = re.compile(rf"\b(by|before|until) (?:{_CLOCK},? (?:on )?)?({_DATE}){_AFTER}")
+_OPENS = re.compile(rf"\b(open|opens)( on)? ({_DATE})")
+_AHEAD = re.compile(r"\b(?:apply|submit|due|deadline|closes?|must|call|round|application|applications)\b", re.I)
+_BEHIND = re.compile(r"\b(?:closed|opened|was|were|had|ended|ran|since|passed|missed|goes live|joined|stopped|took|verified|reviewed|updated)\b", re.I)
+_NOT_A_DEADLINE = re.compile(r"\b(?:after|from|since|opens?|interview\w*|result\w*|decision\w*|notif\w*|invit\w*|announce\w*)\b"
+                             r"(?:(?!\b(?:to|until|and|closes?)\b)[^,;.()])*$", re.I)
+
+
+def _read_date(m):
+    day, month, year = (m[1], m[2], m[3]) if m[1] else (m[5], m[4], m[6])
+    try:
+        return dt.date(int(year), _MONTH[month.rstrip(".")], int(day))
+    except ValueError:
+        return None
+
+
+def dates_in(text):
+    return [d for d in map(_read_date, _ONE_DATE.finditer(text)) if d]
+
+
+def settle_text(text, today=TODAY):
+    """Text written while a round was open, once a date in it has passed: "by 1 December 2026" becomes "by the
+    deadline" and "opens on" becomes "opened on". Dates still ahead are left exactly as they were."""
+    gone = lambda d: all(x < today for x in dates_in(d))
+    text = _SPAN.sub(lambda m: "while applications are open" if gone(m[1]) else m[0], text)
+    text = _RANGE.sub(lambda m: "" if gone(m[1]) else m[0], text)
+    text = _NAMED.sub(lambda m: m[1] if gone(m[2] or m[3]) else m[0], text)
+    text = _BY.sub(lambda m: f"{m[1]} the deadline" if gone(m[2]) else m[0], text)
+    return _OPENS.sub(lambda m: f"opened{m[2] or ''} {m[3]}" if gone(m[3]) else m[0], text)
+
+
+def stale_sentences(text, today=TODAY):
+    """Sentences that still send the reader to a date that has passed."""
+    out = []
+    for s in re.split(r"(?<=[.!?])(?<![ap]\.m\.) +(?=\S)", text):
+        ds = [_read_date(m) for m in _ONE_DATE.finditer(s) if not _NOT_A_DEADLINE.search(s[:m.start()])]
+        ds = [d for d in ds if d]
+        if ds and all(d < today for d in ds + dates_in(s)) and _AHEAD.search(s) and not _BEHIND.search(s):
+            out.append(s)
+    return out
+
+
+_TIME_AFTER = re.compile(_AFTER + r"(?: (?:CET|GMT|UTC|EET))?")
+
+
+def mark_closed(text, today=TODAY):
+    """For text that has to stay as written: the last passed deadline in a sentence is followed by "(now closed)"."""
+    for s in stale_sentences(text, today):
+        last = [m for m in _ONE_DATE.finditer(s) if not _NOT_A_DEADLINE.search(s[:m.start()])][-1]
+        end = _TIME_AFTER.match(s, last.end()).end()
+        inside = s[:end].count("(") > s[:end].count(")")
+        text = text.replace(s, s[:end] + (", now closed" if inside else " (now closed)") + s[end:])
+    return text
+
+
+def settle_doc(value, keys=("body", "faq", "sections", "glance", "lede", "summary", "why", "picks")):
+    """Guides, subjects, country guides and news name dates in running text too: mark the ones that have closed."""
+    if isinstance(value, str):
+        return "".join(x if x.startswith("<") else mark_closed(x) for x in re.split(r"(<[^>]*>)", value))
+    if isinstance(value, list):
+        return [settle_doc(x, None) for x in value]
+    if isinstance(value, dict):
+        return {k: settle_doc(v, None) if keys is None or k in keys else v for k, v in value.items()}
+    return value
+
+
+def without_stale(text, today=TODAY):
+    for s in stale_sentences(text, today):
+        text = text.replace(s, "")
+    text = re.sub(r" {2,}", " ", text).strip()
+    return re.sub(r"[;,:]$", ".", text)
+
+
+def long_date(d):
+    return f"{d.day} {d.strftime('%B')} {d.year}"
+
+
+WRITEUP_LISTS = ("eligibility", "how_to_apply", "documents", "watch_out", "covers")
+
+
+def settle_writeup(n, r, today=TODAY):
+    """A route's write-up on the day of the build: nobody is told to apply by a day that has gone. When every round
+    has closed the page says when; when only some have, the ones that closed are marked."""
+    n = dict(n)
+    closed = r.get("closed_on")
+
+    def opened(t):
+        return _OPENS.sub(lambda m: f"opened{m[2] or ''} {m[3]}" if all(x < today for x in dates_in(m[3])) else m[0], t)
+
+    fix = (lambda t: mark_closed(settle_text(t, today), today)) if closed else (lambda t: mark_closed(opened(t), today))
+    for key in WRITEUP_LISTS:
+        if n.get(key):
+            n[key] = [fix(x) for x in n[key] if not (closed and x.startswith("The deadline") and not without_stale(x, today))]
+    if n.get("costs"):
+        n["costs"] = [[fix(a), fix(b)] for a, b in n["costs"]]
+    when = long_date(closed) if closed else ""
+    faq = []
+    for x in n.get("faq") or []:
+        if closed and stale_sentences(x["a"], today):
+            x = dict(x, a=(without_stale(x["a"], today) + f" The last round closed on {when}, and the next has not been announced.").strip())
+        faq.append(dict(x, a=fix(x["a"])))
+    n["faq"] = faq
+    if n.get("summary"):
+        body = without_stale(n["summary"], today) if closed else fix(n["summary"])
+        n["summary"] = body if not closed or re.search(r"\bclosed\b", body) else f"{body} The last round closed on {when}."
+    if n.get("meta_description"):
+        own = opened(n["meta_description"])
+        body = without_stale(own, today)
+        if body != own:
+            tail = f" Last round closed {when}." if closed else ""
+            lead = without_stale(n.get("summary") or r["funding"], today).split(" The last round closed on ")[0]
+            own = (body if 70 <= len(body) <= DESC_MAX - len(tail) else clip(lead, DESC_MAX - len(tail))) + tail
+        n["meta_description"] = own if len(own) <= DESC_MAX else clip(own)
+    if n.get("meta_title") and any(d < today for d in dates_in(n["meta_title"])):
+        n["meta_title"] = re.sub(rf"[,:]? (?:deadline|due|apply by|closes) {_DATE}", "", n["meta_title"])
+    return n
 
 
 # ---------------------------------------------------------------- content
@@ -940,10 +1087,11 @@ def tags_html(types):
         f'<span class="tag" style="--tc:{TYPE_COLORS[t]}">{e(t)}</span>' for t in types) + "</div>"
 
 
-def route_row(r, root):
+def route_row(r, root, extra=""):
     return (f'<a class="row" href="{root}routes/{r["slug"]}/"><div><div class="row-name">{e(r["name"])}</div>'
             f'<div class="row-meta">{e(r["flag"])} {e(r["country"])} · {e(" · ".join(r["levels"]))} · {e(", ".join(r["types"]))}</div>'
-            + (f'<div class="row-meta row-round">{e(round_note(r))}</div>' if round_note(r) else "") +
+            + (f'<div class="row-meta row-round">{e(round_note(r))}</div>' if round_note(r) else "")
+            + (f'<div class="row-meta row-who">{e(extra)}</div>' if extra else "") +
             f'</div><div class="row-side">{status_chip(r)}<span class="row-arrow">Details →</span></div></a>')
 
 
@@ -2047,7 +2195,8 @@ def build_route_pages(routes, notes, country_pages):
             ld.append({"@context": "https://schema.org", "@type": "FAQPage",
                        "mainEntity": [{"@type": "Question", "name": x["q"],
                                        "acceptedAnswer": {"@type": "Answer", "text": LINK_MD.sub(r"", x["a"])}} for x in faq]})
-        LASTMOD[f"routes/{r['slug']}/"] = latest(reviewed, r.get("last_verified"))
+        shut = (r["closed_on"] + dt.timedelta(days=1)).isoformat() if r.get("closed_on") else None  # the day its wording changed
+        LASTMOD[f"routes/{r['slug']}/"] = latest(reviewed, r.get("last_verified"), shut)
         og_image, og_photo = share_photo("route", r["slug"])
         write(f"routes/{r['slug']}/", page(f"routes/{r['slug']}/", title, desc,
                                             article, root=root, nav="routes/", jsonld=ld, og_type="article",
@@ -2733,7 +2882,7 @@ def search_pages(no_fee, guides, countries, subjects):
     pages += [{"t": c.get("title") or c["name"], "u": f"countries/{slug}/", "d": c.get("description", ""), "k": c["name"]}
               for slug, c in countries]
     pages += [{"t": s["title"], "u": f"subjects/{s['slug']}/", "d": s["description"], "k": s.get("field", "")} for s in subjects]
-    pages += [{"t": f"Scholarships for {p['demonym']} students", "u": f"for/{p['slug']}/",
+    pages += [{"t": f"Scholarships for {p['demonym']} students", "u": nat_place(p),
                "d": f"What citizens of {the_country(p['country'])} can apply for.", "k": f"{p['demonym']} {p['country']}"}
               for p in NAT_PAGES]
     return pages
@@ -2939,7 +3088,8 @@ def build_deadlines(routes):
 
 # ---------------------------------------------------------------- scholarships by nationality
 
-NAT_REGIONS = ("Asia", "Africa", "Europe", "North America", "South America", "Oceania")
+NAT_GROUPS = []  # filled by load_nationality_pages(): the pages at /for/, each for several countries
+NAT_MERGED = "2026-12-31"
 
 
 def the_country(name):
@@ -2951,6 +3101,10 @@ def load_nationality_pages():
     known = set(ELIGIBILITY.get("countries", []))
     seen = set()
     out = []
+    NAT_GROUPS[:] = doc.get("groups", [])
+    for g in NAT_GROUPS:
+        if not re.fullmatch(r"[a-z-]+", g.get("slug") or "") or not g.get("name") or not g.get("description"):
+            fail(f"nationality_pages.json: group {g.get('slug')!r} needs a slug, a name and a description")
     for i, p in enumerate(doc.get("pages", [])):
         where = f"nationality_pages.json: entry {i + 1}"
         if p.get("country") not in known:
@@ -2961,8 +3115,8 @@ def load_nationality_pages():
         seen.add(p["country"])
         if not re.fullmatch(r"[A-Z][A-Za-z ]+", p.get("demonym") or ""):
             fail(f"{where}: demonym must be plain words, like Indian")
-        if p.get("region") not in NAT_REGIONS:
-            fail(f"{where}: region must be one of {', '.join(NAT_REGIONS)}")
+        if p.get("group") not in {g.get("slug") for g in NAT_GROUPS}:
+            fail(f"{where}: group must be one of {', '.join(g['slug'] for g in NAT_GROUPS)}")
         out.append(dict(p, slug=slugify(p["country"])))
     return out
 
@@ -2997,8 +3151,8 @@ def note_html(text, root):
     return inline(NOTE_LINK.sub(r"]({{root}}routes/\1/)", text), root)
 
 
-def note_sections(note, root):
-    return "".join(f"<h2>{e(s[0])}</h2>" + "".join(f"<p>{note_html(x, root)}</p>" for x in s[1:])
+def note_sections(note, root, tag="h2"):
+    return "".join(f"<{tag}>{e(s[0])}</{tag}>" + "".join(f"<p>{note_html(x, root)}</p>" for x in s[1:])
                    for s in note["sections"])
 
 
@@ -3074,29 +3228,45 @@ def load_nationality_rules():
 
 
 def travel_rules(country):
-    """(label, what it means for this country, source) for each visa and paperwork rule that applies."""
+    """(rule id, label, what it means, source) for each visa and paperwork rule that applies, worded for a table that
+    names the country beside it."""
     out = []
     groups = ELIGIBILITY.get("groups", {})
-    the = the_country(country)
     for r in NAT_RULES["rules"]:
         if country in r.get("skip", []) or (r.get("skip_group") and country in groups[r["skip_group"]]["countries"]):
             continue
         text = r["yes"] if country in r["listed"] else r["no"]
         if text:
-            out.append((r["label"], text.replace("{c}", the), r["source"]))
+            text = re.sub(r"^(Not \w+) (?:from|in) \{c\}$", r"\1", text).replace("in {c}", "there").replace("from {c}", "from there")
+            out.append((r["id"], r["label"], text, r["source"]))
     stamp = NAT_RULES["apostille"]
     since = stamp["since"].get(country)
     if not since:
         text = "No apostille: ask each embassy how it wants papers legalised"
+    elif dt.date.fromisoformat(since) > TODAY:
+        text = f"Embassy legalisation for now; apostille from {fmt_date(dt.date.fromisoformat(since))}"
+    elif country in stamp["objections"]:
+        text = "Apostille, but some member countries object to it, so ask first"
     else:
-        day = dt.date.fromisoformat(since)
-        if day > TODAY:
-            text = f"Embassy legalisation for now; apostille from {fmt_date(day)}"
-        elif country in stamp["objections"]:
-            text = f"Apostille since {day.year}, but some member countries object, so ask first"
-        else:
-            text = f"Apostille since {day.year}"
-    return out + [(stamp["label"], text, stamp["source"])]
+        text = "Apostille"
+    return out + [("apostille", stamp["label"], text, stamp["source"])]
+
+
+def rules_table(countries, root):
+    """One table for all the countries on a page: a row for each answer, with the countries it is the answer for."""
+    found = {}
+    for c in countries:
+        for rid, label, text, src in travel_rules(c):
+            found.setdefault(rid, (label, src, {}))[2].setdefault(text, []).append(c)
+    rows = ""
+    for label, src, answers in found.values():
+        for i, (text, who) in enumerate(sorted(answers.items(), key=lambda x: -len(x[1]))):
+            head = (f'<th scope="rowgroup" rowspan="{len(answers)}"><a href="{e(src[1])}" target="_blank" rel="noopener">{e(label)}</a></th>'
+                    if i == 0 else "")
+            names = "All of them" if len(who) == len(countries) and len(countries) > 2 else and_list(who)
+            rows += f"<tr>{head}<td>{e(names)}</td><td>{e(text)}</td></tr>"
+    return (f'<h2>Visas and paperwork</h2><div class="table-wrap"><table><thead><tr><th>Rule</th><th>Coming from</th><th>What it means</th></tr></thead>'
+            f"<tbody>{rows}</tbody></table></div>")
 
 
 def for_whole_continent(r):
@@ -3105,8 +3275,8 @@ def for_whole_continent(r):
 
 
 def country_rows(open_, only, n=6):
-    """What a country's page lists: every award limited to some countries that this one can win, soonest deadline first.
-    A country with only a few of those also gets the next deadlines open to everyone, to make up n rows."""
+    """What a one-country page lists: every award limited to some countries that this one can win, soonest deadline
+    first. A country with only a few of those also gets the next deadlines open to everyone, to make up n rows."""
     limited = by_urgency([r for r in only if not for_whole_continent(r)])
     soon = [r for r in by_urgency(open_) if next_deadline(r)[2] == "approaching" and r not in only]
     return limited, soon[:max(0, n - len(limited))], sorted([r for r in only if for_whole_continent(r)], key=lambda r: r["name"])
@@ -3118,72 +3288,120 @@ def left_out(shut, note):
     return sorted([r for r in shut if who_can_apply(r["slug"])[0] == "all" and r["slug"] not in told], key=lambda r: r["name"])
 
 
+def nat_place(p):
+    """Where a country lives: its own part of the page for its part of the world."""
+    return f"for/{p['group']}/#{p['slug']}"
+
+
+def nat_lang_place(lang, p):
+    """The same in another language: one page for the language when several countries read it, else the country's page."""
+    many = len(NAT_I18N[lang].get("countries") or {}) > 1
+    return f"{lang}/for/#{p['slug']}" if many else f"{lang}/for/{p['slug']}/"
+
+
+def write_moved(old, new, label, lang="en"):
+    """An address that has moved. GitHub Pages cannot answer with a 301, so the old page sends readers on at once and
+    names the new one as canonical, which Google treats as a permanent move."""
+    url = BASE + new
+    NOINDEX.add(old)
+    write(old, f'<!doctype html>\n<html lang="{lang}"><head><meta charset="utf-8"><title>{e(label)}</title>\n'
+               f'<link rel="canonical" href="{e(url.split("#")[0])}">\n<meta http-equiv="refresh" content="0; url={e(url)}">\n'
+               f'<meta name="viewport" content="width=device-width, initial-scale=1"></head>\n'
+               f'<body><p><a href="{e(url)}">{e(label)}</a></p></body></html>\n')
+
+
+def group_rows(routes, pages):
+    """The awards limited to some countries that anyone on the page can win, soonest first, with who can win each."""
+    who = {}
+    for p in pages:
+        for r in nationality_split(routes, p["country"])[1]:
+            who.setdefault(r["slug"], []).append(p)
+    return [(r, who[r["slug"]]) for r in by_urgency([r for r in routes if r["slug"] in who])]
+
+
 def build_nationality_pages(routes, nat_pages):
-    index = {}
-    for p in nat_pages:
-        root = "../../"
-        country, dem = p["country"], p["demonym"]
-        the = the_country(country)
-        note = NAT_NOTES[country]
-        open_, only, shut, check = nationality_split(routes, country)
-        board = f'{root}scholarships/?nat={quote(country)}'
-        limited, soon, continent = country_rows(open_, only)
-        only_html = (f'<h2 class="section-title">Limited to some countries, open to {e(the)}</h2><div class="rows">'
-                     + "".join(route_row(r, root) for r in limited) + "</div>") if limited else ""
-        soon_html = ('<h2 class="section-title">Closing soon</h2><div class="rows">'
-                     + "".join(route_row(r, root) for r in soon) + "</div>") if soon else ""
+    """/for/<part of the world>/: one page for countries that share awards, with a part of its own for each. Until
+    31 Dec 2026 every country had a page to itself, 53 of them that were mostly the same lists; those addresses now
+    lead to the country's part."""
+    root = "../../"
+    for g in NAT_GROUPS:
+        pages = sorted((p for p in nat_pages if p["group"] == g["slug"]), key=lambda p: p["country"])
+        rows = group_rows(routes, pages)
+        continent = sorted([r for r, _ in rows if for_whole_continent(r)], key=lambda r: r["name"])
+        listed = "".join(route_row(r, root, "Every country on this page" if len(who) == len(pages)
+                                   else "For " + and_list(the_country(p["country"]) for p in who))
+                         for r, who in rows if r not in continent)
+        splits = {p["country"]: nationality_split(routes, p["country"]) for p in pages}
+        soon_html = ""
+        if len(rows) - len(continent) < 6:
+            soon = [r for r in by_urgency(routes) if next_deadline(r)[2] == "approaching" and all(r in splits[p["country"]][0] for p in pages)
+                    and r not in [x for x, _ in rows]][:6]
+            soon_html = ('<h2 class="section-title">Closing soon</h2><div class="rows">' + "".join(route_row(r, root) for r in soon)
+                         + "</div>") if soon else ""
         continent_html = ("<h2>For citizens of any African country</h2><p>" + ", ".join(
             f'<a href="{root}routes/{r["slug"]}/">{e(r["name"])}</a>' for r in continent) + ".</p>") if continent else ""
-        rules = travel_rules(country)
-        rules_html = (f'<h2>Visas and paperwork from {e(the)}</h2><div class="table-wrap"><table><tbody>' + "".join(
-            f'<tr><td><a href="{e(src[1])}" target="_blank" rel="noopener">{e(label)}</a></td><td>{e(text)}</td></tr>'
-            for label, text, src in rules) + "</tbody></table></div>")
-        shut_all = left_out(shut, note)
-        shut_html = (f"<h2>Not open to {e(dem)} citizens</h2><p>" + ", ".join(
-            f'<a href="{root}routes/{r["slug"]}/">{e(r["name"])}</a>' for r in shut_all) + ".</p>") if shut_all else ""
-        links_html = "<h2>Official pages</h2><ul>" + "".join(
-            f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(label)}</a></li>' for label, u in note["links"]) + "</ul>"
-        langs = nat_languages(country)
-        lang_links = ('<p class="muted lang-links">' + " · ".join(
-            f'<a href="{root}{lang}/for/{p["slug"]}/" hreflang="{lang}" lang="{lang}">{e(L["name"])}</a>' for lang, L in langs)
-            + "</p>") if langs else ""
-
-        body = f"""<div class="wrap"><div class="page-head">{crumbs(root, [("for/", "By nationality"), ("", f"{dem} students")])}
-<div class="eyebrow-s">{len(open_)} routes open to citizens of {e(the)}</div>
-<h1>Scholarships for {e(dem)} students</h1>
-<p class="lede">{e(note["intro"])}</p>
-<p><a class="btn btn-primary" href="{board}">See all {len(open_)} on the live board →</a></p>{passport_line(country, root)}{lang_links}</div>
+        shut = {}
+        for p in pages:
+            for r in splits[p["country"]][2]:
+                if who_can_apply(r["slug"])[0] == "all":
+                    shut.setdefault(r["slug"], (r, []))[1].append(the_country(p["country"]))
+        shut_html = ("<h2>Not open to everyone here</h2><ul>" + "".join(
+            f'<li><a href="{root}routes/{r["slug"]}/">{e(r["name"])}</a>: not for citizens of {e(and_list(names))}</li>'
+            for r, names in sorted(shut.values(), key=lambda x: x[0]["name"])) + "</ul>") if shut else ""
+        picker = '<ul class="nat-index nat-jump">' + "".join(
+            f'<li><a href="#{p["slug"]}">{e(p["country"])}</a> <span class="muted">· {len(splits[p["country"]][0])} scholarships</span></li>'
+            for p in pages) + "</ul>"
+        parts = ""
+        for i, p in enumerate(pages):
+            country, note = p["country"], NAT_NOTES[p["country"]]
+            langs = nat_languages(country)
+            lang_links = ('<p class="muted lang-links">' + " · ".join(
+                f'<a href="{root}{nat_lang_place(lang, p)}" hreflang="{lang}" lang="{lang}">{e(L["name"])}</a>' for lang, L in langs)
+                + "</p>") if langs else ""
+            links = ", ".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(label)}</a>' for label, u in note["links"])
+            parts += f"""<section class="nat-part" id="{p["slug"]}">
+<h2>{e(p["demonym"])} students</h2>
+<p><b>{e(note["intro"])}</b></p>
+{note_sections(note, root, "h3")}
+<p class="muted">Official pages: {links}.</p>
+<p><a class="btn btn-line" href="{root}scholarships/?nat={quote(country)}">All {len(splits[country][0])} open to {e(the_country(country))} →</a></p>{passport_line(country, root)}{lang_links}
+</section>
+"""
+            if i % 5 == 4 and i + 1 < len(pages):
+                parts += ad_bay("article")
+        body = f"""<div class="wrap"><div class="page-head">{crumbs(root, [("for/", "By nationality"), ("", g["name"])])}
+<div class="eyebrow-s">{len(pages)} countries</div>
+<h1>Scholarships for {e(g["name"])}</h1>
+{picker}</div>
 <div class="layout">
-<div class="prose">
-{note_sections(note, root)}
-</div>
-{only_html}
+<h2 class="section-title">Limited to some countries</h2><div class="rows">{listed}</div>
 {soon_html}
 {ad_bay("between", wide=True)}
 <div class="prose">
 {continent_html}
+{parts}
+{rules_table([p["country"] for p in pages], root)}
 {shut_html}
-{rules_html}
-{links_html}
 </div></div></div>"""
-        path = f"for/{p['slug']}/"
-        title = search_title(None, f"Fully funded scholarships for {dem} students", f"nationality_pages.json: {country}")
-        desc = search_description(None, note["intro"], path)
-        LASTMOD[path] = latest(DATES.get("routes"), NAT_RULES["as_of"])
-        write(path, page(path, title, desc, body, root=root, nav="for/", extra_head=nat_alternates(p),
-                         jsonld=[breadcrumb_ld([("", "Home"), ("for/", "By nationality"), (path, f"{dem} students")])]))
-        index.setdefault(p["region"], []).append((p, len(open_)))
+        path = f"for/{g['slug']}/"
+        where = f"nationality_pages.json: {g['slug']}"
+        LASTMOD[path] = latest(DATES.get("routes"), NAT_RULES["as_of"], NAT_MERGED)
+        write(path, page(path, search_title(g.get("title"), f"Fully funded scholarships for {g['name']}", where),
+                         search_description(g["description"], "", where), body, root=root, nav="for/",
+                         jsonld=[breadcrumb_ld([("", "Home"), ("for/", "By nationality"), (path, g["name"])])]))
+        for p in pages:
+            write_moved(f"for/{p['slug']}/", nat_place(p), f"Scholarships for {p['demonym']} students")
 
     root = "../"
     cards = ""
-    for region in NAT_REGIONS:
-        if region not in index:
-            continue
-        cards += f'<h2>{e(region)}</h2><ul class="nat-index">' + "".join(
-            f'<li><a href="{p["slug"]}/">{e(p["demonym"])} students</a> <span class="muted">· {n} routes</span>'
-            + "".join(f' · <a href="../{lang}/for/{p["slug"]}/" hreflang="{lang}" lang="{lang}">{e(L["name"])}</a>'
-                      for lang, L in nat_languages(p["country"])) + "</li>"
-            for p, n in sorted(index[region], key=lambda x: x[0]["demonym"])) + "</ul>"
+    for g in NAT_GROUPS:
+        pages = sorted((p for p in nat_pages if p["group"] == g["slug"]), key=lambda p: p["demonym"])
+        name = g["name"][0].upper() + g["name"][1:]
+        cards += f'<h2><a href="{g["slug"]}/">{e(name)}</a></h2><ul class="nat-index">' + "".join(
+            f'<li><a href="{nat_place(p)[4:]}">{e(p["demonym"])} students</a> '
+            f'<span class="muted">· {len(nationality_split(routes, p["country"])[0])} routes</span>'
+            + "".join(f' · <a href="../{nat_lang_place(lang, p)}" hreflang="{lang}" lang="{lang}">{e(L["name"])}</a>'
+                      for lang, L in nat_languages(p["country"])) + "</li>" for p in pages) + "</ul>"
     body = f"""<div class="wrap"><div class="page-head">{crumbs(root, [("", "By nationality")])}
 <div class="eyebrow-s">{len(nat_pages)} nationalities</div>
 <h1>Scholarships by nationality</h1>
@@ -3315,7 +3533,7 @@ def build_passport_index():
         bars = "".join(
             f'<li><span>{e(lv)}</span><span class="spi-bar"><i style="width:{n / of:.1%};background:{x["colours"][i % len(x["colours"])]}"></i></span><span>{n} of {of}</span></li>'
             for i, (lv, n, of) in enumerate(zip(LEVELS, x["levels"], ix["levels"])))
-        more = (f'<a class="btn btn-line" href="{root}for/{x["page"]["slug"]}/">For {e(x["page"]["demonym"])} students</a>' if x["page"] else "")
+        more = (f'<a class="btn btn-line" href="{root}{nat_place(x["page"])}">For {e(x["page"]["demonym"])} students</a>' if x["page"] else "")
         where = passport_place(x)
         return (f'<article class="spi-card" id="spi-card-a"><p class="spi-rank"><b>{e(where[0].upper() + where[1:])}</b> of {len(rows)}</p>'
                 f'<h2>{flag_svg(x["code"], root)}{e(x["country"])}</h2><p class="spi-total"><b>{x["n"]}</b> of {total} scholarships</p>'
@@ -3335,7 +3553,7 @@ def build_passport_index():
                 f'<td class="num">{passport_place(top[0])}</td></tr>')
 
     def tr(x):
-        name = (f'<a href="{root}for/{x["page"]["slug"]}/">{e(x["country"])}</a>' if x["page"]
+        name = (f'<a href="{root}{nat_place(x["page"])}">{e(x["country"])}</a>' if x["page"]
                 else f'<a href="{root}scholarships/?nat={quote(x["country"])}" rel="nofollow">{e(x["country"])}</a>')
         return (f'<tr id="p-{x["slug"]}" data-r="{e(x["region"])}"><td class="num">{x["rank"]}</td><td>{flag_svg(x["code"], root)}{name}</td>'
                 f'<td class="spi-score"><b>{x["n"]}</b><span class="spi-bar"><i style="width:{x["n"] / total:.1%};background:{next((c for c in x["colours"] if c[0] == "#"), x["colours"][0])}"></i></span></td>'
@@ -3343,7 +3561,7 @@ def build_passport_index():
 
     data = {"total": total, "count": len(rows), "levels": [[lv, n] for lv, n in zip(LEVELS, ix["levels"])], "url": BASE + PASSPORT_PATH,
             "flags": asset(root, "flags.svg"), "rows": [[x["slug"], x["country"], x["code"], x["rank"], 1 if x["joint"] else 0, x["n"], *x["levels"],
-                      x["page"]["demonym"] if x["page"] else "", " ".join(x["colours"])] for x in rows]}
+                      x["page"]["demonym"] if x["page"] else "", " ".join(x["colours"]), nat_place(x["page"]) if x["page"] else ""] for x in rows]}
     data_json = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     text = (f"\U0001F393 {title}: {lead_names} {'opens' if len(leaders) == 1 else 'open'} {first['n']} of {total} funded scholarships, "
             f"the most of any passport. Where is yours?")
@@ -3603,7 +3821,7 @@ def i18n_date(L, d):
     return i18n_fill(L["date"], d=d.day, M=L["months"][d.month - 1], y=d.year)
 
 
-def i18n_row(r, root, L):
+def i18n_row(r, root, L, extra=""):
     nd, days, status = next_deadline(r)
     if status in ("rolling", "tbc", "varies"):
         text, chip = L["t"][status], ("rolling" if status == "rolling" else "closed")
@@ -3611,7 +3829,8 @@ def i18n_row(r, root, L):
         text, chip = i18n_fill(L["t"]["due"], date=("≈ " if r.get("approx") else "") + i18n_date(L, nd)), status
     levels = " · ".join(L["levels"][lv] for lv in r["levels"])
     return (f'<a class="row" href="{root}routes/{r["slug"]}/"><div><div class="row-name">{e(r["name"])}</div>'
-            f'<div class="row-meta">{e(r["flag"])} {e(L["dest"][r["country"]])} · {e(levels)}</div></div>'
+            f'<div class="row-meta">{e(r["flag"])} {e(L["dest"][r["country"]])} · {e(levels)}</div>'
+            + (f'<div class="row-meta row-who">{e(extra)}</div>' if extra else "") + "</div>"
             f'<div class="row-side"><span class="chip {chip}">{e(text)}</span><span class="row-arrow">→</span></div></a>')
 
 
@@ -3619,19 +3838,64 @@ def nat_languages(country):
     return [(lang, L) for lang, L in NAT_I18N.items() if country in (L.get("countries") or {})]
 
 
-def nat_alternates(p):
-    """hreflang links between a nationality page and its translations; empty when it has none."""
-    langs = nat_languages(p["country"])
-    if not langs:
-        return ""
-    links = [("en", f"{BASE}for/{p['slug']}/"), ("x-default", f"{BASE}for/{p['slug']}/")]
-    links += [(lang, f"{BASE}{lang}/for/{p['slug']}/") for lang, _ in langs]
-    return "".join(f'<link rel="alternate" hreflang="{h}" href="{e(u)}">\n' for h, u in links)
+def build_language_group_page(routes, nat_pages, lang, L):
+    """/<lang>/for/: one page for the countries that share a language, each with its own part."""
+    root = "../../"
+    t, g = L["t"], L.get("group") or {}
+    where = f"nationality_i18n.json: {lang}"
+    if not all(g.get(k) for k in ("people", "only_head", "description")):
+        fail(f"{where} has several countries, so it needs a group with people, only_head and description")
+        return
+    pages = [p for p in nat_pages if p["country"] in L["countries"]]
+    name = lambda p: L["countries"][p["country"]]["country"]
+    listed = "".join(i18n_row(r, root, L, ", ".join(name(p) for p in who)) for r, who in group_rows(routes, pages))
+    parts = ""
+    for p in pages:
+        f, note = L["countries"][p["country"]], NAT_NOTES_I18N[lang][p["country"]]
+        open_, only, shut, check = nationality_split(routes, p["country"])
+        shut_all = left_out(shut, note)
+        links = ", ".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(domain(u))}</a>'
+                          for u in {domain(u): u for _, u in reversed(NAT_NOTES[p["country"]]["links"])}.values())
+        parts += f"""<section class="nat-part" id="{p["slug"]}">
+<h2>{e(f["country"])}</h2>
+<p><b>{e(note["intro"])}</b></p>
+{note_sections(note, root, "h3")}
+{f'<h3>{e(i18n_fill(t["shut_head"], **f))}</h3><p>' + ", ".join(f'<a href="{root}routes/{r["slug"]}/">{e(r["name"])}</a>' for r in shut_all) + ".</p>" if shut_all else ""}
+<p class="muted">{e(t["links_head"])}: {links}.</p>
+<p><a class="btn btn-line" href="{root}scholarships/?nat={quote(p["country"])}">{e(i18n_fill(t["eyebrow"], n=len(open_), **f))} →</a></p>
+</section>
+"""
+        write_moved(f"{lang}/for/{p['slug']}/", nat_lang_place(lang, p), i18n_fill(t["title"], **f), lang)
+    title = i18n_fill(t["title"], people=g["people"])
+    tr_guides = GUIDE_TRANSLATIONS.get(lang, {})
+    guides_html = (f"<h2>{e(t['guides'])}</h2><ul>" + "".join(
+        f'<li><a href="{root}{lang}/guides/{s}/">{e(x["title"])}</a></li>' for s, x in sorted(tr_guides.items())) + "</ul>") if tr_guides else ""
+    picker = '<ul class="nat-index nat-jump">' + "".join(f'<li><a href="#{p["slug"]}">{e(name(p))}</a></li>' for p in pages) + "</ul>"
+    path = f"{lang}/for/"
+    body = f"""<div class="wrap" lang="{lang}"><div class="page-head"><nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">{e(t["home"])}</a><span aria-hidden="true">›</span><a href="{root}for/">{e(t["by_nat"])}</a><span aria-hidden="true">›</span><span>{e(title)}</span></nav>
+<h1>{e(title)}</h1>
+<p class="muted lang-links">{e(t["note"])} <a href="{root}for/" hreflang="en" lang="en">English</a></p>
+{picker}</div>
+<div class="layout">
+<h2 class="section-title">{e(g["only_head"])}</h2><div class="rows">{listed}</div>
+{ad_bay("between", wide=True)}
+<div class="prose">
+{parts}
+{guides_html}
+</div></div></div>"""
+    LASTMOD[path] = latest(DATES.get("routes"), NAT_RULES["as_of"], NAT_MERGED)
+    write(path, page(path, search_title(g.get("title"), title, where), search_description(g["description"], "", where), body, root=root,
+                     nav="for/", lang=lang, jsonld=[breadcrumb_ld([("", t["home"]), ("for/", t["by_nat"]), (path, title)])]))
 
 
 def build_localized_nationality_pages(routes, nat_pages):
+    for lang, L in NAT_I18N.items():
+        if len(L.get("countries") or {}) > 1:
+            build_language_group_page(routes, nat_pages, lang, L)
     for p in nat_pages:
         for lang, L in nat_languages(p["country"]):
+            if len(L["countries"]) > 1:
+                continue
             root = "../../../"
             t, f = L["t"], L["countries"][p["country"]]
             words = dict(f)
@@ -3666,7 +3930,7 @@ def build_localized_nationality_pages(routes, nat_pages):
 <h1>{e(title)}</h1>
 <p class="lede">{e(note["intro"])}</p>
 <p><a class="btn btn-primary" href="{board}">{e(t["board"])}</a></p>
-<p class="muted lang-links">{e(t["note"])} <a href="{root}for/{p['slug']}/" hreflang="en" lang="en">English</a></p></div>
+<p class="muted lang-links">{e(t["note"])} <a href="{root}{nat_place(p)}" hreflang="en" lang="en">English</a></p></div>
 <div class="layout">
 <div class="prose">
 {note_sections(note, root)}
@@ -3683,7 +3947,6 @@ def build_localized_nationality_pages(routes, nat_pages):
             desc = search_description(None, note["intro"], path)
             LASTMOD[path] = latest(DATES.get("routes"), NAT_RULES["as_of"])
             write(path, page(path, search_title(None, title, path), desc, body, root=root, nav="for/", lang=lang,
-                             extra_head=nat_alternates(p),
                              jsonld=[breadcrumb_ld([("", t["home"]), ("for/", t["by_nat"]), (path, title)])]))
 
 
@@ -3904,10 +4167,12 @@ GLOBE = ('<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="cu
 
 def link_language_groups(nat_pages):
     groups = []
-    for p in nat_pages:
-        langs = nat_languages(p["country"])
-        if langs:
-            groups.append({"en": f"for/{p['slug']}/", **{lang: f"{lang}/for/{p['slug']}/" for lang, _ in langs}})
+    for g in NAT_GROUPS:
+        here = [(lang, p) for p in nat_pages if p["group"] == g["slug"] for lang, _ in nat_languages(p["country"])]
+        LANG_GROUPS[f"for/{g['slug']}/"] = {"en": f"for/{g['slug']}/", **{lang: nat_lang_place(lang, p).split("#")[0] for lang, p in here}}
+        for lang, p in here:
+            path = nat_lang_place(lang, p).split("#")[0]
+            LANG_GROUPS[path] = {"en": "for/" if path == f"{lang}/for/" else nat_place(p), lang: path}
     slugs = {s for docs in GUIDE_TRANSLATIONS.values() for s in docs}
     for s in slugs:
         groups.append({"en": f"guides/{s}/", **{lang: f"{lang}/guides/{s}/" for lang, _, _ in guide_languages(s)}})
@@ -3941,7 +4206,7 @@ def build_language_indexes(nat_pages):
             fail(f"nationality_i18n.json: {lang} has no index_lede")
             continue
         root = "../"
-        nat = "".join(f'<li><a href="for/{p["slug"]}/">{e(i18n_fill(t["title"], **L["countries"][p["country"]]))}</a></li>'
+        nat = "".join(f'<li><a href="{nat_lang_place(lang, p)[len(lang) + 1:]}">{e(i18n_fill(t["title"], **L["countries"][p["country"]]))}</a></li>'
                       for p in nat_pages if p["country"] in (L.get("countries") or {}))
         guides = "".join(f'<li><a href="guides/{s}/">{e(g["title"])}</a></li>'
                          for s, g in sorted(GUIDE_TRANSLATIONS.get(lang, {}).items()))
@@ -3968,9 +4233,12 @@ def build_static_pages(pages):
 <div class="layout"><article class="prose">{body}</article></div></div>"""
         LASTMOD[f"{p['slug']}/"] = p.get("updated")
         where = f"content/pages/{p['slug']}.html"
+        if p.get("noindex"):
+            NOINDEX.add(f"{p['slug']}/")
         write(f"{p['slug']}/", page(f"{p['slug']}/", search_title(None, p["title"], where),
                                      search_description(p["description"], "", where), html_body, root=root,
-                                     nav=f"{p['slug']}/" if p["slug"] == "about" else None, ads=p.get("ads", False)))
+                                     nav=f"{p['slug']}/" if p["slug"] == "about" else None, ads=p.get("ads", False),
+                                     noindex=bool(p.get("noindex"))))
 
 
 def build_retired_routes(routes):
@@ -4125,9 +4393,12 @@ def main():
     for slug in notes:
         if slug not in {r["slug"] for r in ROUTES}:
             fail(f"content/routes/{slug}.json matches no route")
-    countries_raw = load_json_docs("countries")
+    for r in ROUTES:  # the pages, the board and the app all read the write-up after this
+        if r["slug"] in notes:
+            notes[r["slug"]] = settle_writeup(notes[r["slug"]], r)
+    countries_raw = {slug: settle_doc(c) for slug, c in load_json_docs("countries").items()}
     countries = sorted(countries_raw.items(), key=lambda kv: kv[1]["name"])
-    guides = sorted(load_html_docs("guides"), key=lambda g: g.get("order", 99))
+    guides = sorted(map(settle_doc, load_html_docs("guides")), key=lambda g: g.get("order", 99))
     no_fee = load_no_fee({r["slug"] for r in ROUTES})
     for g in guides:  # the application-fee guide's table comes from the same list as the no-application-fee/ page
         g["body"] = g["body"].replace("{{NO_FEE_TABLE}}", no_fee_table(no_fee))
@@ -4137,11 +4408,13 @@ def main():
     NAT_I18N.update(load_nationality_i18n(NAT_PAGES, ROUTES))
     for store, got in zip((NAT_NOTES, NAT_NOTES_I18N), load_nationality_notes(NAT_PAGES, ROUTES)):
         store.update(got)
+    for c, note in NAT_NOTES.items():  # after the translations were checked against the English as written
+        NAT_NOTES[c] = settle_doc(note, ("intro", "sections"))
     NAT_RULES.update(load_nationality_rules())
     PASSPORT_INDEX.update(load_passport_index(ROUTES))
     GUIDE_TRANSLATIONS.update(load_guide_translations(guides))
     link_language_groups(NAT_PAGES)
-    subjects = load_html_docs("subjects")
+    subjects = [settle_doc(x) for x in load_html_docs("subjects")]
     AUTHOR.update(load_author())
     MENU_GUIDES[:] = [g for g in guides if g.get("featured")][:6] or guides[:6]
     MENU_COUNTRIES[:] = [(slug, c["name"]) for slug, c in countries]
@@ -4157,7 +4430,7 @@ def main():
 
     updates = load_updates({r["slug"] for r in ROUTES})
     positions = load_positions()
-    news = load_news()
+    news = [settle_doc(n) for n in load_news()]
     if ERRORS:
         return report()
     DATES.update(routes=latest(*(r.get("last_verified") for r in ROUTES), *(x.get("reviewed") for x in notes.values())),

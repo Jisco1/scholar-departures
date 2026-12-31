@@ -37,7 +37,7 @@
     },
     {
       "h": "After you graduate: the Graduate visa",
-      "html": "<p>The Graduate visa lets you stay and work, or look for work, after a UK degree. For bachelor's and master's graduates it lasts <strong>two years if you apply on or before 31 December 2026</strong>, and <strong>18 months if you apply on or after 1 January 2027</strong>. After a PhD it lasts <strong>three years</strong>. Remember that Chevening and Commonwealth scholars must go home after their award.</p>"
+      "html": "<p>The Graduate visa lets you stay and work, or look for work, after a UK degree. For bachelor's and master's graduates it lasts <strong>18 months if you apply on or after 1 January 2027</strong>; it was two years until then. After a PhD it lasts <strong>three years</strong>. Remember that Chevening and Commonwealth scholars must go home after their award.</p>"
     }
   ],
   "sources": [
@@ -126,7 +126,7 @@
     ],
     [
       "After you graduate",
-      "Graduate visa: 2 years if you apply by 31 Dec 2026, 18 months after; 3 years after a PhD"
+      "Graduate visa: 18 months; 3 years after a PhD"
     ]
   ],
   "faq": [
@@ -148,7 +148,7 @@
     },
     {
       "q": "How long is the UK Graduate visa?",
-      "a": "Two years if you apply by 31 December 2026 and 18 months from 1 January 2027, for bachelor's and master's graduates; three years after a PhD."
+      "a": "18 months for bachelor's and master's graduates who apply from 1 January 2027 (it was two years until then); three years after a PhD."
     }
   ]
 }
