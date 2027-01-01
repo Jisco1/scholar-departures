@@ -515,5 +515,383 @@
     "date": "2026-11-01",
     "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcFQUmqpMx62AZHyJ9Rc\"}",
     "extraction": null
+  },
+  {
+    "name": "RWTH Aachen University",
+    "url": "https://www.rwth-aachen.de",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsqmoMgjnkqiE52bsfq\"}",
+    "extraction": null
+  },
+  {
+    "name": "Freie Universität Berlin",
+    "url": "https://www.fu-berlin.de/en/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsqsXt7nqZ1okTYhymy\"}",
+    "extraction": null
+  },
+  {
+    "name": "Universität Hamburg",
+    "url": "https://www.uni-hamburg.de/en.html",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibsr4N1JgWn72WxkkJav\"}",
+    "extraction": null
+  },
+  {
+    "name": "DAAD Scholarships (nationwide)",
+    "url": "https://www.daad.de/en/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsrB84DwKf1nGC4gUuR\"}",
+    "extraction": null
+  },
+  {
+    "name": "University of Vienna",
+    "url": "https://www.univie.ac.at/en/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsrKPPSopVpbHaXBWvA\"}",
+    "extraction": null
+  },
+  {
+    "name": "TU Wien",
+    "url": "https://www.tuwien.at/en/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsrSfCCLWMVBm9zXDDK\"}",
+    "extraction": null
+  },
+  {
+    "name": "Erasmus Mundus Joint Masters",
+    "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsrWU9CaMbuM8H2rznH\"}",
+    "extraction": null
+  },
+  {
+    "name": "Eiffel Excellence Scholarship",
+    "url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsrbyY2Eu9cRRZDah9o\"}",
+    "extraction": null
+  },
+  {
+    "name": "Swedish Institute Scholarships (SISGP)",
+    "url": "https://si.se/en/apply/scholarships/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsrfCGSfvm6YpUdNvoH\"}",
+    "extraction": null
+  },
+  {
+    "name": "University of Iceland: doctoral study",
+    "url": "https://english.hi.is/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibsu5W4JbuJwQJsTX6Zq\"}",
+    "extraction": null
+  },
+  {
+    "name": "ETH Zürich: Excellence Scholarship",
+    "url": "https://ethz.ch/en.html",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsuBzykP8k2eyYTWMpR\"}",
+    "extraction": null
+  },
+  {
+    "name": "Swiss Government Excellence Scholarships",
+    "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsuHy9Q2JfsUGjL2vF6\"}",
+    "extraction": null
+  },
+  {
+    "name": "Gates Cambridge Scholarship",
+    "url": "https://www.gatescambridge.org/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsuWKZ3vCtbo1QktFQd\"}",
+    "extraction": null
+  },
+  {
+    "name": "Rhodes Scholarships (Oxford)",
+    "url": "https://www.rhodeshouse.ox.ac.uk/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsucZMEr15QQy1ZSau9\"}",
+    "extraction": null
+  },
+  {
+    "name": "Politecnico di Milano",
+    "url": "https://www.polimi.it/en",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibsuj5kRuS2FkwjxRPw3\"}",
+    "extraction": null
+  },
+  {
+    "name": "University of Bologna",
+    "url": "https://www.unibo.it/en",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsusWm8dNsAv5GLQc2F\"}",
+    "extraction": null
+  },
+  {
+    "name": "TU Delft: Van Effen Excellence",
+    "url": "https://www.tudelft.nl/en/education/practical-matters/scholarships",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibsv1xWtzMJbtny6yQ7E\"}",
+    "extraction": null
+  },
+  {
+    "name": "Maastricht University: NL-High Potential",
+    "url": "https://www.maastrichtuniversity.nl/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibsv7c69T7vtEzhbekxQ\"}",
+    "extraction": null
+  },
+  {
+    "name": "Master Mind Scholarships (Flanders)",
+    "url": "https://www.studyinflanders.be/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsvCBvExFt9Rfcfbdbt\"}",
+    "extraction": null
+  },
+  {
+    "name": "Charles University (Czech-taught)",
+    "url": "https://cuni.cz/UKEN-1.html",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsvKnojy1rVc3QeCCRq\"}",
+    "extraction": null
+  },
+  {
+    "name": "Türkiye Bursları",
+    "url": "https://www.turkiyeburslari.gov.tr/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsvP5zdoc24f4hroVgY\"}",
+    "extraction": null
+  },
+  {
+    "name": "Harvard University",
+    "url": "https://college.harvard.edu/admissions",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsvQDiFkVBim5L5Aozo\"}",
+    "extraction": null
+  },
+  {
+    "name": "MIT",
+    "url": "https://mitadmissions.org/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsvRNvSMJguPzyGAFDT\"}",
+    "extraction": null
+  },
+  {
+    "name": "Yale University",
+    "url": "https://admissions.yale.edu/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsvScaRXMvrsHgWemVA\"}",
+    "extraction": null
+  },
+  {
+    "name": "Princeton University",
+    "url": "https://admission.princeton.edu/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsvUSi7qE3uppACowRL\"}",
+    "extraction": null
+  },
+  {
+    "name": "Amherst College",
+    "url": "https://www.amherst.edu/admission",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsvVk6m8Ha8DG7nASJu\"}",
+    "extraction": null
+  },
+  {
+    "name": "Duke University",
+    "url": "https://admissions.duke.edu/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibsvbmk2nzusixsNEH2T\"}",
+    "extraction": null
+  },
+  {
+    "name": "Vanderbilt University",
+    "url": "https://admissions.vanderbilt.edu/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsveXwEDBGqGFyxuP9D\"}",
+    "extraction": null
+  },
+  {
+    "name": "Knight-Hennessy Scholars (Stanford)",
+    "url": "https://knight-hennessy.stanford.edu/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsvgU2SXwxdEQuouMhe\"}",
+    "extraction": null
+  },
+  {
+    "name": "Fulbright Foreign Student Program",
+    "url": "https://foreign.fulbrightonline.org/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsviMsvbXLfnbKc41Ld\"}",
+    "extraction": null
+  },
+  {
+    "name": "University of Toronto: Pearson Scholarship",
+    "url": "https://future.utoronto.ca/pearson/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsvkikJFWpb849QRRy5\"}",
+    "extraction": null
+  },
+  {
+    "name": "University of British Columbia: International Scholars",
+    "url": "https://you.ubc.ca/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsvokKVYHBLWC7SZ9kY\"}",
+    "extraction": null
+  },
+  {
+    "name": "Government of Ireland: International Education Scholarships",
+    "url": "https://hea.ie/policy/internationalisation/goi-ies/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsvvNSVzwxn1qMAf9k7\"}",
+    "extraction": null
+  },
+  {
+    "name": "Ghent University: Doctoral Scholarships (Global South)",
+    "url": "https://www.ugent.be/en/research/funding/bof/dos",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibsw5Amchfqzs7gJBfHz\"}",
+    "extraction": null
+  },
+  {
+    "name": "Mastercard Foundation Scholars Program",
+    "url": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibsw6RRRjTVtgMSYjkfV\"}",
+    "extraction": null
+  },
+  {
+    "name": "Mastercard Foundation Scholars: Cambridge",
+    "url": "https://www.mastercardfoundation.fund.cam.ac.uk/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibsw9eto76cTbYUwgtMX\"}",
+    "extraction": null
+  },
+  {
+    "name": "Mastercard Foundation Scholars: UC Berkeley",
+    "url": "https://mcfscholarsprogram.berkeley.edu/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibswAbSVbak6vfnnctnw\"}",
+    "extraction": null
+  },
+  {
+    "name": "Mastercard Foundation Scholars: ASU",
+    "url": "https://mcfscholars.asu.edu/phase-three-innovation-and-technology",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibswCQLUJ5yqmDafP57m\"}",
+    "extraction": null
+  },
+  {
+    "name": "Mastercard Foundation Scholars: McGill",
+    "url": "https://www.mcgill.ca/mastercardfdn-scholars/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibswE1LX35pv1PjRXe4j\"}",
+    "extraction": null
+  },
+  {
+    "name": "Commonwealth Master's Scholarships",
+    "url": "https://cscuk.fcdo.gov.uk/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibswFmVqWm1NHd95bzGk\"}",
+    "extraction": null
+  },
+  {
+    "name": "Commonwealth Shared Scholarships",
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibswM31NjCmvvwZwDocr\"}",
+    "extraction": null
+  },
+  {
+    "name": "University of Sydney: research scholarships (RTP and USYDIS)",
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibswXnentqV7Jm4NJJjY\"}",
+    "extraction": null
+  },
+  {
+    "name": "University of Queensland: Graduate Research School Scholarships",
+    "url": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibswZ4ZWY87YE4iX2wim\"}",
+    "extraction": null
+  },
+  {
+    "name": "VLIR-UOS ICP Connect Scholarships (Belgium)",
+    "url": "https://www.vliruos.be/get-funded/study-scholarships",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibswr7j3hftPWfD2oVpa\"}",
+    "extraction": null
+  },
+  {
+    "name": "Yenching Academy of Peking University (Yenching Scholars)",
+    "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibswzZjFmvbsVkrZgejk\"}",
+    "extraction": null
+  },
+  {
+    "name": "EPFL Excellence Fellowships (Master's)",
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/how-to-apply/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibsx7HY6qJU556Br414K\"}",
+    "extraction": null
+  },
+  {
+    "name": "KTH Scholarship (Sweden)",
+    "url": "https://www.kth.se/en/studies/2.25746/kth-scholarship-1.72827",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsxC3J22vM4bCGjhC4g\"}",
+    "extraction": null
+  },
+  {
+    "name": "Axel Adler Scholarship (Gothenburg)",
+    "url": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsxGzhHiA4VGNiyDzTK\"}",
+    "extraction": null
+  },
+  {
+    "name": "Ashesi University: need-based scholarships",
+    "url": "https://ashesi.edu.gh/scholarships/",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsxZXrcZjDrvHX3FRa8\"}",
+    "extraction": null
+  },
+  {
+    "name": "Bowdoin College",
+    "url": "https://www.bowdoin.edu/admissions/apply/international-students/index.html",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibsxb1esMN1krWiotNCa\"}",
+    "extraction": null
+  },
+  {
+    "name": "Danish Government Scholarships",
+    "url": "https://studyindenmark.dk/study-options/scholarships",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsxiiGYQ7bX1tcHhe1c\"}",
+    "extraction": null
+  },
+  {
+    "name": "KAUST Fellowship (Saudi Arabia)",
+    "url": "https://admissions.kaust.edu.sa/fees-funding",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsxyvYxQ9Mqzhbavfn8\"}",
+    "extraction": null
+  },
+  {
+    "name": "Mastercard Foundation Scholars: University of Cape Town",
+    "url": "https://uct.ac.za/mastercardfdn/apply-mastercard-foundation-scholars-program",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibsy5F361HtPp8ZWS1o2\"}",
+    "extraction": null
+  },
+  {
+    "name": "Pan African University (African Union) Scholarships",
+    "url": "https://au.int/sw/announcements/20251115/pan-african-university-call-scholarships-applications-academic-year-2026-2027",
+    "date": "2027-01-01",
+    "reason": "API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibsyC6JLwefZdJtAY5zW\"}",
+    "extraction": null
   }
 ]

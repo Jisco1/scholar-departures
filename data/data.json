@@ -16,8 +16,8 @@
     "deadline": "Non-EU master's, winter 2027/28: Mar 1, 2027 (admission-restricted programmes Jul 15, 2027; summer 2027 restricted programmes Jan 15, 2027)",
     "link": "https://www.rwth-aachen.de",
     "last_verified": "2026-11-01",
-    "content_hash": "a838300f55fd5f09d74ed4df703538f709282ab0633891bdb140136ffac4d879",
-    "needs_review": false,
+    "content_hash": "89e4f449695ce33b04847d47a4aca2746f316e9204446b800366f7899b1cbe08",
+    "needs_review": true,
     "kind": "school",
     "scope": "all",
     "fields": [
@@ -26,7 +26,7 @@
       "Natural Sciences"
     ],
     "slug": "rwth-aachen-university",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2027,
@@ -53,8 +53,8 @@
     "deadline": "2027/28 dates not yet published (FU posts them each March; in 2026 capped master's closed May 31 and capped bachelor's Jul 15)",
     "link": "https://www.fu-berlin.de/en/",
     "last_verified": "2026-10-26",
-    "content_hash": "6fa3ff7a9a3a5855b23aebbcf6f0c6ecdf228fe2a56cfaf2217856b00fe7f1d2",
-    "needs_review": false,
+    "content_hash": "206ffede2406a508b7ecaa31aac9f03bd1b7dacd6a255848e204ebeb0379edd8",
+    "needs_review": true,
     "kind": "school",
     "scope": "all",
     "fields": [
@@ -63,7 +63,7 @@
       "Natural Sciences"
     ],
     "slug": "freie-universitat-berlin",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "tbc": true,
     "approx": false
   },
@@ -84,8 +84,8 @@
     "deadline": "Winter 2027/28 dates not yet published (in 2026: master's May 1 – Jun 15, bachelor's Jun 1 – Jul 15)",
     "link": "https://www.uni-hamburg.de/en.html",
     "last_verified": "2026-10-12",
-    "content_hash": "b0693b96606d621e7766f59c6bbb67f2911c377290553c466807f893d751df41",
-    "needs_review": false,
+    "content_hash": "2672ac49f1ba862a01a1e913ff5fadb7aceda78a877447d089b6fa2b60951df5",
+    "needs_review": true,
     "kind": "school",
     "scope": "all",
     "fields": [
@@ -99,7 +99,7 @@
       "Agriculture & Environment"
     ],
     "slug": "universitat-hamburg",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "tbc": true,
     "approx": false
   },
@@ -119,8 +119,8 @@
     "deadline": "DAAD portal offline since Dec 17, 2026; deadlines before Jan 10, 2027 will be extended. Otherwise each programme sets its own date",
     "link": "https://www.daad.de/en/",
     "last_verified": "2026-12-22",
-    "content_hash": "daedb033e19e2f35686d72f79d56002d79770eef9f28d29ca8bab8c94a8ea4c5",
-    "needs_review": false,
+    "content_hash": "5717c7c10c4808087c2f048b5d0772b5f38e427a8aba13fcec017b468525c464",
+    "needs_review": true,
     "kind": "program",
     "scope": "all",
     "fields": [
@@ -130,10 +130,9 @@
       "Medicine & Health"
     ],
     "slug": "daad-scholarships",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "varies": true,
-    "approx": false,
-    "fetch_error": "403 Client Error: Forbidden for url: https://www.daad.de/en/"
+    "approx": false
   },
   {
     "name": "University of Vienna",
@@ -152,8 +151,8 @@
     "deadline": "Non-EU: Jan 7, 2027 for summer 2027 · May 31 to Jun 28, 2027 for winter 2027/28",
     "link": "https://www.univie.ac.at/en/",
     "last_verified": "2026-12-31",
-    "content_hash": "73428df8397c1ed3350e9b04aec4121bf88af853cc30480528bab652cf2caf28",
-    "needs_review": false,
+    "content_hash": "32f9691583abe242383f11729a2c13296ebc5e2b66327be28dfb8c31d2cb80e2",
+    "needs_review": true,
     "kind": "school",
     "scope": "all",
     "fields": [
@@ -162,7 +161,7 @@
       "Natural Sciences"
     ],
     "slug": "university-of-vienna",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2027,
@@ -201,8 +200,8 @@
     "deadline": "Non-EU, summer semester 2027: open until Jan 15, 2027 (winter 2027/28 dates not yet published)",
     "link": "https://www.tuwien.at/en/",
     "last_verified": "2026-11-01",
-    "content_hash": "3863858f8b2f8e72d29ff373beb43a2f079c92825267d0a320fc1c4fedde266d",
-    "needs_review": false,
+    "content_hash": "080898aa559bc4ae212f038c77e278d6cbac14ee9d8d58445e2a8c6374b02987",
+    "needs_review": true,
     "kind": "school",
     "scope": "limited",
     "fields": [
@@ -211,7 +210,7 @@
       "Natural Sciences"
     ],
     "slug": "tu-wien",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2027,
@@ -236,8 +235,8 @@
     "deadline": "Set by each master's programme; most take applications between October and January",
     "link": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
     "last_verified": "2026-10-12",
-    "content_hash": "f7672b4928132f1522a9a2784a38cdda1e5d005f99c049547521951edb3ab0cf",
-    "needs_review": false,
+    "content_hash": "ae2474f64c1a96db6f5298f3cb8fc23c525ee9bcec90c004252f2ee346bc175e",
+    "needs_review": true,
     "kind": "program",
     "scope": "all",
     "fields": [
@@ -251,7 +250,7 @@
       "Agriculture & Environment"
     ],
     "slug": "erasmus-mundus-joint-masters",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "varies": true,
     "approx": false
   },
@@ -271,8 +270,8 @@
     "deadline": "2027 call open: your French university's internal date comes first (Paris-Saclay: Nov 6, 2026 for PhD, Nov 26 for master's); universities submit to Campus France by Jan 6, 2027",
     "link": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
     "last_verified": "2026-10-27",
-    "content_hash": "29bf6051aca4720dfe1db66ac9fc6328473acc935cd23d2c7b9851e06ffe39a8",
-    "needs_review": false,
+    "content_hash": "31a65160bb3a9b52033b12b22ddcc986fd3e462533827d4db83935e4484176dc",
+    "needs_review": true,
     "kind": "program",
     "scope": "limited",
     "fields": [
@@ -282,7 +281,7 @@
       "Business & Economics"
     ],
     "slug": "eiffel-excellence-scholarship",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "approx": false,
     "varies": true
   },
@@ -301,8 +300,8 @@
     "deadline": "Autumn 2027: apply to programmes on universityadmissions.se by Jan 15, 2027, then SI's scholarship portal Feb 8 to 24, 2027",
     "link": "https://si.se/en/apply/scholarships/",
     "last_verified": "2026-12-22",
-    "content_hash": "8efcd3a3bd21a6cb76dce604d217bd7071897d73e596472ebcf4d43ad0900d7e",
-    "needs_review": false,
+    "content_hash": "5f71a5b9f11561ae80e1581397b21a2b0ebdd7a0fb55e2971bf87e87d0d06ad5",
+    "needs_review": true,
     "kind": "program",
     "scope": "all",
     "fields": [
@@ -312,7 +311,7 @@
       "Medicine & Health"
     ],
     "slug": "swedish-institute-scholarships",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "approx": false,
     "deadlines": [
       {
@@ -367,7 +366,7 @@
       "Agriculture & Environment"
     ],
     "slug": "stipendium-hungaricum",
-    "last_checked": "2026-12-27",
+    "last_checked": "2027-01-01",
     "approx": false,
     "deadlines": [
       {
@@ -376,7 +375,8 @@
         "d": 1,
         "for": "online application, 2 p.m. CET"
       }
-    ]
+    ],
+    "fetch_error": "HTTPSConnectionPool(host='stipendiumhungaricum.hu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='stipendiumhungaricum.hu', port=443) at 0x7fe587e6e"
   },
   {
     "name": "Romanian Government Scholarship",
@@ -410,10 +410,9 @@
       "Agriculture & Environment"
     ],
     "slug": "romanian-government-scholarship",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "tbc": true,
-    "approx": false,
-    "fetch_error": "500 Server Error: Internal Error reference overload for url: https://studyinromania.gov.ro/"
+    "approx": false
   },
   {
     "name": "University of Iceland: doctoral study",
@@ -430,8 +429,8 @@
     "deadline": "Rolling in Engineering, Natural and Health Sciences; 1 February for international applicants in Education, Humanities and Social Sciences",
     "link": "https://english.hi.is/",
     "last_verified": "2026-10-26",
-    "content_hash": "85db39826caa421912a4df130d3e678e95c9d1e86c0ce5589355fcdd71438a93",
-    "needs_review": false,
+    "content_hash": "8da8b7ba9693e65b5d179e577afcec2af6bbf24e3873addf050835f9e29480f2",
+    "needs_review": true,
     "kind": "school",
     "scope": "all",
     "fields": [
@@ -441,7 +440,7 @@
       "Arts & Humanities"
     ],
     "slug": "university-of-iceland",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "varies": true,
     "approx": false
   },
@@ -472,7 +471,7 @@
       "Agriculture & Environment"
     ],
     "slug": "university-of-helsinki-scholarships",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2027,
@@ -504,8 +503,8 @@
     "deadline": "ESOP for an autumn 2027 start: Nov 1–30, 2026, with your master's application",
     "link": "https://ethz.ch/en.html",
     "last_verified": "2026-11-01",
-    "content_hash": "8d715be855761013e58fb3b8048b01644a6e824cb12b65451d14371e73f2aaf1",
-    "needs_review": false,
+    "content_hash": "921943f2599a7fc9f2b84c721826ae45e5e65252cec9919fac44f83e32307c44",
+    "needs_review": true,
     "kind": "school",
     "scope": "limited",
     "fields": [
@@ -514,7 +513,7 @@
       "Natural Sciences"
     ],
     "slug": "eth-zurich-excellence-scholarship",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -544,8 +543,8 @@
     "deadline": "Call open since Aug 20, 2026; each country has its own deadline, listed on the Swiss scholarship site",
     "link": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance",
     "last_verified": "2026-12-31",
-    "content_hash": "f72f304f66d00013a62cbede324ad0b3eb995685b15bdad3d9daf6a28ac592d2",
-    "needs_review": false,
+    "content_hash": "bb7f9c52013e5df63ed37130249b139e71936b0d84567231722d37bfe8527ec4",
+    "needs_review": true,
     "kind": "program",
     "scope": "all",
     "fields": [
@@ -555,7 +554,7 @@
       "Medicine & Health"
     ],
     "slug": "swiss-government-excellence-scholarships",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "varies": true,
     "approx": false
   },
@@ -589,7 +588,7 @@
       "Agriculture & Environment"
     ],
     "slug": "chevening-scholarships",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -615,8 +614,8 @@
     "deadline": "Dec 8, 2026 or Jan 6, 2027, by course (US citizens living in the US: Oct 14, 2026)",
     "link": "https://www.gatescambridge.org/",
     "last_verified": "2026-11-01",
-    "content_hash": "725c9948b04cb2ae20fb4b7bc71b8a7e0da3d8501d70b6d9905b47c507e0f601",
-    "needs_review": false,
+    "content_hash": "a7d9a0e3b140fe1c1c8dd195524f6a40af4a08dc208d873a6f53480f72b69c3d",
+    "needs_review": true,
     "kind": "program",
     "scope": "all",
     "fields": [
@@ -630,7 +629,7 @@
       "Agriculture & Environment"
     ],
     "slug": "gates-cambridge-scholarship",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -672,8 +671,8 @@
     "deadline": "2027 entry has closed; applications reopen in 2027 for 2028 entry, with dates set by constituency",
     "link": "https://www.rhodeshouse.ox.ac.uk/",
     "last_verified": "2026-12-31",
-    "content_hash": "e16c6e47f4bbb35b9416739752cc95a31fa7c28960348d20ce3a37dd3ff3d50d",
-    "needs_review": false,
+    "content_hash": "6ec1a9ddd35f922cadb01eac439ddf8b7b5bb4a8014039ed0ddc6568bdf5aff9",
+    "needs_review": true,
     "kind": "program",
     "scope": "all",
     "fields": [
@@ -687,7 +686,7 @@
       "Agriculture & Environment"
     ],
     "slug": "rhodes-scholarship",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "tbc": true,
     "approx": false,
     "only_at": "ox.ac.uk"
@@ -708,8 +707,8 @@
     "deadline": "2027/28: apply in the Early Bird window, Oct 1 – Dec 1, 2026; scholarship form by Dec 15, 2026 (noon, Italian time)",
     "link": "https://www.polimi.it/en",
     "last_verified": "2026-10-27",
-    "content_hash": "9f40d1c5510f0cdac4870dfc7861a4cd020b7c0f34c0d36395737d0b23a813fa",
-    "needs_review": false,
+    "content_hash": "5a21b517676b5f05d158efed4e7baedd04fbbff0163cf2063cdc81c54d11f137",
+    "needs_review": true,
     "kind": "school",
     "scope": "limited",
     "fields": [
@@ -718,7 +717,7 @@
       "Arts & Humanities"
     ],
     "slug": "politecnico-di-milano-merit-scholarships",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -751,8 +750,8 @@
     "deadline": "2027/28 ER.GO and university calls not yet published; the 2026/27 calls have closed",
     "link": "https://www.unibo.it/en",
     "last_verified": "2026-10-27",
-    "content_hash": "8fa0864b0eb44bef6977fab1e23ba07679a5844dafd8647c6f6b545d2938b448",
-    "needs_review": false,
+    "content_hash": "86b2791322544945b6c8c7d76edf2a1d2b4643a99c7af8358505e830fa1f4f3c",
+    "needs_review": true,
     "kind": "school",
     "scope": "all",
     "fields": [
@@ -766,7 +765,7 @@
       "Agriculture & Environment"
     ],
     "slug": "university-of-bologna",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "tbc": true,
     "approx": false
   },
@@ -786,8 +785,8 @@
     "deadline": "Dec 1, 2026, 23:59 CET, with a complete MSc application submitted first",
     "link": "https://www.tudelft.nl/en/education/practical-matters/scholarships",
     "last_verified": "2026-11-01",
-    "content_hash": "f25375769e3abb057f24481b96e8e36b5685c142ce3df60dd03b720363b48e78",
-    "needs_review": false,
+    "content_hash": "fa58c0616d464b401b5f0d40fdc39473eec49bc12bd42d4a0f21c13f0a1c9242",
+    "needs_review": true,
     "kind": "school",
     "scope": "limited",
     "fields": [
@@ -796,7 +795,7 @@
       "Natural Sciences"
     ],
     "slug": "tu-delft-van-effen-excellence",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -822,8 +821,8 @@
     "deadline": "Master's application by Dec 10, 2026 · scholarship application Oct 1, 2026 – Feb 1, 2027",
     "link": "https://www.maastrichtuniversity.nl/",
     "last_verified": "2026-11-01",
-    "content_hash": "8b877d0887f12642ea6f0959ba21d00fcc5709c89b39ece7c2f1cee4fb1b433b",
-    "needs_review": false,
+    "content_hash": "0ba10b85d3dddbce2a88ed91781769bd99b52e0000c8e6e4fd4a8efd8cb6f404",
+    "needs_review": true,
     "kind": "school",
     "scope": "all",
     "fields": [
@@ -832,7 +831,7 @@
       "Medicine & Health"
     ],
     "slug": "maastricht-holland-high-potential",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -865,8 +864,8 @@
     "deadline": "2027-28: KU Leuven takes Master Mind candidates until Jan 15, 2027 through its own scholarship application; Study in Flanders has not published a general call",
     "link": "https://www.studyinflanders.be/",
     "last_verified": "2026-12-09",
-    "content_hash": "50e42e009280ba1f6d0b8bcbb8f8521fae41af7c5ad6efe0625013853c34d657",
-    "needs_review": false,
+    "content_hash": "1a57b2034653d1bab6456645d077f50bfa86f107714a0ff5192af8dd55b97311",
+    "needs_review": true,
     "kind": "program",
     "scope": "all",
     "fields": [
@@ -880,7 +879,7 @@
       "Agriculture & Environment"
     ],
     "slug": "master-mind-scholarships-flanders",
-    "last_checked": "2026-12-09",
+    "last_checked": "2027-01-01",
     "tbc": true,
     "approx": false
   },
@@ -901,8 +900,8 @@
     "deadline": "Set by each faculty: check your faculty's admission page",
     "link": "https://cuni.cz/UKEN-1.html",
     "last_verified": "2026-10-12",
-    "content_hash": "731e333bf81fcd04abeaa3598e4ccba283fec46fe1eca01ca74e41587720e5f3",
-    "needs_review": false,
+    "content_hash": "a168d1c32c46371d6b2461fc505b2de3bbaee76e71c90cc5170a8c19e5ed4890",
+    "needs_review": true,
     "kind": "school",
     "scope": "all",
     "fields": [
@@ -912,7 +911,7 @@
       "Arts & Humanities"
     ],
     "slug": "charles-university",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "varies": true,
     "approx": false
   },
@@ -933,8 +932,8 @@
     "deadline": "2027 application period not yet announced",
     "link": "https://www.turkiyeburslari.gov.tr/",
     "last_verified": "2026-10-12",
-    "content_hash": "12e784a5a596e8e08d33f3de06a05f105313abdf95cfb79a231982cbbfed598f",
-    "needs_review": false,
+    "content_hash": "6824e79d85aad59eca508d079780a908371f91fe32362bdc5ce711403bd20e95",
+    "needs_review": true,
     "kind": "program",
     "scope": "all",
     "fields": [
@@ -948,7 +947,7 @@
       "Agriculture & Environment"
     ],
     "slug": "turkiye-burslari",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "tbc": true,
     "approx": false
   },
@@ -968,8 +967,8 @@
     "deadline": "Nov 1, 2026 (Restrictive Early Action) · Jan 1, 2027 (Regular Decision)",
     "link": "https://college.harvard.edu/admissions",
     "last_verified": "2026-10-12",
-    "content_hash": "873a108094e7197fe6df498a9c3cc073e131ad52592b1f503756d6d30bfa72a3",
-    "needs_review": false,
+    "content_hash": "ab79c22df1aff06c5e5c05c3f35230c8d72c960a6241e36c70372ba1ebfb5502",
+    "needs_review": true,
     "kind": "school",
     "scope": "all",
     "fields": [
@@ -983,7 +982,7 @@
       "Agriculture & Environment"
     ],
     "slug": "harvard-university",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -1017,8 +1016,8 @@
     "deadline": "Nov 1, 2026 (Early Action) · Jan 4, 2027 (Regular Action)",
     "link": "https://mitadmissions.org/",
     "last_verified": "2026-11-01",
-    "content_hash": "9d2fb972b5d2d075fc5ce6508140193459dcd93c59b6d6ed9e3e630ba7392410",
-    "needs_review": false,
+    "content_hash": "05bedc8ce38ff92d2da8235be896bac72f29c562d90bf8dcf95d38681f47a210",
+    "needs_review": true,
     "kind": "school",
     "scope": "all",
     "fields": [
@@ -1028,7 +1027,7 @@
       "Business & Economics"
     ],
     "slug": "mit",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -1062,8 +1061,8 @@
     "deadline": "Nov 1, 2026 (Single-Choice Early Action) · Jan 2, 2027 (Regular Decision)",
     "link": "https://admissions.yale.edu/",
     "last_verified": "2026-10-12",
-    "content_hash": "9018a92808de8cd57ee1cdbee632736bfd04decd007686496895c2d500004294",
-    "needs_review": false,
+    "content_hash": "20ba1070208c7af6c017b47be3c77bf35004865c1671a4c71179be892caeb64a",
+    "needs_review": true,
     "kind": "school",
     "scope": "all",
     "fields": [
@@ -1077,7 +1076,7 @@
       "Agriculture & Environment"
     ],
     "slug": "yale-university",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -1111,8 +1110,8 @@
     "deadline": "Nov 1, 2026 (Single-Choice Early Action) · Jan 1, 2027 (Regular Decision)",
     "link": "https://admission.princeton.edu/",
     "last_verified": "2026-11-01",
-    "content_hash": "0f518f0ab628ead00c1d1f687dd0d76aefbb027e47585c508aca8eec0d2e409c",
-    "needs_review": false,
+    "content_hash": "a67250063f27f92af8300b7f5384413bbe517f55f6762d2a2a0b3b6b031c662b",
+    "needs_review": true,
     "kind": "school",
     "scope": "all",
     "fields": [
@@ -1122,7 +1121,7 @@
       "Arts & Humanities"
     ],
     "slug": "princeton-university",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -1156,8 +1155,8 @@
     "deadline": "Nov 9, 2026 (Early Decision) · Jan 5, 2027 (Regular Decision)",
     "link": "https://www.amherst.edu/admission",
     "last_verified": "2026-11-01",
-    "content_hash": "5e3866fd44b0cd8dc38febf2133c75ca5b413f5acadff09568db4ffe37218fde",
-    "needs_review": false,
+    "content_hash": "12d2061e4f7a6c6b1538814f530db7228d5f560c93fa3b62af4ac360f314802d",
+    "needs_review": true,
     "kind": "school",
     "scope": "all",
     "fields": [
@@ -1166,7 +1165,7 @@
       "Natural Sciences"
     ],
     "slug": "amherst-college",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -1210,7 +1209,7 @@
       "Engineering & Tech"
     ],
     "slug": "dartmouth-college",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -1226,7 +1225,8 @@
       }
     ],
     "approx": false,
-    "depends": "the admission round you choose"
+    "depends": "the admission round you choose",
+    "fetch_error": "403 Client Error: Forbidden for url: https://admissions.dartmouth.edu/"
   },
   {
     "name": "Brown University",
@@ -1258,7 +1258,7 @@
       "Agriculture & Environment"
     ],
     "slug": "brown-university",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -1303,7 +1303,7 @@
       "Agriculture & Environment"
     ],
     "slug": "berea-college",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -1329,8 +1329,8 @@
     "deadline": "Nov 2, 2026 (Early Decision) · Jan 4, 2027 (Regular Decision)",
     "link": "https://admissions.duke.edu/",
     "last_verified": "2026-10-12",
-    "content_hash": "8c2b90e6e4151c185df65461717d127182316b0b9f7ba5d13d2a11dee7391699",
-    "needs_review": false,
+    "content_hash": "c9298e01b5d28b9152b672ee76601edeb16c6736cddaba1b2a16d88c7b87a1d2",
+    "needs_review": true,
     "kind": "school",
     "scope": "all",
     "fields": [
@@ -1340,7 +1340,7 @@
       "Business & Economics"
     ],
     "slug": "duke-university",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -1373,8 +1373,8 @@
     "deadline": "Merit scholarship application Dec 1, 2026 · admission Nov 1, 2026 (Early Decision I) or Jan 1, 2027 (Early Decision II and Regular)",
     "link": "https://admissions.vanderbilt.edu/",
     "last_verified": "2026-11-01",
-    "content_hash": "a460bbaee77a1d3e889d3321e382734f073569e90447c4f03d2fc9b99fa6368a",
-    "needs_review": false,
+    "content_hash": "c5db2d9eb69c13c1cb5b834b90fe53f37e50a8305828e56c104bb621a95d40e2",
+    "needs_review": true,
     "kind": "school",
     "scope": "all",
     "fields": [
@@ -1384,7 +1384,7 @@
       "Arts & Humanities"
     ],
     "slug": "vanderbilt-university",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -1435,7 +1435,7 @@
       "Agriculture & Environment"
     ],
     "slug": "colby-college",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "fetch_error": "403 Client Error: Forbidden for url: https://www.colby.edu/admission/",
     "deadlines": [
       {
@@ -1470,8 +1470,8 @@
     "deadline": "2027 cohort closed Oct 6, 2026, 1 pm Pacific; the 2028 cohort's application opens in summer 2027",
     "link": "https://knight-hennessy.stanford.edu/",
     "last_verified": "2026-11-01",
-    "content_hash": "46db76a6c0f98928063f0ae5f3603202db10f24e35c9d67137dd0257a1023551",
-    "needs_review": false,
+    "content_hash": "9bb3393ad1dceba2b5e7ca09dff070e66524e6031541731485331720a3dddb19",
+    "needs_review": true,
     "kind": "program",
     "scope": "all",
     "fields": [
@@ -1485,7 +1485,7 @@
       "Agriculture & Environment"
     ],
     "slug": "knight-hennessy-scholars",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -1512,8 +1512,8 @@
     "deadline": "Set by the Fulbright commission or US embassy in your country",
     "link": "https://foreign.fulbrightonline.org/",
     "last_verified": "2026-10-12",
-    "content_hash": "d0873753d05ed67059e93d974487fad4594d055b69fd5a1686146c4e530bf8d2",
-    "needs_review": false,
+    "content_hash": "2ee666a4902e448d6d60acb66f94dc42369c415c915924f4f40b535df8b11a9d",
+    "needs_review": true,
     "kind": "program",
     "scope": "all",
     "fields": [
@@ -1527,7 +1527,7 @@
       "Agriculture & Environment"
     ],
     "slug": "fulbright-foreign-student-program",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "varies": true,
     "approx": false
   },
@@ -1548,8 +1548,8 @@
     "deadline": "School nominations for 2027 closed Oct 9, 2026 (nominated students: U of T application by Oct 16, scholarship application by Nov 6, 2026)",
     "link": "https://future.utoronto.ca/pearson/",
     "last_verified": "2026-10-12",
-    "content_hash": "2f45b8fb5a128d690144625ccdace78e7fb5fbee4e078a938a1a4f2dfa79d290",
-    "needs_review": false,
+    "content_hash": "c93dc2aee3e89091d05e279ef4c002f9535a14dcf44778b0c2a5da35666da00d",
+    "needs_review": true,
     "scope": "all",
     "fields": [
       "Engineering & Tech",
@@ -1562,7 +1562,7 @@
       "Agriculture & Environment"
     ],
     "slug": "university-of-toronto-pearson-scholarship",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "tbc": true,
     "approx": false
   },
@@ -1583,8 +1583,8 @@
     "deadline": "Scholars application Nov 15, 2026 (opened Oct 5; submit your UBC admission application first)",
     "link": "https://you.ubc.ca/",
     "last_verified": "2026-11-01",
-    "content_hash": "d0e6d094bc31ed02b1a69e89a1cbb7ff9f6c4f69fd6d273f173b177c6dff502b",
-    "needs_review": false,
+    "content_hash": "50e459f430c4f32747f20cf1d59af8abee4677cc1b8bf3283bbeecd53f6dfed4",
+    "needs_review": true,
     "scope": "all",
     "fields": [
       "Engineering & Tech",
@@ -1597,7 +1597,7 @@
       "Agriculture & Environment"
     ],
     "slug": "ubc-international-scholars",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -1633,7 +1633,7 @@
       "Social Sciences & Law"
     ],
     "slug": "canada-graduate-research-scholarships-doctoral",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -1660,8 +1660,8 @@
     "deadline": "2027 call not yet announced (the 2026 call closed Mar 12, 2026)",
     "link": "https://hea.ie/policy/internationalisation/goi-ies/",
     "last_verified": "2026-10-12",
-    "content_hash": "d893cf682bd07bc7f88fbad87253bd62acf686752a2d162b7343e3cc052fbdf2",
-    "needs_review": false,
+    "content_hash": "72e72c7b5bb021721351bbb24c3e523dbbecdf866f6bf4f12b2ea717aae0a28a",
+    "needs_review": true,
     "scope": "all",
     "fields": [
       "Engineering & Tech",
@@ -1674,7 +1674,7 @@
       "Agriculture & Environment"
     ],
     "slug": "government-of-ireland-international-education-scholarships",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "tbc": true,
     "approx": false
   },
@@ -1704,7 +1704,7 @@
       "Medicine & Health"
     ],
     "slug": "norwegian-phd-fellowships",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "rolling": true,
     "approx": false
   },
@@ -1724,8 +1724,8 @@
     "deadline": "2027 call closes Feb 9, 2027",
     "link": "https://www.ugent.be/en/research/funding/bof/dos",
     "last_verified": "2026-11-01",
-    "content_hash": "097904cfc323b61b20a4a28baf268de80e9c8981d8ff778fd6ecb2c883c2083e",
-    "needs_review": false,
+    "content_hash": "e07954a879ec403458be1d6063d8c51ba384e31bdc392c974bc0eef5ff3afaff",
+    "needs_review": true,
     "scope": "all",
     "fields": [
       "Agriculture & Environment",
@@ -1734,7 +1734,7 @@
       "Engineering & Tech"
     ],
     "slug": "ghent-university-doctoral-scholarships",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2027,
@@ -1773,10 +1773,10 @@
     "deadline": "Each partner university sets its own dates",
     "link": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/",
     "last_verified": "2026-10-12",
-    "content_hash": "2ce56969e0c3830eacb06101e9dd75fc3fadffd00c0c66c30e3c34fdeae40b47",
-    "needs_review": false,
+    "content_hash": "4872c0b88a40a6a13c71f1ea5efe19f3e2d22a0f24beef028863b2e46871809e",
+    "needs_review": true,
     "slug": "mastercard-foundation-scholars-program",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "varies": true,
     "approx": false
   },
@@ -1803,10 +1803,10 @@
     "deadline": "Your course's funding deadline, Dec 8, 2026 or Jan 6, 2027 · fee-waiver request, if you need one, by Nov 20, 2026",
     "link": "https://www.mastercardfoundation.fund.cam.ac.uk/",
     "last_verified": "2026-10-19",
-    "content_hash": "2bd69ea91c50b84549428ef6cc049bc40ef6291f6c7fb2fcf61b4dbdc3ed49c4",
-    "needs_review": false,
+    "content_hash": "711d16294c71cc4ed03c0066cb0fd68c57b8e7fd97d61ad579b0800bd491177e",
+    "needs_review": true,
     "slug": "mastercard-foundation-scholars-cambridge",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -1858,10 +1858,10 @@
     "deadline": "Apply to an eligible Berkeley master's programme by its first-round deadline (dates vary by programme)",
     "link": "https://mcfscholarsprogram.berkeley.edu/",
     "last_verified": "2026-10-12",
-    "content_hash": "c021e99dce9f385533a97eae773fe7a2220f6d0500b7311e95b877bd397f43c7",
-    "needs_review": false,
+    "content_hash": "d4e65e6ef4fec529e4eb55b8318088f9155858bfd13e36b4afa29ac9afdd8f6b",
+    "needs_review": true,
     "slug": "mastercard-foundation-scholars-uc-berkeley",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "varies": true,
     "approx": false
   },
@@ -1887,10 +1887,10 @@
     "deadline": "Phase III, Innovation and Technology: Sunday, Nov 22, 2026, 23:59 GMT (the earlier on-campus call closed Sep 27, 2026)",
     "link": "https://mcfscholars.asu.edu/phase-three-innovation-and-technology",
     "last_verified": "2026-11-01",
-    "content_hash": "ffd4cb99af77a84a4b362365510636a010232e5dbc477afd4303740b68fbb4a1",
-    "needs_review": false,
+    "content_hash": "4a40cd314bdd418ad75a6379e60cdafdc877c84d29eb11cbb629a72626029dc6",
+    "needs_review": true,
     "slug": "mastercard-foundation-scholars-asu",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "approx": false,
     "deadlines": [
       {
@@ -1928,10 +1928,10 @@
     "deadline": "Autumn 2027 cohort closed; McGill will post the next cycle in spring 2027",
     "link": "https://www.mcgill.ca/mastercardfdn-scholars/",
     "last_verified": "2026-10-12",
-    "content_hash": "b3ea9c8c71bd9caa44a141dc36f66e2f3db493433ca8b2c7ecd95ca4e43259a4",
-    "needs_review": false,
+    "content_hash": "7381c61d0c2c528cb3dd8834c880ffbfd9b6ba0cd98171a781fe23cb0c2dc554",
+    "needs_review": true,
     "slug": "mastercard-foundation-scholars-mcgill",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "tbc": true,
     "approx": false
   },
@@ -1962,10 +1962,10 @@
     "deadline": "2027–28 round closed Oct 20, 2026, 16:00 BST; the 2028–29 round is not yet announced",
     "link": "https://cscuk.fcdo.gov.uk/",
     "last_verified": "2026-10-27",
-    "content_hash": "c893f5e34355065316b42b2782b3658cffbd06d92d0123c78dde8d2ca76f98c0",
-    "needs_review": false,
+    "content_hash": "0c9c313482f4625b5dc888d1eba480e33a32caf898f62a56e34597547f57d043",
+    "needs_review": true,
     "slug": "commonwealth-masters-scholarships",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2026,
@@ -2002,10 +2002,10 @@
     "deadline": "2027–28: CSC Central opens Nov 10 and closes Dec 8, 2026, 16:00 GMT; apply for admission to your UK course as well",
     "link": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
     "last_verified": "2026-11-01",
-    "content_hash": "be5861e523ef659d2ca0a77f2cf2238629a189741b4c685660931d22ca7aeb2e",
-    "needs_review": false,
+    "content_hash": "90aa6e355121b8619f21d115c643fe50ec1a3422c53a0862a489ce0adfa76865",
+    "needs_review": true,
     "slug": "commonwealth-shared-scholarships",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "approx": false,
     "deadlines": [
       {
@@ -2054,8 +2054,8 @@
     "slug": "australia-awards-scholarships",
     "approx": false,
     "tbc": true,
-    "last_checked": "2026-11-01",
-    "fetch_error": "HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
+    "last_checked": "2027-01-01",
+    "fetch_error": "403 Client Error: Forbidden for url: https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships"
   },
   {
     "name": "Research Training Program (Australian Government)",
@@ -2090,8 +2090,8 @@
     "slug": "australian-research-training-program",
     "approx": false,
     "varies": true,
-    "last_checked": "2026-11-01",
-    "fetch_error": "HTTPSConnectionPool(host='www.education.gov.au', port=443): Read timed out. (read timeout=25)"
+    "last_checked": "2027-01-01",
+    "fetch_error": "403 Client Error: Forbidden for url: https://www.education.gov.au/research-block-grants/research-training-program"
   },
   {
     "name": "University of Melbourne: Graduate Research Scholarships",
@@ -2127,7 +2127,7 @@
     "slug": "university-of-melbourne-graduate-research-scholarships",
     "approx": false,
     "varies": true,
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "fetch_error": "403 Client Error: Forbidden for url: https://scholarships.unimelb.edu.au/awards/graduate-research-scholarships"
   },
   {
@@ -2147,8 +2147,8 @@
     "deadline": "Dec 18, 2026 for research periods 3 and 4 of 2027 (the round for periods 1 and 2 closed Sep 11, 2026)",
     "link": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
     "last_verified": "2026-10-13",
-    "content_hash": "9d4edd9bf8b729385c8cca66038198a1bc19fc69dc8b08be94aef5c8b05c3a8a",
-    "needs_review": false,
+    "content_hash": "1d7808f1639b5278b0aa35feb82fc76892dcdabbb002d09815bb8a3bb11b28e7",
+    "needs_review": true,
     "kind": "school",
     "scope": "all",
     "fields": [
@@ -2170,7 +2170,7 @@
         "d": 18
       }
     ],
-    "last_checked": "2026-11-01"
+    "last_checked": "2027-01-01"
   },
   {
     "name": "University of Queensland: Graduate Research School Scholarships",
@@ -2189,8 +2189,8 @@
     "deadline": "Jan 25, 2027 (results from Apr 6) · then May 31 and Oct 4, 2027",
     "link": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
     "last_verified": "2026-12-31",
-    "content_hash": "1f8c47b2074abe72e70e13e00aeb703ecef9e1b4fc4e2196b1bd5e64326bb3df",
-    "needs_review": false,
+    "content_hash": "5a63c03383678886e68917d4e29d625bbabcf446be8bf74e35c959f85227004b",
+    "needs_review": true,
     "kind": "school",
     "scope": "all",
     "fields": [
@@ -2225,7 +2225,7 @@
         "for": "round 3"
       }
     ],
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "depends": "when you want to start"
   },
   {
@@ -2275,7 +2275,7 @@
       }
     ],
     "depends": "when you want to start",
-    "last_checked": "2026-11-01"
+    "last_checked": "2027-01-01"
   },
   {
     "name": "Clarendon Scholarships (University of Oxford)",
@@ -2312,7 +2312,7 @@
     "varies": true,
     "depends": "your course",
     "only_at": "ox.ac.uk",
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "fetch_error": "403 Client Error: Forbidden for url: https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon"
   },
   {
@@ -2331,8 +2331,8 @@
     "deadline": "2027–28 call open for 12 programmes; each programme sets its own deadline, so apply through its university",
     "link": "https://www.vliruos.be/get-funded/study-scholarships",
     "last_verified": "2026-10-27",
-    "content_hash": "52547d142c732dd74b4d3dda7de8b76c10c997cfe1f598edbc48ea47f6071de7",
-    "needs_review": false,
+    "content_hash": "fbea7b2b637e6e55fdd3f6fa5916ab79f64b50df0417d11d3764a4978b656b10",
+    "needs_review": true,
     "kind": "program",
     "scope": "all",
     "fields": [
@@ -2345,12 +2345,12 @@
     "slug": "vlir-uos-icp-connect-scholarships",
     "approx": false,
     "varies": true,
-    "last_checked": "2026-11-01"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-10-28",
-    "content_hash": "11e536737d666a4c677dcc98584f08db198ecc673b1eea1f55362cf5dce4e9a7",
-    "needs_review": false,
+    "content_hash": "650d5d26671ffa5fc2260ceb7067490d33d8ba71c61b28264ade947d4aeec03a",
+    "needs_review": true,
     "slug": "yenching-academy-peking-university",
     "name": "Yenching Academy of Peking University (Yenching Scholars)",
     "flag": "🇨🇳",
@@ -2380,7 +2380,7 @@
       }
     ],
     "approx": false,
-    "last_checked": "2026-11-01"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-10-28",
@@ -2413,13 +2413,13 @@
     "link": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme",
     "varies": true,
     "approx": false,
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "fetch_error": "403 Client Error: Forbidden for url: https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme"
   },
   {
     "last_verified": "2026-10-28",
-    "content_hash": "5de15a8a12323196b336ab9b8fad5b6fed30df52d7072b1b098fd249d360eabd",
-    "needs_review": false,
+    "content_hash": "ced08e95ec6876c08a6208e79ccd2479885cefb2885e77013bb533d769273849",
+    "needs_review": true,
     "slug": "epfl-excellence-fellowships",
     "name": "EPFL Excellence Fellowships (Master's)",
     "flag": "🇨🇭",
@@ -2443,12 +2443,12 @@
     "link": "https://www.epfl.ch/education/master/master-excellence-fellowships/how-to-apply/",
     "varies": true,
     "approx": false,
-    "last_checked": "2026-11-01"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-10-28",
-    "content_hash": "5e87930b86cc4e49122c93162850f70115fff6fd3e79f615df803a0b498e4ffa",
-    "needs_review": false,
+    "content_hash": "efcc61d3f4fc6327383cc6f645e6c8f3acb1b81b7e8b05ff64d9481d02a96ec0",
+    "needs_review": true,
     "slug": "kth-scholarship",
     "name": "KTH Scholarship (Sweden)",
     "flag": "🇸🇪",
@@ -2484,11 +2484,11 @@
       "d": 1
     },
     "approx": false,
-    "last_checked": "2026-11-01"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-10-28",
-    "content_hash": null,
+    "content_hash": "59286d754f7eb35e382d9fce0091c08144860723c8519625e2ac1f136bd739a3",
     "needs_review": false,
     "slug": "stanford-university",
     "name": "Stanford University",
@@ -2518,13 +2518,12 @@
     "link": "https://admission.stanford.edu/apply/international/",
     "varies": true,
     "approx": false,
-    "last_checked": "2026-11-01",
-    "fetch_error": "HTTPSConnectionPool(host='admission.stanford.edu', port=443): Max retries exceeded with url: /apply/international/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='admission.stanford.edu', port=4"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-01",
-    "content_hash": "01e17f8442166ce0371f0abd6a655cd126aece1cb5fa4e0243c448fdfbe431f5",
-    "needs_review": false,
+    "content_hash": "43fbedc6d46beba15482f16c7500ac1587768c898c61d6dc56d9ce7da64496c0",
+    "needs_review": true,
     "slug": "axel-adler-scholarship",
     "name": "Axel Adler Scholarship (Gothenburg)",
     "flag": "🇸🇪",
@@ -2574,11 +2573,11 @@
       }
     ],
     "approx": false,
-    "last_checked": "2026-11-01"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-31",
-    "content_hash": null,
+    "content_hash": "f0b947475a08e48cfb24a6ee8b5ce82a30e3ca9e7d066b6f03b781acd1d73a8b",
     "needs_review": false,
     "slug": "aims-masters-mathematical-sciences",
     "name": "AIMS Master's in Mathematical Sciences",
@@ -2602,7 +2601,7 @@
     "deadline": "Mar 31, 2027: applications for the 2027–28 intake",
     "link": "https://aims.ac.rw/application/masters-in-mathematical-sciences-application/",
     "approx": false,
-    "last_checked": "2026-11-01",
+    "last_checked": "2027-01-01",
     "deadlines": [
       {
         "y": 2027,
@@ -2619,8 +2618,8 @@
   },
   {
     "last_verified": "2026-10-12",
-    "content_hash": "c6a315d319bc37642772e01ec6939de426f246573b627de54abd8361a71af339",
-    "needs_review": false,
+    "content_hash": "8220c751d2f0bfbd6d3f708636cb71e094c1fa4adabe6f4c83c7483a29e163a5",
+    "needs_review": true,
     "slug": "ashesi-university-scholarships",
     "name": "Ashesi University: need-based scholarships",
     "flag": "🇬🇭",
@@ -2646,7 +2645,7 @@
     "link": "https://ashesi.edu.gh/scholarships/",
     "varies": true,
     "approx": false,
-    "last_checked": "2026-11-01"
+    "last_checked": "2027-01-01"
   },
   {
     "name": "Bowdoin College",
@@ -2670,8 +2669,8 @@
     "deadline": "Nov 15, 2026 (Early Decision I) · Jan 5, 2027 (Early Decision II and Regular)",
     "link": "https://www.bowdoin.edu/admissions/apply/international-students/index.html",
     "last_verified": "2026-10-12",
-    "content_hash": "7d59db9f7c1f5772cf7e59c1c51f4a80dbb9350b8f5f236b12828c37a731a30f",
-    "needs_review": false,
+    "content_hash": "493884028bccc73a2ba9ec927c3d302fecab6c9cd490f7b5194a4115c23dc35e",
+    "needs_review": true,
     "slug": "bowdoin-college",
     "deadlines": [
       {
@@ -2689,7 +2688,7 @@
     ],
     "approx": false,
     "depends": "the admission round you choose",
-    "last_checked": "2026-11-01"
+    "last_checked": "2027-01-01"
   },
   {
     "name": "Danish Government Scholarships",
@@ -2719,12 +2718,12 @@
     "deadline": "Set by each university: 15 January at Copenhagen, Aarhus, DTU, Aalborg, CBS and Roskilde; 1 February at SDU; 1 March at ITU",
     "link": "https://studyindenmark.dk/study-options/scholarships",
     "last_verified": "2026-11-03",
-    "content_hash": "df605f34c9fde4d537094fe599867505d88c0288f899d478463b00d69fa2afdf",
-    "needs_review": false,
+    "content_hash": "3582d6dcf446f8b72adb837bc30616f25b16fa912b5a60fb74ba2bce7113d7b8",
+    "needs_review": true,
     "slug": "danish-government-scholarships",
     "varies": true,
     "approx": false,
-    "last_checked": "2026-11-01"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-10-12",
@@ -2759,7 +2758,7 @@
     "link": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
     "tbc": true,
     "approx": false,
-    "last_checked": "2026-11-01"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-10-12",
@@ -2799,12 +2798,12 @@
       }
     ],
     "approx": false,
-    "last_checked": "2026-11-01"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-10-12",
-    "content_hash": "1ec73a0386972bb1d2a4aa2b83024b90bb580b1e276583fbfd6894e19e9a60db",
-    "needs_review": false,
+    "content_hash": "2b8223f80b9cfb1651cb8367b577ad105c7060669bf9cf7f9bbb990e55447dbb",
+    "needs_review": true,
     "slug": "kaust-fellowship",
     "name": "KAUST Fellowship (Saudi Arabia)",
     "flag": "🇸🇦",
@@ -2835,12 +2834,12 @@
       }
     ],
     "approx": false,
-    "last_checked": "2026-11-01"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-10-12",
-    "content_hash": "2d7b5c89bc6234994550cf1e209377f81d669ba5bff0c5c4e21f2b7a57a89f8e",
-    "needs_review": false,
+    "content_hash": "263b37d8ff967585be9867b2058ac4e073388ec441fb4438ec26e5c16090b1a1",
+    "needs_review": true,
     "slug": "mastercard-foundation-scholars-uct",
     "name": "Mastercard Foundation Scholars: University of Cape Town",
     "flag": "🇿🇦",
@@ -2876,7 +2875,7 @@
         "d": 31
       }
     ],
-    "last_checked": "2026-11-01"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-10-12",
@@ -2911,12 +2910,12 @@
     "link": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
     "tbc": true,
     "approx": false,
-    "last_checked": "2026-11-01"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-10-12",
-    "content_hash": "6ecb1dec3cf537b3ddecd7811d15998725a8b25bf16004c6ebd6dd35e5fb7de4",
-    "needs_review": false,
+    "content_hash": "1ed8ee9c27d131b6db6f1ceb899f0c043aa84dbbfdfcd488f41f2e441c459b73",
+    "needs_review": true,
     "slug": "pan-african-university-scholarship",
     "name": "Pan African University (African Union) Scholarships",
     "flag": "🌍",
@@ -2946,11 +2945,11 @@
     "link": "https://au.int/sw/announcements/20251115/pan-african-university-call-scholarships-applications-academic-year-2026-2027",
     "tbc": true,
     "approx": false,
-    "last_checked": "2026-11-01"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-01",
-    "content_hash": null,
+    "content_hash": "5e5c2101c4b3f7404587544e572c1b381e96de1fa642209753b3cd8b1769fcbd",
     "needs_review": false,
     "slug": "padua-international-excellence-scholarship",
     "name": "Padua International Excellence Scholarship",
@@ -2994,11 +2993,12 @@
         "for": "First call, limited-place programmes (non-EU applicants abroad)"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-31",
-    "content_hash": null,
+    "content_hash": "834d181c70c8eeb69f317238b8c4ea0fe608fa45849bfd619f88689a43bc7fcb",
     "needs_review": false,
     "slug": "bocconi-tuition-waivers",
     "name": "Bocconi University Tuition Waivers (Bocconi4Access)",
@@ -3036,11 +3036,12 @@
         "for": "Winter Session"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-01",
-    "content_hash": null,
+    "content_hash": "1579d8b54e5561acdab1471fa7e2c0ec8dab322f7116a991dd8eb437e4ace2be",
     "needs_review": false,
     "slug": "unicaladmission-university-of-calabria",
     "name": "UnicalAdmission (University of Calabria)",
@@ -3070,11 +3071,12 @@
     "deadline": "2027/28 call not yet published; the university expects it in January 2027",
     "link": "https://unical.it/internazionale/intenational-students/unical-admission/",
     "tbc": true,
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-01",
-    "content_hash": null,
+    "content_hash": "5366028709a3d258faf28cb360f294b8017a21974e9865743516e4d0ef965ad1",
     "needs_review": false,
     "slug": "aalto-excellence-scholarship",
     "name": "Aalto University Excellence Scholarship",
@@ -3120,11 +3122,12 @@
       "m": 12,
       "d": 7
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-01",
-    "content_hash": null,
+    "content_hash": "2d993400c06dc2cb1e516a5a2f12ea71c921413a69d79ce5634e85606468783f",
     "needs_review": false,
     "slug": "tampere-university-scholarship",
     "name": "Tampere University Tuition Fee Scholarship",
@@ -3167,11 +3170,12 @@
       "m": 12,
       "d": 14
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-01",
-    "content_hash": null,
+    "content_hash": "7958405f233d2fe8779b296335bff79f14f5d93c1739b584b9fc2f1f13997f00",
     "needs_review": false,
     "slug": "uppsala-global-scholarship",
     "name": "Uppsala University Global Scholarship",
@@ -3214,11 +3218,12 @@
         "for": "Scholarship application, fee and documents"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-01",
-    "content_hash": null,
+    "content_hash": "7958405f233d2fe8779b296335bff79f14f5d93c1739b584b9fc2f1f13997f00",
     "needs_review": false,
     "slug": "anders-wall-scholarship-uppsala",
     "name": "Anders Wall's Scholarship (Uppsala, for African citizens)",
@@ -3262,11 +3267,12 @@
         "for": "Scholarship application, fee and documents"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-01",
-    "content_hash": null,
+    "content_hash": "dd93a7339f8ba9b6df52da4e6af0e50daadb704f8a88e49bf6f8ae850fcd166e",
     "needs_review": false,
     "slug": "lund-university-global-scholarship",
     "name": "Lund University Global Scholarship",
@@ -3304,11 +3310,12 @@
         "for": "University application, with Lund first"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-01",
-    "content_hash": null,
+    "content_hash": "8ff806aec3a1f1833294635813e1cdc6cc5e6909d04583610ae50937d3522b3e",
     "needs_review": false,
     "slug": "leiden-excellence-scholarship",
     "name": "Leiden University Excellence Scholarship (LExS)",
@@ -3345,11 +3352,12 @@
         "for": "LExS application, for a September start"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-02",
-    "content_hash": null,
+    "content_hash": "451d0c2b028863af62f3d81952c3da299f124cddb1eaa5648119407946231d66",
     "needs_review": false,
     "slug": "imperial-presidents-phd-scholarships",
     "name": "Imperial College London President's PhD Scholarships",
@@ -3395,7 +3403,8 @@
         "for": "Round 3"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-22",
@@ -3441,11 +3450,13 @@
         "for": "M.Sc. Human-Computer Interaction"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01",
+    "fetch_error": "403 Client Error: Forbidden for url: https://mbzuai.ac.ae/admissions/graduate-masters-admissions"
   },
   {
     "last_verified": "2026-11-03",
-    "content_hash": null,
+    "content_hash": "8ec7caf9e2bde63e06c15dd7587a189c00b45158d7899e4260fc5653ad931da5",
     "needs_review": false,
     "slug": "oist-phd-program",
     "name": "OIST PhD Program (Okinawa, Japan)",
@@ -3476,11 +3487,12 @@
         "for": "Admissions Workshop 2027"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-03",
-    "content_hash": null,
+    "content_hash": "6840553aa892cc8b25a206349c3a515ba8a2e09f71a319a1a6a94cfe2b03f3e1",
     "needs_review": false,
     "slug": "eric-bleumink-fellowship-groningen",
     "name": "University of Groningen: Eric Bleumink Fellowship",
@@ -3517,11 +3529,12 @@
         "for": "last day to complete your master's application"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "77b803e6445bbe1396e2722549ed7c81e12d97810c093a63d6b318d10b71c289",
     "needs_review": false,
     "slug": "wageningen-africa-scholarship-programme",
     "name": "Wageningen University: Africa Scholarship Programme",
@@ -3556,11 +3569,12 @@
         "for": "last day to submit a complete MSc application"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "77b803e6445bbe1396e2722549ed7c81e12d97810c093a63d6b318d10b71c289",
     "needs_review": false,
     "slug": "wageningen-anne-van-den-ban-fund",
     "name": "Wageningen University: Anne van den Ban Fund",
@@ -3594,11 +3608,12 @@
         "for": "last day to submit a complete MSc application"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "9940fe56732755ea003e1df60ab56562a111342d49e3dc3b2b96dab1accf1660",
     "needs_review": false,
     "slug": "mundus-mapp-public-policy",
     "name": "Mundus MAPP: Erasmus Mundus Master in Public Policy",
@@ -3629,11 +3644,12 @@
         "for": "scholarship deadline, 23:59 CET"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "3639573bf06db7bea18ab15c73fea42665673db18653d30a422afe396568d6ce",
     "needs_review": false,
     "slug": "emmir-erasmus-mundus-migration",
     "name": "EMMIR: Erasmus Mundus Master in Migration and Intercultural Relations",
@@ -3663,11 +3679,12 @@
         "for": "scholarship deadline, 23:59 CET"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "a97308a194e02ac70f95832cd1adadc07aeeab5698cb03aa25caf754cb9f2f89",
     "needs_review": false,
     "slug": "strathclyde-hass-deans-international-excellence",
     "name": "University of Strathclyde: HaSS Dean's International Excellence Scholarship",
@@ -3697,11 +3714,12 @@
         "for": "deadline for the January 2027 intake"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "b72ab0f545c8ea15519d0a2411cc70e4249d2a6489e68773711f64c405502b64",
     "needs_review": false,
     "slug": "joint-japan-world-bank-graduate-scholarship",
     "name": "Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP)",
@@ -3740,11 +3758,12 @@
         "for": "application window 2 closes"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "a0d68b5c950edd09b65fa5c740c99e8d4dc7c11e537294b4ef86dc5c873ee647",
     "needs_review": false,
     "slug": "glasgow-african-excellence-award",
     "name": "University of Glasgow: African Excellence Award",
@@ -3781,11 +3800,12 @@
         "for": "award deadline, 23:59 UK time"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "59cec32e4dae1d5e34a98c3e2828144965bb375c549c68036bb4635d30b20038",
     "needs_review": false,
     "slug": "greenano-erasmus-mundus-green-nanotechnology",
     "name": "GREENANO: Erasmus Mundus Master in Green Nanotechnology",
@@ -3815,11 +3835,12 @@
         "for": "application deadline"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "2489633b8717b5e7f1176648aaa151fdfbbea40582dd0aba8d57d7d29fd6904f",
     "needs_review": false,
     "slug": "human-response-erasmus-mundus",
     "name": "Human Response: Erasmus Mundus Master in Humanitarian Response, Health and Displacement",
@@ -3849,11 +3870,12 @@
         "for": "scholarship round closes"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "7c8a5717f243e42f058d77de5806bf8ad493e59f3ed8e097ce2faa463ae3c886",
     "needs_review": false,
     "slug": "steps-erasmus-mundus-electric-power",
     "name": "STEPS: Erasmus Mundus Master in Sustainable Transportation and Electrical Power Systems",
@@ -3883,11 +3905,12 @@
         "for": "application deadline on the programme's home page"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "569fc454b3254b11905f38bb84d142c1f1578daa82974ff44e5fa9d589d37a28",
     "needs_review": false,
     "slug": "mundus-journalism",
     "name": "Mundus Journalism: Erasmus Mundus Master in Journalism, Media and Globalisation",
@@ -3917,11 +3940,12 @@
         "for": "application deadline, 13:00 CET"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "a057bbd3164992157f09fbf16cc28c1969d3b94978b98e2273f9d26f4dcfba11",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -3951,11 +3975,12 @@
         "for": "stage 1 application deadline"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "737a9e0be4ff8f574b565dfcee3733ebc5b57a9f4ad9cf6050587ffc070b8e59",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -3986,11 +4011,12 @@
         "for": "application deadline, 11:00 CET"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "5c231199f48d651ff84a42a150382bfca708addc5083e1d36987666105048187",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -4021,7 +4047,8 @@
         "for": "scholarship round closes, 15:00 Helsinki time"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
@@ -4056,11 +4083,13 @@
         "for": "scholarship deadline, 13:00 UK time"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01",
+    "fetch_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "f38f65dd8cb82c12319728b7fcd3cbac957804b338662c97de13e12ae8f84a54",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -4090,11 +4119,12 @@
         "for": "scholarship application deadline"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "fe2afc6bbaf0ba71d2b6c0a1d3bf176effeca4f1235ae9510a7580afbd768f65",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -4125,11 +4155,12 @@
         "for": "first call deadline"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "ff3fe8ffd890a8499870610cb2477ccf8dd951f15dd8c6efaef3495a648b1b63",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -4158,11 +4189,12 @@
         "for": "scholarship application deadline"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "b9e186c04de5fca0608ded7db6ab4c51ec4bd87a7d80d7484ba9c46fcc02869e",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -4193,11 +4225,12 @@
         "for": "application deadline, 23:59 CET"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "7d35416c8a52a73e87beb5e1516d3d986a403aa3590e5f5418bb9b41b2e32e9f",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -4227,11 +4260,12 @@
         "for": "scholarship deadline, 13:00 UK time"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "537daec2f98602fb221f26eb0f8bb8e8666f73ea3ce893b86144708af625009b",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -4261,11 +4295,12 @@
         "for": "application deadline, 13:00 Paris time"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "8f24fd070a794b56498e145907acfb17132af94800bfd79b1deb9c4202307cb0",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -4294,11 +4329,12 @@
         "for": "application deadline, 23:59 WET"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "c3d51df5e6705f7f3587f3f5f1fd37f721e15c9cabd2d047d1600867012f8a27",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -4328,11 +4364,12 @@
         "for": "first call deadline, 23:59 UTC"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "db01010655f02cb51b9afec119b771f2951e6c2ab48990077f8ca9dd36a2da89",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -4361,11 +4398,12 @@
         "for": "scholarship application deadline"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "67bf0def9791fd6dee0bef9d48ea4f78ee16897ab78f3f71867e0d1bfe00824f",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -4396,11 +4434,12 @@
         "for": "round 1 closes"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "3d6c8e397f17e2106a4706540c141c97ff2e3e2efe6be0c875a612c193485d9a",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -4430,11 +4469,12 @@
         "for": "application deadline, 12:00 Paris time (indicative)"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "a36325aa0c9253f6fa54fdaf1276d82c875c7870417400ce62a77ed01d912991",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -4466,11 +4506,12 @@
         "for": "scholarship deadline, 13:00 CET"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "8277284f6f634e73e44efcc6e1c857e19f2f9b4869d513a0c09e439075a824f5",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -4500,11 +4541,12 @@
         "for": "application deadline, midnight Paris time"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "f28f5e683617b1c2cb20c941780a1d37dae9e554dfcf5082fd399ea31eeedea7",
     "needs_review": false,
     "flag": "🇳🇱",
     "country": "Netherlands",
@@ -4542,11 +4584,12 @@
         "for": "scholarship application, 23:59 CET"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "72cfdb81908e13b7e6d6c0540978d1e10f767c6e998ac3a714f23ab175afc775",
     "needs_review": false,
     "flag": "🇳🇱",
     "country": "Netherlands",
@@ -4586,11 +4629,12 @@
         "for": "complete application, 23:59 CET"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "79ebdccbea8d8cb0fc372dc10f2531e6df12066c98b49a6bf32336b95a40b95f",
     "needs_review": false,
     "flag": "🇳🇱",
     "country": "Netherlands",
@@ -4623,11 +4667,12 @@
         "for": "scholarship form closes, 16:00 CET"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "39409367b73871429b4b09aaa2f63832ba5fa70248667d5d24ada508901ca1a8",
     "needs_review": false,
     "flag": "🇳🇱",
     "country": "Netherlands",
@@ -4663,11 +4708,12 @@
         "for": "scholarship deadline, 23:59 CET"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "640da0bf020dfa34a54989c671ca9626870c12b1fdfac00569a3094a677b9e81",
     "needs_review": false,
     "flag": "🇳🇱",
     "country": "Netherlands",
@@ -4710,7 +4756,8 @@
         "for": "VU Fellowship application, 23:59 CET"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-31",
@@ -4736,7 +4783,9 @@
     "deadline": "The 2027 round has closed. Applications for the 2028 intake open in May 2027",
     "link": "https://www.uni-flensburg.de/sedev/admission/online-application",
     "approx": false,
-    "tbc": true
+    "tbc": true,
+    "last_checked": "2027-01-01",
+    "fetch_error": "HTTPSConnectionPool(host='www.uni-flensburg.de', port=443): Max retries exceeded with url: /sedev/admission/online-application (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.uni-flensburg.d"
   },
   {
     "last_verified": "2026-11-07",
@@ -4774,11 +4823,13 @@
         "for": "application window closes"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01",
+    "fetch_error": "HTTPSConnectionPool(host='www.ph-ludwigsburg.de', port=443): Read timed out. (read timeout=25)"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "edc64fadad702d67606269a4c052a401ff48cbed1f8eb1f7675850b283a39594",
     "needs_review": false,
     "slug": "edinburgh-law-school-masters-scholarships",
     "flag": "🇬🇧",
@@ -4807,11 +4858,12 @@
         "for": "scholarship deadline"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "781337acb1fc865fad5b96e5db986d77f97307d6d1c874f4c4250d5a43c62bb3",
     "needs_review": false,
     "slug": "unsw-international-research-scholarships",
     "flag": "🇦🇺",
@@ -4848,11 +4900,12 @@
         "for": "international scholarship deadline"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "1806e8436288c4430b84a1b52850ffba2a96e7f19745dbda61beffa9f18af16a",
     "needs_review": false,
     "slug": "western-sydney-city-campus-scholarship",
     "flag": "🇦🇺",
@@ -4883,11 +4936,12 @@
     "deadline": "No closing date: automatic for 2027 starts, first come, first served until places run out",
     "link": "https://city.westernsydney.edu.au/essential-information/scholarships/",
     "rolling": true,
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-07",
-    "content_hash": null,
+    "content_hash": "0071fc9945e2ac3d2f51c36fa08c3665d8ea34c49cf89e4af48b7fd0864b0305",
     "needs_review": false,
     "slug": "toronto-mse-ontario-graduate-scholarship",
     "flag": "🇨🇦",
@@ -4917,11 +4971,12 @@
         "for": "department deadline, 23:59 ET"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-08",
-    "content_hash": null,
+    "content_hash": "36ad6e5f0bbf268bf5dbcb9f50405fcf6450ee38e2d0df1a78d1cc54e6a76b96",
     "needs_review": false,
     "slug": "university-of-pennsylvania",
     "name": "University of Pennsylvania",
@@ -4962,11 +5017,12 @@
         "for": "financial aid documents"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-08",
-    "content_hash": null,
+    "content_hash": "a7d434ec8336b19b5bb32ba5ddb11750e500f33c6abeef3704120be61b56305a",
     "needs_review": false,
     "slug": "manchester-global-futures-scholarships-africa",
     "name": "University of Manchester: Global Futures Scholarships for Africa",
@@ -5016,11 +5072,12 @@
         "for": "master's, unconditional offer and award form"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-09",
-    "content_hash": null,
+    "content_hash": "1e18758d2613fc9c49f865f59a1c28705781411825dde8ca3e68cc2ab18bfa48",
     "needs_review": false,
     "flag": "🇺🇸",
     "country": "United States",
@@ -5044,7 +5101,8 @@
     "deadline": "Dec 10 for fall 2027 entry (Curtis gives no year; live auditions run Feb to Apr 2027)",
     "tbc": true,
     "link": "https://www.curtis.edu/admissions/",
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-09",
@@ -5079,11 +5137,13 @@
         "for": "first-round application for 2027 entry"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01",
+    "fetch_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
     "last_verified": "2026-11-09",
-    "content_hash": null,
+    "content_hash": "3071befc6ff51f81accfff492183cfd4614b9a1e911dff8f6ebd75fe165c80d0",
     "needs_review": false,
     "flag": "🇨🇭",
     "country": "Switzerland",
@@ -5114,11 +5174,12 @@
         "for": "application with financial aid request, midnight Geneva time"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-09",
-    "content_hash": null,
+    "content_hash": "33d10b16bd59c0980fae3a7535f0477fb48f17d4d068f49198448b21989f973f",
     "needs_review": false,
     "flag": "🇨🇭",
     "country": "Switzerland",
@@ -5141,11 +5202,12 @@
     "deadline": "2027 round not yet announced: the online application opens in early January (the 2026 deadline was Feb 28, 2026)",
     "tbc": true,
     "link": "https://www.unige.ch/sciences/en/enseignements/formations/masters/excellencemasterfellowships/",
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-09",
-    "content_hash": null,
+    "content_hash": "6f977be6054622bb833e2de5e62c7e6729aed653a367d2ab0372157a73c073c6",
     "needs_review": false,
     "flag": "🇨🇭",
     "country": "Switzerland",
@@ -5180,11 +5242,12 @@
         "for": "application, letters and certified copies for 2027–28"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-09",
-    "content_hash": null,
+    "content_hash": "6291836db356bd8ffb5c9132e04b1c105476e73391fbe02eac398930d4cbab1b",
     "needs_review": false,
     "slug": "ista-phd-program",
     "name": "ISTA (Institute of Science and Technology Austria): PhD programme",
@@ -5220,11 +5283,12 @@
         "for": "referee letters, 11:59 PM CET"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-09",
-    "content_hash": null,
+    "content_hash": "9bec39f538a257db4467fdc077b115fd3e21f99689c1ba4c9e1527973af26952",
     "needs_review": false,
     "slug": "commonwealth-phd-scholarships",
     "name": "Commonwealth PhD Scholarships (least developed countries and fragile states)",
@@ -5260,11 +5324,12 @@
         "for": "application, 16:00 BST"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-26",
-    "content_hash": null,
+    "content_hash": "4f4b9197faea4334d054b8bceeda750ccaa33eaf24d24cba586c2844201c58ee",
     "needs_review": false,
     "slug": "anso-cas-twas-phd-scholarship",
     "name": "ANSO-CAS-TWAS/UNESCO PhD Scholarship (China)",
@@ -5296,11 +5361,12 @@
         "d": 28,
         "for": "Applications and references (Beijing time)"
       }
-    ]
+    ],
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-20",
-    "content_hash": null,
+    "content_hash": "0ad247be13b6bd73a46802065cb01cc0bfa83b7d0fa2bbc9568ab6d55c245150",
     "needs_review": false,
     "slug": "nl-scholarship",
     "name": "NL Scholarship (formerly Holland Scholarship)",
@@ -5328,11 +5394,12 @@
     "deadlines": null,
     "approx": false,
     "opens": null,
-    "varies": true
+    "varies": true,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-20",
-    "content_hash": null,
+    "content_hash": "0f2be2975a257b746bfe363b69b7af9b5f6c3500647028203b35463acc8b8b9e",
     "needs_review": false,
     "slug": "heinrich-boll-foundation-scholarships",
     "name": "Heinrich Böll Foundation scholarships (Germany)",
@@ -5377,11 +5444,12 @@
       "m": 1,
       "d": 15
     },
-    "varies": null
+    "varies": null,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-26",
-    "content_hash": null,
+    "content_hash": "4f4b9197faea4334d054b8bceeda750ccaa33eaf24d24cba586c2844201c58ee",
     "needs_review": false,
     "slug": "cas-anso-scholarship",
     "name": "CAS-ANSO Scholarship (China)",
@@ -5416,11 +5484,12 @@
     ],
     "approx": false,
     "opens": null,
-    "varies": null
+    "varies": null,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-26",
-    "content_hash": null,
+    "content_hash": "8e088be6702e90684998a6c8ecfaab8ffff421476eccfe42a690984469635e42",
     "needs_review": false,
     "slug": "science-leuven-scholarship",
     "name": "KU Leuven Science@Leuven Scholarship",
@@ -5453,11 +5522,12 @@
     ],
     "approx": false,
     "opens": null,
-    "varies": null
+    "varies": null,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-26",
-    "content_hash": null,
+    "content_hash": "8b1bdad6be4783664845b1a2fdab924a250a4b8040cd367fb2b3c2434a8e0b00",
     "needs_review": false,
     "slug": "sciences-po-emile-boutmy-scholarship",
     "name": "Sciences Po Émile Boutmy Scholarship",
@@ -5498,11 +5568,12 @@
     ],
     "approx": false,
     "opens": null,
-    "varies": null
+    "varies": null,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-26",
-    "content_hash": null,
+    "content_hash": "4304ba789ef0f4e87000ec6faa317d86885faf15fd26999b6b87e56f33c91c8f",
     "needs_review": false,
     "slug": "warwick-chancellors-phd-scholarships",
     "name": "University of Warwick Chancellor's PhD Scholarships",
@@ -5553,7 +5624,8 @@
     ],
     "approx": false,
     "opens": null,
-    "varies": null
+    "varies": null,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-30",
@@ -5594,11 +5666,13 @@
       "y": 2027,
       "m": 1,
       "d": 4
-    }
+    },
+    "last_checked": "2027-01-01",
+    "fetch_error": "403 Client Error: Forbidden for url: https://vectorinstitute.ai/research-talent/students/scholarships/information-for-prospective-students/"
   },
   {
     "last_verified": "2026-12-22",
-    "content_hash": null,
+    "content_hash": "8a68bb2dac150546ae8f7b2b04778b24cfd7e8181910c02e65dcd9bef61ad0cc",
     "needs_review": false,
     "flag": "🇨🇦",
     "country": "Canada",
@@ -5632,11 +5706,12 @@
         "d": 13,
         "for": "Scholarship and PhD applications"
       }
-    ]
+    ],
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-30",
-    "content_hash": null,
+    "content_hash": "7e2d8f3b0c3dc00f74d4579311d84bad7669bb58171070b9d9215e7ba7f51d81",
     "needs_review": false,
     "flag": "🇨🇦",
     "country": "Canada",
@@ -5679,11 +5754,12 @@
         "d": 20,
         "for": "Referee's form"
       }
-    ]
+    ],
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-30",
-    "content_hash": null,
+    "content_hash": "a85ea40072084e12cbd9fa99a2977387dddc303de3c4fc7ebd9f954bcb8a0b46",
     "needs_review": false,
     "flag": "🇨🇦",
     "country": "Canada",
@@ -5712,11 +5788,12 @@
     "funding": "C$5,500 to C$11,000 off international tuition each term for up to six terms, for international master's students in a programme taught only in French or with at least two years of earlier study in French.",
     "deadline": "Comes with your offer of admission, so your programme's admission deadline is the one that counts",
     "link": "https://www.uottawa.ca/study/fees-financial-support/differential-tuition-fee-exemption-scholarship",
-    "varies": true
+    "varies": true,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-30",
-    "content_hash": null,
+    "content_hash": "4c180957abbcf0662d71b3271c4c18c32ada50d4e585623ec0ffe1506d435446",
     "needs_review": false,
     "flag": "🇨🇦",
     "country": "Canada",
@@ -5746,11 +5823,12 @@
     "funding": "C$20,000 a year for 12 or 24 months for a master's (up to C$40,000), or C$25,000 a year for up to four years for a PhD; every citizenship is eligible, on your department's recommendation.",
     "deadline": "Set by each department: ask the department you apply to for its UMGF process and deadline",
     "link": "https://www.umanitoba.ca/graduate-studies/funding-awards/university-manitoba-graduate-fellowship-umgf",
-    "varies": true
+    "varies": true,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-30",
-    "content_hash": null,
+    "content_hash": "5c7a9b95e94a090596b1997187c490c68f35a05a262099b78ea96bc50a6002f7",
     "needs_review": false,
     "flag": "🇨🇦",
     "country": "Canada",
@@ -5786,11 +5864,12 @@
         "d": 1,
         "for": "Research Portal, before 8 PM ET"
       }
-    ]
+    ],
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-11-30",
-    "content_hash": null,
+    "content_hash": "7a7cd75a43e61f0b262297d034640954e85c4d7b3e56e9bdc061e294dc16af2e",
     "needs_review": false,
     "flag": "🇨🇦",
     "country": "Canada",
@@ -5833,11 +5912,12 @@
         "d": 20,
         "for": "Referee's form"
       }
-    ]
+    ],
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "9a90bbf0ba278b0ffb6bfaeabfc241d808e95affe65ded03d147dd2f9a396cd7",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -5874,11 +5954,12 @@
       "m": 11,
       "d": 10
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "7514f9465bd3e9c293d50ada6b48e01a910b77b29370f353a561f8fd69fbfb4e",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -5908,11 +5989,12 @@
         "for": "Erasmus Mundus scholarship applications"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "ebc018572d36c7e4e0878972d2c0c56170e519df41eefce7ed4da47d3c7662fe",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -5948,11 +6030,12 @@
       "m": 10,
       "d": 1
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "15ddfd00965ff95885e3769b2b0608dc075c31f3a4eccfd34b5d502669271095",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -5987,11 +6070,12 @@
       "m": 10,
       "d": 1
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "76d53dfef94ed53ce076b842bd3a2d3eda6c21060e3e5afdd027fedfc8e35e62",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6027,11 +6111,12 @@
         "for": "European applicants"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "4e47d9facf7dbaff4b0cf6abe4eae824a0155ef95d30ca6ac64d8cf95549835a",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6075,11 +6160,12 @@
         "for": "reduced-fee scholarship"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "82fc9feb85e58146c63424bbac3a8d99efd77103cf46e6dac345c4f85c637077",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6122,11 +6208,12 @@
       "m": 10,
       "d": 1
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "d0fb0f6d94a764b8abf4fec8f1b4763c1a0f5bc81bfe788bb5fdb7cb8316dc4b",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6160,11 +6247,12 @@
       "m": 10,
       "d": 1
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "9de2b1af312e73c6ecebc011e23d6ce8cccf8c1f502716d58973cf5627e7c73c",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6194,11 +6282,12 @@
         "for": "applications close"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "af7072de623c12ed7f3dd1c3aa7066506dab8047ffc75e81d4aae1c7413e8761",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6240,7 +6329,8 @@
       "m": 12,
       "d": 1
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
@@ -6273,11 +6363,13 @@
         "for": "applications for 2027-2029"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01",
+    "fetch_error": "HTTPSConnectionPool(host='master-janus-security-defense.eu', port=443): Max retries exceeded with url: /how-to-apply-janus/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='master-janus-security-"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "c16e13dd7931e8bb8c85a69b4661176f4a74455cff07d98ca5f819360b2b5b6c",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6308,11 +6400,12 @@
         "for": "Erasmus Mundus scholarship applications"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "0cfd7954d3a241e42f63d9481c22c85bfe887b6fcda9a59bcf8e3c2ac1b2d067",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6356,11 +6449,12 @@
         "for": "self-financing, EU/EEA and visa-free"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "6323ca8319c8f5a7d429d85f49d91e1b2d904b297734d21fa06f687f95f70d42",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6395,11 +6489,12 @@
       "m": 10,
       "d": 7
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-31",
-    "content_hash": null,
+    "content_hash": "815132e6b32684e640af6e80c3ba2e10308c0b43ef90f0ccf47cf695c50fbd7c",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6453,11 +6548,12 @@
       "m": 10,
       "d": 20
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "96db44db555fefcdb33ec898cf73f90cc850df43cfc856a4742e323a108a0845",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6493,11 +6589,12 @@
       "m": 11,
       "d": 23
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "c32a8ad0c71b1ea2fe7e4e8fe3d8def4369a47a8890574495651e420181aa101",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6526,11 +6623,12 @@
         "for": "applications for 2027"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "92fa51c75adedf6d2fadea2d8dfdb9ef115b08b4365afee13d78f83992fd5533",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6566,11 +6664,12 @@
       "m": 12,
       "d": 2
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "2f45416bc2624c4b1b5f9d9ce88867f905abc75c994a8fc0b0a29dfb71f5e022",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6612,11 +6711,12 @@
       "m": 12,
       "d": 2
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "6f2d161b3480d45589a1e6b16128997d5b1d5fa34daa071a32252d22ba970577",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6652,11 +6752,12 @@
       "m": 10,
       "d": 15
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "85ac591751ab1822b55f3c74f42013efd6e569085da5a7d8e2d0a9dc2e1abacd",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6691,11 +6792,12 @@
       "m": 9,
       "d": 15
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "ef48e8ac87ecd664de2699095443e62e048572dab1e86c964a67d10bc7369f93",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6726,11 +6828,12 @@
         "for": "applications and scholarships for 2027-2029"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-31",
-    "content_hash": null,
+    "content_hash": "21a2478edcbb9c48f551e03d9df63367da2463deb4a6519cff661e52590cd352",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6765,11 +6868,12 @@
       "m": 12,
       "d": 1
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "bc8e36eb0b4e7916c0097d2041cf670de2e75d4c18ad261fc6db1b5d2f48920f",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6804,11 +6908,12 @@
       "m": 11,
       "d": 23
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "20a0e375f18c3d0ab49115ab98868aa23755919d3f044b93e2dd54e7a4aea72c",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6849,11 +6954,12 @@
       "m": 11,
       "d": 15
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "e133121e3042d8f039f5982993b3469d772e2301190d418eb1342208e8a57b29",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6894,11 +7000,12 @@
       "m": 11,
       "d": 16
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "016812fd3a51714e00cde1ed4807e2b982078ff6513f5408607f15f069d0acaa",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6934,11 +7041,12 @@
         "for": "self-funded applications"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "ca426aa00de244d748115a1330802ba2438c47824ae251249bd54f7cc27ef17f",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -6975,11 +7083,12 @@
         "for": "Step 2A: Erasmus Mundus scholarship application"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "9729355625cbb9dd3dc50c34a381d1f6a0266671fd973298a1c6ddc783aef772",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -7014,11 +7123,12 @@
       "m": 10,
       "d": 16
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-31",
-    "content_hash": null,
+    "content_hash": "fc192d533395950c2348a12084b2203063eee2c60f9133d9f399fe686fdd27fe",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -7053,11 +7163,12 @@
       "m": 10,
       "d": 20
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "3949c9f53ff2ea009e912ff515713c94d512bf5579d0d00eece3d8b47640ae5b",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -7086,11 +7197,12 @@
         "for": "applications for 2027-2029"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "e252626a2cd7e3fea99f301c936207c08355f1946b7d4231bb38c03f6027c125",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -7121,11 +7233,12 @@
         "for": "applications on MyLIVE"
       }
     ],
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "204dec61a9c7b588ee054ff7ca7dafd66661c60d2339a191e4b57a98fe3e316d",
     "needs_review": false,
     "flag": "🇪🇺",
     "country": "EU-wide",
@@ -7160,11 +7273,12 @@
       "m": 10,
       "d": 21
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "03d87cc6a157e40d8fb9cc3efbc3083f414f179d85d612ce8d04a98dfb50d6fb",
     "needs_review": false,
     "flag": "🇹🇼",
     "country": "Taiwan",
@@ -7205,7 +7319,8 @@
       "m": 12,
       "d": 1
     },
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
@@ -7247,11 +7362,13 @@
       }
     ],
     "depends": "the admission round you choose",
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01",
+    "fetch_error": "403 Client Error: Forbidden for url: https://www.williams.edu/admission-aid/how-to-apply/additional-applicant-information/international/"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "needs_review": false,
     "flag": "🇺🇸",
     "country": "United States",
@@ -7290,7 +7407,8 @@
       }
     ],
     "depends": "the admission round you choose",
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-06",
@@ -7338,11 +7456,13 @@
       }
     ],
     "depends": "the admission round you choose",
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01",
+    "fetch_error": "403 Client Error: Forbidden for url: https://www.wellesley.edu/admission-aid/apply/first-year-applicants/international-applicants"
   },
   {
     "last_verified": "2026-12-06",
-    "content_hash": null,
+    "content_hash": "e7b08d69ca5584608b41fb573a233de17159a9e7bc450e1d521ea325a5976765",
     "needs_review": false,
     "flag": "🇺🇸",
     "country": "United States",
@@ -7381,11 +7501,12 @@
       }
     ],
     "depends": "the admission round you choose",
-    "approx": false
+    "approx": false,
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-09",
-    "content_hash": null,
+    "content_hash": "a9f7b90e510c56254cb24e8692afc966d1f20eea57a7ab11a1bc00fcd4f80a70",
     "needs_review": false,
     "slug": "queen-elizabeth-commonwealth-scholarships",
     "name": "Queen Elizabeth Commonwealth Scholarships (QECS)",
@@ -7424,11 +7545,11 @@
       "d": 26
     },
     "approx": false,
-    "last_checked": "2026-12-09"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-09",
-    "content_hash": null,
+    "content_hash": "dd40492ed6012ef6ab993575d125102547aca59578c1bdca7df319957ff80251",
     "needs_review": false,
     "slug": "nottingham-developing-solutions-masters-scholarship",
     "name": "University of Nottingham Developing Solutions Masters Scholarship",
@@ -7464,11 +7585,11 @@
       }
     ],
     "approx": false,
-    "last_checked": "2026-12-09"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-09",
-    "content_hash": null,
+    "content_hash": "9842204bc3845beb71ab25979703c84c2b2071bc3a35d6ccf7ae1a17d6f46f1d",
     "needs_review": false,
     "slug": "bristol-think-big-postgraduate-scholarships",
     "name": "University of Bristol Think Big Scholarships (master's)",
@@ -7509,11 +7630,11 @@
       "d": 27
     },
     "approx": false,
-    "last_checked": "2026-12-09"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-09",
-    "content_hash": null,
+    "content_hash": "a491eabaaa0addabdf09a9a5c36fc1ac99237e6bb14ea140ef7dc97de9cf32ad",
     "needs_review": false,
     "slug": "tue-scholarship-for-excellence",
     "name": "TU/e Scholarship for Excellence (Eindhoven)",
@@ -7544,11 +7665,11 @@
       }
     ],
     "approx": false,
-    "last_checked": "2026-12-09"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-09",
-    "content_hash": null,
+    "content_hash": "89b9dba4874ea7827d68a8aac7591ee2da79d489d863f09d1a37a260bedec62f",
     "needs_review": false,
     "slug": "university-of-amsterdam-merit-scholarships",
     "name": "University of Amsterdam: Amsterdam Merit Scholarships (AMS and LLAMS)",
@@ -7580,11 +7701,11 @@
       }
     ],
     "approx": false,
-    "last_checked": "2026-12-09"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-09",
-    "content_hash": null,
+    "content_hash": "5f77bd8e5166a8ac47bbc1560189f4b272eabffd83b72b814d9585065fba21cf",
     "needs_review": false,
     "slug": "ku-leuven-masters-scholarships",
     "name": "KU Leuven master's scholarships (Inspiring the Outstanding, Master Mind, Africa)",
@@ -7627,11 +7748,11 @@
       "d": 15
     },
     "approx": false,
-    "last_checked": "2026-12-09"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-14",
-    "content_hash": null,
+    "content_hash": "30241fe9e60a34342c0cfef56556da332d4250951e2722192de8ca34f3f990dd",
     "needs_review": false,
     "slug": "eu-core-erasmus-mundus-renewable-energy-control",
     "name": "EU-CORE: Erasmus Mundus Master on Control of Renewable Energy Systems",
@@ -7667,11 +7788,11 @@
       }
     ],
     "approx": false,
-    "last_checked": "2026-12-14"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-14",
-    "content_hash": null,
+    "content_hash": "93dd588b065f2f5217c8688bd616fa3f01c2bdecaebee97389cd7ea1ed1d2461",
     "needs_review": false,
     "slug": "emotion-erasmus-mundus-skin-health",
     "name": "EMOTION: Erasmus Mundus Master in Skin Health and Care",
@@ -7709,11 +7830,11 @@
       }
     ],
     "approx": false,
-    "last_checked": "2026-12-14"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-14",
-    "content_hash": null,
+    "content_hash": "de21231496aa96c4bd70d9611d273c090d3cdb950e77bcbee9c2d387e3a04c3c",
     "needs_review": false,
     "slug": "bim-a-plus-masters-scholarships",
     "name": "BIM A+: European Master in Building Information Modelling scholarships",
@@ -7750,11 +7871,11 @@
       }
     ],
     "approx": false,
-    "last_checked": "2026-12-14"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-14",
-    "content_hash": null,
+    "content_hash": "66595055a9e2dd456299947315c24b8562ec8ebd148b6b7541f532f9ec7e73d1",
     "needs_review": false,
     "slug": "arurcohe-erasmus-mundus-contemporary-heritage",
     "name": "ARURCOHE: Erasmus Mundus Master in Architectural and Urban Contemporary Heritage",
@@ -7790,11 +7911,11 @@
       "d": 1
     },
     "approx": false,
-    "last_checked": "2026-12-14"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-14",
-    "content_hash": null,
+    "content_hash": "168bcc77deda405c342b6ac6c401c5b988eb092524a16e0c257ddcd7a8d3f3fc",
     "needs_review": false,
     "slug": "relic-erasmus-mundus-cultural-heritage",
     "name": "RELIC: Erasmus Mundus Master in Responsible Leadership in Cultural and Religious Heritage",
@@ -7831,11 +7952,11 @@
       "d": 15
     },
     "approx": false,
-    "last_checked": "2026-12-14"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-14",
-    "content_hash": null,
+    "content_hash": "bdcf640ddb919cdc78e8d9cef9dde70240acf4acbe2c180168351a9ace2c9c51",
     "needs_review": false,
     "slug": "microscom-erasmus-mundus-microscopy-ai",
     "name": "MICROSCOM: Erasmus Mundus Master in Advanced Microscopy with AI",
@@ -7878,7 +7999,7 @@
       "d": 15
     },
     "approx": false,
-    "last_checked": "2026-12-14"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-27",
@@ -7921,11 +8042,12 @@
       }
     ],
     "approx": false,
-    "last_checked": "2026-12-27"
+    "last_checked": "2027-01-01",
+    "fetch_error": "403 Client Error: Forbidden for url: https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call"
   },
   {
     "last_verified": "2026-12-27",
-    "content_hash": null,
+    "content_hash": "62f89b8ee98bef32728c3f6a1ca337610dcd8098cdc2dabaaca00c2dacd57feb",
     "needs_review": false,
     "slug": "eui-phd-florence",
     "name": "European University Institute PhD (Florence)",
@@ -7957,11 +8079,11 @@
       }
     ],
     "approx": false,
-    "last_checked": "2026-12-27"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-27",
-    "content_hash": null,
+    "content_hash": "6a540242f51d428aea012d5c9adcf80f071807cf76490b8a543240c45dfd09c2",
     "needs_review": false,
     "slug": "kaist-scholarship",
     "name": "KAIST Scholarship (South Korea)",
@@ -8007,11 +8129,11 @@
       "d": 7
     },
     "approx": false,
-    "last_checked": "2026-12-27"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-27",
-    "content_hash": null,
+    "content_hash": "fde656b25892043620bd1edfe12663cf448e3bb7b8d5d071903f72660868f346",
     "needs_review": false,
     "slug": "karolinska-institutet-global-masters-scholarship",
     "name": "Karolinska Institutet Global Master's Scholarship",
@@ -8049,11 +8171,11 @@
       }
     ],
     "approx": false,
-    "last_checked": "2026-12-27"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-27",
-    "content_hash": null,
+    "content_hash": "a9616985648d53ccecfabad6c8babc6dd0449c18de94176ff33c8638e8e54756",
     "needs_review": false,
     "slug": "chalmers-scholarships",
     "name": "Chalmers Scholarships (Avancez, IPOET, Adlerbert)",
@@ -8092,11 +8214,11 @@
       }
     ],
     "approx": false,
-    "last_checked": "2026-12-27"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-27",
-    "content_hash": null,
+    "content_hash": "1097ac859d3e2713e61227d6163543374145ef06003f77e05af56f3359b0a6dd",
     "needs_review": false,
     "slug": "stockholm-university-scholarship",
     "name": "Stockholm University Scholarship Scheme",
@@ -8137,11 +8259,11 @@
       }
     ],
     "approx": false,
-    "last_checked": "2026-12-27"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-27",
-    "content_hash": null,
+    "content_hash": "d39ce05308e4ec6d55d3599061c99041fece213b56e0938125661670df668ff8",
     "needs_review": false,
     "slug": "brunei-darussalam-government-scholarship",
     "name": "Brunei Darussalam Government Scholarship (BDGS)",
@@ -8179,11 +8301,11 @@
       }
     ],
     "approx": false,
-    "last_checked": "2026-12-27"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-27",
-    "content_hash": null,
+    "content_hash": "8e6860acd606e547cbcd46910fb2b242866eb280c15cbb0d350b6f826e59f072",
     "needs_review": false,
     "slug": "felix-scholarships",
     "name": "Felix Scholarships (SOAS, Reading and Oxford)",
@@ -8227,11 +8349,11 @@
       }
     ],
     "approx": false,
-    "last_checked": "2026-12-27"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-27",
-    "content_hash": null,
+    "content_hash": "a89387920a07555fa93f428ed94c07fadf00ac28f17857d8d3630353c71f6aaf",
     "needs_review": false,
     "slug": "turkiye-isdb-joint-scholarship",
     "name": "Türkiye Scholarships and IsDB Joint Scholarship",
@@ -8275,11 +8397,11 @@
       "d": 10
     },
     "approx": false,
-    "last_checked": "2026-12-27"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-27",
-    "content_hash": null,
+    "content_hash": "28b22f6b6c22c6ba08818ca8e236aeaf8e7dddc91f146c6402363a486dd2f7b7",
     "needs_review": false,
     "slug": "isdb-scholarships",
     "name": "Islamic Development Bank (IsDB) Scholarships",
@@ -8309,11 +8431,11 @@
     "link": "https://www.isdb.org/scholarships",
     "varies": true,
     "approx": false,
-    "last_checked": "2026-12-27"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-27",
-    "content_hash": null,
+    "content_hash": "f603b52a17ca1c30c3efd9f962c094b84007fb9be1cdb5880b8affb170a5c5cf",
     "needs_review": false,
     "slug": "schwarzman-scholars",
     "name": "Schwarzman Scholars (Tsinghua University)",
@@ -8337,7 +8459,7 @@
     "link": "https://www.schwarzmanscholars.org/",
     "tbc": true,
     "approx": false,
-    "last_checked": "2026-12-27"
+    "last_checked": "2027-01-01"
   },
   {
     "last_verified": "2026-12-27",
@@ -8376,6 +8498,7 @@
       "d": 1
     },
     "approx": false,
-    "last_checked": "2026-12-27"
+    "last_checked": "2027-01-01",
+    "fetch_error": "429 Client Error: Too Many Requests for url: https://www.rotary.org/en/our-programs/peace-fellowships"
   }
 ]
